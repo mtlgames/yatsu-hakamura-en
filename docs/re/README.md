@@ -12,4 +12,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [text.md](text.md) | encoding, containers, pointers, control codes, fonts, space, puzzles | containers verified by `tests/test_recon.py`; speaker/style fields, fonts per screen guessed |
+| [graphics.md](graphics.md) | every Japanese element drawn as graphics, plus movies | static sweep done; marker tour still to do (phase 5) |
