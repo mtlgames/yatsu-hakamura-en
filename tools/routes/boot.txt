@@ -1,0 +1,4 @@
+# cold boot -> skip the intro movie (touch the "to title" button) -> title screen
+900 -
+6 t224,180
+300 -
