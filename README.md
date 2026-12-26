@@ -3,8 +3,8 @@
 Unofficial English fan translation of **Yatsuhaka Mura** (八つ墓村; Nintendo DS, FromSoftware, 2009): the source text
 and tools that build the patch.
 
-**The translation is complete and in testing: no patch has been released yet.** This repository holds no game data you
-can play; you need your own dump of the Japanese game.
+**Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
+no game data you can play; you need your own dump of the Japanese game.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
@@ -42,7 +42,8 @@ Needs Python 3.12+ and your own dump of the Japanese game.
 ```sh
 git clone https://github.com/mtlgames/yatsu-hakamura-en
 cd yatsu-hakamura-en
-pip install ndspy pytest
+pip install ndspy pytest pillow numpy keystone-engine unicorn
+# unpack mobipeg v5.0 into tools/mobipeg/ (URL in tools/movie.py)
 # copy your dump to: rom/Yatsu Hakamura.nds
 #   (33554432 bytes, SHA-1 f055407afb8a190ccc7fd60486326eade8c752c1; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/yatsu-hakamura_en.nds
