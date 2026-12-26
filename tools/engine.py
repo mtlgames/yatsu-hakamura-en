@@ -114,27 +114,44 @@ def assemble():
     return out, labels
 
 
-def patch(arm9, strings=None):
-    """`strings`: {literal address in hex: English} for formats.CODE_STRINGS, stored after the hooks."""
+def writes(arm9, strings=None):
+    """[(offset in arm9, old bytes, new bytes, name)]: everything the patch changes, planned from the original.
+    `strings`: {literal address in hex: English} for formats.CODE_STRINGS, stored after the hooks."""
     code, labels = assemble()
-    out = bytearray(arm9)
+    out = []
+
+    def write(at, new, name):
+        out.append((at - BASE, bytes(arm9[at - BASE:at - BASE + len(new)]), new, name))
+
     old = {key: jp for key, jp, _, _ in formats.code_strings(arm9)}
     for key, text in (strings or {}).items():
         if re.findall("%.*?([sd])", text) != re.findall("%.*?([sd])", old[key]):
             raise ValueError(f"arm9:{key}: {text!r} takes other arguments than {old[key]!r}")
         encoding = formats.CODE_STRINGS[int(key, 16)][0]
         code += b"\0" * (-len(code) % 4)
-        struct.pack_into("<I", out, int(key, 16) - BASE, HOOKS + len(code))
+        write(int(key, 16), struct.pack("<I", HOOKS + len(code)), f"arm9:{key}")
         code += text.encode(encoding) + b"\0\0"
     if len(code) > HOOKS_END - HOOKS:
         raise ValueError("hooks and strings do not fit")
-    out[HOOKS - BASE:HOOKS - BASE + len(code)] = code
-    for at, (old, new) in SITES.items():
-        found = struct.unpack_from("<I", out, at - BASE)[0]
-        if found != old:
-            raise ValueError(f"{at:#x} holds {found:#010x}, not {old:#010x}")
+    write(HOOKS, code, "hooks")
+    for at, (want, new) in SITES.items():
+        found = struct.unpack_from("<I", arm9, at - BASE)[0]
+        if found != want:
+            raise ValueError(f"{at:#x} holds {found:#010x}, not {want:#010x}")
         if isinstance(new, str):
             branch = 0x0A000000 if new[0] == "=" else 0x0B000000
-            new = old & 0xF0000000 | branch | (labels[new.lstrip("=")] - at - 8) >> 2 & 0xFFFFFF
-        struct.pack_into("<I", out, at - BASE, new)
+            new = want & 0xF0000000 | branch | (labels[new.lstrip("=")] - at - 8) >> 2 & 0xFFFFFF
+        write(at, struct.pack("<I", new), f"site {at:#x}")
+    end = 0
+    for at, _, new, name in sorted(out):
+        if at < end:
+            raise ValueError(f"{name}: overlaps an earlier write")
+        end = at + len(new)
+    return out
+
+
+def patch(arm9, strings=None):
+    out = bytearray(arm9)
+    for at, _, new, _ in writes(arm9, strings):
+        out[at:at + len(new)] = new
     return bytes(out)

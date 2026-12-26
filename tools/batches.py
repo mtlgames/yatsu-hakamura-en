@@ -142,7 +142,9 @@ def needs_english(entry):
     already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
     if entry.get("box") in ("answer", "clue"):  # script/crosswords.txt replaces them (tests/test_crossword.py checks all
         return False  # 29 puzzles); CWQ_00_06 has no grid, so the game never shows it
-    return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
+    # a line of nothing but …… or ！？ is shown to the player too, so it needs the English punctuation
+    plain = TOKEN.sub("", entry.get("jp") or "")
+    return bool(JAPANESE.search(plain) or re.search("[…。、！？「」『』]", plain)) and not entry.get("en")
 
 
 def group_of(entry):

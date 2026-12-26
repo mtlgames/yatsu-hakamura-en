@@ -116,6 +116,12 @@ def clue_wrap(font, px, lines, fonts):
 
 
 def english(mark=0):
+    edits, code = plan(mark)
+    return build(edits, lambda arm9: engine.patch(arm9, code))
+
+
+def plan(mark=0):
+    """(edits for GameData.narc, English for the program's strings): everything the build is going to change."""
     files = formats.gamedata(ROM)
     fonts = latin.fonts(files)
     text = text_edits(files, fonts, mark)
@@ -125,14 +131,14 @@ def english(mark=0):
         d = edits[name] = bytearray(edits.get(name, files[name]))
         for k in records:
             d[formats.u32(d, 20) + 16 * k] = speaker
-    edits.update({name: font.save() for name, font in fonts.items()})
-    edits.update(newspaper.edits(files))
     font, px, lines = boxes()["clue"]
-    edits.update(crossword.edits(files, clue_wrap(font, px, lines, fonts)))
-    edits.update(gfx.edits(files))
-    edits.update(chart.edits(files))
-    edits.update(movie.edits(files))
-    return build(edits, lambda arm9: engine.patch(arm9, code))
+    for part in ({name: font.save() for name, font in fonts.items()}, newspaper.edits(files),
+                 crossword.edits(files, clue_wrap(font, px, lines, fonts)), gfx.edits(files), chart.edits(files),
+                 movie.edits(files)):
+        if clash := edits.keys() & part.keys():
+            raise ValueError(f"written twice: {sorted(clash)}")
+        edits.update(part)
+    return edits, code
 
 
 if __name__ == "__main__":

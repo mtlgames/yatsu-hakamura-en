@@ -25,6 +25,12 @@ def repo(tmp_path, monkeypatch):
     return tmp_path
 
 
+@pytest.mark.parametrize("jp", ["……。", "！？", "…[w30]…。[w30]"])
+def test_a_line_of_punctuation_needs_english(jp):
+    assert batches.needs_english({"jp": jp, "en": "", "box": "dialog"})
+    assert not batches.needs_english({"jp": jp, "en": "...", "box": "dialog"})
+
+
 def english(repo):
     doc = json.loads((repo / "script/Scenario/s01/a.json").read_text(encoding="utf-8"))
     return [e["en"] for e in doc["entries"]]
