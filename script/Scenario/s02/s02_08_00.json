@@ -4,938 +4,938 @@
   {
    "id": "s02_08_00:3",
    "jp": "数日後",
-   "en": "",
+   "en": "A few days later.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:5",
    "jp": "金田一せんせーい！",
-   "en": "",
+   "en": "Kindaichi-senseeei!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:8",
    "jp": "た、たいへんです。\\n金田一先生！",
-   "en": "",
+   "en": "I-It's terrible, Kindaichi-sensei!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:9",
    "jp": "な、なにごとです？",
-   "en": "",
+   "en": "Wh-What's happened?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:10",
    "jp": "け、警察が……け、警察が……",
-   "en": "",
+   "en": "Th-The police... Th-The police are...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:11",
    "jp": "落ち着いてください。\\n警察がどうしたんです？",
-   "en": "",
+   "en": "Please calm down. What about the police?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:13",
    "jp": "警察が……\\n辰弥様を出せと言ってるんです。",
-   "en": "",
+   "en": "The police... They're telling us to bring out Tatsuya-sama!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:14",
    "jp": "まさか辰弥様を\\n逮捕するつもりじゃ……。",
-   "en": "",
+   "en": "Oh, surely they don't mean to arrest Tatsuya-sama...?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:15",
    "jp": "なに、単なる事情聴取でしょう。",
-   "en": "",
+   "en": "There, there, I expect they only want to ask him some questions.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:16",
    "jp": "村の風説が大きいので、\\n念のため話を聞くだけですよ。",
-   "en": "",
+   "en": "With all these rumors going around, they just want to question him to be on the safe side.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:17",
    "jp": "でも、心配で心配で。",
-   "en": "",
+   "en": "But I'm worried, sir, I'm ever so worried.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:18",
    "jp": "では、ぼくも立ち会ってきましょう。",
-   "en": "",
+   "en": "Then I'll go and sit in on it, too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:25",
    "jp": "辰弥さん、どうしました？",
-   "en": "",
+   "en": "Tatsuya-san, what's the matter?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:28",
    "jp": "ああ、金田一さん。\\nちょうどよかった。たった今、",
-   "en": "",
+   "en": "Oh, Kindaichi-san. I'm glad you're here. Just this minute,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:29",
    "jp": "岡山県警の警察本部から刑事さんが\\nお見えになったところです。",
-   "en": "",
+   "en": "a detective arrived from the headquarters of the Okayama Prefectural Police.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:30",
    "jp": "き、金田一さん！？",
-   "en": "",
+   "en": "K-Kindaichi-san!?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:35",
    "jp": "磯川（いそかわ）警部！",
-   "en": "",
+   "en": "Inspector Isokawa!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:36",
    "jp": "や、や、や、これは奇遇だ。",
-   "en": "",
+   "en": "Well, well, w-well, what a coincidence!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:37",
    "jp": "岡山県警と聞いたから、\\nもしやと思いましたが……",
-   "en": "",
+   "en": "When I heard it was the Okayama police, I did wonder, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:38",
    "jp": "まさか磯川警部が来るとは。",
-   "en": "",
+   "en": "I never thought it would be you who came, Inspector Isokawa.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:39",
    "jp": "いやぁ、わしも金田一さんがいるとは\\n夢にも思いませんでしたわ！",
-   "en": "",
+   "en": "Well, I'll be! I never dreamed I'd find you here either, Kindaichi-san!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:40",
    "jp": "まさに神出鬼没というか……\\nその風来ぶり、相変わらずですなぁ。",
-   "en": "",
+   "en": "You do turn up in the strangest places! Still a wanderer at heart, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:41",
    "jp": "い、い、いや、そんなことはないです。",
-   "en": "",
+   "en": "N-N-No, I wouldn't say that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:46",
    "jp": "あの……金田一さん？",
-   "en": "",
+   "en": "Um... Kindaichi-san?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:47",
    "jp": "おっと、いかん。辰弥さん、\\n紹介しましょう。こちらは磯川警部。",
-   "en": "",
+   "en": "Oops, forgive me. Tatsuya-san, let me introduce you. This is Inspector Isokawa.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:49",
    "jp": "お互い古くから知っている\\nなじみの方です。",
-   "en": "",
+   "en": "We've known each other for a long time. He's an old friend.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:50",
    "jp": "そういやぁ、かれこれ十年来の付合いに\\nなりますかなぁ。",
-   "en": "",
+   "en": "Come to think of it, it must be getting on for ten years now, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:51",
    "jp": "今日は久弥さんの件で\\n辰弥さんに話があって来たのでしょう？",
-   "en": "",
+   "en": "You've come to talk to Tatsuya-san about Hisaya-san today, haven't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:52",
    "jp": "さすがは金田一さんですなぁ……\\nいやはや話が早い。",
-   "en": "",
+   "en": "Ha, that's Kindaichi-san for you... Good heavens, you don't waste any time.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:53",
    "jp": "なにかわかりましたか？",
-   "en": "",
+   "en": "Have you found something out?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:54",
    "jp": "久弥さんの死についてなんですがね。\\nさて、どこから話したものやら……",
-   "en": "",
+   "en": "It's about Hisaya-san's death, you see. Now then, where should I begin...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:55",
    "jp": "今日のぼくの服装ですが……",
-   "en": "",
+   "en": "About the way I'm dressed today...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:56",
    "jp": "いやぁ、あいかわらずですなぁ。\\n十年前から全くもって変わっていない。",
-   "en": "",
+   "en": "Well, well, same as ever, eh? You haven't changed one bit in ten years.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:57",
    "jp": "や、これはお恥ずかしい。",
-   "en": "",
+   "en": "Oh, you make me blush.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:58",
    "jp": "まぁ、それはともかくとしてですなぁ…",
-   "en": "",
+   "en": "Well now, be that as it may...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:59",
    "jp": "ああ、す、すみません。\\nそれでは本題に……",
-   "en": "",
+   "en": "Oh, s-sorry. Let's get to the point, then...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:60",
    "jp": "八つ墓村には、妙なうわさが\\n飛び交っていますね。",
-   "en": "",
+   "en": "There are some strange rumors flying around Eight Graves, you know.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:61",
    "jp": "そりゃあ八つ墓明神の祟り……\\nってやつの事ですかね？",
-   "en": "",
+   "en": "That'd be the curse of the gods of the Eight Graves... That sort of thing, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:62",
    "jp": "ま、まぁ、その祟りってやつです。",
-   "en": "",
+   "en": "W-Well, yes, that curse, as they call it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:63",
    "jp": "実は、わしが今日来たのも\\nそいつ絡みでしてな……",
-   "en": "",
+   "en": "As a matter of fact, that's mixed up with what brings me here today, too...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:64",
    "jp": "久弥さんの死は、博労の井川老人……\\n丑松さんの死と関係ありますか？",
-   "en": "",
+   "en": "Is Hisaya-san's death connected with that of the cattle trader, old Ikawa-san... Ushimatsu-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:65",
    "jp": "いやぁ、さすがは金田一さん！\\nまさにその通りなんですわ。",
-   "en": "",
+   "en": "Well, I'll be! Trust you, Kindaichi-san! That's it exactly.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:66",
    "jp": "濃茶の尼はご存知ですか？",
-   "en": "",
+   "en": "Do you know the Koicha nun?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:67",
    "jp": "それは、たしか八つ墓明神の祟りを\\n触れ回っている尼さんでしたかな。",
-   "en": "",
+   "en": "That's the nun who goes about warning folk of the curse of the gods of the Eight Graves, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:68",
    "jp": "はい、丑松さんが最初の生け贄で\\n今後、さらなる犠牲者が出ると……",
-   "en": "",
+   "en": "Yes. She says Ushimatsu-san was the first sacrifice, and there will be more victims to come...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:69",
    "jp": "実は、わしが今日来たのも\\nそれが関係しているんですわ。",
-   "en": "",
+   "en": "As a matter of fact, that has to do with what brings me here today, too.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:70",
    "jp": "ぼくには、ある別の人物の最期に\\n共通するものを感じるのですが……",
-   "en": "",
+   "en": "I can't help feeling it has something in common with how a certain other person died...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:71",
    "jp": "金田一さん、アンタぁ\\n一体何を言っとるんですか？",
-   "en": "",
+   "en": "Kindaichi-san, old fellow, what in heaven's name are you talking about?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:72",
    "jp": "この屋敷の離れの座敷の襖が\\nみごとな山水画なのですよ。",
-   "en": "",
+   "en": "The sliding doors in the parlor of the annex here have a splendid landscape on them.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:73",
    "jp": "そうですか、そんなに見事な\\n山水画ですか",
-   "en": "",
+   "en": "Is that so? As splendid a landscape as all that, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:74",
    "jp": "いやぁ、仕事でなかったら\\nのんびり拝見したいところですなぁ。",
-   "en": "",
+   "en": "Ah, if I weren't here on duty, I'd love to take my time over it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:77",
    "jp": "この家の離れに掛け軸がありましてね、\\n観音様の絵が描いてあるのです。",
-   "en": "",
+   "en": "There's a hanging scroll in the annex of this house, you see, with a picture of Kannon on it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:78",
    "jp": "ほぉ、観音信仰というやつですかな。\\nで、事件とはどんな関係が？",
-   "en": "",
+   "en": "Oho, folk who pray to Kannon, are they? And what's it got to do with the case?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:79",
    "jp": "単にかけてあるだけです。\\n……今のところは。",
-   "en": "",
+   "en": "It just hangs there, that's all. ...For now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:80",
    "jp": "まぁ、金田一さん、アンタの事だ。\\n本当は何か考えとるんでしょうが",
-   "en": "",
+   "en": "Well, knowing you, Kindaichi-san, I'm sure you've really got something in mind.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:81",
    "jp": "考えがまとまったら改めて教えて\\n頂けるとありがたいですなぁ。",
-   "en": "",
+   "en": "Once you've got it all sorted out, I'd be much obliged if you'd let me in on it, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:82",
    "jp": "離れの欄間の額に、書がありました。\\n鬼手仏心……",
-   "en": "",
+   "en": "There's a framed text over the door in the annex. \"Demon's Hand, Buddha's Heart\"...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:83",
    "jp": "お、金田一さん、そりゃあひょっとして\\nなにか事件を解く鍵なんじゃあ……",
-   "en": "",
+   "en": "Oh? Kindaichi-san, could that by any chance be the key to solving the case...?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:84",
    "jp": "い、いやぁ、まだ、\\nわからないのですが…",
-   "en": "",
+   "en": "W-Well, um, I don't know yet, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:85",
    "jp": "ふむ、鬼の手に仏の心……\\n確かに意味深ですなぁ。",
-   "en": "",
+   "en": "Hmm, a demon's hand and a Buddha's heart... Sounds full of meaning, right enough.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:86",
    "jp": "離れの三酸図屏風をご存知ですか？",
-   "en": "",
+   "en": "Do you know the Three Vinegar Tasters screen in the annex?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:87",
    "jp": "いや、わしゃ見た事がありませんが\\nそいつは、事件と関係があるんで？",
-   "en": "",
+   "en": "No, I can't say I've ever seen it. Has it got something to do with the case?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:88",
    "jp": "いやあ。ただちょっと\\n引っかかっているだけで……",
-   "en": "",
+   "en": "Well, no. It just nags at me a little, that's all...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:89",
    "jp": "金田一さんがそう言うんなら\\n関係があるやも知れませんが……",
-   "en": "",
+   "en": "If you say so, Kindaichi-san, there may well be something in it, but...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:90",
    "jp": "わしにゃ、分かりかねますなぁ。",
-   "en": "",
+   "en": "it's beyond the likes of me, I'm afraid.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:91",
    "jp": "興奮して死期を早めたと\\n久野先生は言ってましたが……",
-   "en": "",
+   "en": "Dr. Kuno said that he got excited and it hastened his death, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:92",
    "jp": "それがちがうんですわ、金田一さん。\\n実はですな……",
-   "en": "",
+   "en": "Ah, but that's where he's wrong, Kindaichi-san. The fact is...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:93",
    "jp": "久弥さんの死が、博労の井川老人……\\n丑松さんの死と関係あるのですね？",
-   "en": "",
+   "en": "So Hisaya-san's death is linked to that of the cattle trader, old Ikawa-san... Ushimatsu-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:94",
    "jp": "そう！その件で今日は来たんですわ。",
-   "en": "",
+   "en": "Quite so! That's the very thing I've come about today.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:95",
    "jp": "ところで、磯川警部、\\n美也子さんから聞いた話なのですが",
-   "en": "",
+   "en": "By the way, Inspector Isokawa, there's something I heard from Miyako-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:96",
    "jp": "例の事件の際、異様な風体の\\n要蔵さんが暴れ回ったと。",
-   "en": "",
+   "en": "that at the time of that tragedy, Yozo-san went on a rampage in a weird outfit.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:97",
    "jp": "いったい、どの様な格好だったの\\nでしょうかね？",
-   "en": "",
+   "en": "What exactly was he wearing, would you say?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:98",
    "jp": "金田一さん、今日は過去の事件の事で\\n来たわけじゃないんですわ。",
-   "en": "",
+   "en": "Now, Kindaichi-san, I haven't come here today about a case from the past.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:100",
    "jp": "要蔵さんが生きていた証拠があると\\nいう噂があるのです。",
-   "en": "",
+   "en": "There's a rumor that there was evidence Yozo-san was alive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:101",
    "jp": "いったい、どの様な証拠だったと\\n思います？",
-   "en": "",
+   "en": "What sort of evidence do you suppose it was?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:104",
    "jp": "八つ墓明神の祟りの事は\\nご存知ですか？",
-   "en": "",
+   "en": "Do you know about the curse of the gods of the Eight Graves?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:105",
    "jp": "わしは知りませんが、なにせ山深い\\n田舎の事ですからなぁ",
-   "en": "",
+   "en": "Can't say I do, but then this is the country, way up in the mountains, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:106",
    "jp": "色々な迷信があるんでしょう。",
-   "en": "",
+   "en": "I expect they've got all sorts of superstitions.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:107",
    "jp": "しかし、今日は、そんな話をしに\\nきたのではないんですわ。",
-   "en": "",
+   "en": "But I haven't come here today to talk about that kind of thing, you see.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:108",
    "jp": "こ、これは失礼。",
-   "en": "",
+   "en": "Oh, f-forgive me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:110",
    "jp": "例の事件で要蔵さんは無関係な人を\\n殺したということですが……",
-   "en": "",
+   "en": "They say Yozo-san killed innocent people back in that affair...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:111",
    "jp": "具体的には、どの様な事件だったの\\nでしょうか？",
-   "en": "",
+   "en": "Could you tell me exactly what happened?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:114",
    "jp": "その件で今日は来たのです。",
-   "en": "",
+   "en": "That's what I've come about today.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:116",
    "jp": "村人たちが、久弥さんは病死ではない\\n殺されたのだと騒ぎましてねぇ……",
-   "en": "",
+   "en": "The villagers were up in arms, saying Hisaya-san hadn't died of illness but had been murdered...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:117",
    "jp": "いやはや、参りました……\\nまぁ、そんな事もありましてな",
-   "en": "",
+   "en": "Good heavens, what a time I've had... Well, so what with all that,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:119",
    "jp": "変死の疑いがあるということで\\n久弥さんの墓を発掘して",
-   "en": "",
+   "en": "and as there was some suspicion of an unnatural death, we dug up Hisaya-san's grave",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:120",
    "jp": "遺体を現地解剖させて\\nもらったという訳です。",
-   "en": "",
+   "en": "and had an autopsy performed right here on the spot.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:121",
    "jp": "いやぁ、このあたりの風習で\\n土葬だったのが幸いしました。",
-   "en": "",
+   "en": "It's a lucky thing for us that the custom in these parts is to bury the dead.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:122",
    "jp": "兄の墓を……暴いたのですか？",
-   "en": "",
+   "en": "You... you dug up my brother's grave?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:124",
    "jp": "田治見家には許可を取ったんですが\\nご存知ありませんか？",
-   "en": "",
+   "en": "We did get the Tajimi family's permission. Hadn't you heard?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:125",
    "jp": "いえ、初耳です。",
-   "en": "",
+   "en": "No, this is the first I've heard of it.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:127",
    "jp": "おそらくご家族が耳に入らないよう\\n配慮されたのでしょうなぁ。",
-   "en": "",
+   "en": "I daresay your family took care that it shouldn't reach your ears.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:129",
    "jp": "村ではあなたを怪しむ声が\\n多いですからね。",
-   "en": "",
+   "en": "A good many people in the village suspect you, you see.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:130",
    "jp": "わ、私が……\\n兄を殺したっていうんですか？",
-   "en": "",
+   "en": "M-Me...? They're saying I killed my brother?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:132",
    "jp": "いやいや、単なるうわさです。",
-   "en": "",
+   "en": "Now, now, it's nothing but rumor.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:134",
    "jp": "で、解剖の結果は？",
-   "en": "",
+   "en": "And the result of the autopsy?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:135",
    "jp": "ああ、そうそう、その事ですが\\nある毒物が検出されたんですわ。",
-   "en": "",
+   "en": "Ah, quite so, about that. A certain poison was found.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:136",
    "jp": "それを兵庫県警に照会したところ……",
-   "en": "",
+   "en": "We made inquiries about it with the Hyogo Prefectural Police, and...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:137",
    "jp": "井川丑松さんを殺したものと\\n同一の毒物だという事なんですわ。",
-   "en": "",
+   "en": "it turns out to be the very same poison that killed Ushimatsu Ikawa-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:138",
    "jp": "くわしくは警察の嘱託医と現地解剖した\\n新居修平医師にお聞き下さい。",
-   "en": "",
+   "en": "For details, ask Dr. Shuhei Arai, who performed the autopsy here with the police surgeon.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:139",
    "jp": "まさか久弥さんの主治医の久野先生に\\nたのむわけにはいきませんからなぁ。",
-   "en": "",
+   "en": "We could hardly ask Hisaya-san's own physician, Dr. Kuno, now could we?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:141",
    "jp": "それでは新居先生、こちらへ。",
-   "en": "",
+   "en": "Now then, Dr. Arai, if you'd come this way.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:144",
    "jp": "どうも、新居です。",
-   "en": "",
+   "en": "How do you do. My name is Arai.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:147",
    "jp": "新居といえば、井川老人の\\nかかりつけだったな……。",
-   "en": "",
+   "en": "Arai... He was old Ikawa-san's regular doctor, wasn't he...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:148",
    "jp": "その井川老人の殺害の際、\\n毒はカプセルに仕込まれていた。",
-   "en": "",
+   "en": "When old Ikawa-san was murdered, the poison had been planted in a capsule.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:149",
    "jp": "久弥さんを殺した[x9]毒はどこに[/x]\\nあったのだろう？",
-   "en": "",
+   "en": "So [x9]where was the poison[/x] that killed Hisaya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:150",
    "jp": "服装はどうでしたか？",
-   "en": "",
+   "en": "What about the clothes?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:151",
    "jp": "解剖した久弥さんのですか？\\nごく普通の死に装束ですが……",
-   "en": "",
+   "en": "Those of Hisaya-san, at the autopsy? A perfectly ordinary burial robe...",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:152",
    "jp": "八つ墓村には、妙なうわさが\\n飛び交っているでしょう？",
-   "en": "",
+   "en": "There are some strange rumors flying around Eight Graves, aren't there?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:153",
    "jp": "ああ、八つ墓明神の祟りが\\nどうとかいうやつですか？",
-   "en": "",
+   "en": "Ah, do you mean the talk about a curse of the gods of the Eight Graves?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:154",
    "jp": "ええ。",
-   "en": "",
+   "en": "Yes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:155",
    "jp": "私は町から疎開してきたもので\\nどうにもピンと来ませんが、",
-   "en": "",
+   "en": "I was evacuated here from the city, so it doesn't mean very much to me,",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:156",
    "jp": "それがなにか？",
-   "en": "",
+   "en": "but what about it?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:157",
    "jp": "博労の丑松さんと久弥さんは\\n同じ毒で殺されたんですね？",
-   "en": "",
+   "en": "So the cattle trader, Ushimatsu-san, and Hisaya-san were killed with the same poison?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:158",
    "jp": "警察の嘱託医の医学博士が\\n成分を分析したのでまちがいないかと。",
-   "en": "",
+   "en": "The police surgeon holds a doctorate in medicine. He did the analysis, so I'm quite certain.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:159",
    "jp": "私はそれに立ち会って、\\n解剖のお手伝いをしただけです。",
-   "en": "",
+   "en": "I merely witnessed the analysis and assisted him with the autopsy.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:161",
    "jp": "たしか妙蓮さんでしたね。\\n祟りだなんだと村を騒がせている。",
-   "en": "",
+   "en": "Myoren-san, I believe her name is. She has been upsetting the village with talk of a curse.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:162",
    "jp": "まあ、結局そのおかげで久弥さんの\\n変死の原因が判明したわけですが……",
-   "en": "",
+   "en": "Well, it is thanks to her, in the end, that we learned the cause of Hisaya-san's death...",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:163",
    "jp": "あまりにも前近代的な考えです。\\n村に悪い影響がないといいのですが。",
-   "en": "",
+   "en": "Such beliefs belong to another age. I hope they do the village no harm.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:164",
    "jp": "別の人物という可能性は？",
-   "en": "",
+   "en": "Is it possible that it's someone else?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:165",
    "jp": "誰がですか？　まさか久弥さんの\\n遺体のことじゃないでしょうね。",
-   "en": "",
+   "en": "Who do you mean? Surely you're not suggesting the body wasn't Hisaya-san's?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:166",
    "jp": "死後三日で掘り返しましたから\\n間違えようがありませんよ。",
-   "en": "",
+   "en": "We exhumed him only three days after his death. There could be no mistake about his identity.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:167",
    "jp": "ちゃんと本人と確認しました。",
-   "en": "",
+   "en": "We duly confirmed that it was him.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:168",
    "jp": "襖についてどう思いますか？",
-   "en": "",
+   "en": "What do you think of the sliding doors?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:169",
    "jp": "襖？　なんのことです？",
-   "en": "",
+   "en": "Sliding doors? What do you mean?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:170",
    "jp": "掛け軸はおくわしいですか？",
-   "en": "",
+   "en": "Do you know much about hanging scrolls?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:171",
    "jp": "いや、専門外です。",
-   "en": "",
+   "en": "No, that is outside my field.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:172",
    "jp": "この家の離れの\\n欄間の額なんですが……",
-   "en": "",
+   "en": "About the framed text over the door in the annex of this house...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:173",
    "jp": "東屋は久野先生がご親戚ですから\\n往診に来ませんので、わかりません。",
-   "en": "",
+   "en": "Dr. Kuno is kin to the House of the East, so I don't make calls here. I couldn't tell you.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:174",
    "jp": "三酸図屏風をご存知ですか？",
-   "en": "",
+   "en": "Do you know the Three Vinegar Tasters screen?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:175",
    "jp": "それはなにかの病名ですか？\\n聞いたことありませんが。",
-   "en": "",
+   "en": "Is that the name of some disease? I have never heard of it.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:176",
    "jp": "久弥さんは死期を早めたと\\n思いますか？",
-   "en": "",
+   "en": "Do you think Hisaya-san hastened his own death?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:177",
    "jp": "どうでしょう。肺壊疽がかなり\\n進行していたようですし、",
-   "en": "",
+   "en": "It's hard to say. The lung gangrene seems to have been quite far advanced,",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:178",
    "jp": "今回の事件が起きなかったとしても\\nあまり長くはなかったかも知れません。",
-   "en": "",
+   "en": "and even if this hadn't happened, he might not have had very long to live.",
    "speaker": "新居修平",
    "box": "dialog"
   },
@@ -949,147 +949,147 @@
   {
    "id": "s02_08_00:180",
    "jp": "だからといって、早く死んでいいと\\n言ってるわけではありませんよ。",
-   "en": "",
+   "en": "I am not saying, mind you, that it was therefore all right for him to die early.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:181",
    "jp": "誤解のないようにお願いします。",
-   "en": "",
+   "en": "Please don't misunderstand me on that point.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:182",
    "jp": "井川老人と久弥さんの死には、\\nやはり関係があったのですね。",
-   "en": "",
+   "en": "So there was a connection between the deaths of old Ikawa-san and Hisaya-san after all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:183",
    "jp": "そういうことになります。\\n同じ犯人かどうかはわかりませんが、",
-   "en": "",
+   "en": "That would follow, yes. I can't tell whether it was the same culprit,",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:184",
    "jp": "少なくとも、同じ毒物を\\n使っていることはたしかです。",
-   "en": "",
+   "en": "but it is certain, at the least, that the same poison was used.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:185",
    "jp": "ひ、久弥さんを殺した毒は、\\nどこに入れられていたのです？",
-   "en": "",
+   "en": "Wh-What was it in, the poison that killed Hisaya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:186",
    "jp": "状況からみて、やはり直前に飲んだ\\n薬に入れられていたとみて良いかと。",
-   "en": "",
+   "en": "In the circumstances, I think we may take it that it was in the medicine he took just before.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:187",
    "jp": "久野先生が処方した薬という事ですね。",
-   "en": "",
+   "en": "The medicine that Dr. Kuno prescribed, you mean.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:188",
    "jp": "ええ、その通りです。",
-   "en": "",
+   "en": "Yes, that's correct.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:189",
    "jp": "通常の手段であれば、久野の処方した\\n[x9]全ての薬に毒[/x]が入れられていたはず……",
-   "en": "",
+   "en": "By ordinary means, there would have been [x9]poison in every dose[/x] that Kuno prescribed...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:190",
    "jp": "しかし、件の毒は舌を刺す様な代物で\\n老人殺害の際もカプセルに入れてあった",
-   "en": "",
+   "en": "But that poison stings the tongue. When the old man was murdered, too, it was in a capsule.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:191",
    "jp": "そもそも、[x9]肺壊疽の薬とは[/x]\\nどの様なものなのだ？",
-   "en": "",
+   "en": "What sort of thing is this [x9]lung gangrene drug[/x] in the first place?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:192",
    "jp": "そもそも、久野先生の処方していた\\n肺壊疽の薬とはどの様なもので？",
-   "en": "",
+   "en": "To begin with, what sort of drug was Dr. Kuno prescribing for the lung gangrene?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:193",
    "jp": "それなんですが、実は……",
-   "en": "",
+   "en": "Yes, about that. As a matter of fact...",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:194",
    "jp": "成分は炭酸グアヤコールと\\nチョコールに重曹を足したもので……",
-   "en": "",
+   "en": "It consists of guaiacol carbonate and thiocol, with baking soda added...",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:195",
    "jp": "それは、つまりどういったものですか？",
-   "en": "",
+   "en": "What sort of thing is that, in other words?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:196",
    "jp": "辰弥さんの前では言いにくいのですが\\nいまどきあまり調合されない……",
-   "en": "",
+   "en": "I'm reluctant to say it in front of Tatsuya-san, but it is seldom made up nowadays...",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:197",
    "jp": "肺病患者には、気休め程度にしか\\nならない様な代物でして……",
-   "en": "",
+   "en": "For someone with lung disease, it offers little more than peace of mind...",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:198",
    "jp": "兄は、最期の薬を飲む前に私に向かって\\nこの薬はよく効くと……",
-   "en": "",
+   "en": "Before my brother took that last dose, he told me how well this medicine worked...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:199",
    "jp": "い、鰯の頭もなんとやらで、久弥さんも\\n久野先生の薬を信じられていたのじゃ…",
-   "en": "",
+   "en": "F-Faith can move... Well, perhaps Hisaya-san put his faith in Dr. Kuno's medicine...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:200",
    "jp": "そうなのでしょうか……",
-   "en": "",
+   "en": "I suppose that may be it...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -1103,1491 +1103,1491 @@
   {
    "id": "s02_08_00:202",
    "jp": "ところで、新居先生、\\n美也子さんから聞いた話なのですが",
-   "en": "",
+   "en": "By the way, Dr. Arai, there's something I heard from Miyako-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:205",
    "jp": "その話なら、噂には聞いた事が\\nありますが、よくは知りませんね。",
-   "en": "",
+   "en": "I have heard rumors of that story, but I don't know much about it.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:206",
    "jp": "そうですか。",
-   "en": "",
+   "en": "I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:221",
    "jp": "と、ということはですよ……",
-   "en": "",
+   "en": "S-So, in that case...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:222",
    "jp": "久野先生の処方した久弥さんの薬は\\n全て毒入りだったという事ですか？",
-   "en": "",
+   "en": "does it mean that all the medicine Dr. Kuno prescribed for Hisaya-san was poisoned?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:223",
    "jp": "いえ、そうではないようです。",
-   "en": "",
+   "en": "No, it appears not.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:224",
    "jp": "久野先生が処方された薬包紙は\\nすべて警察に押収されたのですが、",
-   "en": "",
+   "en": "The police seized every one of the paper packets of medicine Dr. Kuno had prescribed,",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:225",
    "jp": "久弥さんの遺体から検出された毒と\\n同じものは見つからなかったそうです。",
-   "en": "",
+   "en": "but I'm told that none held the same poison that was found in Hisaya-san's body.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:226",
    "jp": "となると、毒物は久弥さんが\\n直前に飲んだ薬包紙だけに？",
-   "en": "",
+   "en": "Then only the last packet of medicine Hisaya-san took before he died was poisoned?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:227",
    "jp": "ええ。あの薬包紙だけに\\n含まれていたようです。",
-   "en": "",
+   "en": "Yes. It seems that it was contained in that one packet alone.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:228",
    "jp": "なるほど、そこも井川老人の事件と\\n同様というわけですか……",
-   "en": "",
+   "en": "I see. So in that respect, too, it's just like the murder of old Ikawa-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:229",
    "jp": "はい、そういうことになりますね。",
-   "en": "",
+   "en": "Yes, that would be so.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:230",
    "jp": "私から報告できる事は以上です。\\nそれでは、失礼させて頂きます。",
-   "en": "",
+   "en": "That is all I have to report. Now, if you will excuse me.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:231",
    "jp": "どうも、貴重なお話を\\nありがとうございました。",
-   "en": "",
+   "en": "Thank you very much. That was most valuable.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:235",
    "jp": "まぁ、そういった訳なんだが、\\n金田一さん",
-   "en": "",
+   "en": "Well, that's how matters stand, Kindaichi-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:236",
    "jp": "わしゃあ、捜査の参考に\\nアンタの考えを聞かせてもらいたい。",
-   "en": "",
+   "en": "Now I'd like to hear what you think, eh? It'd be a help to our investigation.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:237",
    "jp": "まず第一の殺人、井川丑松殺しに\\nついては、どうです？",
-   "en": "",
+   "en": "Take the first murder to begin with, the killing of Ushimatsu Ikawa. What about it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:238",
    "jp": "まずは、磯川警部に状況を\\n説明すべきだろう。",
-   "en": "",
+   "en": "First of all, I should explain the situation to Inspector Isokawa.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:239",
    "jp": "状況説明に必要なのは\\n事件の起きた[x9]現場[/x]",
-   "en": "",
+   "en": "What I need for that is the [x9]scene[/x] where it all happened,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:240",
    "jp": "その現場に[x9]居合わせた人物[/x]",
-   "en": "",
+   "en": "the [x9]people present[/x] at that scene,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:241",
    "jp": "そして、[x9]殺害方法[/x]だ。",
-   "en": "",
+   "en": "and the [x9]method of murder[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:242",
    "jp": "警部も大枠は知っているだろうが\\nさて、どう話したものか……",
-   "en": "",
+   "en": "The Inspector must know the outline of it already. Now then, how shall I put it...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:243",
    "jp": "[x9]現場[/x]は、諏訪法律事務所でした。",
-   "en": "",
+   "en": "The [x9]scene[/x] was the Suwa Law Office.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:244",
    "jp": "そうでしたな。\\nわしも兵庫県警からきいております。",
-   "en": "",
+   "en": "Quite so. I've heard as much from the Hyogo police, too.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:245",
    "jp": "や、これは失礼。\\n当然ご存知でしたね。",
-   "en": "",
+   "en": "Oh, pardon me. Of course you'd know that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:249",
    "jp": "そういえば、現場には金田一さんも\\nおられたとか……",
-   "en": "",
+   "en": "Come to think of it, they say you were at the scene too, Kindaichi-san...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:250",
    "jp": "は、はい、知人の頼みで偶然……",
-   "en": "",
+   "en": "Y-Yes, a friend had asked me a favor, and I just happened to be...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:251",
    "jp": "ま、まさか、ぼくまで疑って……",
-   "en": "",
+   "en": "S-Surely you don't suspect me, too...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:252",
    "jp": "あ、いや、金田一さんを疑おうなんて\\n思っちゃあいませんよ。",
-   "en": "",
+   "en": "Oh, no, no, I'd never dream of suspecting you, Kindaichi-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:253",
    "jp": "井川老人の殺害[x9]現場[/x]は……",
-   "en": "",
+   "en": "The [x9]scene[/x] of old Ikawa-san's murder was...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:254",
    "jp": "金田一さん、そりゃあ先ほど\\n話した事ですがね……",
-   "en": "",
+   "en": "Kindaichi-san, we've just been over that, you know...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:255",
    "jp": "や、これは失礼。",
-   "en": "",
+   "en": "Oh, pardon me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:256",
    "jp": "井川老人の死亡時、\\n現場に[x9]居合わせた人物[/x]は……",
-   "en": "",
+   "en": "The [x9]people present[/x] at the scene when old Ikawa-san died were...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:257",
    "jp": "金田一さん、諏訪弁護士、\\nそれから辰弥くんですな。",
-   "en": "",
+   "en": "You, Kindaichi-san, then Suwa-san the lawyer, and Tatsuya-kun, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:258",
    "jp": "はい、そうです。",
-   "en": "",
+   "en": "Yes, that's right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:259",
    "jp": "捜査の常識からすれば、その三人が\\n怪しいとなる訳ですが……",
-   "en": "",
+   "en": "By the ordinary rules of an investigation, those three would be the suspects, but...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:260",
    "jp": "やや、そ、それは……",
-   "en": "",
+   "en": "Oh, b-but, that's...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:261",
    "jp": "ああ、いやいや、一般論を申したまでで\\n決して金田一さんを疑っている訳では…",
-   "en": "",
+   "en": "Oh, no, no, I'm only speaking in general. It's not that I suspect you, Kindaichi-san...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:262",
    "jp": "そ、それは良かった。",
-   "en": "",
+   "en": "Th-That's a relief.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:264",
    "jp": "金田一さん、その話はもう既に……",
-   "en": "",
+   "en": "Kindaichi-san, we've already been over that...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:266",
    "jp": "井川老人の[x9]殺害方法[/x]ですが……",
-   "en": "",
+   "en": "As for the [x9]method of murder[/x] in old Ikawa-san's case...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:267",
    "jp": "あ、いや、それ自体は、喘息の薬に\\n混入された毒薬とわかっております。",
-   "en": "",
+   "en": "Ah, well, that much we do know. It was poison, mixed into his asthma medicine.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:268",
    "jp": "そ、それは、そうですが……",
-   "en": "",
+   "en": "W-Well, yes, that's true, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:269",
    "jp": "金田一さん、とりあえず順を追って\\n整理しようじゃありませんか。",
-   "en": "",
+   "en": "Kindaichi-san, what do you say we sort it all out one step at a time, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:273",
    "jp": "そして、井川老人の[x9]殺害方法[/x]は\\n警部もご存知のとおり毒殺……",
-   "en": "",
+   "en": "And the [x9]method of murder[/x] in old Ikawa-san's case was, as you know, Inspector, poison...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:274",
    "jp": "そいつは、新居先生の調合した\\n喘息の薬に混入していた訳ですな。",
-   "en": "",
+   "en": "And that had been mixed into the asthma medicine Dr. Arai made up, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:275",
    "jp": "その通りです。",
-   "en": "",
+   "en": "That's right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:276",
    "jp": "勿論、現場にいた我々三人には\\n喘息の薬に細工をする事など不可能。",
-   "en": "",
+   "en": "Of course, the three of us at the scene couldn't have tampered with the asthma medicine.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:277",
    "jp": "しかも井川丑松が喘息で、\\n薬を服用していたのは周知の事実。",
-   "en": "",
+   "en": "What's more, everybody knew that Ushimatsu Ikawa had asthma and was taking medicine for it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:278",
    "jp": "この村の誰にでも、毒物混入の\\n機会があったと見られる。",
-   "en": "",
+   "en": "So it looks as if anybody in this village had the chance to slip the poison in.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:282",
    "jp": "……ううむ。",
-   "en": "",
+   "en": "...Hrmmm.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:291",
    "jp": "金田一さん、それは過去の事件の話で\\n今回の事件とは関係なさそうですな。",
-   "en": "",
+   "en": "Kindaichi-san, that's a case from the past. Doesn't look to have any bearing on this one, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:292",
    "jp": "確かにそうなんですが……",
-   "en": "",
+   "en": "That's true enough, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:300",
    "jp": "金田一さん、それは迷信というもので\\n今回の事件とは関係なさそうですな。",
-   "en": "",
+   "en": "Kindaichi-san, that's what they call superstition. Doesn't look to have any bearing on this case, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:308",
    "jp": "金田一さん、そりゃあ、刑事のわしに\\n聞かれても答えられん質問ですわ。",
-   "en": "",
+   "en": "Good heavens, Kindaichi-san, how's a policeman like me supposed to answer that?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:309",
    "jp": "確かにそうですね。",
-   "en": "",
+   "en": "No, I suppose you can't.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:313",
    "jp": "村人の中には今回の件、\\nその祟りだという人もおりますが",
-   "en": "",
+   "en": "Some of the villagers do say that this business is the work of that curse,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:314",
    "jp": "本件は、殺人事件とみて\\n間違いないと考えておるんですわ。",
-   "en": "",
+   "en": "but in our view there's no mistaking it. This is a case of murder.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:315",
    "jp": "博労の井川老人と久弥さん\\n二人にどんな関係が……",
-   "en": "",
+   "en": "What connection could there be between the cattle trader, old Ikawa-san, and Hisaya-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:316",
    "jp": "その辺りも調査の必要が\\nありそうですな。",
-   "en": "",
+   "en": "Quite so. We'll have to look into that as well, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:343",
    "jp": "やはり毒物でしたか……",
-   "en": "",
+   "en": "So it was poison after all...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:344",
    "jp": "ええ、そうなんですわ。",
-   "en": "",
+   "en": "Yes, I'm afraid so.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:345",
    "jp": "久弥さんの死が、博労の井川老人……\\n丑松さんの死と関係があったと……",
-   "en": "",
+   "en": "Then Hisaya-san's death was linked to that of the cattle trader, old Ikawa-san... Ushimatsu-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:346",
    "jp": "現段階で、そこまで断定する訳にも\\nいきませんがね",
-   "en": "",
+   "en": "Well now, we can't go so far as to say that for certain at this stage,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:347",
    "jp": "その可能性は高いかと……",
-   "en": "",
+   "en": "but I'd say it's very likely...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:348",
    "jp": "それじゃあ、第二の殺人、\\n田治見久弥殺しに関しては、どうです？",
-   "en": "",
+   "en": "Now then, what about the second murder, the killing of Hisaya Tajimi?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:349",
    "jp": "現場は、こちらの裏座敷でした。",
-   "en": "",
+   "en": "The scene was the back parlor of this house.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:350",
    "jp": "わしも報告では、そう聞いてますが\\nなぜ、そこが現場に？",
-   "en": "",
+   "en": "That's what it says in the report I had, too. But why there, of all places?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:351",
    "jp": "ああ、それは、単純な事で\\n久弥さんの病床だったんです。",
-   "en": "",
+   "en": "Oh, that's simple enough. It was Hisaya-san's sickroom.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:355",
    "jp": "ああ、なるほど……",
-   "en": "",
+   "en": "Ah, so that's it...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:356",
    "jp": "久弥さん死亡時に居合わせた\\n人物については",
-   "en": "",
+   "en": "As for the people who were present when Hisaya-san died,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:357",
    "jp": "久弥さんの近くにいた辰弥さんに\\n聞きましょう。",
-   "en": "",
+   "en": "let's ask Tatsuya-san, who was right beside Hisaya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:358",
    "jp": "そうですな。辰弥くん、\\n現場にいた人物は誰かね？",
-   "en": "",
+   "en": "Good idea. Tatsuya-kun, who was there at the scene?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:359",
    "jp": "あ、はい……\\nその時、現場に居合わせたのは",
-   "en": "",
+   "en": "Oh, yes... The people who were there at the time were",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:360",
    "jp": "久弥兄さん、小竹様、小梅様、\\n春代姉さん……",
-   "en": "",
+   "en": "my brother Hisaya, Kotake-sama, Koume-sama, Haruyo...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:361",
    "jp": "久野医師、里村慎太郎、その妹典子、\\nあとは私です。",
-   "en": "",
+   "en": "Dr. Kuno, Shintaro Satomura, his younger sister Noriko, and myself.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:362",
    "jp": "八人……被害者を除くと七人ですか。\\nいやはや多いですな。",
-   "en": "",
+   "en": "Eight people... Seven, leaving out the victim. Good heavens, that's quite a crowd.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:363",
    "jp": "久弥さんの[x9]殺害方法[/x]ですが……",
-   "en": "",
+   "en": "About the [x9]method of murder[/x] in Hisaya-san's case...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:364",
    "jp": "丑松殺しと同じ毒物ですな。\\nそれは、調べがついておるんです。",
-   "en": "",
+   "en": "The same poison that killed Ushimatsu. That much we've already established.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:365",
    "jp": "た、確かに……",
-   "en": "",
+   "en": "Th-That's true...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:367",
    "jp": "久弥さんの殺害方法も井川老人と\\n同じ毒薬……",
-   "en": "",
+   "en": "So Hisaya-san was murdered by the same method as old Ikawa-san, with the same poison...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:368",
    "jp": "状況から、その毒薬は、久弥さんの\\n薬の薬包紙にあったと考えられるんだが",
-   "en": "",
+   "en": "From the circumstances, we believe the poison was in one of Hisaya-san's packets of medicine, but...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:369",
    "jp": "新居先生が先ほど話したとおり\\n久野が調合した他の薬包紙から",
-   "en": "",
+   "en": "as Dr. Arai told you just now, in the other packets that Kuno made up,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:370",
    "jp": "毒は見つからなかった……",
-   "en": "",
+   "en": "we didn't find any poison at all...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:371",
    "jp": "警部、押収した薬包紙はどれだけ\\nありましたか？",
-   "en": "",
+   "en": "Inspector, how many packets of medicine did you seize?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:372",
    "jp": "およそ一週間分。毎回、まとめて\\n手文庫の中に入れていたそうで",
-   "en": "",
+   "en": "About a week's worth. They'd put a whole batch into the little bedside box each time, I'm told.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:373",
    "jp": "おまけに久野医師のやつ、横着して、",
-   "en": "",
+   "en": "And to top it off, that Dr. Kuno's a lazy fellow.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:374",
    "jp": "一週間分どころか、一か月分ずつ\\nまとめて調合していたらしいんですわ。",
-   "en": "",
+   "en": "Never mind a week's worth, it seems he was making up a whole month's worth at a go.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:375",
    "jp": "久野薬局にはかなりの在庫が\\nありましてな。",
-   "en": "",
+   "en": "There was quite a stock of it in the Kuno pharmacy, you see.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:379",
    "jp": "なるほど……",
-   "en": "",
+   "en": "I see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:380",
    "jp": "ところで、久野先生の処方していた\\n肺壊疽の薬とはなんでしょうね？",
-   "en": "",
+   "en": "By the way, what exactly was the medicine Dr. Kuno prescribed for the lung gangrene?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:381",
    "jp": "久野先生に聞けば\\nわかるかも知れませんが……",
-   "en": "",
+   "en": "We might find that out if we asked Dr. Kuno, but...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:382",
    "jp": "問題なのは薬の成分よりも、\\n薬に毒が入っていたことです。",
-   "en": "",
+   "en": "what matters isn't so much what the medicine was made of as the fact that there was poison in it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:384",
    "jp": "という事は、一体、誰がどこで\\nどうやって毒物をいれたのだろう？",
-   "en": "",
+   "en": "Which means... who on earth put the poison in, and where, and how?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:385",
    "jp": "薬の調合をした[x9]薬局[/x]でなのか…",
-   "en": "",
+   "en": "Was it at the [x9]pharmacy[/x], where the medicine was made up...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:386",
    "jp": "それとも[x9]薬を飲ませた人物[/x]がその時……\\nいや、まさか……",
-   "en": "",
+   "en": "Or did the person [x9]who gave the dose[/x] slip it in then...? No, surely not...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:387",
    "jp": "毒物を混入できるとすれば\\n久野先生の薬局が考えられる訳ですが",
-   "en": "",
+   "en": "If there's a place where the poison could have been mixed in, it would be Dr. Kuno's pharmacy.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:388",
    "jp": "その薬局に出入りできる人は？",
-   "en": "",
+   "en": "Who has access to that pharmacy?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:389",
    "jp": "それがかなりルーズな家で、\\n患者が来ているとき来客があると、",
-   "en": "",
+   "en": "Well, they're a pretty careless household. If a visitor calls while there are patients in,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:390",
    "jp": "薬局を通って、客間に\\n案内していたらしい。",
-   "en": "",
+   "en": "it seems they take him through the pharmacy to get to the parlor.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:391",
    "jp": "つまり誰でも入れる、と？",
-   "en": "",
+   "en": "In other words, anybody can get in?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:392",
    "jp": "その上、久弥の薬をまとめて\\n作っていたことも、",
-   "en": "",
+   "en": "What's more, the fact that Hisaya's medicine was made up in big batches...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:393",
    "jp": "どこまで漏れているか、わからん。",
-   "en": "",
+   "en": "There's no telling how far that's leaked out, either.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:394",
    "jp": "家族総出で薬包紙につめていた\\nという話だからな。",
-   "en": "",
+   "en": "After all, they say the whole family pitched in to fill the packets.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:395",
    "jp": "子どもか奥さんがどこかで話したら\\n村中に広がってるだろう。",
-   "en": "",
+   "en": "If the children or the wife let it slip somewhere, it'll be all over the village by now.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:396",
    "jp": "こちらも村中の誰にでも\\n犯行可能というわけですね。",
-   "en": "",
+   "en": "So here, too, anybody in the whole village could have committed the crime.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:397",
    "jp": "ひとつ気になるのですが、久弥さんに\\n薬を飲ませたのは誰なんです？",
-   "en": "",
+   "en": "There's one thing that bothers me. Who was it that gave Hisaya-san his medicine?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:398",
    "jp": "その人物が毒を盛ったという\\n可能性もありますからね。",
-   "en": "",
+   "en": "Whoever gave him his medicine might have slipped in the poison, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:399",
    "jp": "ふむ。それは重要なことですな。",
-   "en": "",
+   "en": "Hmm. Now that is an important point.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:400",
    "jp": "辰弥さん。薬を手渡した人物は\\n誰でしたか？",
-   "en": "",
+   "en": "Tatsuya-san, who was it that handed him the medicine?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:401",
    "jp": "小竹様か、小梅様どちらかです。",
-   "en": "",
+   "en": "It was either Kotake-sama or Koume-sama.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:402",
    "jp": "まだぼくには二人の見分けが\\nつかないので申し訳ないですが……。",
-   "en": "",
+   "en": "I'm sorry, but I still can't tell the two of them apart...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:403",
    "jp": "薬を渡す際に、不自然な動きは\\nしていませんでしたか？",
-   "en": "",
+   "en": "When she handed over the medicine, did she do anything that looked unnatural?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:404",
    "jp": "薬は枕元の手文庫から\\n無造作に取り出してました。",
-   "en": "",
+   "en": "She just reached into the little box by his pillow and took the medicine out.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:405",
    "jp": "薬包紙を選んだりは？",
-   "en": "",
+   "en": "She didn't pick and choose among the packets?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:406",
    "jp": "恐らく、そんなことはしていなかったと\\n思います。",
-   "en": "",
+   "en": "I don't think she did anything like that, no.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:407",
    "jp": "兄の咳がひどかったので、\\n手近なものを急いで飲ませてました。",
-   "en": "",
+   "en": "My brother was coughing terribly, so she hurried to give him whichever one was nearest.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:408",
    "jp": "まいったよ。お手上げだよ。",
-   "en": "",
+   "en": "Well, I'm stumped. I give up.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:409",
    "jp": "正直言って、この二つの殺人事件を\\nつなげているのは……",
-   "en": "",
+   "en": "To be honest with you, the thing that links these two murders is...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:410",
    "jp": "辰弥くん、きみの存在だけなんだ。",
-   "en": "",
+   "en": "you, Tatsuya-kun. The fact that you were there, and nothing else.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:412",
    "jp": "でも、私には祖父や兄を\\n殺す理由がありません。",
-   "en": "",
+   "en": "But I have no reason to kill my grandfather or my brother.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:413",
    "jp": "うむ。それはそうだが……\\n金田一さん、あなたはどう思う？",
-   "en": "",
+   "en": "Mm. That's true enough, but... Kindaichi-san, what do you think?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:414",
    "jp": "辰弥さんはたまたま不幸にも\\n殺害現場に居合わせただけでしょう。",
-   "en": "",
+   "en": "I think Tatsuya-san just had the bad luck to be there when the murders took place.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:415",
    "jp": "なぜなら、丑松さんも久弥さんも\\n複数ある薬に毒物を混入されている。",
-   "en": "",
+   "en": "You see, both Ushimatsu-san and Hisaya-san had many doses, with the poison mixed in among them.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:416",
    "jp": "おそらく犯人さえも、いつ殺せるか\\nわからなかったはずです。",
-   "en": "",
+   "en": "Most likely even the killer couldn't have known when they would die.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:417",
    "jp": "じゃあ、金田一さん、あなたは\\nこれは無差別殺人だというのか？",
-   "en": "",
+   "en": "Then, Kindaichi-san, are you telling me these are indiscriminate killings?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:418",
    "jp": "それにしては、\\n手間をかけすぎています。",
-   "en": "",
+   "en": "If they were, the killer has gone to far too much trouble.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:419",
    "jp": "犯人にはなんらかの目的や\\n動機があるはずです。",
-   "en": "",
+   "en": "The killer must have some kind of purpose, or a motive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:420",
    "jp": "……ただ、それが見えない。",
-   "en": "",
+   "en": "...Only, I can't see what it is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:421",
    "jp": "なんのために丑松さんと\\n久弥さんを殺さねばならなかったのか？",
-   "en": "",
+   "en": "Why did Ushimatsu-san and Hisaya-san have to be killed?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:422",
    "jp": "二人を殺して、なんの得があるのか？\\nまったく理解できない。",
-   "en": "",
+   "en": "What is there to gain by killing those two? I can't make sense of it at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:423",
    "jp": "これじゃ本当に祟りと同じだ。\\n次に誰が殺されるんだ？",
-   "en": "",
+   "en": "At this rate it might as well be a real curse. Who's going to be killed next?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:424",
    "jp": "八つ墓村の……祟り……\\nそんな……",
-   "en": "",
+   "en": "The curse... of Eight Graves... Oh, no...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:425",
    "jp": "いえ、犯人には必ず動機があります。\\nなにかの目的があるはずです。",
-   "en": "",
+   "en": "No. The killer is sure to have a motive. There must be some purpose behind this.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:426",
    "jp": "ぼくは必ず、\\nそれを見つけてみせます。",
-   "en": "",
+   "en": "And I'm going to find it, without fail.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:427",
    "jp": "服装はこれでいいかな？",
-   "en": "",
+   "en": "Will these clothes do, I wonder?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:428",
    "jp": "そんなことより早く辰弥様を！",
-   "en": "",
+   "en": "Never mind that! Hurry, Tatsuya-sama needs you!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:429",
    "jp": "辰弥さん、ぼくの服装なんですが……",
-   "en": "",
+   "en": "Tatsuya-san, about my clothes...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:430",
    "jp": "金田一さん、そういう状況では！",
-   "en": "",
+   "en": "Kindaichi-san, this is hardly the time for that!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:444",
    "jp": "あいかわらずですね。\\n十年前から変わっていない。",
-   "en": "",
+   "en": "You're the same as ever, I see. You haven't changed in ten years.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:446",
    "jp": "本題に入りましょう。",
-   "en": "",
+   "en": "Let's get down to business, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:452",
    "jp": "[x9]八つ墓村[/x]には、妙なうわさが\\n飛び交っているでしょう？",
-   "en": "",
+   "en": "There are some odd rumors flying around [x9]Eight Graves[/x], aren't there?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:453",
    "jp": "妙なうわさ？",
-   "en": "",
+   "en": "Strange rumors?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:454",
    "jp": "八つ墓明神の祟り、ですよ。",
-   "en": "",
+   "en": "The curse of the gods of the Eight Graves, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:455",
    "jp": "そのせいで辰弥様が\\n疑われるなんて……",
-   "en": "",
+   "en": "And to think that's why they suspect Tatsuya-sama...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:456",
    "jp": "[x9]八つ墓村[/x]に来てからというもの\\n災難続きですね。",
-   "en": "",
+   "en": "It's been one misfortune after another ever since you came to [x9]Eight Graves[/x], hasn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:457",
    "jp": "先生がいてくれて心強いです。",
-   "en": "",
+   "en": "It's reassuring to have you here, Sensei.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:458",
    "jp": "い、いえ、ぼくなんて……",
-   "en": "",
+   "en": "Oh, n-no, I'm hardly...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:459",
    "jp": "[x9]八つ墓村[/x]には、妙なうわさが\\n飛び交っていますね。",
-   "en": "",
+   "en": "There are some strange rumors flying around [x9]Eight Graves[/x], you know.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:460",
    "jp": "わしにはその感覚はわからんが……\\n村人にとっては違うようですな。",
-   "en": "",
+   "en": "It's not a feeling I can understand, myself... But it seems to be different for the villagers.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:461",
    "jp": "ふむ……たしかに。",
-   "en": "",
+   "en": "Hmm... True enough.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:473",
    "jp": "八つ墓明神の祟り、ですね？",
-   "en": "",
+   "en": "The curse of the gods of the Eight Graves, you mean?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:474",
    "jp": "村人の中には今回の件、\\nその祟りだという人もいますが",
-   "en": "",
+   "en": "Some of the villagers do say that this business is the work of that curse, but...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:475",
    "jp": "本件は、殺人事件とみて\\n間違いないと考えています。",
-   "en": "",
+   "en": "we're of the opinion that this is a case of murder, and no mistake about it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:481",
    "jp": "博労の吉蔵さんはどういう方ですか？",
-   "en": "",
+   "en": "What sort of man is that cattle trader, Kichizo-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:482",
    "jp": "ああ、この間の騒ぎの……\\nあの人たちが騒ぐから",
-   "en": "",
+   "en": "Oh, all that commotion the other day... It's because those people make such a fuss",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:483",
    "jp": "関係ない辰弥様が疑われて……",
-   "en": "",
+   "en": "that poor Tatsuya-sama comes under suspicion, though he's had nothing to do with it...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:484",
    "jp": "村の博労は、吉蔵さん一人になって\\nしまったんですね。",
-   "en": "",
+   "en": "So Kichizo-san is the only cattle trader left in the village now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:485",
    "jp": "金田一さん、そんな話をしている\\n状況ではないんです。",
-   "en": "",
+   "en": "Kindaichi-san, I'm afraid this isn't the time to be talking about that.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:487",
    "jp": "まさにその件で今日は来たのです。",
-   "en": "",
+   "en": "That's the very matter that brings me here today.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:492",
    "jp": "博労の井川老人と久弥さんの死は、\\nやはり何らかの関係があると……",
-   "en": "",
+   "en": "So the deaths of old Ikawa-san the cattle trader and Hisaya-san are connected in some way after all...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:494",
    "jp": "まさか久弥さんの主治医の久野先生に\\nたのむわけにはいきませんからな。",
-   "en": "",
+   "en": "Well, we could hardly ask Dr. Kuno to do it, when he was Hisaya-san's own physician, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:495",
    "jp": "新居先生、こちらへどうぞ。",
-   "en": "",
+   "en": "Dr. Arai, this way, please.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:502",
    "jp": "金田一先生、あの人に\\n気を許しちゃだめですよ。",
-   "en": "",
+   "en": "Now, you mustn't let your guard down around that woman, Kindaichi-sensei.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:503",
    "jp": "なにかあるんですか？",
-   "en": "",
+   "en": "Why, is something the matter with her?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:504",
    "jp": "尼さんなのに手クセが悪くて\\n有名ですからね。",
-   "en": "",
+   "en": "She may be a nun, but she's well known for her light fingers, you see.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:505",
    "jp": "油断すると、すぐに盗みをはたらくの。\\nこの間も台所からお米を盗んで……",
-   "en": "",
+   "en": "Turn your back and she's stealing. Just the other day she took rice from our kitchen...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:506",
    "jp": "大事なものは、あの女の目の届かない\\nところへ大切にしまってくださいね。",
-   "en": "",
+   "en": "So anything valuable, you put it safely away where that woman won't set eyes on it.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:507",
    "jp": "濃茶の尼の件は、衝撃的でしたね。",
-   "en": "",
+   "en": "That business with the Koicha nun was quite a shock, wasn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:508",
    "jp": "はい……",
-   "en": "",
+   "en": "Yes, it was...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:522",
    "jp": "八つ墓明神の祟りを\\n触れ回っている尼さんでしたね。",
-   "en": "",
+   "en": "She's the nun who goes around telling everyone about the curse of the gods of the Eight Graves, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:529",
    "jp": "別の人物について\\n聞いてもいいですか？",
-   "en": "",
+   "en": "May I ask about someone else?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:530",
    "jp": "今はそれどころじゃありません。\\n辰弥様を助けてください。",
-   "en": "",
+   "en": "Never mind that now! Please, you must help Tatsuya-sama!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:532",
    "jp": "先生、一体何のことを？",
-   "en": "",
+   "en": "Sensei, what on earth do you mean?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:533",
    "jp": "……？\\nぼくは一体何を聞こうとしていたんだ？",
-   "en": "",
+   "en": "...? What on earth was I trying to ask?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:535",
    "jp": "金田一さん、\\n一体何を言っとるんですか？",
-   "en": "",
+   "en": "Kindaichi-san, what on earth are you talking about?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:546",
    "jp": "あの襖についてどう思いますか？",
-   "en": "",
+   "en": "What do you think of those sliding doors?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:547",
    "jp": "きれいなお山の絵ですけど……",
-   "en": "",
+   "en": "It's a pretty picture of the mountains, but...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:548",
    "jp": "そんな悠長な話をしてる場合じゃ\\nありませんったら。",
-   "en": "",
+   "en": "Honestly, this is no time to stand around chatting!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:549",
    "jp": "離れの襖についてどう思いますか？",
-   "en": "",
+   "en": "What do you think of the sliding doors in the annex?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:564",
    "jp": "そうですか。仕事じゃなかったら\\nのんびり拝見したいですな。",
-   "en": "",
+   "en": "Is that so? If I weren't on duty, I'd like to take my time and have a good look at them.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:565",
    "jp": "で、本題ですが……",
-   "en": "",
+   "en": "Now then, to business...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:571",
    "jp": "この掛け軸ですけれど……",
-   "en": "",
+   "en": "About this hanging scroll...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:573",
    "jp": "離れの掛け軸ですけれど……",
-   "en": "",
+   "en": "About the hanging scroll in the annex...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:597",
    "jp": "欄間の額に、鬼手仏心と\\n四文字の書があるのですが……",
-   "en": "",
+   "en": "In that frame over the door there are four characters, \"Demon's Hand, Buddha's Heart,\" and...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:619",
    "jp": "この三酸図屏風なんですが、\\n由来をご存知ですか？",
-   "en": "",
+   "en": "This screen of the Three Vinegar Tasters... Do you know the history behind it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:620",
    "jp": "なにをのんびりと……\\nそんな場合じゃありませんでしょ。",
-   "en": "",
+   "en": "Dawdling at a time like this... Honestly, this isn't the moment for that!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:621",
    "jp": "離れの三酸図屏風なんですが、\\n由来をご存知ですか？",
-   "en": "",
+   "en": "About the Three Vinegar Tasters screen in the annex. Do you know the story behind it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:646",
    "jp": "その久弥様のことで\\n辰弥様がたいへんなんです。",
-   "en": "",
+   "en": "It's because of what happened to Hisaya-sama that Tatsuya-sama's in such trouble!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:655",
    "jp": "それがちがうのですわ。\\nこれからする話をよく聞いてください。",
-   "en": "",
+   "en": "Well now, that's where you're wrong. Listen carefully to what I'm about to tell you.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:668",
    "jp": "久弥さんの死に様を見るに……\\n井川[x9]老人の死と関係がある[/x]、と。",
-   "en": "",
+   "en": "Judging by the way Hisaya-san died... it's [x9]tied to old Ikawa-san's death[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:669",
    "jp": "ぼくはそう思うのですが。",
-   "en": "",
+   "en": "That's what I think, at any rate.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:670",
    "jp": "でも、それと辰弥様は関係ありません。",
-   "en": "",
+   "en": "But that has nothing to do with Tatsuya-sama.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:683",
    "jp": "そうなるんですかね。",
-   "en": "",
+   "en": "I suppose that's what it comes to, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:684",
    "jp": "毒については直接調べた新居先生に\\n聞くといいでしょう。",
-   "en": "",
+   "en": "As for the poison, you'd better ask Dr. Arai. He's the one who examined it himself.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:685",
    "jp": "それでは。",
-   "en": "",
+   "en": "Well, then.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:690",
    "jp": "現段階で、そこまで断定する訳にも\\nいきませんが",
-   "en": "",
+   "en": "We can't go so far as to say that for certain at this stage, but...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:691",
    "jp": "その可能性は高いかと。",
-   "en": "",
+   "en": "I'd say it's very likely.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:692",
    "jp": "結局、どちらの事件にもいえるのは\\n現場に、ぼくと辰弥さんがいたという",
-   "en": "",
+   "en": "In the end, what can be said of both cases is that Tatsuya-san and I were at the scene...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:693",
    "jp": "不名誉な事実です。",
-   "en": "",
+   "en": "which is a rather disgraceful fact.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:694",
    "jp": "そうですなぁ。\\n困ったもんです。",
-   "en": "",
+   "en": "Quite so. It's a real headache.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:695",
    "jp": "今後も村人は、辰弥くんに対して\\n嫌疑の目を向けることでしょうなぁ…",
-   "en": "",
+   "en": "I dare say the villagers will go on looking at Tatsuya-kun with suspicion...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:701",
    "jp": "ところで、先日、美也子さんから\\n聞いた話なのですが",
-   "en": "",
+   "en": "By the way, there's something I heard from Miyako-san the other day...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:703",
    "jp": "いったい、どの様な格好だったのです？",
-   "en": "",
+   "en": "What on earth was he wearing?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:705",
    "jp": "ところで、汽車の中で美也子さんと\\n事件に関して話していた時",
-   "en": "",
+   "en": "By the way, when we were talking about the case with Miyako-san on the train...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:707",
    "jp": "いったい、どの様な格好だったと\\n思います？",
-   "en": "",
+   "en": "What on earth do you suppose he was wearing?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:728",
    "jp": "要蔵さんが生きていた証拠があると\\nいう話ですね。",
-   "en": "",
+   "en": "I hear there's evidence that Yozo-san was alive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:729",
    "jp": "いったい、どの様な証拠なのですか？",
-   "en": "",
+   "en": "What kind of evidence is it, exactly?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:732",
    "jp": "要蔵さんが生きていた証拠があると\\nいってましたね。",
-   "en": "",
+   "en": "She said there was proof that Yozo-san was alive, didn't she?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:757",
    "jp": "八つ墓明神の祟りとか言ってましたね。",
-   "en": "",
+   "en": "They were talking about the curse of the gods of the Eight Graves, weren't they?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:758",
    "jp": "その様な事があると思いますか？",
-   "en": "",
+   "en": "Do you think such a thing is possible?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:785",
    "jp": "具体的には、どの様な事件だったの\\nですか？",
-   "en": "",
+   "en": "What happened, exactly, in that tragedy?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:796",
    "jp": "例の事件で要蔵さんに殺されたのは\\n無関係な人だったと……",
-   "en": "",
+   "en": "They say the people Yozo-san killed in that tragedy had nothing to do with it...",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

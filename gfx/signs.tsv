@@ -1,0 +1,16 @@
+file	image	clear	text	box	font	size	ink	opts
+42_BG/BG_7_01_0	0	33,53,26,13=near@#b0b0b0:80+1	Ice	32,52,27,15	sans	12	#b0b0b0	aa
+43_BG/BG_8_02_0	0	141,40,52,24=#101010;142,41,50,22=#989898	Suwa Law\nOffice	142,41,50,22	sans	9	#101010	gap=2 aa
+Event_l/Event_l_021d	0	27,75,11,12=near@#c0c0c0:100+1;37,74,11,12=near@#c0c0c0:100+1;47,73,11,12=near@#c0c0c0:100+1;58,71,11,12=near@#c0c0c0:100+1;68,70,11,12=near@#c0c0c0:100+1;79,69,11,12=near@#c0c0c0:100+1;89,68,11,12=near@#c0c0c0:100+1;99,67,11,12=near@#c0c0c0:100+1;110,65,11,12=near@#c0c0c0:100+1;120,64,11,12=near@#c0c0c0:100+1;131,63,11,12=near@#c0c0c0:100+1;205,0,9,108=#a8a8a8;243,0,11,110=#a8a8a8	H	27,76,10,10	sans	11	#d0d0d0	outline=#101010:1 aa
+Event_l/Event_l_021d	0		A	37,75,10,10	sans	11	#d0d0d0	outline=#101010:1 aa
+Event_l/Event_l_021d	0		N	47,74,10,10	sans	11	#d0d0d0	outline=#101010:1 aa
+Event_l/Event_l_021d	0		K	58,72,10,10	sans	11	#d0d0d0	outline=#101010:1 aa
+Event_l/Event_l_021d	0		Y	68,71,10,10	sans	11	#d0d0d0	outline=#101010:1 aa
+Event_l/Event_l_021d	0		U	79,70,10,10	sans	11	#d0d0d0	outline=#101010:1 aa
+Event_l/Event_l_021d	0		L	99,68,10,10	sans	11	#d0d0d0	outline=#101010:1 aa
+Event_l/Event_l_021d	0		I	110,66,10,10	sans	11	#d0d0d0	outline=#101010:1 aa
+Event_l/Event_l_021d	0		N	120,65,10,10	sans	11	#d0d0d0	outline=#101010:1 aa
+Event_l/Event_l_021d	0		E	131,64,10,10	sans	11	#d0d0d0	outline=#101010:1 aa
+Event_l/Event_l_021d	0		Hankyu Line	204,4,11,100	sans	11	#101010	rotate aa
+Event_l/Event_l_021d	0		Hankyu Line	243,4,11,100	sans	11	#101010	rotate aa
+Event_l/Event_l_021u	0	206,176,7,16=#a8a8a8;243,177,11,15=#a8a8a8		206,176,7,16	sans	11	#181818	

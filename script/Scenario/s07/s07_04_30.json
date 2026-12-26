@@ -4,105 +4,105 @@
   {
    "id": "s07_04_30:3",
    "jp": "ここが慎太郎さんの家か。",
-   "en": "",
+   "en": "So this is Shintaro-san's house.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:4",
    "jp": "この周りの畑を耕して、\\n生活しているのだろうか？",
-   "en": "",
+   "en": "Does he live by working these fields around it, I wonder?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:5",
    "jp": "東屋の大きな屋敷と比べてしまうと、\\n正直言って、かなり貧相な家だ。",
-   "en": "",
+   "en": "Next to the great mansion of the House of the East, it's a pretty shabby place, to be honest.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:7",
    "jp": "金田一さん！　ちょうどよかった。",
-   "en": "",
+   "en": "Kindaichi-san! Good timing.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:8",
    "jp": "村人たちが、辰弥くんを締め上げに\\n東屋へ向かったそうですが……",
-   "en": "",
+   "en": "I hear the villagers have marched on the House of the East to give Tatsuya-kun a thrashing...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:9",
    "jp": "辰弥くんは無事ですか？",
-   "en": "",
+   "en": "Is Tatsuya-kun safe?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:10",
    "jp": "春代さんの機転で、抜け孔から\\n鍾乳洞の奥へ逃げました。",
-   "en": "",
+   "en": "Thanks to Haruyo-san's quick wits, he got away through the secret passage, deep into the limestone cave.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:11",
    "jp": "それはよかった。",
-   "en": "",
+   "en": "That is good to hear.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:12",
    "jp": "どうやら、棍棒やら竹槍を振り回す\\n連中までおるらしいので、",
-   "en": "",
+   "en": "I am told some of them are even swinging clubs and bamboo spears.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:13",
    "jp": "ずっと心配していたのです。",
-   "en": "",
+   "en": "I have been worried this whole time.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:15",
    "jp": "心底、心配しているように見える。\\n……これは演技なのだろうか？",
-   "en": "",
+   "en": "He really does look worried sick... Could it all be an act?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:16",
    "jp": "その件で少しお話があるのですが……",
-   "en": "",
+   "en": "Um, there's something I'd like to talk to you about, in that connection...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:17",
    "jp": "ええ、なんでしょう。",
-   "en": "",
+   "en": "Yes. What is it?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:18",
    "jp": "この騒ぎで万が一、辰弥さんに\\nもしものことがあった場合……",
-   "en": "",
+   "en": "If, by some chance, the worst were to happen to Tatsuya-san in all this uproar...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:19",
    "jp": "田治見家の跡取りは\\nだれになると思われますか？",
-   "en": "",
+   "en": "who do you think would become heir to the Tajimi family?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -116,343 +116,343 @@
   {
    "id": "s07_04_30:21",
    "jp": "どういう意味ですか、それは。",
-   "en": "",
+   "en": "What do you mean by that?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:22",
    "jp": "あなたは私を疑っているのですか？",
-   "en": "",
+   "en": "Do you suspect me?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:23",
    "jp": "いや、あくまでこれは可能性の\\n話ですけれどね……",
-   "en": "",
+   "en": "Oh, no, I'm only speaking of a possibility, you see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:24",
    "jp": "一連の殺人事件の結果、もっとも\\nあなたを嫌っていた東屋の、",
-   "en": "",
+   "en": "As a result of these murders, the people in the House of the East who disliked you most are gone:",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:25",
    "jp": "久弥さんが亡くなり、\\n小梅様も先日亡くなりました。",
-   "en": "",
+   "en": "Hisaya-san is dead, and the other day Koume-sama died as well.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:26",
    "jp": "あれ以来、小竹様も意気消沈して\\nかつての迫力もありません。",
-   "en": "",
+   "en": "Since then, Kotake-sama has lost heart too. There's none of her old force left.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:27",
    "jp": "残る春代さんはあなたに同情的です。\\nこれで辰弥さんさえいなくなれば……",
-   "en": "",
+   "en": "That leaves Haruyo-san, who feels for you. So if only Tatsuya-san were out of the way...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:28",
    "jp": "……もう止めてください。",
-   "en": "",
+   "en": "...Stop it. Please.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:29",
    "jp": "それ以上、侮辱するなら、\\n落ちぶれた私といえど怒りますよ。",
-   "en": "",
+   "en": "I have come down in the world, but insult me any further and even I will get angry.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:30",
    "jp": "東屋の財産がほしいなら、\\n畑仕事のまねごとなんてしません。",
-   "en": "",
+   "en": "If I wanted the fortune of the House of the East, I would not be out here playing farmer.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:31",
    "jp": "敗戦で、地位も、身分も、将来の夢も、\\nなにもかも無くしましたが……",
-   "en": "",
+   "en": "The defeat took my position, my standing, my dreams for the future. Everything...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:32",
    "jp": "軍人としての誇りだけは\\n失っていないつもりです。",
-   "en": "",
+   "en": "But I believe I still have one thing left. My pride as a soldier.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:33",
    "jp": "それとも金田一さんは、私が\\n金のためなら人を殺し、",
-   "en": "",
+   "en": "Or do I look to you, Kindaichi-san, like a man who would kill for money,",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:34",
    "jp": "あの根の優しそうな辰弥くんに\\n罪を着せるような男に見えるのですか？",
-   "en": "",
+   "en": "then put the blame on a good-hearted fellow like Tatsuya-kun?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:35",
    "jp": "や、や、誤解しないでいただきたい。\\nぼくはそんなこと言っていません。",
-   "en": "",
+   "en": "N-No, no, please don't misunderstand me. I'm not saying that at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:36",
    "jp": "ただ今回の事件を改めて考えると\\nあなたぐらいしかいないのですよ。",
-   "en": "",
+   "en": "It's just that, when I think the case over again, there's really no one but you...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:37",
    "jp": "結果的に得をしそうな人が。",
-   "en": "",
+   "en": "No one else who seems to gain by it in the end.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:38",
    "jp": "私は何も持たない素浪人ですからね。\\nこれ以上、損をする方がむずかしい。",
-   "en": "",
+   "en": "I am a man without a post or a penny. What more could I possibly lose?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:39",
    "jp": "それに考えてもみてください。",
-   "en": "",
+   "en": "Besides, consider this.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:40",
    "jp": "妹の想い人の辰弥くんに\\nもしものことがあったら……",
-   "en": "",
+   "en": "Tatsuya-kun is the man my sister loves. If anything were to happen to him...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:41",
    "jp": "どうなぐさめていいか、\\n見当もつきません。",
-   "en": "",
+   "en": "I would have no idea how to comfort her.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:42",
    "jp": "ようやく人並みに明るく華やいだ\\n娘らしくなったというのに、",
-   "en": "",
+   "en": "She has finally become a bright, cheerful girl, like any other.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:43",
    "jp": "それを台無しにするなんて、\\n絶対にありえません。",
-   "en": "",
+   "en": "I would never ruin that for her. Never.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:45",
    "jp": "慎太郎の気位や、唯一の肉親といえる\\n妹への愛情は本当に思えるのだが……",
-   "en": "",
+   "en": "Shintaro's pride, and his love for his sister, the only real family he has, do seem genuine...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:46",
    "jp": "人は誰しも、表面的な態度の裏に\\n暗く深い闇をかかえているものだ。",
-   "en": "",
+   "en": "But behind the face they show, everyone carries a deep, dark shadow.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:47",
    "jp": "ところで、その妹の典子さんは？",
-   "en": "",
+   "en": "By the way, where is your sister, Noriko-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:48",
    "jp": "典子ですか？\\n東屋へ行ったのではないのですか。",
-   "en": "",
+   "en": "Noriko? Did she not go to the House of the East?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:49",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:50",
    "jp": "辰弥くんの身が危ないと聞いて、\\nすっ飛んで行ったから、てっきり……",
-   "en": "",
+   "en": "She heard Tatsuya-kun was in danger and flew out of here, so I took it for granted...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:51",
    "jp": "東屋には姿を見せてませんが。",
-   "en": "",
+   "en": "She hasn't shown up at the House of the East.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:52",
    "jp": "なんですって！？",
-   "en": "",
+   "en": "What did you say!?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:53",
    "jp": "まさか……\\n鍾乳洞へ行ったのでは？",
-   "en": "",
+   "en": "Don't tell me... Could she have gone to the limestone cave?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:54",
    "jp": "吉蔵たちと鉢合わせしたら危険です。\\nちょっと様子を見てきます。",
-   "en": "",
+   "en": "If she runs into Kichizo and his men, she'll be in danger. I'll go and take a look.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:55",
    "jp": "私もいっしょに行きましょう。",
-   "en": "",
+   "en": "I will go with you.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:56",
    "jp": "慣れない人といっしょだと\\n時間がかかります。",
-   "en": "",
+   "en": "It would take longer with someone who doesn't know the way.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:57",
    "jp": "慎太郎さんは東屋の方へ\\n知らせに走ってください。",
-   "en": "",
+   "en": "Shintaro-san, please run to the House of the East and let them know.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:58",
    "jp": "わかりました。",
-   "en": "",
+   "en": "Understood.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:59",
    "jp": "警部さんが、村の有力者に\\n調停を依頼しに行ってます。",
-   "en": "",
+   "en": "The Inspector has gone to ask a man of influence in the village to mediate.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:60",
    "jp": "有力者というのは？",
-   "en": "",
+   "en": "A man of influence? Who?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:61",
    "jp": "麻呂尾寺の住持、長英さんのことです。",
-   "en": "",
+   "en": "Choei-san, the head priest of Maroo-ji.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:62",
    "jp": "今回の辰弥さんを巡る騒動は\\n西屋が騒ぎの中心なのですが、",
-   "en": "",
+   "en": "The House of the West is at the center of this uproar over Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:63",
    "jp": "なにか心当たりはありますか？",
-   "en": "",
+   "en": "Do you have any idea why that might be?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:64",
    "jp": "いまみたいな騒ぎの中じゃ、\\n西屋のご主人といえども",
-   "en": "",
+   "en": "In an uproar like this, even the master of the House of the West",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:65",
    "jp": "どうすることもできないでしょう。\\n止めようとしたら危険です。",
-   "en": "",
+   "en": "will be powerless. Trying to stop them would be dangerous.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:66",
    "jp": "西屋に罪はありませんよ。\\nこれは村の問題です。",
-   "en": "",
+   "en": "The House of the West is not to blame. This is the village's problem.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:67",
    "jp": "村中に広がったこの騒ぎを鎮めるには\\n高僧の説得しかないと思うんです。",
-   "en": "",
+   "en": "The whole village is in an uproar. I think only a high priest's word could calm it down.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:68",
    "jp": "たしかに長英さんなら、みな\\n言うことを聞くでしょう。",
-   "en": "",
+   "en": "True. If it is Choei-san, they will all listen.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:69",
    "jp": "最近では英泉さんに任せきりのようだが\\nぜひとも呼んでくるべきです。",
-   "en": "",
+   "en": "He leaves everything to Eisen-san these days, but we must get Choei-san here.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s07_04_30:70",
    "jp": "いま磯川警部が要請に\\n行っています。",
-   "en": "",
+   "en": "Inspector Isokawa is on his way to ask him right now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

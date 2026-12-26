@@ -4,49 +4,49 @@
   {
    "id": "s99_04_04:2",
    "jp": "たしかに殺された四人の名前があり、\\n赤インクで消されてます。",
-   "en": "",
+   "en": "Quite so. The names of the four who were killed are here, crossed out in red ink.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_04_04:3",
    "jp": "この双生児杉というのは？",
-   "en": "",
+   "en": "What are these Twin Cedars?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_04_04:4",
    "jp": "おそらく八つ墓明神の双生児杉かと。",
-   "en": "",
+   "en": "The Twin Cedars at Eight Graves Shrine, most likely.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_04_04:5",
    "jp": "ああ、春先に落雷で折れたとかいう……\\nなるほど。",
-   "en": "",
+   "en": "Ah, the ones where lightning brought one down in early spring... I see.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_04_04:6",
    "jp": "それで、金田一さんは\\nこのメモについてどうお考えですか？",
-   "en": "",
+   "en": "And what do you make of this note, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_04_04:7",
    "jp": "このメモの一番最初は\\n八つ墓明神の双生児杉だ。",
-   "en": "",
+   "en": "At the very top of the note are the Twin Cedars of Eight Graves Shrine.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_04_04:8",
    "jp": "落雷で折れたという双生児杉の一本が\\n[x9]すべての発端[/x]なのだろう。",
-   "en": "",
+   "en": "The lightning strike that split one of the Twin Cedars must be the [x9]start of it all[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

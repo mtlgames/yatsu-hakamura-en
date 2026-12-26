@@ -10,10 +10,13 @@ from pathlib import Path
 
 import ndspy.rom
 
+import chart
 import check_rom
 import engine
 import fit
+import crossword
 import formats
+import gfx
 import latin
 import ndsrom
 import newspaper
@@ -75,6 +78,8 @@ def box_of(files, doc, entry, known, papers):
     font, px, lines = known[entry["box"]]
     if entry["box"] == "flow":  # px = right edge of the notebook page; every note starts at its own x
         return font, px - formats.flow_x(files[doc["file"]])[key], entry["jp"].count("\\n") + 1
+    if entry["box"] == "dialog":  # narration cards have the screen to themselves and hold as many lines as the Japanese
+        lines = max(lines, entry["jp"].count("\\n") + 1)
     return font, px, lines
 
 
@@ -95,6 +100,17 @@ def text_edits(files, fonts, mark=0):
     return out
 
 
+def clue_wrap(font, px, lines, fonts):
+    advances = fonts[font].advances()
+
+    def wrap(text):
+        out = fit.wrap(text, px, advances).split("\\n")
+        if len(out) > lines or max(fit.width(line, advances) for line in out) > px:
+            raise ValueError(f"crossword clue too long: {text}")
+        return "\n".join(out)
+    return wrap
+
+
 def english(mark=0):
     files = formats.gamedata(ROM)
     fonts = latin.fonts(files)
@@ -103,6 +119,10 @@ def english(mark=0):
     edits = {name: formats.insert(name, bytes(files[name]), new) for name, new in text.items()}
     edits.update({name: font.save() for name, font in fonts.items()})
     edits.update(newspaper.edits(files))
+    font, px, lines = boxes()["clue"]
+    edits.update(crossword.edits(files, clue_wrap(font, px, lines, fonts)))
+    edits.update(gfx.edits(files))
+    edits.update(chart.edits(files))
     return build(edits, lambda arm9: engine.patch(arm9, code))
 
 

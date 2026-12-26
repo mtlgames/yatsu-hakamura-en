@@ -4,28 +4,28 @@
   {
    "id": "s04_01_00:0",
    "jp": "昭和二十×年七月三日\\n八つ墓村・田治見家",
-   "en": "",
+   "en": "July 3, 194X. Eight Graves, the Tajimi house.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_01_00:1",
    "jp": "もう……朝か。\\n結局、あれから眠ってしまったのか。",
-   "en": "",
+   "en": "Is it... morning already? So I fell asleep after all that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_01_00:2",
    "jp": "おはようございます、金田一先生。\\n今朝の新聞です。",
-   "en": "",
+   "en": "Good morning, Kindaichi-sensei. Here's this morning's newspaper.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_01_00:4",
    "jp": "新聞を入手した。\\n「　七月三日　山陽日報\\n　八つ墓村でまた毒殺事件」",
-   "en": "",
+   "en": "Obtained a newspaper: \"July 3, Sanyo Nippo - Eight Graves: New Poisoning\"",
    "speaker": "",
    "box": "dialog"
   }

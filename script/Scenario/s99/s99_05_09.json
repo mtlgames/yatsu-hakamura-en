@@ -4,42 +4,42 @@
   {
    "id": "s99_05_09:2",
    "jp": "久野夫人によると、ポケット日記は\\n盗まれたカバンに入れていたと……",
-   "en": "",
+   "en": "According to Mrs. Kuno, the pocket diary was in the bag that was stolen...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_05_09:3",
    "jp": "カバン？",
-   "en": "",
+   "en": "Bag?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_05_09:4",
    "jp": "どうかしましたか？",
-   "en": "",
+   "en": "Is something the matter?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_05_09:5",
    "jp": "ちょっとここで待っていてください。",
-   "en": "",
+   "en": "Wait here a moment, would you?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_05_09:7",
    "jp": "警部、急に血相を変えて\\nどうしたのだろう？",
-   "en": "",
+   "en": "The Inspector went quite pale all of a sudden. What's come over him?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_05_09:9",
    "jp": "その盗まれたカバンというのは\\nもしかしてこの[x9]中折れカバン[/x]ですかね？",
-   "en": "",
+   "en": "That stolen bag, now... Could it be this [x9]folding bag[/x], by any chance?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

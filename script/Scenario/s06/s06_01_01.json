@@ -4,525 +4,525 @@
   {
    "id": "s06_01_01:0",
    "jp": "おや？",
-   "en": "",
+   "en": "Oh?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:1",
    "jp": "金田一さん、だれかいます！",
-   "en": "",
+   "en": "Kindaichi-san, there's someone there!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:2",
    "jp": "灯りを消して近づきましょう。\\n気をつけて……",
-   "en": "",
+   "en": "Let's put out the light and get closer. Careful, now...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:3",
    "jp": "ええ……",
-   "en": "",
+   "en": "Right...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:6",
    "jp": "典ちゃん！",
-   "en": "",
+   "en": "Nori-chan!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:9",
    "jp": "お兄さま？　お兄さまなのね？\\nどこ？　どこにいらっしゃるの？",
-   "en": "",
+   "en": "Oniisama? Is that you, Oniisama? Where? Where are you?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:14",
    "jp": "ひとりで危ないじゃないか……",
-   "en": "",
+   "en": "You're all alone? But that's dangerous...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:15",
    "jp": "お兄さまを探してたのよ。\\n毎日ずっと。",
-   "en": "",
+   "en": "I was looking for you, Oniisama. Every single day!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:16",
    "jp": "ここへ来れば、ひょっとすると\\n会えるかもしれないと思って。",
-   "en": "",
+   "en": "I thought, if I come here, then maybe, just maybe, I'll get to see you.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:17",
    "jp": "昨夜もそのまえの晩も、\\nここへ来てお兄さまを待っていたのよ。",
-   "en": "",
+   "en": "Last night, and the night before too, I came here and waited for you, Oniisama.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:18",
    "jp": "だって、もうずいぶん長いこと、\\nお兄さまに会えないんですもの。",
-   "en": "",
+   "en": "Because I haven't seen you for such a long, long time, Oniisama!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:19",
    "jp": "彼女は毎晩、ここへ来ていたのか。\\nよほど辰弥さんを気に入ったのか、",
-   "en": "",
+   "en": "So she's been coming here every night. Is she really that fond of Tatsuya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:20",
    "jp": "あるいはなにか別の目的でも\\nあるのだろうか？",
-   "en": "",
+   "en": "Or could she have some other purpose in mind?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:21",
    "jp": "それは悪かったね。忙しかったから、\\n抜け出すことができなかったんだよ。",
-   "en": "",
+   "en": "I'm sorry about that. I've been so busy that I couldn't slip away.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:22",
    "jp": "いいのよ、いいのよ、\\nお姉様がご病気なんですもの。",
-   "en": "",
+   "en": "Oh, that's all right, that's all right! Your sister's been ill, after all.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:23",
    "jp": "あたし…\\nわがままは言えないわ。",
-   "en": "",
+   "en": "I... I mustn't be selfish.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:24",
    "jp": "それに、今夜、こうして\\nお目にかかれたんですもの。",
-   "en": "",
+   "en": "And besides, I got to see you tonight, just like this!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:25",
    "jp": "こんなにうれしいことはないわ。",
-   "en": "",
+   "en": "Nothing could make me happier.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:26",
    "jp": "えへへ。",
-   "en": "",
+   "en": "Hee hee.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:27",
    "jp": "典ちゃん……",
-   "en": "",
+   "en": "Nori-chan...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:28",
    "jp": "あぁ、すいません。\\nちょっと聞きたいのですが、",
-   "en": "",
+   "en": "Oh, um, excuse me. There's something I'd like to ask.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:29",
    "jp": "典子さん、あなたはいつ、\\nここへ来たのですか？",
-   "en": "",
+   "en": "Noriko-san, when did you get here?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:30",
    "jp": "いつって？　うーん……\\nけっこう前かしら。",
-   "en": "",
+   "en": "When? Hmm... Quite a while ago, I think.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:31",
    "jp": "何か変わったことは\\nありませんでしたか？",
-   "en": "",
+   "en": "Did you notice anything out of the ordinary?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:32",
    "jp": "変わったこと？\\nいつもと一緒だわ。",
-   "en": "",
+   "en": "Out of the ordinary? No, it's the same as always.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:33",
    "jp": "些細なことでもいいんだ。\\nなにかないかな。",
-   "en": "",
+   "en": "Even the smallest thing will do. Isn't there anything?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:34",
    "jp": "ああ、そういえば。",
-   "en": "",
+   "en": "Oh, now that you say it...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:35",
    "jp": "な、何かあったのかい？",
-   "en": "",
+   "en": "D-Did something happen?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:36",
    "jp": "典子が向こうの二股へ\\n来たときなんですけど、",
-   "en": "",
+   "en": "Well, it was when Noriko got to the fork over there,",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:37",
    "jp": "この辺から恐ろしい悲鳴が\\n聞こえてきたのよ。",
-   "en": "",
+   "en": "and I heard a terrible scream, and it came from somewhere around here!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:38",
    "jp": "それで典子、びっくりして\\n二股のところで立ちすくんでいると、",
-   "en": "",
+   "en": "And Noriko was so startled she just stood there at the fork, unable to move,",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:39",
    "jp": "だれか人が、転げるように\\n典子のそばをすり抜けていったの。",
-   "en": "",
+   "en": "and then somebody came tumbling along and slipped right past Noriko.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:40",
    "jp": "猿のように小さな人が\\nすーっと走っていったのよ。",
-   "en": "",
+   "en": "Somebody tiny, like a monkey, and they went whoosh, running by.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:41",
    "jp": "なるほど、そうですか……",
-   "en": "",
+   "en": "I see. So that's how it was...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:42",
    "jp": "おそらく、小竹様のことだろう……",
-   "en": "",
+   "en": "That was most likely Kotake-sama...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:44",
    "jp": "でね、またこの辺から二度三度と、\\n恐ろしい悲鳴が聞こえてきたの。",
-   "en": "",
+   "en": "And then I heard the terrible screams from around here again, two times, three times.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:45",
    "jp": "助けを呼んでるっぽかったから\\n怖かったけれど、来てみたの。",
-   "en": "",
+   "en": "It sounded like somebody calling for help, and I was scared, but I came to see.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:46",
    "jp": "それで、どうなったんだい？",
-   "en": "",
+   "en": "And then what happened?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:47",
    "jp": "あたしがこっちへ来ると\\nどんどん悲鳴が遠くなっていったわ。",
-   "en": "",
+   "en": "When I came this way, the screams got farther and farther off.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:48",
    "jp": "きっと、この洞穴の、ずっと奥の方へ\\n行ったにちがいないのよ。",
-   "en": "",
+   "en": "They must have gone way, way deep into this cave. I'm sure of it!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:49",
    "jp": "ふむ……たしかに床の上に\\n入り乱れた足跡がありますね。",
-   "en": "",
+   "en": "Hmm... There are footprints on the ground here, all right, a whole jumble of them.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:50",
    "jp": "なにかを引きずった跡が\\n洞窟の奥まで続いています。",
-   "en": "",
+   "en": "And there are marks where something was dragged, going on into the depths of the cave.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:51",
    "jp": "ね、あたしの言うとおりでしょう？",
-   "en": "",
+   "en": "See? It's just like I said, isn't it?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:54",
    "jp": "お兄さま、どうかなすって？\\nそのお棺の中に何かあって？",
-   "en": "",
+   "en": "Is something the matter, Oniisama? Is there something inside that coffin?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:57",
    "jp": "いや、なんでもないんだ。\\n典ちゃん、あの鎧武者を見て。",
-   "en": "",
+   "en": "No, it's nothing. Nori-chan, look at that armored warrior.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:58",
    "jp": "典ちゃん、曲者はね、あの鎧武者の\\n後ろに隠れていたのだよ。",
-   "en": "",
+   "en": "You see, Nori-chan, the intruder was hiding behind that armored warrior.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:59",
    "jp": "そこへ小梅様と小竹様が知らずに\\nお参りにやってきたところ、",
-   "en": "",
+   "en": "Koume-sama and Kotake-sama knew nothing about it, and came here to pray,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:60",
    "jp": "いきなり上から躍りかかって、\\n小梅様をかかえて、",
-   "en": "",
+   "en": "and suddenly the intruder sprang down on them from above, seized Koume-sama,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:61",
    "jp": "洞窟の奥へ逃げこんだらしいんだ。",
-   "en": "",
+   "en": "and fled deep into the cave. That's what seems to have happened.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:68",
    "jp": "まあ！　それじゃさっきの叫び声は、\\n小梅伯母さまでしたの？",
-   "en": "",
+   "en": "Oh! Then was it Aunt Koume who screamed just now?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:69",
    "jp": "おそらく、そうでしょう。",
-   "en": "",
+   "en": "I'm afraid it probably was.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:70",
    "jp": "お兄さま、探しに行きましょう。",
-   "en": "",
+   "en": "Oniisama, let's go and look for her!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:71",
    "jp": "あれが本家の伯母さまだとしたら、\\nこのまま捨ててはおけないわ。",
-   "en": "",
+   "en": "If that was my aunt from the main family, we can't just leave her!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:72",
    "jp": "金田一さん、どうします？",
-   "en": "",
+   "en": "Kindaichi-san, what shall we do?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:73",
    "jp": "典子さんだけ置いていくのも危険です。\\n三人で探しに行きましょう。",
-   "en": "",
+   "en": "It would be dangerous to leave Noriko-san here alone. Let's go and search, all three of us.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:74",
    "jp": "……でも、この先は\\n道が枝分かれしていますよ。",
-   "en": "",
+   "en": "...But the way splits up ahead, you know.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:75",
    "jp": "困りましたね。\\n奥へ続く道が三つもある。",
-   "en": "",
+   "en": "That's a problem. There are three paths leading farther in.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:76",
    "jp": "小梅様を引きずった跡は？",
-   "en": "",
+   "en": "What about the marks where Koume-sama was dragged?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:77",
    "jp": "この辺で消えています。",
-   "en": "",
+   "en": "They disappear around here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:78",
    "jp": "おそらく曲者は小梅様を\\nここで背負うか抱くかして、",
-   "en": "",
+   "en": "The intruder must have picked Koume-sama up here, either to carry her piggyback or in both arms,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:79",
    "jp": "三つの道のどれかの奥へ\\n逃げこんだのでしょう。",
-   "en": "",
+   "en": "and then fled down one of the three paths.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:80",
    "jp": "どれでもよいから、でたらめに\\n行ってみましょうか。",
-   "en": "",
+   "en": "Any one will do! Shall we just pick one and go?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:81",
    "jp": "そんなことはできないよ。",
-   "en": "",
+   "en": "We can't do that.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:83",
    "jp": "洞窟の奥に何があるか\\nわからないからね。",
-   "en": "",
+   "en": "We don't know what there may be deep in the cave.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:84",
    "jp": "確かに…奥で迷ったら\\n出られなくなるかもしれません。",
-   "en": "",
+   "en": "That's true... If we lost our way in there, we might never get out again.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:85",
    "jp": "困りましたわね。",
-   "en": "",
+   "en": "Oh dear, what do we do?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:86",
    "jp": "そうだね……。",
-   "en": "",
+   "en": "I wish I knew...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:87",
    "jp": "……辰弥さん？！",
-   "en": "",
+   "en": "...Tatsuya-san!?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:91",
    "jp": "そこにいるのは辰弥さんね……？",
-   "en": "",
+   "en": "Is that you there, Tatsuya-san...?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:95",
    "jp": "春代さんじゃないですか。",
-   "en": "",
+   "en": "Why, it's Haruyo-san!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:96",
    "jp": "お体が悪いのに、\\nなにをしているんですか。",
-   "en": "",
+   "en": "You're not well. What are you doing here?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:97",
    "jp": "どうしても、\\n辰弥さんに用事があったんです。",
-   "en": "",
+   "en": "I simply had to see Tatsuya-san about something.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:102",
    "jp": "姉さん、どうしてここへ来たんです。\\n大丈夫ですか、そんなことして……",
-   "en": "",
+   "en": "Sister, why did you come here? Are you sure you should be doing this...?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:103",
    "jp": "どうしても、あなたに\\nお渡ししたいものがあって……",
-   "en": "",
+   "en": "There is something I simply had to give you...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:104",
    "jp": "なんですか、渡したいものって？",
-   "en": "",
+   "en": "Something to give me? What is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -536,294 +536,294 @@
   {
    "id": "s06_01_01:106",
    "jp": "まあ！　典子さん、\\nあなたもごいっしょだったの？",
-   "en": "",
+   "en": "Oh my! Noriko-san, you are here as well?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:107",
    "jp": "偶然、ここで落ち合ったのですよ。",
-   "en": "",
+   "en": "We just happened to run into each other here.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:108",
    "jp": "偶然……そう。",
-   "en": "",
+   "en": "You just happened to... I see.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:109",
    "jp": "それで姉さん、渡したいものって？",
-   "en": "",
+   "en": "So, Sister, what was it you wanted to give me?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:110",
    "jp": "ええ、これよ。",
-   "en": "",
+   "en": "Oh, yes. Here it is.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:113",
    "jp": "これは……",
-   "en": "",
+   "en": "This is...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:114",
    "jp": "ほら、いつかお話ししたでしょう。\\n離れで拾った地図のようなもの。",
-   "en": "",
+   "en": "Do you remember what I told you about? That thing I found in the annex that looked like a map.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:115",
    "jp": "この地図の中に、猿の腰掛という\\n地名が書き込んであるでしょう。",
-   "en": "",
+   "en": "You see the name Monkey's Seat marked on this map, do you not?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:116",
    "jp": "ひょっとしたら、これ、\\n地下道の地図じゃないかと思って、",
-   "en": "",
+   "en": "It occurred to me that this might be a map of the underground passage,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:117",
    "jp": "急いで届けに来たんですよ。",
-   "en": "",
+   "en": "so I hurried here to bring it to you.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:118",
    "jp": "それは助かります。",
-   "en": "",
+   "en": "That's a great help.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:119",
    "jp": "ちょうど、どの道をいってよいかと、\\nいま迷っていたところです。",
-   "en": "",
+   "en": "We were just wondering which path we ought to take.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:120",
    "jp": "それなら、真ん中の道にちがいないわ。\\nだって、ごらんなさい。",
-   "en": "",
+   "en": "In that case, it must be the middle one. Look here, you see?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:121",
    "jp": "他の二つの道は、すぐその向こうで\\n袋になっているんですもの。",
-   "en": "",
+   "en": "The other two both come to a dead end just a little way ahead.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:124",
    "jp": "それじゃ、春代さんの言うように\\nこの真ん中の道を探ってみましょう。",
-   "en": "",
+   "en": "Then let's do as Haruyo-san says, and try this middle path.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:133",
    "jp": "ありがとうございました、姉さん。",
-   "en": "",
+   "en": "Thank you very much, Sister.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:134",
    "jp": "ここから先は私たちだけで行きますので\\n姉さんは、お帰りください。",
-   "en": "",
+   "en": "We'll go on by ourselves from here, so please go back to the house, Sister.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:135",
    "jp": "ええ、でも典子さんは？",
-   "en": "",
+   "en": "Yes, but what about Noriko-san?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:137",
    "jp": "典ちゃんは……私といっしょに\\n行くと言っているんです。",
-   "en": "",
+   "en": "Nori-chan... says she's coming with me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:138",
    "jp": "典子さんが行くなら、\\nわたしも行きます。",
-   "en": "",
+   "en": "If Noriko-san is going, then I am going, too.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:139",
    "jp": "姉さん、だって、それじゃ\\n小竹伯母さまは……？",
-   "en": "",
+   "en": "But, Sister, then what about Auntie Kotake...?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:140",
    "jp": "伯母さまに眠り薬を\\n差し上げておきました。",
-   "en": "",
+   "en": "I gave Auntie something to help her sleep.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:141",
    "jp": "よく眠ってらっしゃいますわ。",
-   "en": "",
+   "en": "She is fast asleep.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:142",
    "jp": "とにかくわたしもいっしょに行きます。",
-   "en": "",
+   "en": "In any case, I am coming with you.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:145",
    "jp": "お兄さま、お姉さまの顔、\\nこわばってましたわ。",
-   "en": "",
+   "en": "Oniisama, your sister's face went all stiff.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:146",
    "jp": "どうしたんだろう？",
-   "en": "",
+   "en": "I wonder what's wrong.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:147",
    "jp": "鎧武者が動いた形跡があるか\\n確かめてみましょうか。",
-   "en": "",
+   "en": "Shall we check whether there's any sign that the armored warrior moved?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:148",
    "jp": "しかし、動くとは思えません。\\n暗闇で見間違えたんでしょう。",
-   "en": "",
+   "en": "But I can't believe it did. They must have been mistaken in the dark.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:149",
    "jp": "曲者がいたなら、\\nその手がかりが残っているはずです。",
-   "en": "",
+   "en": "If there was an intruder, there should be some trace of that person here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:150",
    "jp": "そうか……私がうかつでした。\\n調べてみましょう。",
-   "en": "",
+   "en": "Of course... How careless of me. Let's take a look.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:151",
    "jp": "典ちゃん、そこでじっとしていて。",
-   "en": "",
+   "en": "Nori-chan, stay right there and don't move.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:152",
    "jp": "はい、お兄さま。",
-   "en": "",
+   "en": "Here, Oniisama.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:153",
    "jp": "屍蝋に変化は、ありませんね。",
-   "en": "",
+   "en": "There's no change in the grave wax.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:154",
    "jp": "金田一さん！　石棺のふたが\\n少し動いているようです。",
-   "en": "",
+   "en": "Kindaichi-san! The lid of the stone coffin seems to have shifted a little.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:155",
    "jp": "だれかが動かしたか、\\n開けたのかも知れませんね。",
-   "en": "",
+   "en": "Someone may have moved it, or opened it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:156",
    "jp": "中を確認してみましょう。",
-   "en": "",
+   "en": "Let's check inside.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:157",
    "jp": "無くなってる！\\n黄金が無くなっています。",
-   "en": "",
+   "en": "It's gone! The gold is gone!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:158",
    "jp": "黄金……？\\nああ、大判が三枚ありましたね。",
-   "en": "",
+   "en": "The gold...? Oh, yes, there were three oban coins, weren't there?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:159",
    "jp": "小梅様をさらった曲者は\\nこれを狙ってたのかも知れません。",
-   "en": "",
+   "en": "Perhaps that's what the intruder who carried off Koume-sama was after.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:160",
    "jp": "金貨三枚だから、二十万ぐらいに\\nなるかも知れませんが、",
-   "en": "",
+   "en": "Three gold coins... They might fetch around 200,000 yen, I suppose,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:161",
    "jp": "それぐらいで人をおそったり、\\nさらったりしますかね？",
-   "en": "",
+   "en": "but would anyone attack people and carry them off for that much?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:162",
    "jp": "しかし、あれは、この洞窟のどこかに\\n三千両の財宝があるという証拠です。",
-   "en": "",
+   "en": "But those coins are proof that the treasure of 3,000 ryo is somewhere in this cave.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -837,161 +837,161 @@
   {
    "id": "s06_01_01:164",
    "jp": "いまは小梅様を救出することを\\n先に考えましょう。",
-   "en": "",
+   "en": "For now, let's think about rescuing Koume-sama first.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:165",
    "jp": "小梅様は、鎧武者が動いたと思って\\n悲鳴を上げたんですよね？",
-   "en": "",
+   "en": "Koume-sama screamed because she thought the armored warrior had moved, didn't she?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:166",
    "jp": "小竹様の話ではそうでした。\\nそれが何か？",
-   "en": "",
+   "en": "That's what Kotake-sama told us. What about it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:167",
    "jp": "曲者は隠れていて見つかったり、\\n顔を見られたから、",
-   "en": "",
+   "en": "So the sisters weren't attacked because they'd spotted someone hiding",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:168",
    "jp": "おそいかかったわけではない。",
-   "en": "",
+   "en": "or caught a glimpse of the intruder's face.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:169",
    "jp": "計画的におそったにしては、\\n悲鳴を上げられたり、",
-   "en": "",
+   "en": "Yet for a planned attack, it was awfully risky. Koume-sama had time to scream,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:170",
    "jp": "小竹様を逃がすという\\n危険を冒している。",
-   "en": "",
+   "en": "and Kotake-sama got away.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:171",
    "jp": "たまたま小梅様小竹様を見かけて、\\n犯行に及んだ……",
-   "en": "",
+   "en": "So the intruder happened to see Koume-sama and Kotake-sama and acted on the spot...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:172",
    "jp": "ということになります。",
-   "en": "",
+   "en": "That's what it comes down to.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:173",
    "jp": "なるほど。",
-   "en": "",
+   "en": "I see.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:174",
    "jp": "でも、伯母さまがたは、どうして\\nこんなところへお参りに？",
-   "en": "",
+   "en": "But why did my aunts come to pray in a place like this?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:175",
    "jp": "いや、それにはいろいろ\\n事情があるんだが……",
-   "en": "",
+   "en": "Well, there are all sorts of reasons for that, but...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:176",
    "jp": "小梅伯母さまをさらっていった\\n曲者はだれなんですの？",
-   "en": "",
+   "en": "And who's the intruder who carried off Aunt Koume?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:177",
    "jp": "伯母さまを洞窟の奥へ引っ張り込んで\\nどうしようというんですの。",
-   "en": "",
+   "en": "Why drag my aunt so far into the cave? What does the intruder want with her?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:178",
    "jp": "それは……わからない。",
-   "en": "",
+   "en": "That... I don't know.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:179",
    "jp": "動いたという鎧武者を\\n調べてみましょうか？",
-   "en": "",
+   "en": "Shall we examine this armored warrior that's supposed to have moved?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:180",
    "jp": "そうですね。\\nぼくも気になります。",
-   "en": "",
+   "en": "Yes, let's. It's been bothering me, too.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:181",
    "jp": "それより、本家の伯母さまが心配だわ。\\n小梅様を探しにいきましょう。",
-   "en": "",
+   "en": "But I'm worried about my aunt from the main family! Let's go and look for Koume-sama!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:182",
    "jp": "……典子さん、あなたは見かけより\\nずっと勇敢な方です。",
-   "en": "",
+   "en": "...Noriko-san, you're a good deal braver than you look.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:183",
    "jp": "えっ……はじめてだわ、\\nそんなこと、いわれたの。",
-   "en": "",
+   "en": "Oh...! Nobody's ever said that to me before.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:184",
    "jp": "金田一さんって、思ってたより\\nずっと、おやさしいのね。",
-   "en": "",
+   "en": "You're much, much nicer than I thought, Kindaichi-san!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:185",
    "jp": "典子、金田一さんのこと\\n見直したわ。",
-   "en": "",
+   "en": "Noriko thinks a lot more of you now, Kindaichi-san.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_01_01:186",
    "jp": "や、や、決してそういうわけでは……",
-   "en": "",
+   "en": "N-No, no, I really didn't mean it like that...",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

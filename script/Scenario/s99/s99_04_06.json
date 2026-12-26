@@ -4,77 +4,77 @@
   {
    "id": "s99_04_06:2",
    "jp": "……ひっ！",
-   "en": "",
+   "en": "...Eek!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_04_06:3",
    "jp": "ああ、先生はご存じなんですね。\\nこの筆跡を……",
-   "en": "",
+   "en": "Ah, so you do know it, Doctor. This handwriting...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_04_06:4",
    "jp": "知らん、私は知らん！",
-   "en": "",
+   "en": "I don't. I don't know it, I tell you!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_04_06:8",
    "jp": "先生、どうかしましたか？\\nずいぶん汗をかかれているようだ。",
-   "en": "",
+   "en": "Is something wrong, Doctor? You seem to be sweating quite a lot.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_04_06:9",
    "jp": "それに、ふるえている……",
-   "en": "",
+   "en": "And you're trembling...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_04_06:10",
    "jp": "あんまり妙なことが書いてあるから\\nびっくりして……",
-   "en": "",
+   "en": "What is written there is so very peculiar that it gave me a start...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_04_06:11",
    "jp": "だれがそんなことを書いたか知らんが、\\nそいつはバカか、おかしなヤツだ。",
-   "en": "",
+   "en": "I don't know who wrote such a thing, but the fellow is a fool, or not right in the head.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_04_06:12",
    "jp": "私はなにも知らん。\\n私はなにも……",
-   "en": "",
+   "en": "I know nothing. I know nothing whatever...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_04_06:13",
    "jp": "この事件については私は\\nまったくなにも知らんのだ。",
-   "en": "",
+   "en": "About this case, sir, I know absolutely nothing at all!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_04_06:16",
    "jp": "久野先生の今の態度\\n絶対に何か隠している……",
-   "en": "",
+   "en": "The way Dr. Kuno acted just now... He's hiding something, that's certain...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_04_06:17",
    "jp": "それに久弥さんの薬の件。\\nやはり[x9]久野が犯人[/x]なのか？",
-   "en": "",
+   "en": "And there's the matter of Hisaya-san's medicine. Can it be that [x9]Kuno is the killer[/x] after all?",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

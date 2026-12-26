@@ -4,105 +4,105 @@
   {
    "id": "s08_06_20:2",
    "jp": "おお、金田一先生。\\nどうですか、捜査の方は？",
-   "en": "",
+   "en": "Ah, Kindaichi-sensei. And how is the investigation coming along?",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:3",
    "jp": "長英さんと村のみんなの前で\\n約束したそうですな。",
-   "en": "",
+   "en": "I hear you gave your word, in front of Choei-san and the whole village,",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:4",
    "jp": "真犯人を見つけ出すと。",
-   "en": "",
+   "en": "that you would find the real killer.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:5",
    "jp": "今日はその件で来ました。\\n美也子さんはいらっしゃいますか？",
-   "en": "",
+   "en": "That's what brings me here today. Is Miyako-san at home?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:6",
    "jp": "……美也子なら、離れで寝ておるが。\\nそうとうに具合が悪いでな。",
-   "en": "",
+   "en": "...Miyako? She's in bed, in the annex. She's in a very bad way.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:7",
    "jp": "数日前に指に怪我をされて、\\n寝込んでいるそうですね。",
-   "en": "",
+   "en": "I understand she injured her finger a few days ago and has been in bed ever since.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:8",
    "jp": "怪我をしたというのは、\\n正確にはいつごろですか？",
-   "en": "",
+   "en": "When exactly did she injure it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:9",
    "jp": "あれは、そうさな……\\n確か長英さんが来た日の朝だな。",
-   "en": "",
+   "en": "That was, let me see... The morning of the day Choei-san came, if I'm not mistaken.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:10",
    "jp": "……というと、春代さんが殺された\\n翌朝ですね。",
-   "en": "",
+   "en": "...In other words, the morning after Haruyo-san was killed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:11",
    "jp": "……うむ。そうなるかな。\\n前の晩に指を怪我したらしくて、",
-   "en": "",
+   "en": "...Hmm. I suppose it would be. It seems she hurt her finger the night before,",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:12",
    "jp": "それ以来、熱が下がらんでな。\\n新居先生もお手上げなのだ。",
-   "en": "",
+   "en": "and her fever hasn't gone down since. Even Dr. Arai is at a loss.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:13",
    "jp": "まれにみる奇病というやつらしい。\\n長くは生きられないかも知れぬ。",
-   "en": "",
+   "en": "An extremely rare disease, it seems. She may not have long to live.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:14",
    "jp": "いま会っても、ろくに\\n話もできんと思うのだが。",
-   "en": "",
+   "en": "Even if you see her now, I doubt she'll be able to talk to you properly.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:15",
    "jp": "かまいません。どうしても会わなくては\\nいけない用件があるのです。",
-   "en": "",
+   "en": "I don't mind. There's something I absolutely must see her about.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:16",
    "jp": "新居先生の許可は\\nいただいてあります。",
-   "en": "",
+   "en": "I have Dr. Arai's permission.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -116,308 +116,308 @@
   {
    "id": "s08_06_20:18",
    "jp": "わかりました。\\n案内しましょう。",
-   "en": "",
+   "en": "Very well. I'll show you the way.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:21",
    "jp": "ある人物以外に、\\n容疑者はいないのです。",
-   "en": "",
+   "en": "Apart from one particular person, there are no other suspects.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:22",
    "jp": "それで今日は伺わせていただきました。",
-   "en": "",
+   "en": "That is why I've come to see you today.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:23",
    "jp": "……そうですか。",
-   "en": "",
+   "en": "...I see.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:24",
    "jp": "察しはついております。\\nどうか、よろしくお願いします。",
-   "en": "",
+   "en": "I have a fair idea who it is. Do what you have to, Sensei. I leave it in your hands.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:25",
    "jp": "なんと……",
-   "en": "",
+   "en": "Good heavens...",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:26",
    "jp": "そういうわけで、\\n伺ったのです。",
-   "en": "",
+   "en": "And that is why I've come to see you.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:29",
    "jp": "[x9]犯人は慎太郎[/x]さんだと\\n思っていたのですが……",
-   "en": "",
+   "en": "I used to think the [x9]killer was Shintaro[/x]-san, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:30",
    "jp": "思っていた、ということは\\nいまはちがうということですな。",
-   "en": "",
+   "en": "You had been thinking so, you say. Meaning that you no longer do.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:31",
    "jp": "……ええ。",
-   "en": "",
+   "en": "...Yes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:32",
    "jp": "犯人はどうやら……\\n左の小指を怪我しているらしいのです。",
-   "en": "",
+   "en": "It appears that the killer... has a hurt left pinky.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:33",
    "jp": "左の小指……",
-   "en": "",
+   "en": "The left pinky...",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:34",
    "jp": "美也子も確かに左の小指を\\n怪我しておりますが……",
-   "en": "",
+   "en": "It's true that Miyako has hurt her left pinky, but...",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:35",
    "jp": "春代さんの最後の言葉によると、\\n犯人は[x9]左の小指を噛まれ[/x]ています。",
-   "en": "",
+   "en": "According to Haruyo-san's last words, the killer has a [x9]bitten left pinky[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:38",
    "jp": "博労の吉蔵のことなんですが……",
-   "en": "",
+   "en": "About Kichizo, the cattle trader...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:39",
    "jp": "なにやら我が家の周と二人で、\\n東屋の方々に迷惑をかけたとか……",
-   "en": "",
+   "en": "I hear that he and our man Shu caused the people at the House of the East some trouble...",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:40",
    "jp": "大変申し訳なく思っております。",
-   "en": "",
+   "en": "I am most dreadfully sorry about it.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:41",
    "jp": "野村さんは東屋へは\\nよくお出かけになりますか？",
-   "en": "",
+   "en": "Nomura-san, do you often go to the House of the East?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:42",
    "jp": "いや、ほとんど行かんの。\\nどうにも、そりがあわなくてな。",
-   "en": "",
+   "en": "No, hardly ever. We've never seen eye to eye, those people and I.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:43",
    "jp": "それが何か、この事件と\\n関係するのかね？",
-   "en": "",
+   "en": "Has that got something to do with this case?",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:44",
    "jp": "出入りが少ないとなると、\\n毒を入れる機会も少ない……",
-   "en": "",
+   "en": "If he's seldom there, he'd have had few chances to add the poison...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:45",
    "jp": "久野先生の診療所へ\\n行かれたことは？",
-   "en": "",
+   "en": "Have you ever been to Dr. Kuno's clinic?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:46",
    "jp": "そういえば、終戦後は\\n行っとらんな。",
-   "en": "",
+   "en": "Now that you mention it, not since the war ended.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:47",
    "jp": "新居先生が疎開してきてから、\\nもっぱら新居先生だのみじゃ。",
-   "en": "",
+   "en": "Ever since Dr. Arai was evacuated here, he's the one I've relied on.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:48",
    "jp": "もっともほとんど往診を\\n頼むがな。",
-   "en": "",
+   "en": "Though I nearly always have him call on me, mind you.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:49",
    "jp": "やはり、この人が犯人というのは\\n無理がありそうだ。",
-   "en": "",
+   "en": "Just as I thought, it's hard to make this man out to be the killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:50",
    "jp": "先生はわしを疑っておるのか？",
-   "en": "",
+   "en": "Do you suspect me, Sensei?",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:51",
    "jp": "念のため、お尋ねしただけです。",
-   "en": "",
+   "en": "I only asked to be on the safe side.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:52",
    "jp": "長英さんに英泉さんですが……",
-   "en": "",
+   "en": "Now, Choei-san and Eisen-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:53",
    "jp": "今回の件でも、病を押して、\\nわざわざ村まで来てくれて、",
-   "en": "",
+   "en": "Over this business, too, he left his sickbed and came all the way to the village.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:54",
    "jp": "長英さんには本当に頭が下がるな。\\n周はわしのところの使用人じゃし、",
-   "en": "",
+   "en": "I really do take my hat off to Choei-san. Shu is a servant of this house, after all,",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:55",
    "jp": "今度ひとつ、麻呂尾寺に\\n寄進せんといかんなあ。",
-   "en": "",
+   "en": "so I really must make a donation to Maroo-ji one of these days.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:56",
    "jp": "英泉さんの方はどう思われますか？",
-   "en": "",
+   "en": "And what do you think of Eisen-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:57",
    "jp": "英泉か、まあまあ\\nよくやっとるんじゃないかね。",
-   "en": "",
+   "en": "Eisen? He does a decent enough job of it, I should think.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:58",
    "jp": "どこの馬の骨とも知れないと\\n思っていたが、",
-   "en": "",
+   "en": "I used to take him for some nobody from heaven knows where,",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:59",
    "jp": "あれなら、いずれ長英さんから\\n寺を継いでも悪くなかろうて。",
-   "en": "",
+   "en": "but as he is, it'd be no bad thing if he took over the temple from Choei-san someday.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:60",
    "jp": "新居医師をどう思われますか？",
-   "en": "",
+   "en": "What do you think of Dr. Arai?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:61",
    "jp": "新居先生かね？",
-   "en": "",
+   "en": "Dr. Arai, eh?",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:62",
    "jp": "今日も往診に来てくれたが、\\nまじめな、よい先生だと思うぞ。",
-   "en": "",
+   "en": "He came to call today, too. A good, conscientious doctor, I should say.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:63",
    "jp": "もっとも、久野医師が亡くなられて\\n事件続きじゃから、",
-   "en": "",
+   "en": "Mind you, with Dr. Kuno dead and one murder after another,",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:64",
    "jp": "そうとうに疲れてたがな。",
-   "en": "",
+   "en": "he was quite worn out.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:65",
    "jp": "美也子さんはどうしていますか？",
-   "en": "",
+   "en": "How is Miyako-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:66",
    "jp": "離れに寝かせておるが、\\nいっこうによくならんのだ。",
-   "en": "",
+   "en": "I have her resting in the annex, but she isn't getting any better.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s08_06_20:67",
    "jp": "あれも、もう……\\n長くはもたないかも知れぬ。",
-   "en": "",
+   "en": "I fear that she, too... may not last much longer.",
    "speaker": "野村荘吉",
    "box": "dialog"
   }

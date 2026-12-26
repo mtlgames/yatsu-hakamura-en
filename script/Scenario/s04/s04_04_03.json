@@ -4,616 +4,616 @@
   {
    "id": "s04_04_03:0",
    "jp": "双児杉……\\nお竹様の杉、お梅様の杉。",
-   "en": "",
+   "en": "Twin Cedars... Otake-sama's cedar, Oume-sama's cedar.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:1",
    "jp": "博労……\\n片岡吉蔵、井川丑松。",
-   "en": "",
+   "en": "Cattle traders... Kichizo Kataoka, Ushimatsu Ikawa.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:2",
    "jp": "分限者……\\n西屋、野村荘吉、東屋、田治見久弥。",
-   "en": "",
+   "en": "Rich men... House of the West, Sokichi Nomura. House of the East, Hisaya Tajimi.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:3",
    "jp": "坊主……\\n蓮光寺の洪禅、麻呂尾寺の長英。",
-   "en": "",
+   "en": "Abbots... Kozen of Renko-ji, Choei of Maroo-ji.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:4",
    "jp": "尼……\\n姥ヶ市の尼、梅幸、濃茶の尼、妙蓮。",
-   "en": "",
+   "en": "Nuns... The Ubagaichi nun, Baiko. The Koicha nun, Myoren.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:7",
    "jp": "たしかに殺された四人の名前があり、\\n赤インクで消されてます。",
-   "en": "",
+   "en": "Quite so. The names of the four who were killed are here, crossed out in red ink.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:8",
    "jp": "この双生児杉というのは？",
-   "en": "",
+   "en": "What are these Twin Cedars?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:9",
    "jp": "おそらく八つ墓明神の双生児杉かと。",
-   "en": "",
+   "en": "The Twin Cedars at Eight Graves Shrine, most likely.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:10",
    "jp": "ああ、春先に落雷で折れたとかいう……\\nなるほど。",
-   "en": "",
+   "en": "Ah, the ones where lightning brought one down in early spring... I see.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:11",
    "jp": "それで、金田一さんは\\nこのメモについてどうお考えですか？",
-   "en": "",
+   "en": "And what do you make of this note, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:12",
    "jp": "このメモの一番最初は\\n八つ墓明神の双生児杉だ。",
-   "en": "",
+   "en": "At the very top of the note are the Twin Cedars of Eight Graves Shrine.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:13",
    "jp": "落雷で折れたという双生児杉の一本が\\n[x9]すべての発端[/x]なのだろう。",
-   "en": "",
+   "en": "The lightning strike that split one of the Twin Cedars must be the [x9]start of it all[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:14",
    "jp": "それ以外は、相似た境遇や身分、\\n地位、職業が二人ずつ並んでいる。",
-   "en": "",
+   "en": "The rest are pairs, two people with a similar position, standing, rank or trade.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:15",
    "jp": "村で並立、あるいは対立している\\n[x9]二人のうち一人[/x]だ。",
-   "en": "",
+   "en": "Whether they're equals or rivals in the village, [x9]one of the pair[/x] has been killed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:16",
    "jp": "ということは、このメモはつまり……",
-   "en": "",
+   "en": "Which means that this note is...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:17",
    "jp": "すべての発端を表しているのです。",
-   "en": "",
+   "en": "It shows the start of it all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:18",
    "jp": "すべての発端だって！？\\nそれはいったい……",
-   "en": "",
+   "en": "The start of it all!? What on earth do you...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:19",
    "jp": "落雷です。",
-   "en": "",
+   "en": "The lightning.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:20",
    "jp": "この八つ墓村に残された\\n伝説を思い出してみてください。",
-   "en": "",
+   "en": "Think back to the legend that has come down in this village of Eight Graves.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:23",
    "jp": "最初は八人の落ち武者です。\\n嵐の夜に彼らは殺されました。",
-   "en": "",
+   "en": "First come the eight fugitive warriors. They were killed on a stormy night.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:24",
    "jp": "風雨の中、おそらく雷鳴も\\n轟いていたことでしょう。",
-   "en": "",
+   "en": "In all that wind and rain, there was probably thunder roaring as well.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:25",
    "jp": "続けて起きたのは、落ち武者殺しの\\n首謀者、田治見家の先祖、",
-   "en": "",
+   "en": "What came next? The man behind their murder was an ancestor of the Tajimi family,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:26",
    "jp": "田治見庄左衛門の家の\\n杉に落雷が落ちます。",
-   "en": "",
+   "en": "Shozaemon Tajimi, and lightning struck a cedar at his house.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:27",
    "jp": "これをきっかけに庄左衛門は\\n村人たちを殺め始めます。",
-   "en": "",
+   "en": "That was what set Shozaemon off, and he began to kill the villagers.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:28",
    "jp": "そして、二十六年前……\\n再び悲劇は起こります。",
-   "en": "",
+   "en": "And then, 26 years ago... the tragedy happened again.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:29",
    "jp": "このとき落雷があったのか、\\n杉が折れたのかはわかりません。",
-   "en": "",
+   "en": "Whether lightning struck that time too, or a cedar broke, I don't know.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:30",
    "jp": "しかし、なにかのきっかけが\\nあったはずなんです。",
-   "en": "",
+   "en": "But there must have been something that set it off.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:33",
    "jp": "それじゃ何ですか？",
-   "en": "",
+   "en": "So what are you telling me?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:34",
    "jp": "金田一さんまで濃茶の尼と同じく\\n八つ墓村の祟りだとでも？",
-   "en": "",
+   "en": "That it's the curse of Eight Graves? You too, Kindaichi-san, just like the Koicha nun?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:35",
    "jp": "祟りとは言い切れませんが、\\n結局のところ……",
-   "en": "",
+   "en": "I can't say for certain that it's a curse, but when all is said and done...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:36",
    "jp": "田治見庄左衛門にせよ、\\n田治見要蔵にせよ、",
-   "en": "",
+   "en": "whether it's Shozaemon Tajimi or Yozo Tajimi,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:37",
    "jp": "なぜ人を殺したのか、\\n動機がわからんのです。",
-   "en": "",
+   "en": "we don't know why they killed people. We don't know the motive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:38",
    "jp": "つまり、今回の犯人も\\n動機なき殺人だと？",
-   "en": "",
+   "en": "You mean our killer this time is murdering without a motive as well?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:39",
    "jp": "動機がないとはいえません。\\n強いて言うならば……",
-   "en": "",
+   "en": "I wouldn't say there's no motive. If I had to put it into words...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:40",
    "jp": "八つ墓明神の祟りにおびえ、\\n八つの生け贄を差しだそうとした。",
-   "en": "",
+   "en": "The killer was terrified of the curse of the gods of the Eight Graves, and tried to offer up eight sacrifices.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:41",
    "jp": "そんなところかも知れません。",
-   "en": "",
+   "en": "It may be something of the sort.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:42",
    "jp": "しかし、あなたは昨夜、\\n言ったばかりじゃないですか。",
-   "en": "",
+   "en": "But look here, it was only last night that you told me yourself:",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:43",
    "jp": "犯人の動機と目的を解き明かすことが\\nこの事件を解決する唯一の方法だと。",
-   "en": "",
+   "en": "the only way to solve this case is to uncover the killer's motive and purpose.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:44",
    "jp": "でしたら、このメモを見てください。",
-   "en": "",
+   "en": "In that case, please have a look at this note.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:45",
    "jp": "さっきのメモ……\\nこれがどうしたんです？",
-   "en": "",
+   "en": "The same note as before... What about it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:46",
    "jp": "なにか、お気づきになりませんか？",
-   "en": "",
+   "en": "Doesn't anything strike you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:47",
    "jp": "ううむ……",
-   "en": "",
+   "en": "Hrmm...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:48",
    "jp": "発端である双生児杉を除くと\\nなにが残ります？",
-   "en": "",
+   "en": "If you leave out the Twin Cedars, the start of it all, what remains?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:49",
    "jp": "博労、分限者、坊主、尼……\\n職業や境遇の同じ者が並べてある。",
-   "en": "",
+   "en": "Cattle traders, rich men, abbots, nuns... People with the same trade or position, set side by side.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:50",
    "jp": "ぜんぶで何人ですか？",
-   "en": "",
+   "en": "How many people is that altogether?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:51",
    "jp": "何人って、そりゃあ二人ずつ\\n四つだから……",
-   "en": "",
+   "en": "How many? Why, two at a time, four times over, so that makes...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:53",
    "jp": "ああっ！",
-   "en": "",
+   "en": "Good heavens!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:54",
    "jp": "八人だ！　八つ墓村の八！\\n八つ墓明神の塚の数と同じ……",
-   "en": "",
+   "en": "Eight! The eight in Eight Graves! The same number as the mounds of the gods of the Eight Graves...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:55",
    "jp": "八つの生け贄……そうか！",
-   "en": "",
+   "en": "The eight sacrifices... So that's it!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:56",
    "jp": "このメモは犯人の\\n殺害計画の表だったのか！",
-   "en": "",
+   "en": "This note is the killer's list! It's a plan of the murders!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:57",
    "jp": "博労、分限者、坊主、尼……\\nいずれも八つ墓村を動かす人たちです。",
-   "en": "",
+   "en": "Cattle traders, rich men, abbots, nuns... They're all people who run the village of Eight Graves.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:58",
    "jp": "しかしですよ、金田一さん、\\nわしには少々疑問があるのですが",
-   "en": "",
+   "en": "All the same, Kindaichi-san, there's something here that bothers me a little.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:59",
    "jp": "発端の双生児杉は、何故\\n両方書いてあるんですかね？",
-   "en": "",
+   "en": "If the Twin Cedars are the start of it, why are both of them written down, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:60",
    "jp": "発端として書いてあるのであれば\\n落雷を受けなかったお梅様の杉まで",
-   "en": "",
+   "en": "If they're there as the start of it all, then Oume-sama's cedar, which the lightning never touched,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:61",
    "jp": "ここに書く必要がないのでは\\nないんですかね。",
-   "en": "",
+   "en": "has no need to be written down here at all, now has it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:62",
    "jp": "そ、それは……\\n確かにそうかも知れませんね。",
-   "en": "",
+   "en": "Th-That's... Yes, you may well be right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:63",
    "jp": "このメモには、もう少し深い謎が\\n秘められているのかも知れませんぞ。",
-   "en": "",
+   "en": "There may be a rather deeper riddle hidden in this note, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:64",
    "jp": "このメモは、最初の双生児杉を除くと\\n博労、分限者、坊主、尼……",
-   "en": "",
+   "en": "Leave out the Twin Cedars at the top, and this note has cattle traders, rich men, abbots, nuns...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:65",
    "jp": "村の相似た境遇や身分、地位、職業が\\n二人ずつ並んでいます。",
-   "en": "",
+   "en": "They're in pairs, two people in the village with a similar position, standing, rank or trade.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:66",
    "jp": "そして村で並立、あるいは対立している\\n二人のうち一人が殺されている。",
-   "en": "",
+   "en": "They're equals or rivals in the village. And one of each pair has been killed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:67",
    "jp": "うむ。",
-   "en": "",
+   "en": "Hmm.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:68",
    "jp": "ひょっとすると、この事件の犯人は、\\n救いがたい迷信から、",
-   "en": "",
+   "en": "Perhaps the killer in this case is hopelessly superstitious,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:69",
    "jp": "双生児杉の一本が落雷で裂けたことを\\n村への大きな祟りの前兆と思い、",
-   "en": "",
+   "en": "and took the lightning that split one of the Twin Cedars as an omen of a great curse on the village.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:70",
    "jp": "双生児杉と同じように\\n村で二つ並んだうちの一つ、",
-   "en": "",
+   "en": "And so, just as with the Twin Cedars, wherever there are two of a kind in the village,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:71",
    "jp": "二人のうち、どちらか一人を\\n殺そうとしているのでは？",
-   "en": "",
+   "en": "the killer means to do away with one of the two, whichever it may be. Couldn't that be it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:72",
    "jp": "それじゃ、このメモが今度の一連の\\n連続殺人の動機だというのですか！",
-   "en": "",
+   "en": "So you're telling me this note is the motive for this whole string of murders!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:73",
    "jp": "それはまだわかりませんが、\\n少なくとも……",
-   "en": "",
+   "en": "I don't know that yet, but at the very least...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:74",
    "jp": "この表を見て、ぼくにもやっと、\\n洪禅さん殺しのなぞが解けましたよ。",
-   "en": "",
+   "en": "now that I've seen this list, I've finally solved the riddle of Kozen-san's murder.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:75",
    "jp": "なんですって！",
-   "en": "",
+   "en": "What's that you say!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:76",
    "jp": "あのときぼくは、毒の入った本膳が、\\n洪禅さんの前に行くことを、",
-   "en": "",
+   "en": "How could the killer have foreseen that the poisoned formal tray would go to Kozen-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:77",
    "jp": "どうして犯人が予知したろうかと\\n思い悩んだのです。",
-   "en": "",
+   "en": "That's what I was racking my brains over at the time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:78",
    "jp": "犯人が本膳の一つに毒を投げ込む。\\nこれは造作もなくやれたでしょう。",
-   "en": "",
+   "en": "The killer drops poison into one of the formal trays. That much would have been no trouble at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:79",
    "jp": "しかし、その毒入り本膳が、\\n洪禅さんの前に来るというのは、",
-   "en": "",
+   "en": "But as for that poisoned formal tray ending up in front of Kozen-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:80",
    "jp": "五割の成功率でしか\\nなかったわけです。",
-   "en": "",
+   "en": "the chance of success was only one in two.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:81",
    "jp": "もっとも、これは辰弥さんが\\n犯人じゃないと仮定しての話ですが。",
-   "en": "",
+   "en": "Mind you, that's supposing that Tatsuya-san is not the killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:82",
    "jp": "この仮定に立って考えてみると\\n一つの疑問がわいてきます。",
-   "en": "",
+   "en": "If you start from there and think it through, one question comes up.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:83",
    "jp": "なぜ、犯人はそんなあやふやなことで\\n満足していられたのか？",
-   "en": "",
+   "en": "Why was the killer satisfied with something so uncertain?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:84",
    "jp": "そこを考えつめていくと……",
-   "en": "",
+   "en": "And when you follow that thought to the end...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:85",
    "jp": "どうしても次のような結論に\\n達せざるを得なくなるのです。",
-   "en": "",
+   "en": "you can't help but arrive at this conclusion.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:86",
    "jp": "すなわち、犯人が殺そうとしたのは\\n必ずしも洪禅さんに限らない。",
-   "en": "",
+   "en": "In other words, it didn't have to be Kozen-san that the killer was out to murder.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:87",
    "jp": "洪禅さんでも、英泉さんでも、\\nどちらでもよかったのではないか。",
-   "en": "",
+   "en": "Kozen-san or Eisen-san, either one would do. Wouldn't you say so?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:88",
    "jp": "すると、なんですかな、金田一さん……",
-   "en": "",
+   "en": "Then let me see if I follow you, Kindaichi-san...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:89",
    "jp": "井川丑松が殺されたのも、\\n東屋の主人が毒殺されたのも、",
-   "en": "",
+   "en": "When Ushimatsu Ikawa was killed, when the master of the House of the East was poisoned,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:90",
    "jp": "ここに殺されている梅幸尼が\\n一服盛られたのも……",
-   "en": "",
+   "en": "and when somebody slipped a dose to Sister Baiko, lying dead here...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:91",
    "jp": "みんな不幸なクジに当たったと\\nいうんですか？",
-   "en": "",
+   "en": "You're saying they had all simply drawn the unlucky lot?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:92",
    "jp": "つまり、丑松の代わりに吉蔵、\\n東屋の主人の代わりに西屋の主人、",
-   "en": "",
+   "en": "So it could have been Kichizo, not Ushimatsu, the House of the West's master, not the House of the East's,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:93",
    "jp": "梅幸尼の代わりに\\n妙蓮が殺された可能性があったと？",
-   "en": "",
+   "en": "and Myoren could have been killed instead of Sister Baiko?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:94",
    "jp": "そうかも知れません。\\nただ……",
-   "en": "",
+   "en": "That may well be so. Only...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -627,721 +627,721 @@
   {
    "id": "s04_04_03:96",
    "jp": "どうしました？",
-   "en": "",
+   "en": "What's the matter?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:97",
    "jp": "なにか引っかかるのです。",
-   "en": "",
+   "en": "something keeps nagging at me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:98",
    "jp": "この表から考えられる狂信的な\\n殺人鬼にしては事件が巧妙すぎます。",
-   "en": "",
+   "en": "This list makes one think of a fanatical murderer, but the crimes are far too clever for that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:99",
    "jp": "もっと別の動機があるのではないか？\\nそう思えてならないのです。",
-   "en": "",
+   "en": "Isn't there some other motive altogether? I can't get that idea out of my head.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:100",
    "jp": "……なるほど。",
-   "en": "",
+   "en": "...I see.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:101",
    "jp": "つまり、金田一さんの考えでは\\n表面、迷信による犯罪とみせかけて、",
-   "en": "",
+   "en": "So, to your mind, Kindaichi-san, on the surface it's made to look like a crime of superstition,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:102",
    "jp": "その実、裏面にはもっと別の、\\n犯人の真の目的、動機がある、と。",
-   "en": "",
+   "en": "but behind it all, the killer has some quite different purpose, the real motive.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:103",
    "jp": "そうです、そうです。\\nそうでなければ、",
-   "en": "",
+   "en": "That's right, that's right. If it weren't so,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:104",
    "jp": "ここがいかに迷信深い八つ墓村でも\\nあまり事件がとっぴすぎますからね。",
-   "en": "",
+   "en": "this case would be just too wild, even for a village as superstitious as Eight Graves.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:105",
    "jp": "しかし、それでは犯人の\\nほんとうの目的というのは？",
-   "en": "",
+   "en": "But then, what would the killer's real purpose be?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:106",
    "jp": "わかりません。この表だけじゃ、\\n判断のしようがありませんよ。",
-   "en": "",
+   "en": "I don't know. There's no way to tell from this list alone.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:107",
    "jp": "来る途中、濃茶の尼に会いましたが\\n草履が、かなり汚れていました。",
-   "en": "",
+   "en": "We met the Koicha nun on our way here, and her sandals were awfully dirty.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:108",
    "jp": "それがこのメモと、どんな関係が？",
-   "en": "",
+   "en": "And what has that to do with this note?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:109",
    "jp": "関係ありませんかね？",
-   "en": "",
+   "en": "You don't think there's a connection?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:110",
    "jp": "このメモに草履につながる記述は\\n見当たりませんな……",
-   "en": "",
+   "en": "I can't find anything in this note that has to do with sandals...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:111",
    "jp": "この近くで出会った濃茶の尼が、\\n大きな風呂敷包みを手にしてました。",
-   "en": "",
+   "en": "The Koicha nun, whom we met near here, was carrying a big cloth bundle.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:112",
    "jp": "風呂敷と、このメモが\\nどうつながるんですかね？",
-   "en": "",
+   "en": "How would a cloth bundle tie in with this note, I wonder?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:113",
    "jp": "つながり……ませんか？",
-   "en": "",
+   "en": "It... doesn't?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:114",
    "jp": "わしには皆目、見当がつきませんな……",
-   "en": "",
+   "en": "I can't make head or tail of it, I'm afraid...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:115",
    "jp": "た、確かに……",
-   "en": "",
+   "en": "Th-That's true...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:116",
    "jp": "濃茶の尼の言う通りなんです。",
-   "en": "",
+   "en": "The Koicha nun is right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:117",
    "jp": "濃茶の尼は八つの生け贄、つまり……\\n八人の犠牲者が出ると言っています。",
-   "en": "",
+   "en": "The Koicha nun says there will be eight sacrifices. In other words... eight victims.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:118",
    "jp": "金田一さん、あなたまで\\n祟りなんてものを信じるのですか？",
-   "en": "",
+   "en": "Kindaichi-san, don't tell me you believe in this curse business too?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:119",
    "jp": "いえ……",
-   "en": "",
+   "en": "No...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:120",
    "jp": "しかし、濃茶の尼の言う通りに\\nなっているのは厳然たる事実です。",
-   "en": "",
+   "en": "But it's a hard fact that everything is happening just as the Koicha nun said.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:121",
    "jp": "やはり、八つ墓村の伝説は、\\nこの事件の鍵の一つだと思うのです。",
-   "en": "",
+   "en": "I do think the legend of Eight Graves is one of the keys to this case.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:122",
    "jp": "警部、あらかじめ言っておきますが……",
-   "en": "",
+   "en": "Inspector, let me say one thing before we start...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:123",
    "jp": "これまでの状況だけで\\n辰弥さんを疑うのはやめてください。",
-   "en": "",
+   "en": "Please don't suspect Tatsuya-san just because of how things have looked so far.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:124",
    "jp": "たしかに辰弥さんの\\n行くさきざきで人が殺されています。",
-   "en": "",
+   "en": "It's true that people have been killed wherever Tatsuya-san goes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:125",
    "jp": "しかし、彼が犯人とはかぎりません。\\nこの村のだれもが犯行可能なのです。",
-   "en": "",
+   "en": "But that doesn't make him the killer. Anyone in this village could have done it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:126",
    "jp": "むしろ丑松さんや、久弥さんの毒殺は\\nこの村の人間じゃなければ難しい。",
-   "en": "",
+   "en": "If anything, poisoning Ushimatsu-san and Hisaya-san would be hard for anyone but a villager.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:127",
    "jp": "八つ墓村の事情に通じていなければ\\nとうてい不可能なのです。",
-   "en": "",
+   "en": "It simply couldn't be done without knowing the ins and outs of Eight Graves.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:128",
    "jp": "そうは言うがね、金田一さん。",
-   "en": "",
+   "en": "That's all very well, Kindaichi-san,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:129",
    "jp": "辰弥くんはあまりにも\\n事件に関係しすぎている。",
-   "en": "",
+   "en": "but Tatsuya-kun is mixed up in this case far too deeply.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:130",
    "jp": "四つの殺人事件に居合わせ、\\nそのすべての第一発見者だ。",
-   "en": "",
+   "en": "He was there at all four murders, and he was the first to find every one of the bodies.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:131",
    "jp": "あまりにもできすぎている。\\n疑うなというほうがむずかしい。",
-   "en": "",
+   "en": "It's altogether too neat. It would be harder not to suspect him.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:132",
    "jp": "ええ。そこでこのメモが\\n関係してくるのです。",
-   "en": "",
+   "en": "Yes. And that's where this note comes in.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:133",
    "jp": "ふむ……",
-   "en": "",
+   "en": "Hmm...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:134",
    "jp": "それよりも、大事なことがあります。\\n……美也子さん。",
-   "en": "",
+   "en": "Never mind that. There's something more important. ...Miyako-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:136",
    "jp": "はい……\\nあたしになにかご用かしら？",
-   "en": "",
+   "en": "Yes...? Is there something I can do for you?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:137",
    "jp": "この字、太い万年筆で書かれた\\nかなりの達筆ですが……",
-   "en": "",
+   "en": "A fine hand, this... Written with a broad-nibbed fountain pen, I'd say.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:138",
    "jp": "男文字ですわね。",
-   "en": "",
+   "en": "It's a man's writing, isn't it?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:139",
    "jp": "ぼくもそう思いますね。",
-   "en": "",
+   "en": "I think so too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:140",
    "jp": "だれか村の人に\\nそういう文字を書く人はありませんか？",
-   "en": "",
+   "en": "Is there anyone in the village who writes a hand like that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:141",
    "jp": "さあ……あたしはちょっと……\\n村の方の字はいっこうに不案内で……",
-   "en": "",
+   "en": "Well now... I'm afraid I... I really don't know the villagers' handwriting at all...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:142",
    "jp": "辰弥さんはどうですか？",
-   "en": "",
+   "en": "What about you, Tatsuya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:145",
    "jp": "つい先だって、金田一さんと村に来た\\n私に、その様な事は……",
-   "en": "",
+   "en": "I only came to the village the other day, with you, Kindaichi-san. I could hardly know that...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:146",
    "jp": "た、確かにそうですね。",
-   "en": "",
+   "en": "Y-Yes, of course. You're right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:147",
    "jp": "では、だれかほかのひとに\\n見てもらいましょう。",
-   "en": "",
+   "en": "Then let's have somebody else take a look at it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:149",
    "jp": "警部、このメモを見て他に\\n気づくことはありませんか？",
-   "en": "",
+   "en": "Inspector, do you notice anything else about this note?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:150",
    "jp": "紙に日付が印刷されている。\\n四月二十四日と二十五日。",
-   "en": "",
+   "en": "There are dates printed on the paper. April 24 and April 25.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:151",
    "jp": "手帳型のポケット日記だろう。\\nわしも持っているぞ。",
-   "en": "",
+   "en": "It'll be from a pocket diary, the notebook sort. I have one myself.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:152",
    "jp": "警部、曜日を確認してください。\\nこれは今年のものですか？",
-   "en": "",
+   "en": "Inspector, please check the days of the week. Is it from this year?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:153",
    "jp": "曜日と日付けは合ってるな。",
-   "en": "",
+   "en": "The days match the dates, all right.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:154",
    "jp": "これは今年のポケット日記を\\n切り取ったもののようだ。",
-   "en": "",
+   "en": "It looks like a page cut from this year's pocket diary.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:155",
    "jp": "問題は、メモの上部を三分の一ほど\\n切り取られた形跡があることです。",
-   "en": "",
+   "en": "The trouble is, there are signs that about a third has been cut off the top of the note.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:156",
    "jp": "このメモには続きがあるのか？\\nあるとすればなにが書いてあるのか？",
-   "en": "",
+   "en": "Is there more to this note? And if there is, what does it say?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:157",
    "jp": "あるいは……さらにだれかの\\n名前が書いてあるのか……",
-   "en": "",
+   "en": "Or perhaps... someone else's name is written there...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:158",
    "jp": "ううむ……いまは\\nぼくの心の中にとどめておこう。",
-   "en": "",
+   "en": "Hmm... For now, I'd better keep this to myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:159",
    "jp": "裏にはなにも書いてないので\\nだれの日記かはわかりません。",
-   "en": "",
+   "en": "There's nothing written on the back, so I can't tell whose diary it is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:160",
    "jp": "このポケット日記の持ち主がわかれば\\n捜査はぐんと進展するんだが……",
-   "en": "",
+   "en": "If we only knew who owns this pocket diary, we'd be a great deal further along...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:161",
    "jp": "なに、いまに探し出せますよ。\\nこの村はさほど広くありませんから。",
-   "en": "",
+   "en": "Oh, we'll soon find out whose it is. This village isn't so very big, after all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:162",
    "jp": "そうですね。\\nここの捜査を終えたら調べましょう。",
-   "en": "",
+   "en": "Quite so. We'll look into it once we've finished with the scene here.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:163",
    "jp": "おっ、ちょうど検死医が\\n来たみたいです。",
-   "en": "",
+   "en": "Ah, it looks as if the doctor has just arrived for the examination.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:165",
    "jp": "なにか事件と関係あるかも\\n知れません。",
-   "en": "",
+   "en": "It may have something to do with the case.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:166",
    "jp": "どう関係するのか、わしには\\nさっぱりわかりませんが……",
-   "en": "",
+   "en": "What it could have to do with it, I haven't the faintest idea...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:167",
    "jp": "金田一さんが、そういうなら\\nそうかも知れませんな。",
-   "en": "",
+   "en": "But if you say so, Kindaichi-san, then perhaps it does.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:168",
    "jp": "本題の梅幸尼殺しの件ですが……",
-   "en": "",
+   "en": "Now, to the matter at hand, the murder of Sister Baiko...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:172",
    "jp": "このメモに草履、\\nという項目はないが？",
-   "en": "",
+   "en": "I don't see any entry for sandals in this note, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:174",
    "jp": "あの中身が気になって\\nしかたありません。",
-   "en": "",
+   "en": "I just can't stop wondering what was in it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:175",
    "jp": "とりあえず、殺された尼\\n梅幸の方に集中してください。",
-   "en": "",
+   "en": "For the moment, please concentrate on the murdered nun, Baiko.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:176",
    "jp": "ええと……",
-   "en": "",
+   "en": "Let me see...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:178",
    "jp": "風呂敷と、このメモが\\nどうつながるのかね？",
-   "en": "",
+   "en": "How does a cloth bundle tie in with this note, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:180",
    "jp": "わしには皆目、見当がつかんぞ。",
-   "en": "",
+   "en": "I can't make head or tail of it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:181",
    "jp": "いまのは忘れてください。\\nこちらのかんちがいです。",
-   "en": "",
+   "en": "Please forget I said that. It was a mistake on my part.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:183",
    "jp": "なにがですか？",
-   "en": "",
+   "en": "Right about what?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:184",
    "jp": "辰弥さんの行くさきざきで\\n血の雨が降る。",
-   "en": "",
+   "en": "\"Wherever Tatsuya-san goes, it will rain blood.\"",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:185",
    "jp": "たしかにそう言ったのです。\\nまるで予言です。",
-   "en": "",
+   "en": "That's exactly what she said. It's like a prophecy.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:186",
    "jp": "……すると、金田一さんは\\n辰弥くんが怪しいと言いたいのですか？",
-   "en": "",
+   "en": "...So you mean to say that Tatsuya-kun is the one to suspect, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:187",
    "jp": "そうは言いませんが……",
-   "en": "",
+   "en": "I wouldn't say that, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:189",
    "jp": "だとすると……",
-   "en": "",
+   "en": "And if that's so...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:190",
    "jp": "いままで四人死んでいるから……\\nあと四人、殺されると！",
-   "en": "",
+   "en": "Four people have died so far... So four more will be killed!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:199",
    "jp": "濃茶の尼の言う通りに\\nなっているのは厳然たる事実です。",
-   "en": "",
+   "en": "It's a hard fact that everything is happening just as the Koicha nun said.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:201",
    "jp": "金田一さん。少し落ち着いて、\\nこのメモを調べ直しましょう。",
-   "en": "",
+   "en": "Kindaichi-san, let's calm down a little and go over this note again.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:210",
    "jp": "辰弥くんはあまりにも\\n事件に関係しすぎているよ。",
-   "en": "",
+   "en": "but Tatsuya-kun is mixed up in this case far too deeply.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:215",
    "jp": "警部、このメモの字は\\n辰弥さんの字じゃありませんよ。",
-   "en": "",
+   "en": "Inspector, the writing on this note isn't Tatsuya-san's.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:216",
    "jp": "……たぶん。",
-   "en": "",
+   "en": "...Probably.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:217",
    "jp": "金田一さん、辰弥くんを信じたいという\\nあなたの気持ちはわかるが、",
-   "en": "",
+   "en": "Kindaichi-san, I understand that you want to believe in Tatsuya-kun,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:218",
    "jp": "筆跡鑑定もせず、\\nそんなことを言われても……",
-   "en": "",
+   "en": "but without having the handwriting examined, you can't very well tell me that...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:219",
    "jp": "では、もっとよく調べてみましょう。",
-   "en": "",
+   "en": "Then let's take a closer look at it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:220",
    "jp": "そうか、わかった！\\nさっきの推理はまちがいだ。",
-   "en": "",
+   "en": "That's it, I see now! My deduction just now was wrong.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:221",
    "jp": "このメモは……\\nすべての発端を表しているのです。",
-   "en": "",
+   "en": "This note... shows the start of it all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:225",
    "jp": "金田一さんまで濃茶の尼と同じく\\n八つ墓村の祟りだというのかね？",
-   "en": "",
+   "en": "Not you too, Kindaichi-san! The curse of Eight Graves, just like the Koicha nun?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:232",
    "jp": "このメモを見てください。",
-   "en": "",
+   "en": "Please have a look at this note.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:233",
    "jp": "さっきのメモだな。\\nこれがなんだね？",
-   "en": "",
+   "en": "The same note as before. What about it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:252",
    "jp": "待てよ……そうか！\\nわかったぞ。二人に一人だ！",
-   "en": "",
+   "en": "Wait a minute... That's it! I've got it! It's one out of every two!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:253",
    "jp": "なんだね、金田一さん。\\n出し抜けに大声をだして。",
-   "en": "",
+   "en": "What is it, Kindaichi-san? Shouting all of a sudden like that!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:257",
    "jp": "……さっきの話とちがうぞ。\\n殺される八人の名前じゃなかったのか？",
-   "en": "",
+   "en": "...That's not what you said before. Weren't these the names of eight people to be killed?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:258",
    "jp": "あれは誤りかも知れません。",
-   "en": "",
+   "en": "I may have been mistaken about that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:263",
    "jp": "それじゃ、このメモが今度の一連の\\n連続殺人の動機だというのかね！",
-   "en": "",
+   "en": "So you're telling me this note is the motive for this whole string of murders!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:270",
    "jp": "しかし、その毒入り本膳を、\\n洪禅さんの前にすえるについては、",
-   "en": "",
+   "en": "But as for getting that poisoned formal tray set down in front of Kozen-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:271",
    "jp": "あの場合、５０パーセントの\\n成功率でしかなかったわけです。",
-   "en": "",
+   "en": "the way things were, the chance of success was only 50 percent.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_03:274",
    "jp": "すると、なんですかな。\\n金田一さん……",
-   "en": "",
+   "en": "Then let me see if I follow you, Kindaichi-san...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

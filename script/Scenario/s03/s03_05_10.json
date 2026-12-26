@@ -4,42 +4,42 @@
   {
    "id": "s03_05_10:0",
    "jp": "貴様だ！　貴様が毒を盛ったのだ。",
-   "en": "",
+   "en": "It was you! You are the one who put in the poison!",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:1",
    "jp": "貴様は自分のじじいを殺した。\\nそれから兄を殺した。",
-   "en": "",
+   "en": "You bastard! You killed your own old granddad. Then you killed your brother!",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:2",
    "jp": "そして、こんどはおれを殺そうとして\\nまちがって、洪禅君を殺したのだ！",
-   "en": "",
+   "en": "And now you tried to kill me, and killed Kozen-kun by mistake!",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:7",
    "jp": "まあ、麻呂尾寺さん、\\nなにをおっしゃるのでございます。",
-   "en": "",
+   "en": "Good heavens! Eisen-san of Maroo-ji, whatever are you saying?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:8",
    "jp": "辰弥さんが、どういう因縁で、\\nあなたに毒を盛るというのです。",
-   "en": "",
+   "en": "What reason on earth could Tatsuya-san have to give you poison?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:9",
    "jp": "あなたと辰弥さんとのあいだに、\\nどういう関係があるというのです。",
-   "en": "",
+   "en": "What connection is there, pray, between you and Tatsuya-san?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -53,217 +53,217 @@
   {
    "id": "s03_05_10:13",
    "jp": "いや、こ、これは失礼を……",
-   "en": "",
+   "en": "No, I... Th-That was most discourteous of me...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:14",
    "jp": "失礼もないものでございます。",
-   "en": "",
+   "en": "Discourteous is hardly the word for it!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:15",
    "jp": "麻呂尾寺さん、\\nさあ聞かせてくださいまし。",
-   "en": "",
+   "en": "Now then, Eisen-san of Maroo-ji, do let me hear it.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:16",
    "jp": "辰弥さんがどうして、あなたを\\n殺すというのでございます。",
-   "en": "",
+   "en": "Why should Tatsuya-san want to kill you?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:17",
    "jp": "どうしてあなたに\\n毒を盛るというのでございます。",
-   "en": "",
+   "en": "Why should he want to give you poison?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:18",
    "jp": "いえ、もう、なんでもありません。\\nあまり恐ろしいところを見たものだから",
-   "en": "",
+   "en": "No, it is nothing, nothing at all. I had just witnessed so dreadful a sight that...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:19",
    "jp": "つい逆上して……\\nとんだことを申しました。",
-   "en": "",
+   "en": "I lost my head... and said a thing I had no business saying.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:20",
    "jp": "どうぞ、水に流して、\\n忘れてください。",
-   "en": "",
+   "en": "I beg you to forgive me and forget what I said.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:21",
    "jp": "いかに逆上したからって、",
-   "en": "",
+   "en": "However badly you lost your head,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:22",
    "jp": "いっていいことと、\\nいっていけないことがありますよ。",
-   "en": "",
+   "en": "there are things one may say, and things one may not.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:23",
    "jp": "麻呂尾寺さん、\\nもっとハッキリいってください。",
-   "en": "",
+   "en": "Eisen-san of Maroo-ji, please speak more plainly.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:24",
    "jp": "あなたと辰弥さんと、\\nどういう関係が……",
-   "en": "",
+   "en": "You and Tatsuya-san... what connection is there...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:25",
    "jp": "姉さん、姉さん、もういいですよ。",
-   "en": "",
+   "en": "Sister, Sister, that's enough now.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:26",
    "jp": "あんまり興奮なさると、\\nお体のためになりません。",
-   "en": "",
+   "en": "It isn't good for your health to get so upset.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:27",
    "jp": "だって、あんまりくやしいんだもの……",
-   "en": "",
+   "en": "But it's so unfair, I can't bear it...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:28",
    "jp": "うっ、ううっ……",
-   "en": "",
+   "en": "Oh... ohhh...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:36",
    "jp": "みなさん、とにかく落ち着いて。\\n一度、自分の席に戻ってください。",
-   "en": "",
+   "en": "Everyone, please, calm down. Go back to your own seats for the moment.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:40",
    "jp": "……それにしても、英泉さんの\\nあの取り乱し方はどうしたことだ？",
-   "en": "",
+   "en": "...Even so, what could have made Eisen-san lose his composure like that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:41",
    "jp": "そして、つい口走った\\nあの言葉……",
-   "en": "",
+   "en": "And then those words that slipped out of him...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:44",
    "jp": "英泉さんはたしかに\\nそう言っていた。",
-   "en": "",
+   "en": "That is certainly what Eisen-san said.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:45",
    "jp": "なぜだろう？　辰弥さんの祖父と\\n兄の次が、なぜ英泉さんなんだ？",
-   "en": "",
+   "en": "But why? After Tatsuya-san's grandfather and brother, why would Eisen-san be next?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:46",
    "jp": "……わからない。",
-   "en": "",
+   "en": "...I don't know.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:47",
    "jp": "なぜ英泉さんは、そう思ったのだろう？\\nそう考える理由があるのか？",
-   "en": "",
+   "en": "Why did Eisen-san think so? Does he have some reason to?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:48",
    "jp": "おそらく、いま問いただしても\\n素直に答えてはくれまい。",
-   "en": "",
+   "en": "I doubt he'd give me an honest answer if I pressed him now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:50",
    "jp": "現場保存は初動捜査の鉄則です。\\n警察が到着するまで動かないように。",
-   "en": "",
+   "en": "Preserving the scene is the first rule of an investigation. No one move until the police arrive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:51",
    "jp": "部屋から逃げた人を呼び戻し、\\n元の席に座るようにしてください。",
-   "en": "",
+   "en": "Please call back the people who ran out, and have them sit in their original seats.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:52",
    "jp": "新居先生と久野先生は、残された\\n洪禅さんのお膳を調べてください。",
-   "en": "",
+   "en": "Dr. Arai, Dr. Kuno, please examine the tray that Kozen-san left behind.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:53",
    "jp": "あ、あの……",
-   "en": "",
+   "en": "Um, excuse me...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:54",
    "jp": "ううっ……どうして辰弥さんが……",
-   "en": "",
+   "en": "Ohh... Why must Tatsuya-san...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:55",
    "jp": "姉さん、落ち着いて。\\nとにかく席に戻りましょう。",
-   "en": "",
+   "en": "Sister, please calm down. Let's go back to our seats, at any rate.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_05_10:66",
    "jp": "ううっ……どうして辰弥が……",
-   "en": "",
+   "en": "Ohh... Why must Tatsuya...",
    "speaker": "田治見春代",
    "box": "dialog"
   }

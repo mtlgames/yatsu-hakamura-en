@@ -4,112 +4,112 @@
   {
    "id": "s99_01_00:2",
    "jp": "お尋ねしたいんですが\\n諏訪法律事務所はこの辺かな？",
-   "en": "",
+   "en": "Excuse me, I wonder if you could help me. Is the Suwa Law Office around here?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:3",
    "jp": "……諏訪法律事務所ですか？",
-   "en": "",
+   "en": "...The Suwa Law Office?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:4",
    "jp": "ご、ご存知ですか？",
-   "en": "",
+   "en": "Y-You know it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:5",
    "jp": "いえ、ちょっと存じ上げませんわ……",
-   "en": "",
+   "en": "No, I'm afraid I don't...",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:6",
    "jp": "そう……ですか……。",
-   "en": "",
+   "en": "Oh... I see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:7",
    "jp": "参ったな……。\\n他を当たってみるか。",
-   "en": "",
+   "en": "What a nuisance... Maybe I should try somebody else.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:8",
    "jp": "でも、どこかで耳にしたことが……\\nどこだったかしら……",
-   "en": "",
+   "en": "But I've heard that name somewhere... Now where was it?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:9",
    "jp": "ザザ……",
-   "en": "",
+   "en": "Kssshh...",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:12",
    "jp": "ザー……ザー……\\n尋ね人の時間です。",
-   "en": "",
+   "en": "Kssshh... Kssshh... It is time for Missing Persons.",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:13",
    "jp": "寺田虎造（てらだとらぞう）さんの\\nご長男、",
-   "en": "",
+   "en": "To anyone who knows the whereabouts of the eldest son of Torazo Terada-san,",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:14",
    "jp": "寺田辰弥（てらだたつや）さんの\\n居所をご存知の方",
-   "en": "",
+   "en": "Tatsuya Terada-san:",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:15",
    "jp": "お身内の方が探していらっしゃいます。\\n次の場所にご一報ください。",
-   "en": "",
+   "en": "his family is looking for him. Please send word to the following address.",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:16",
    "jp": "またご本人がこのラヂオを\\nお聞きでしたら、お出向きください。",
-   "en": "",
+   "en": "And if the gentleman himself is listening to this broadcast, please come in person.",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:17",
    "jp": "北長狭通三丁目、日東ビル四階。\\n諏訪法律事務所。",
-   "en": "",
+   "en": "Suwa Law Office, fourth floor, Nitto Building, 3-chome, Kitanagasa-dori.",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:18",
    "jp": "ああ、そうそう、この放送だわ。\\n最近たまに流れてるのよ。",
-   "en": "",
+   "en": "Oh, that's it! It was this program. They've been running it now and then lately.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s99_01_00:21",
    "jp": "なるほど。諏訪法律事務所は\\n北長狭通三丁目の[x9]日東ビル[/x]か。",
-   "en": "",
+   "en": "I see. So the Suwa Law Office is in the [x9]Nitto Building[/x], 3-chome, Kitanagasa-dori.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

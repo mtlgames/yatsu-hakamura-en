@@ -4,56 +4,56 @@
   {
    "id": "s99_02_20:3",
    "jp": "その前にいくつか\\nおたずねしてもいいですか？",
-   "en": "",
+   "en": "Before that, may I ask you a few things?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_20:4",
    "jp": "わたしにですか？\\nなんでしょう？",
-   "en": "",
+   "en": "Ask me? Why, what would that be?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s99_02_20:5",
    "jp": "さきほど廊下で\\n聞いてしまったんですが、",
-   "en": "",
+   "en": "I couldn't help overhearing, out in the corridor just now...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_20:6",
    "jp": "この座敷は辰弥さんが\\n産まれた部屋だとか。",
-   "en": "",
+   "en": "This parlor is the room where Tatsuya-san was born, I gather.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_20:7",
    "jp": "ええ、そうですよ。",
-   "en": "",
+   "en": "Yes, that's right.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s99_02_20:8",
    "jp": "この部屋は、その当時のままなんです。\\nそうそう、そちらの屏風も。",
-   "en": "",
+   "en": "This room is just as it was in those days. Oh yes, and so is that screen there.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s99_02_20:9",
    "jp": "この六曲の屏風ですね。",
-   "en": "",
+   "en": "This six-panel screen, you mean?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_20:10",
    "jp": "という事は、この[x9]掛け軸[/x]も当時から……",
-   "en": "",
+   "en": "Then I suppose this [x9]hanging scroll[/x] has been here since then, too...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

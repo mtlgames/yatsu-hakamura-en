@@ -4,343 +4,343 @@
   {
    "id": "s07_04_31:0",
    "jp": "ぼくは慎太郎の家から一番近い\\n入り口から鍾乳洞へ入った。",
-   "en": "",
+   "en": "I went into the limestone cave by the entrance nearest to Shintaro's house.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:1",
    "jp": "辰弥さんが逃げてから、\\nずいぶんと時間が経ったせいか",
-   "en": "",
+   "en": "Perhaps because so much time had passed since Tatsuya-san's escape,",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:2",
    "jp": "入り口に見張りもなく、\\nやすやすと侵入することができた。",
-   "en": "",
+   "en": "there was no guard at the entrance, and I slipped in with ease.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:3",
    "jp": "吉蔵たちが待ち伏せしていた\\n天狗の鼻のあたりも、",
-   "en": "",
+   "en": "Even around the Tengu's Nose, where Kichizo and his men had lain in wait,",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:4",
    "jp": "辰弥さんが見つからなかったので\\nあちこちを探し回っているのか、",
-   "en": "",
+   "en": "perhaps because they had not found Tatsuya-san and were off searching high and low,",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:5",
    "jp": "誰もいなかった。",
-   "en": "",
+   "en": "there was no one to be seen.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:8",
    "jp": "なんだか拍子抜けだなあ。",
-   "en": "",
+   "en": "Well, that was a bit of a letdown.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:9",
    "jp": "いまのうちに辰弥さんを探そう。",
-   "en": "",
+   "en": "I'd better find Tatsuya-san while I can.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:10",
    "jp": "きっとまだ鬼火の淵の\\n向こう側にいるにちがいない。",
-   "en": "",
+   "en": "He must still be on the far side of the Will-o'-the-Wisp Pool.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:13",
    "jp": "ふう、無事ここまで来ることができた。",
-   "en": "",
+   "en": "Phew. Made it here in one piece.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:14",
    "jp": "ん……！",
-   "en": "",
+   "en": "Hm...!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:15",
    "jp": "誰かいる。話し声が聞こえるぞ。",
-   "en": "",
+   "en": "Someone's there. I can hear voices.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:20",
    "jp": "典ちゃん、きみはどうして\\nこんなところへ来たんだ。",
-   "en": "",
+   "en": "Nori-chan, what are you doing in a place like this?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:21",
    "jp": "お兄さまを探しに来たのよ。\\n地下道へ逃げこんだと聞いたから、",
-   "en": "",
+   "en": "I came to find you, Oniisama! I heard you'd run into the underground passage,",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:22",
    "jp": "きっとここにいらっしゃると思って、\\n先回りして、ずっと待ってたの。",
-   "en": "",
+   "en": "and I was sure you'd come here, so I got here first and I've been waiting and waiting.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:23",
    "jp": "あまり遅いので、途中で\\n捕まったんじゃないかと思って、",
-   "en": "",
+   "en": "You were so late, and I thought they might have caught you on the way,",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:24",
    "jp": "どんなに心配したか知れないわ。",
-   "en": "",
+   "en": "and you can't imagine how worried I was!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:25",
    "jp": "典ちゃん！",
-   "en": "",
+   "en": "Nori-chan!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:27",
    "jp": "あれは辰弥さんと典子さんだ。",
-   "en": "",
+   "en": "That's Tatsuya-san and Noriko-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:28",
    "jp": "典ちゃん、ありがとう。\\nよく来てくれたね。",
-   "en": "",
+   "en": "Thank you, Nori-chan. It was good of you to come.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:29",
    "jp": "でも、村の人が来たら、\\nどんなことになるかわからない。",
-   "en": "",
+   "en": "But if the villagers turn up, there's no telling what might happen.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:30",
    "jp": "とばっちりを食っちゃ\\nつまらないよ。早くお帰り。",
-   "en": "",
+   "en": "I'd hate for you to get hurt on my account. Please, go home, quickly.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:31",
    "jp": "それなら大丈夫よ。村の人たちは\\nこの淵を渡るのを怖がるの。",
-   "en": "",
+   "en": "Oh, that's all right. The village people are scared to cross this pool.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:32",
    "jp": "ここを渡ると祟りがあるという\\n伝説があるんですって。",
-   "en": "",
+   "en": "There's a legend, you know, that you'll be cursed if you cross it.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:33",
    "jp": "だから、ここにいれば大丈夫よ。",
-   "en": "",
+   "en": "So we're quite safe as long as we stay here!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:34",
    "jp": "でも、やっぱり典ちゃんは\\n帰った方がいいよ。",
-   "en": "",
+   "en": "Even so, Nori-chan, I do think you should go home.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:35",
    "jp": "慎太郎さんが心配するよ。",
-   "en": "",
+   "en": "Shintaro-san will be worried.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:36",
    "jp": "ううん、いいの。\\nもうしばらくここにいさせて。",
-   "en": "",
+   "en": "No, it's fine. Let me stay here just a little longer.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:39",
    "jp": "いや、よくありませんよ。\\n慎太郎さんは心配してます。",
-   "en": "",
+   "en": "Um, I'm afraid it isn't fine. Shintaro-san is worried.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:40",
    "jp": "金田一さん！　どうやってここへ。",
-   "en": "",
+   "en": "Kindaichi-san! How did you get here?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:41",
    "jp": "天狗の鼻で吉蔵たちに阻まれましたが、\\nいまはちょうど手薄のようです。",
-   "en": "",
+   "en": "Kichizo and his men blocked my way at the Tengu's Nose before, but there's hardly anyone about just now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:42",
    "jp": "典ちゃん、戻るならいまのうちだよ。\\n早く行った方がいい。",
-   "en": "",
+   "en": "Nori-chan, if you're going back, now is the time. You'd better hurry.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:43",
    "jp": "わかったわ。\\nお兄さま、必ず戻ってきますね。",
-   "en": "",
+   "en": "All right. I'll come back, Oniisama, I promise.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:44",
    "jp": "いや、戻っちゃだめだ。",
-   "en": "",
+   "en": "No, you mustn't come back.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:45",
    "jp": "でも、お兄さまのお弁当を\\n持って来なきゃ。",
-   "en": "",
+   "en": "But I have to bring you your lunch, Oniisama!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:46",
    "jp": "騒ぎが長引いたら、お兄さまが\\n飢え死にしてしまうわ。",
-   "en": "",
+   "en": "If this fuss goes on and on, you'll starve to death, Oniisama!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:47",
    "jp": "そんなに長引くわけがないよ。",
-   "en": "",
+   "en": "It can't possibly go on that long.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:48",
    "jp": "金田一さんも来てくれたんだ。\\n警察だってだまってないでしょう？",
-   "en": "",
+   "en": "Kindaichi-san has come too. And surely the police won't just stand by, will they?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:49",
    "jp": "それが……まだしばらくは\\nこの状態が続きそうなのです。",
-   "en": "",
+   "en": "Well, about that... I'm afraid things may stay this way for a while yet.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:50",
    "jp": "ね、だからお弁当がいるでしょう。\\n急いで作って持ってくるわ。",
-   "en": "",
+   "en": "See? You do need lunch! I'll hurry and make you some and bring it right over.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:51",
    "jp": "だめだよ、あぶないよ。",
-   "en": "",
+   "en": "You can't. It's dangerous.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:52",
    "jp": "平気よ。あたしね、誰も知らない\\n抜け道を見つけ出したの。",
-   "en": "",
+   "en": "I'll be fine! You know what? I found a way through that nobody else knows about.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:53",
    "jp": "兎の穴みたいな狭い道だから、\\nお兄さまは通れそうにないけど、",
-   "en": "",
+   "en": "It's narrow, like a rabbit hole, and I don't think you'd fit, Oniisama,",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:54",
    "jp": "食べ物を運んでくるぐらい\\nかんたんなことよ。",
-   "en": "",
+   "en": "but bringing you some food is easy!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:55",
    "jp": "たしかに二、三日この状態が続けば、\\n何も食べないわけにはいきませんね。",
-   "en": "",
+   "en": "It's true, if this lasts two or three days, you can't very well go without eating.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:57",
    "jp": "……そうですね。\\n典ちゃん、万事きみにまかせるよ。",
-   "en": "",
+   "en": "...I suppose not. Nori-chan, I'll leave it all to you, then.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:58",
    "jp": "ええ、まかせておいて。お兄さま。",
-   "en": "",
+   "en": "Yes, leave it to me, Oniisama!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:59",
    "jp": "その代わり、危険だと思ったら\\nすぐ逃げるんだよ。",
-   "en": "",
+   "en": "But promise me one thing. If you sense any danger, run away at once.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:60",
    "jp": "それじゃあ、またね。",
-   "en": "",
+   "en": "Well then, see you soon!",
    "speaker": "里村典子",
    "box": "dialog"
   },
@@ -354,329 +354,329 @@
   {
    "id": "s07_04_31:65",
    "jp": "あれっ、\\nいま何か聞こえませんでしたか？",
-   "en": "",
+   "en": "Huh? Didn't you hear something just now?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:67",
    "jp": "……さーん。",
-   "en": "",
+   "en": "...-saaan.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:69",
    "jp": "ほら、また……",
-   "en": "",
+   "en": "There, again...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:70",
    "jp": "ほんとうだ。",
-   "en": "",
+   "en": "You're right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:71",
    "jp": "……辰弥さーん。",
-   "en": "",
+   "en": "...Tatsuya-saaan.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:72",
    "jp": "この声は、姉さんの声だ！",
-   "en": "",
+   "en": "That voice... It's my sister!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:73",
    "jp": "……辰弥さん、助けてぇーーっ",
-   "en": "",
+   "en": "...Tatsuya-san, help meee!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:75",
    "jp": "あっ、辰弥さん、\\nどこへ行くんですか。",
-   "en": "",
+   "en": "Ah, Tatsuya-san, where are you going?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:76",
    "jp": "姉さんが助けを呼んでいるんです！",
-   "en": "",
+   "en": "My sister's calling for help!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:79",
    "jp": "姉さん、どこですか？",
-   "en": "",
+   "en": "Sister, where are you?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:83",
    "jp": "辰弥さーん、辰弥さーん、\\nどこにいるの。助けて……",
-   "en": "",
+   "en": "Tatsuya-saaan, Tatsuya-saaan, where are you? Help me...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:84",
    "jp": "姉さん、ここです。\\n姉さんこそ、どこにいるのですか？",
-   "en": "",
+   "en": "Sister, I'm here! Where are you?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:85",
    "jp": "助けて、辰弥さん……\\nわたし、殺される……",
-   "en": "",
+   "en": "Help me, Tatsuya-san... I'm going to be killed...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:86",
    "jp": "姉さん！　いま行きます。",
-   "en": "",
+   "en": "Sister! I'm coming!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:87",
    "jp": "辰弥さーん、助けて……",
-   "en": "",
+   "en": "Tatsuya-saaan, help me...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:88",
    "jp": "さーん、助けて……",
-   "en": "",
+   "en": "-saaan, help me...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:89",
    "jp": "助けて……",
-   "en": "",
+   "en": "Help me...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:90",
    "jp": "これは……木霊の辻だ！",
-   "en": "",
+   "en": "This is... the Crossroads of Echoes!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:91",
    "jp": "姉さん、しっかりしてください。\\nいま行きますから！",
-   "en": "",
+   "en": "Sister, hold on! I'm coming right now!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:95",
    "jp": "辰弥さん、待ってください。\\nいま動いたら見つかってしまいます！",
-   "en": "",
+   "en": "Tatsuya-san, please wait! If you move now, they'll find you!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:96",
    "jp": "姉さん！　どこですか！",
-   "en": "",
+   "en": "Sister! Where are you!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:97",
    "jp": "辰弥さん！　戻ってきて下さい！",
-   "en": "",
+   "en": "Tatsuya-san! Please, come back!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:98",
    "jp": "ああ、辰弥さん、早く来て！",
-   "en": "",
+   "en": "Oh, Tatsuya-san, come quickly!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:99",
    "jp": "辰弥さん、早く来て！",
-   "en": "",
+   "en": "Tatsuya-san, come quickly!",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:100",
    "jp": "早く来て！",
-   "en": "",
+   "en": "Come quickly!",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:101",
    "jp": "姉さん！",
-   "en": "",
+   "en": "Sister!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:102",
    "jp": "キャーッ！",
-   "en": "",
+   "en": "Eeeek!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:105",
    "jp": "いかん！",
-   "en": "",
+   "en": "Oh no!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:108",
    "jp": "警部さんが、村の有力者に\\n調停を依頼しに行ってます。",
-   "en": "",
+   "en": "The Inspector has gone to ask a man of influence in the village to mediate.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:109",
    "jp": "そうですか。",
-   "en": "",
+   "en": "I see.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:110",
    "jp": "もう少しのしんぼうですよ。",
-   "en": "",
+   "en": "You only have to bear with it a little longer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:113",
    "jp": "吉蔵の話では、今回の騒ぎは\\n西屋が中心らしいのです。",
-   "en": "",
+   "en": "From what Kichizo says, this uproar seems to be centered on the House of the West.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:114",
    "jp": "西屋？　まさかご主人の荘吉さんが\\n騒ぎをあおり立てているのですか？",
-   "en": "",
+   "en": "The House of the West? Surely it isn't the master, Sokichi-san, who's stirring it all up?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:115",
    "jp": "若者頭の周という者が\\n首謀者らしいです。",
-   "en": "",
+   "en": "The ringleader seems to be a man called Shu, the head of the young hands there.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:116",
    "jp": "彼と博労の吉蔵には\\nくれぐれも気をつけてください。",
-   "en": "",
+   "en": "Please be very careful of him, and of Kichizo, the cattle trader.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:117",
    "jp": "二十六年前の事件のことで\\nあなたに恨みを抱いているらしい。",
-   "en": "",
+   "en": "It seems they bear you a grudge over what happened 26 years ago.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:118",
    "jp": "田治見要蔵の事件ですか？",
-   "en": "",
+   "en": "You mean what Yozo Tajimi did?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:119",
    "jp": "二人とも身内を殺されたらしいのです。",
-   "en": "",
+   "en": "Both of them seem to have lost family in the killings.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:120",
    "jp": "そうですか、やりきれませんね。\\nそれにしても……",
-   "en": "",
+   "en": "I see... That's hard to bear. But even so...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:121",
    "jp": "西屋なら、美也子さんが\\nかばってくれると思ってましたが……",
-   "en": "",
+   "en": "I thought that in the House of the West, at least, Miyako-san would stand up for me...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:122",
    "jp": "こう大がかりな騒動では、\\n美也子さんもご主人も",
-   "en": "",
+   "en": "With an uproar on this scale, I'm afraid neither Miyako-san nor the master",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:123",
    "jp": "手の打ちようがなかったんじゃ\\nないでしょうか？",
-   "en": "",
+   "en": "could have done anything to stop it, don't you think?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:127",
    "jp": "村中に広がったこの騒ぎを鎮めるため\\n磯川警部が麻呂尾寺へ向かいました。",
-   "en": "",
+   "en": "To calm the uproar all over the village, Inspector Isokawa has set out for Maroo-ji.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:128",
    "jp": "きっと長英さんを呼んできて\\n村人を説得してくれます。",
-   "en": "",
+   "en": "I'm sure he'll bring Choei-san back with him to talk the villagers round.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:130",
    "jp": "しかし、麻呂尾寺のお住持さまは\\nご病気と聞きました。",
-   "en": "",
+   "en": "But I heard that the head priest of Maroo-ji is ill.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:131",
    "jp": "ほんとうに来てもらえるのでしょうか？",
-   "en": "",
+   "en": "Will he really be able to come, I wonder?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_04_31:132",
    "jp": "それは……きっと磯川警部が\\nなんとかしてくれます。",
-   "en": "",
+   "en": "Well, that's... I'm sure Inspector Isokawa will manage it somehow.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

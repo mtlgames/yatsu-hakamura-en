@@ -4,42 +4,42 @@
   {
    "id": "s06_99_30:0",
    "jp": "これ以上進むと落ちそうだ…",
-   "en": "",
+   "en": "Any farther and I'd fall...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_99_30:1",
    "jp": "背中から寒気がする…\\n後ろに何かあるのかな？",
-   "en": "",
+   "en": "I feel a chill down my back... Is there something behind me?",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_99_30:2",
    "jp": "奥を探索してみよう。",
-   "en": "",
+   "en": "Let's explore further in.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_99_30:3",
    "jp": "岩で道が塞がれている。\\n通れそうに無いな……",
-   "en": "",
+   "en": "The way is blocked by rocks. I don't think I can get through...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_99_30:4",
    "jp": "かなり狭いが、ここなら通れそうだ。",
-   "en": "",
+   "en": "It's awfully narrow, but it looks like I can get through here.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_99_30:5",
    "jp": "落ちないように注意して渡ろう。",
-   "en": "",
+   "en": "I'll cross carefully, so I don't fall.",
    "speaker": "",
    "box": "dialog"
   }

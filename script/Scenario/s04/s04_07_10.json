@@ -4,35 +4,35 @@
   {
    "id": "s04_07_10:2",
    "jp": "ずいぶん歩いたけど、何もないな。",
-   "en": "",
+   "en": "I've walked quite a way, but there's nothing here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:5",
    "jp": "……道をまちがえたかな？\\n二股を右へ行くべきだったか。",
-   "en": "",
+   "en": "...Did I go the wrong way? Maybe I should have gone right at the fork.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:6",
    "jp": "もうそろそろ帰った方がいいか？\\n辰弥さんに見つかったらまずい。",
-   "en": "",
+   "en": "Had I better be getting back? It'd be awkward if Tatsuya-san found me here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:9",
    "jp": "ん、あれは、なんだ？\\n人影のようなものが……",
-   "en": "",
+   "en": "Hm, what's that? It looks like the figure of a person...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:10",
    "jp": "だ、だ、誰だ。\\nそ、そこにいるのは？",
-   "en": "",
+   "en": "W-W-Who's there? Y-You, over there?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -46,126 +46,126 @@
   {
    "id": "s04_07_10:13",
    "jp": "へ、返事をしてください。",
-   "en": "",
+   "en": "P-Please answer me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:14",
    "jp": "た、辰弥さんですか？\\n辰弥さんなんですよね？",
-   "en": "",
+   "en": "T-Tatsuya-san? It is you, Tatsuya-san, isn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:15",
    "jp": "人影はたしかに見えるが……\\n微動だにしない。",
-   "en": "",
+   "en": "I can definitely see a figure, but... it isn't moving a muscle.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:16",
    "jp": "まさか……いくら八つ墓村でも\\n八つ墓明神の祟りとか言っても、",
-   "en": "",
+   "en": "It can't be... Even here, with all this talk of the curse of the gods of the Eight Graves,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:17",
    "jp": "幽霊など現実に存在するはずがない。",
-   "en": "",
+   "en": "there's no such thing as a real ghost.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:18",
    "jp": "いったい、何なのですか？\\nさっきから返事もせずに。",
-   "en": "",
+   "en": "What on earth is this? You haven't said a word all this time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:19",
    "jp": "ぼ、ぼくはこの程度では、\\nお、驚いたりしませんよ……",
-   "en": "",
+   "en": "I-It takes more than this to s-scare me, you know...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:26",
    "jp": "ろ、蝋燭の、ひ、火が！",
-   "en": "",
+   "en": "T-The candle! T-The flame!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:27",
    "jp": "う、うわああああ！",
-   "en": "",
+   "en": "W-Waaaaaah!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:34",
    "jp": "馬鹿な、ぼくは濃茶の尼の言う\\n八つ墓村の祟りなんて信じない。",
-   "en": "",
+   "en": "Ridiculous. I don't believe in the curse of Eight Graves that the Koicha nun goes on about.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:35",
    "jp": "あ、あ、あれは幽霊なんかじゃない。",
-   "en": "",
+   "en": "T-T-That was no ghost.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:36",
    "jp": "ひ、人影だ。それか、もしかすると……\\nぼ、ぼくの見間違いだ。",
-   "en": "",
+   "en": "I-It was a person. Or else, maybe... m-my eyes were playing tricks on me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:37",
    "jp": "八つ墓明神の落人が見えたと\\n思ったのは、き、気のせいだ。",
-   "en": "",
+   "en": "I thought I saw a fugitive warrior of the Eight Graves Shrine, but I i-imagined it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:40",
    "jp": "あ、足音！\\nだ、誰かが追ってくる！？",
-   "en": "",
+   "en": "F-Footsteps! S-Someone's coming after me!?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:41",
    "jp": "ち、ちがう……気の迷いだ。\\n誰もいない。何の音もしていない。",
-   "en": "",
+   "en": "N-No... It's just my nerves. There's no one there. There's no sound at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:42",
    "jp": "と、と、と、とにかく落ち着こう。\\nく、暗い中で慌ててはだめだ。",
-   "en": "",
+   "en": "A-A-A-Anyway, calm down. I m-mustn't panic in the dark.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:43",
    "jp": "い、今は明るいところに出るのが\\nい、い、い、一番だ。",
-   "en": "",
+   "en": "R-Right now, the b-b-b-best thing is to get out to where it's light.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_10:45",
    "jp": "早く、ここから出よう。\\nあっ、うわっ！",
-   "en": "",
+   "en": "Quick, let's get out of here. Ah-- Whoa!",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

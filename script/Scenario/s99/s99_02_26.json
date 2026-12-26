@@ -4,70 +4,70 @@
   {
    "id": "s99_02_26:2",
    "jp": "兄さんのこの死に方は……",
-   "en": "",
+   "en": "The way my brother died, it's just like...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_02_26:4",
    "jp": "あ、や、や、そのままそのまま。\\nそのまま、お待ち下さい。",
-   "en": "",
+   "en": "Oh, p-please, stay as you are. Leave everything just as it is, if you would.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_26:6",
    "jp": "なんですか、あなたは？",
-   "en": "",
+   "en": "And who might you be, sir?",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_02_26:7",
    "jp": "金田一耕助、私立探偵です。",
-   "en": "",
+   "en": "Kosuke Kindaichi, private detective.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_26:8",
    "jp": "ああ、春代さんの言っていた\\n辰弥くんの友人だとかいう……",
-   "en": "",
+   "en": "Ah, the fellow Haruyo-san spoke of, some friend or other of Tatsuya-kun's...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_02_26:9",
    "jp": "久弥さんの死因ですが、\\nまちがいありませんか？",
-   "en": "",
+   "en": "About the cause of Hisaya-san's death. Are you quite certain of it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_26:10",
    "jp": "興奮して、死期を早めたんだ。\\nまちがいない。",
-   "en": "",
+   "en": "He got excited, and that hastened his death. There is no mistake about it.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_02_26:11",
    "jp": "わしは久弥の主治医だぞ。",
-   "en": "",
+   "en": "I am Hisaya's own physician, sir!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_02_26:12",
    "jp": "ああ、これは失礼。",
-   "en": "",
+   "en": "Oh, I do beg your pardon.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_26:13",
    "jp": "井川[x9]老人の死と関係がある[/x]ように\\n思えるのは、気のせいか？",
-   "en": "",
+   "en": "Is it just my imagination, or is this [x9]tied to old Ikawa-san's death[/x]?",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

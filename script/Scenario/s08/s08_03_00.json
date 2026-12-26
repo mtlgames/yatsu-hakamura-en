@@ -4,490 +4,490 @@
   {
    "id": "s08_03_00:2",
    "jp": "おお！　金田一さん。",
-   "en": "",
+   "en": "Ah! Kindaichi-san!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:3",
    "jp": "美也子は、どうでしたか？",
-   "en": "",
+   "en": "How did it go with Miyako?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:4",
    "jp": "ええ……すべてを話すと。",
-   "en": "",
+   "en": "Well... she'll tell us everything.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:5",
    "jp": "そう言っています。",
-   "en": "",
+   "en": "That's what she says.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:6",
    "jp": "ほんとうですか！\\n金田一さん、そりゃ大てがらですよ！",
-   "en": "",
+   "en": "You don't say! Kindaichi-san, that's a splendid piece of work!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:7",
    "jp": "病状は思わしくありません。\\n調書は床で取らせてやってください。",
-   "en": "",
+   "en": "Her condition isn't good. Please let her give her statement in bed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:8",
    "jp": "わかりました。\\nそのように指示しておきましょう。",
-   "en": "",
+   "en": "Quite so. I'll give orders to that effect.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:9",
    "jp": "さて、これで村人との約束は\\n果たしましたが……",
-   "en": "",
+   "en": "Now then, that's my promise to the villagers kept, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:10",
    "jp": "まだ吉蔵と周は\\n洞窟で辰弥さんを追っています。",
-   "en": "",
+   "en": "Kichizo and Shu are still in the cave, hunting for Tatsuya-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:11",
    "jp": "すぐに行って、吉蔵と周を\\n説得しなければ……",
-   "en": "",
+   "en": "I must go at once and make Kichizo and Shu see reason...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:13",
    "jp": "ちょっと待ってください。\\nいまいろいろと手配してますから。",
-   "en": "",
+   "en": "Hold on a moment, please. I'm still making all sorts of arrangements.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:14",
    "jp": "まずは美也子の逮捕状請求と\\n人員派遣。",
-   "en": "",
+   "en": "First, the request for Miyako's arrest warrant, and sending men out.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:15",
    "jp": "それから鬼火の淵と木霊の辻に\\n残っている村人を解散させ……",
-   "en": "",
+   "en": "Then there's sending home the villagers still at the Will-o'-the-Wisp Pool and the Crossroads of Echoes...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:18",
    "jp": "そんなの待ってられません！",
-   "en": "",
+   "en": "I can't wait for all that!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:19",
    "jp": "こうしている間にも、辰弥さんは\\n吉蔵たちに命を狙われてるのです。",
-   "en": "",
+   "en": "Even as we speak, Kichizo and his men are trying to kill Tatsuya-san!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:20",
    "jp": "ぼくは抜け孔から先に行きます！",
-   "en": "",
+   "en": "I'll go on ahead through the secret passage!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:21",
    "jp": "それでは！",
-   "en": "",
+   "en": "I'm off, then!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:24",
    "jp": "あ、金田一さん！\\nわしも後から行きますから！",
-   "en": "",
+   "en": "Ah, Kindaichi-san! I'll be along after you!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:25",
    "jp": "ええ。美也子の他に\\n容疑者はおりません。",
-   "en": "",
+   "en": "Quite so. There's no suspect but Miyako.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:26",
    "jp": "で……どうだったんですか？",
-   "en": "",
+   "en": "And... how did it go?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:27",
    "jp": "ええ、もう容疑者はおりません。",
-   "en": "",
+   "en": "Quite so. There are no more suspects now.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:28",
    "jp": "金田一さん。ありがとうございます。",
-   "en": "",
+   "en": "Kindaichi-san. I'm much obliged to you.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:29",
    "jp": "安心するのは、まだ早いですよ。",
-   "en": "",
+   "en": "It's too soon to breathe easy, I'm afraid.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:30",
    "jp": "辰弥さんを保護しないと、\\nこれまでの努力が水の泡ですから。",
-   "en": "",
+   "en": "If we don't get Tatsuya-san to safety, all our efforts so far will have been for nothing.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:31",
    "jp": "ええ。そう思っていたんですが、\\n金田一さんは美也子さんだと。",
-   "en": "",
+   "en": "Yes. That's what I'd thought, but you say it's Miyako-san, Kindaichi-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:33",
    "jp": "そう思っていたのですが、\\nまさか美也子だとは……",
-   "en": "",
+   "en": "That's what I'd thought, but Miyako, of all people...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:37",
    "jp": "まずは辰弥さんの保護が\\n最優先です。",
-   "en": "",
+   "en": "First of all, getting Tatsuya-san to safety. Nothing matters more.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:38",
    "jp": "ちょ、ちょっと待ってください。\\n最後まで話を聞かせてください。",
-   "en": "",
+   "en": "H-Hold on a moment! Do let me hear the story to the end.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:39",
    "jp": "吉蔵はまだ洞窟にいるのですね？",
-   "en": "",
+   "en": "Kichizo is still in the cave, isn't he?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:40",
    "jp": "ええ、そのようです。",
-   "en": "",
+   "en": "Yes, so it seems.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:41",
    "jp": "村人たちに聞いた限り、\\nまだ洞窟から出てきていないようです。",
-   "en": "",
+   "en": "From what the villagers tell me, he hasn't come out of the cave yet.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:42",
    "jp": "思い切った行動に\\n出ていなければいいのだが……",
-   "en": "",
+   "en": "I only hope he hasn't done anything drastic...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:43",
    "jp": "犯人の美也子のことは、\\n野村荘吉さんにまかせてあります。",
-   "en": "",
+   "en": "As for Miyako, the killer, I've left her in Sokichi Nomura-san's hands.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:44",
    "jp": "だいじょうぶでしょうか。\\n身内でしょう？",
-   "en": "",
+   "en": "Is that wise? They're family, aren't they?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:45",
    "jp": "美也子は……逃げられる\\n体調ではありませんよ。",
-   "en": "",
+   "en": "Miyako is... in no condition to run away.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:46",
    "jp": "長英さんに英泉さんですが……",
-   "en": "",
+   "en": "Now, Choei-san and Eisen-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:47",
    "jp": "ああ、もう麻呂尾寺の方へ\\nお戻りになったよ。",
-   "en": "",
+   "en": "Ah, they've both gone back to Maroo-ji already.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:48",
    "jp": "新居先生は美也子の容体を\\nなんと言っているのですか？",
-   "en": "",
+   "en": "What does Dr. Arai say about Miyako's condition?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:49",
    "jp": "くわしく聞いてみたのですが、\\nどうも傷口からばい菌が入り込んで",
-   "en": "",
+   "en": "I asked him for the details. It seems germs got in through the wound,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:50",
    "jp": "その菌が特定できないそうなんです。",
-   "en": "",
+   "en": "and he can't tell what kind of germs they are.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:51",
    "jp": "どうも新居先生でも\\n打つ手がないらしいです。",
-   "en": "",
+   "en": "It looks as if even Dr. Arai can do nothing for her.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:52",
    "jp": "このまま熱が下がらないと、\\n命にまで関わると言っていました。",
-   "en": "",
+   "en": "If the fever doesn't come down, he said, her very life will be in danger.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:53",
    "jp": "……天罰ですかね。",
-   "en": "",
+   "en": "...Divine punishment, perhaps.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:54",
    "jp": "……生き延びたとしても、\\nあれだけ殺しちゃ、",
-   "en": "",
+   "en": "...Even if she pulls through, after killing that many people,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:55",
    "jp": "死刑は免れんでしょうね。",
-   "en": "",
+   "en": "she won't escape the death penalty, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:56",
    "jp": "美也子さんには\\n犯行の機会がありました。",
-   "en": "",
+   "en": "Miyako-san did have the opportunity to commit the crimes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:57",
    "jp": "ぼくがもっと早く気づいていれば\\nこんなことには……",
-   "en": "",
+   "en": "If only I'd noticed sooner, it would never have come to this...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:58",
    "jp": "いや、今回の事件の場合、\\n村の誰にでも機会はありました。",
-   "en": "",
+   "en": "No, no. In this case, anyone in the village had the opportunity.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:59",
    "jp": "混入された毒に、東屋の抜け孔、\\n広く人数の少ない村の家屋……",
-   "en": "",
+   "en": "Poison slipped in, the secret passage in the House of the East, big village houses with few people in them...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:60",
    "jp": "アリバイは誰にもなく、\\n証拠も何もないのです。",
-   "en": "",
+   "en": "Nobody has an alibi, and there's not a scrap of evidence.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:61",
    "jp": "犯人を捕まえられただけで\\nすごいことですよ。",
-   "en": "",
+   "en": "Just catching the killer is a remarkable feat, I tell you.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:62",
    "jp": "いま考えてみれば、井川老人の\\n喘息薬に毒を入れられるのは、",
-   "en": "",
+   "en": "Now that I think about it, the people who could have put poison in old Ikawa-san's asthma medicine...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:63",
    "jp": "実は数少ない人のはずなんです。",
-   "en": "",
+   "en": "...must actually have been very few.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:64",
    "jp": "あのときに、よく調べておけば\\nもっと早く美也子を……",
-   "en": "",
+   "en": "If I'd looked into it properly back then, I'd have got to Miyako much sooner...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:65",
    "jp": "過ぎたことを言っても始まりません。",
-   "en": "",
+   "en": "It's no use talking about what's past.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:66",
    "jp": "調べようにも、次々と人が殺されて\\n対応に追われるうちに、",
-   "en": "",
+   "en": "We meant to look into it, but people were killed one after another, and while we ran to keep up...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:67",
    "jp": "こうなってしまったのです。",
-   "en": "",
+   "en": "...it came to this.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:68",
    "jp": "村落の警察が対処できる\\n殺人事件件数ではありません。",
-   "en": "",
+   "en": "That's more murders than any village police force can handle.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:69",
    "jp": "……そうですね。",
-   "en": "",
+   "en": "...I suppose so.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:72",
    "jp": "ふうっ、どうにか抜け孔から\\n鍾乳洞に入ることができたが……",
-   "en": "",
+   "en": "Phew! Well, I managed to get into the limestone cave by the secret passage, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:73",
    "jp": "ここはどこだ……？",
-   "en": "",
+   "en": "Where am I...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:78",
    "jp": "あたりの様子から察するに、\\nどうやら鬼火の淵の対岸のようだ。",
-   "en": "",
+   "en": "From the look of things, this must be the far shore of the Will-o'-the-Wisp Pool.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:79",
    "jp": "しかし、いま来た抜け孔じゃ、狭すぎて\\n辰弥さんだと通れないぞ。",
-   "en": "",
+   "en": "But the secret passage I just came by is too narrow. Tatsuya-san would never get through it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:80",
    "jp": "帰りはどうしたものか？",
-   "en": "",
+   "en": "Now, how are we to get back?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:81",
    "jp": "……あとで考えよう。とにかくいまは\\n辰弥さんを探すのが先決だ。",
-   "en": "",
+   "en": "...I'll think about that later. For now, finding Tatsuya-san comes first.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:82",
    "jp": "辰弥さんはどこにいるだろう？",
-   "en": "",
+   "en": "Where could Tatsuya-san be?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:83",
    "jp": "吉蔵たちが待ち構えている鬼火の淵や、\\n木霊の辻へ行くとは思えない。",
-   "en": "",
+   "en": "He'd hardly go to the Will-o'-the-Wisp Pool or the Crossroads of Echoes, with Kichizo's men lying in wait.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:84",
    "jp": "おそらく狐の穴のどこかに\\n隠れたと思うのだが……",
-   "en": "",
+   "en": "Most likely he's hidden himself somewhere in the Fox's Den...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:85",
    "jp": "準備もなく、たった一人で\\n探し出せるだろうか……？",
-   "en": "",
+   "en": "Can I find him all by myself, without any preparation...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_00:86",
    "jp": "……とにかく行ってみるか。",
-   "en": "",
+   "en": "...Well, let's go and see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

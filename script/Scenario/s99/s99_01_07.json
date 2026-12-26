@@ -4,49 +4,49 @@
   {
    "id": "s99_01_07:3",
    "jp": "八つ墓村には、東屋・西屋\\nと呼ばれる分限者があり、",
-   "en": "",
+   "en": "Two rich men in Eight Graves head the House of the East and the House of the West.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s99_01_07:4",
    "jp": "東屋は田治見家、\\n西屋は野村家というのですが、",
-   "en": "",
+   "en": "The House of the East is the Tajimi family, and the House of the West is the Nomura family.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s99_01_07:5",
    "jp": "その東屋、田治見家が\\nあなたを迎えたいというのです。",
-   "en": "",
+   "en": "And it's the House of the East, the Tajimi family, that wants to welcome you.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s99_01_07:6",
    "jp": "……ど、どういうことなんですか？",
-   "en": "",
+   "en": "...Wh-What do you mean?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_01_07:7",
    "jp": "きみの本当の姓は田治見（たじみ）\\nというんです。",
-   "en": "",
+   "en": "Your real family name is Tajimi.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s99_01_07:8",
    "jp": "田治見辰弥というのが、\\nあなたの本当の名前なんです。",
-   "en": "",
+   "en": "Tatsuya Tajimi. That's your real name.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s99_01_07:9",
    "jp": "[x9]田治見[/x]……辰弥……",
-   "en": "",
+   "en": "Tatsuya... [x9]Tajimi[/x]...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

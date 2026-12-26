@@ -4,42 +4,42 @@
   {
    "id": "s99_05_00:2",
    "jp": "自分はこれから久野先生を\\n問いただしに行くんですが、",
-   "en": "",
+   "en": "I'm on my way to question Dr. Kuno about it now, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s99_05_00:3",
    "jp": "よろしければ先生も\\nご同行ねがえませんか？",
-   "en": "",
+   "en": "If you don't mind, Sensei, would you come along with me?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s99_05_00:4",
    "jp": "昨日、濃茶の尼を呼び出して尋問したら\\nだんまりを決め込まれてしまって……",
-   "en": "",
+   "en": "Yesterday I called in the Koicha nun and questioned her, but she just clammed up on me...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s99_05_00:5",
    "jp": "あとで磯川警部に\\nしこたまどやされましてね。",
-   "en": "",
+   "en": "Afterwards I got a real dressing-down from Inspector Isokawa.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s99_05_00:6",
    "jp": "金田一先生が手伝ってくれれば\\nこっちとしては安心できるんですが。",
-   "en": "",
+   "en": "It'd be a load off my mind if you gave us a hand, Kindaichi-sensei.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s99_05_00:7",
    "jp": "川瀬刑事の言う通り、[x9]久野医師宅へ[/x]\\nポケット日記の件を捜査に行くか、",
-   "en": "",
+   "en": "Do I go [x9]to Dr. Kuno's house[/x], as Detective Kawase says, and look into the pocket diary?",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

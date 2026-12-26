@@ -4,49 +4,49 @@
   {
    "id": "s99_07_10:3",
    "jp": "ぼくは、吉蔵さんの証言を\\n信用できるとは思っていません。",
-   "en": "",
+   "en": "I don't believe that Kichizo-san's testimony can be relied on.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_10:4",
    "jp": "なんだと、この野郎！\\nよそ者がふざけやがって！",
-   "en": "",
+   "en": "What's that, you bastard! Damn outsider, don't you mess with us!",
    "speaker": "村人",
    "box": "dialog"
   },
   {
    "id": "s99_07_10:5",
    "jp": "まあ、待ちなさい。",
-   "en": "",
+   "en": "Now, now, wait a moment.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s99_07_10:6",
    "jp": "金田一さん、なぜ吉蔵の証言は\\n信用できないのですかな？",
-   "en": "",
+   "en": "Kindaichi-san, why is it that Kichizo's testimony cannot be relied on?",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s99_07_10:7",
    "jp": "信用できない理由か……\\n考えられるとすれば",
-   "en": "",
+   "en": "Why it can't be relied on... If I had to give reasons,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_10:8",
    "jp": "先ずは、二十六年前の恨み……",
-   "en": "",
+   "en": "first of all, there's a 26-year grudge...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_10:9",
    "jp": "それから[x9]濃茶の尼の件[/x]。",
-   "en": "",
+   "en": "And then there's the Koicha nun: [x9]the nun's murder[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

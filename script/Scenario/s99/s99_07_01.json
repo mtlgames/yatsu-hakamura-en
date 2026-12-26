@@ -4,63 +4,63 @@
   {
    "id": "s99_07_01:2",
    "jp": "怒り狂った村人たちをなだめるには\\n真犯人を挙げる以外、ありませんな。",
-   "en": "",
+   "en": "the only thing that'll calm that raging lot is arresting the real culprit.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_01:3",
    "jp": "……この一連の事件の犯人は、\\nまったく疑われぬよう動いています。",
-   "en": "",
+   "en": "...The culprit behind all these crimes has been acting so as never to be suspected at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_01:4",
    "jp": "証拠はまったくなく、\\n動機も目的もわかりません。",
-   "en": "",
+   "en": "There's no evidence whatsoever, and we know neither the motive nor the aim.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_01:5",
    "jp": "その暗闇の中に\\n犯人は潜んでいるのです。",
-   "en": "",
+   "en": "That's the darkness in which the culprit is hiding.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_01:6",
    "jp": "犯人の殺人動機か……\\nあの久野医師のメモは？",
-   "en": "",
+   "en": "The culprit's motive for murder, eh...? What about those notes of Dr. Kuno's?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_01:7",
    "jp": "あれは目くらましだと思います。",
-   "en": "",
+   "en": "I think those are a smokescreen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_01:8",
    "jp": "丑松さんや、久弥さんのときには\\n薬に毒を入れ、当たりを引くまで待ち、",
-   "en": "",
+   "en": "With Ushimatsu-san and Hisaya-san, poison was put in their medicine, and the killer waited for them to draw the unlucky dose.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_01:9",
    "jp": "洪禅さんのときには、英泉さんと\\nどちらが死んでも構わぬほどで、",
-   "en": "",
+   "en": "With Kozen-san, it hardly seemed to matter whether it was he or Eisen-san who died.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_01:10",
    "jp": "[x9]犯人の目的[/x]は別の所にあります。\\nそれさえわかれば……",
-   "en": "",
+   "en": "[x9]The killer's goal[/x] lies somewhere else. If only we knew what it was...",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

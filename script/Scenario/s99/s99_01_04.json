@@ -4,28 +4,28 @@
   {
    "id": "s99_01_04:2",
    "jp": "えー、あなたが寺田辰弥さん？\\nラヂオで言ってた。",
-   "en": "",
+   "en": "Um, so you're Tatsuya Terada-san? The one from the radio?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_04:3",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_01_04:4",
    "jp": "たしかラヂオではお父さんの名前も……",
-   "en": "",
+   "en": "If I remember right, the radio also gave your father's name...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_04:5",
    "jp": "父は[x9]寺田虎造[/x]です。",
-   "en": "",
+   "en": "My father is [x9]Torazo Terada[/x].",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

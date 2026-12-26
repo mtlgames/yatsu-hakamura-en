@@ -4,35 +4,35 @@
   {
    "id": "s99_06_10:7",
    "jp": "あの、警部……",
-   "en": "",
+   "en": "Excuse me, Inspector...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s99_06_10:8",
    "jp": "なんだい、川瀬君。",
-   "en": "",
+   "en": "What is it, Kawase-kun?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_06_10:12",
    "jp": "自分も心当たりがあるのです。\\nその帽子に。",
-   "en": "",
+   "en": "That cap rings a bell with me too, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s99_06_10:13",
    "jp": "本当か？",
-   "en": "",
+   "en": "Really?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_06_10:14",
    "jp": "久野は外出する際にいつも、\\n[x9]格子縞の鳥打帽[/x]をかぶっておりました。",
-   "en": "",
+   "en": "Sir! Whenever Kuno went out, he always wore a [x9]checked flat cap[/x].",
    "speaker": "川瀬",
    "box": "dialog"
   }

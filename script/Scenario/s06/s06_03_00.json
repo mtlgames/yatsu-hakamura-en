@@ -4,91 +4,91 @@
   {
    "id": "s06_03_00:0",
    "jp": "翌朝、田治見家",
-   "en": "",
+   "en": "The next morning, at the Tajimi house",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_00:2",
    "jp": "もう……朝か。\\n結局、一睡もできなかった。",
-   "en": "",
+   "en": "Morning... already? I didn't sleep a wink in the end.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_00:4",
    "jp": "おはようございます、金田一先生。\\n今朝の新聞です。",
-   "en": "",
+   "en": "Good morning, Kindaichi-sensei. Here's this morning's newspaper.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s06_03_00:6",
    "jp": "新聞を入手した。\\n「　七月十六日　報日新聞\\n　　　食糧局でもスト　」",
-   "en": "",
+   "en": "Obtained a newspaper: \"July 16, Honichi Shimbun - Food Bureau Strikes, Too\"",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_00:7",
    "jp": "私は地下のことなど\\nさっぱりわかりませんが、",
-   "en": "",
+   "en": "I don't know the first thing about what's under the house, but...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s06_03_00:8",
    "jp": "昨晩は小竹様が泣きながら\\n鎧武者が小梅様をさらったと、",
-   "en": "",
+   "en": "last night Kotake-sama was in tears, saying the armored warrior had carried off Koume-sama.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s06_03_00:9",
    "jp": "そう言っていたのは\\n存じています……",
-   "en": "",
+   "en": "That much I do know, Sensei...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s06_03_00:10",
    "jp": "木霊の辻？",
-   "en": "",
+   "en": "The Crossroads of Echoes?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s06_03_00:11",
    "jp": "そんな地名、\\n聞いたことありませんわ。",
-   "en": "",
+   "en": "Why, I've never heard of any such place.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s06_03_00:12",
    "jp": "え？　そ、そうなんですか？",
-   "en": "",
+   "en": "What? Oh, i-is that so?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s06_03_00:13",
    "jp": "そういうことは、私ではなく、\\n警察の方に聞いた方が",
-   "en": "",
+   "en": "But that sort of thing, Sensei... wouldn't it have been better to ask the police,",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s06_03_00:14",
    "jp": "良かったのではないでしょうか……",
-   "en": "",
+   "en": "instead of asking me?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s06_03_00:15",
    "jp": "あ、はい。\\n耳をすませばいいんですね？",
-   "en": "",
+   "en": "Oh, yes. I just have to listen closely, do I?",
    "speaker": "お島",
    "box": "dialog"
   },
@@ -109,7 +109,7 @@
   {
    "id": "s06_03_00:18",
    "jp": "……えっと……とくになにも\\n聞こえないようですが……",
-   "en": "",
+   "en": "...Let me see... I can't say I hear anything in particular...",
    "speaker": "お島",
    "box": "dialog"
   }

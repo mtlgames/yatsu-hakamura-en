@@ -4,273 +4,273 @@
   {
    "id": "s03_01_01:2",
    "jp": "昨日の新聞ですけど、福井の方で\\nたいへんな災害があったみたいですよ。",
-   "en": "",
+   "en": "It's yesterday's paper, but it looks like there was a terrible disaster over in Fukui.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:3",
    "jp": "ああ、これはどうも。",
-   "en": "",
+   "en": "Ah, thank you very much.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:4",
    "jp": "それより辰弥さんはどうしてます？",
-   "en": "",
+   "en": "More to the point, how is Tatsuya-san doing?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:5",
    "jp": "ああ、それなら手伝いに来た\\n西屋の若奥様とお出かけに。",
-   "en": "",
+   "en": "Oh, he's gone out with the young mistress of the House of the West. She came over to help.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:6",
    "jp": "若奥様というと……美也子さんですか？",
-   "en": "",
+   "en": "The young mistress... Would that be Miyako-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:7",
    "jp": "ええ、そうです。",
-   "en": "",
+   "en": "Yes, that's right.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:8",
    "jp": "なんでも「[x9]八つ墓明神[/x]を見たい」\\nと、辰弥さんが言い出したそうで。",
-   "en": "",
+   "en": "It seems it was Tatsuya-san's idea. He said he wanted to see the [x9]Eight Graves Shrine[/x].",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:9",
    "jp": "八つ墓明神……ですか。",
-   "en": "",
+   "en": "The Eight Graves Shrine... I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:10",
    "jp": "辰弥さんに来た警告状の文句、\\n濃茶の尼が言い触らしている言葉、",
-   "en": "",
+   "en": "The words of the warning letter sent to Tatsuya-san, what the Koicha nun keeps telling everyone,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:11",
    "jp": "そして、八つ墓村という村名の\\n元となった八つの墓がある場所か。",
-   "en": "",
+   "en": "and now the place with the eight graves that gave the village of Eight Graves its name...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:12",
    "jp": "ぼくもお島さんに場所を聞いて、\\n行ってみた方がいいだろうか？",
-   "en": "",
+   "en": "Maybe I should ask Oshima-san where it is, and go and see it myself?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:13",
    "jp": "金田一先生？　どうなさいました？",
-   "en": "",
+   "en": "Kindaichi-sensei? Is something the matter?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:14",
    "jp": "あ、いえ、少し考え事を。",
-   "en": "",
+   "en": "Oh, no, I was just thinking something over.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:15",
    "jp": "この村に深く関わりのある、\\n八つ墓明神か。",
-   "en": "",
+   "en": "So that's the Eight Graves Shrine, which has such deep ties to this village.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:16",
    "jp": "一度見ておいた方がいいだろうか。",
-   "en": "",
+   "en": "Perhaps I ought to go and see it for myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:17",
    "jp": "……ふむ。",
-   "en": "",
+   "en": "...Hmm.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:18",
    "jp": "……それほどのことではあるまい。\\n新聞でも読んで時間をつぶそう。",
-   "en": "",
+   "en": "...It can't be worth all that trouble. I'll read the newspaper and kill some time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:22",
    "jp": "ああ、辰弥さん、お帰りなさい。",
-   "en": "",
+   "en": "Ah, Tatsuya-san, welcome back.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:23",
    "jp": "金田一さん、\\nこちらバンカチの梅幸尼さんです。",
-   "en": "",
+   "en": "Kindaichi-san, this is Sister Baiko of Bankachi.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:26",
    "jp": "その……バンカチというのは？",
-   "en": "",
+   "en": "Um... What is Bankachi, exactly?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:27",
    "jp": "地名らしいですよ。",
-   "en": "",
+   "en": "It seems to be the name of a place.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:28",
    "jp": "なんでも姥ヶ市という地名が訛って\\nそう呼ばれる様になったそうです。",
-   "en": "",
+   "en": "I'm told the place was called Ubagaichi, and over time the name got slurred into Bankachi.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:29",
    "jp": "梅幸さんは、\\nそこの尼寺の院主なんですよ。",
-   "en": "",
+   "en": "Baiko-san is the head of the convent there.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:32",
    "jp": "慶勝院（けいしょういん）の梅幸\\nでございます。",
-   "en": "",
+   "en": "I am Baiko, of Keisho-in. It is a pleasure to meet you.",
    "speaker": "梅幸",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:33",
    "jp": "本日は初七日のお勤めの\\nお手伝いにまいりました。",
-   "en": "",
+   "en": "I have come today to help with the seventh-day memorial service.",
    "speaker": "梅幸",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:34",
    "jp": "や、や、や、どうも、\\n金田一耕助と申します。",
-   "en": "",
+   "en": "Oh! W-Well, how do you do? My name is Kosuke Kindaichi.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:35",
    "jp": "では、また後ほど。",
-   "en": "",
+   "en": "Well then, I'll see you later.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:36",
    "jp": "お島さん、その八つ墓明神は\\nどこにあるか教えてください。",
-   "en": "",
+   "en": "Oshima-san, please tell me where I can find this Eight Graves Shrine.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:37",
    "jp": "金田一先生もいらっしゃるんですか？\\nでしたら座敷を抜けて……",
-   "en": "",
+   "en": "Oh, are you going too, Kindaichi-sensei? Then you go through the parlor...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:38",
    "jp": "八つ墓明神はどうでした？",
-   "en": "",
+   "en": "How was the Eight Graves Shrine?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:39",
    "jp": "拝殿と八つの塚を見てきました。\\nいたって普通の神社でしたね。",
-   "en": "",
+   "en": "We saw the worship hall and the eight mounds. It was a perfectly ordinary shrine, I suppose.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:40",
    "jp": "あとは双生児杉もありました。\\n一本落雷で折れていて……",
-   "en": "",
+   "en": "The Twin Cedars were there, too. One of them had been struck by lightning and broken...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:41",
    "jp": "ちょうど、そこで梅幸尼さんと\\n会ったのでいっしょに帰ってきました。",
-   "en": "",
+   "en": "We happened to meet Sister Baiko there, so we all came back together.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:42",
    "jp": "バンカチと言うのは？",
-   "en": "",
+   "en": "What does Bankachi mean?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:43",
    "jp": "私も美也子さんにそう紹介されたので\\nどんな意味なのかは……。",
-   "en": "",
+   "en": "That's just how Miyako-san introduced her to me, so I'm not sure what it means...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:44",
    "jp": "バンカチというのは地名ですよ。",
-   "en": "",
+   "en": "Bankachi is the name of a place.",
    "speaker": "梅幸",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:45",
    "jp": "地名？",
-   "en": "",
+   "en": "A place?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:46",
    "jp": "ええ。私が院主をしております\\n慶勝院のあるところでございます。",
-   "en": "",
+   "en": "Yes. It is where you will find Keisho-in, the convent of which I am the head.",
    "speaker": "梅幸",
    "box": "dialog"
   },
   {
    "id": "s03_01_01:47",
    "jp": "ああ、なるほど。\\nありがとうございます。",
-   "en": "",
+   "en": "Ah, I see. Thank you very much.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

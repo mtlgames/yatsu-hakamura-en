@@ -4,91 +4,91 @@
   {
    "id": "s02_01_00:0",
    "jp": "昭和二十×年六月二十四日\\n神戸市内",
-   "en": "",
+   "en": "June 24, 194X. In the city of Kobe.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:1",
    "jp": "井川丑松毒殺から\\n二週間経過したある日",
-   "en": "",
+   "en": "One day, two weeks after the poisoning of Ushimatsu Ikawa.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:2",
    "jp": "久しぶりの神戸はいいものね。\\n羽を伸ばした気分だわ。",
-   "en": "",
+   "en": "How lovely to be back in Kobe after all this time! I feel quite free to enjoy myself.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:3",
    "jp": "買い物も、お芝居も、\\n田舎じゃ本当にままならないの。",
-   "en": "",
+   "en": "Shopping, the theater... One really can't do any of it in the country, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:4",
    "jp": "はあ……そうですか。",
-   "en": "",
+   "en": "Oh... Is that so?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:5",
    "jp": "どうしたの、辰弥さん、\\n浮かない顔をして。",
-   "en": "",
+   "en": "What's the matter, Tatsuya-san? You're looking so glum.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:6",
    "jp": "辰弥さんはあたしにつき合うのが\\nそんなにおいや？",
-   "en": "",
+   "en": "Do you dislike keeping me company as much as all that, Tatsuya-san?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:7",
    "jp": "とんでもありません。",
-   "en": "",
+   "en": "Oh no, not at all.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:8",
    "jp": "女の方といっしょに出かけるなんて\\n初めてのことですから、",
-   "en": "",
+   "en": "It's just that I've never been out with a lady before,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:9",
    "jp": "美也子さんの方が\\nつまらないのではないかと……",
-   "en": "",
+   "en": "so I was afraid that you might be the one who's bored, Miyako-san...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:10",
    "jp": "そんなの心配しなくて、よろしくてよ。\\n辰弥さんと出かけるのは楽しいわ。",
-   "en": "",
+   "en": "Oh, you needn't worry about that. I enjoy going out with you, Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:11",
    "jp": "そんな……からかわないでください。",
-   "en": "",
+   "en": "Oh... Please don't tease me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:12",
    "jp": "どうして？　本当のことよ。",
-   "en": "",
+   "en": "Why not? It's the truth, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -102,784 +102,784 @@
   {
    "id": "s02_01_00:14",
    "jp": "私も楽しいのですが……\\nその……",
-   "en": "",
+   "en": "I'm enjoying myself too, but... well...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:15",
    "jp": "早く八つ墓村へ行かなくても\\nよいのでしょうか？",
-   "en": "",
+   "en": "Shouldn't we be going to the Village of Eight Graves soon?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:16",
    "jp": "あら、なんで？",
-   "en": "",
+   "en": "Oh? Whatever for?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:17",
    "jp": "なんでって……\\nそのために僕を探していたんじゃ……",
-   "en": "",
+   "en": "What for...? But I thought that was why you were looking for me...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:18",
    "jp": "せっかく神戸まで出てきたのに、\\nすぐ帰るなんてもったいないわ。",
-   "en": "",
+   "en": "I've come all the way to Kobe. It would be such a waste to go straight home.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:19",
    "jp": "そ、そう、ですか……",
-   "en": "",
+   "en": "I-I suppose... so...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:20",
    "jp": "でも、辰弥さんがそう言うなら……\\nそうね……",
-   "en": "",
+   "en": "But if you say so, Tatsuya-san... Let me see...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:21",
    "jp": "明日の汽車で帰りましょう。",
-   "en": "",
+   "en": "Let's go home on tomorrow's train.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:22",
    "jp": "え！？　あ、明日ですか！？",
-   "en": "",
+   "en": "What!? T-Tomorrow!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:23",
    "jp": "もう……なにを驚いてるのよ……\\n早い方がいいんじゃなくって？",
-   "en": "",
+   "en": "Really, now... Why so surprised? Didn't you want to leave as soon as possible?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:24",
    "jp": "ええ、まあ。そうですけど……",
-   "en": "",
+   "en": "Well, yes, I suppose it is, but...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:25",
    "jp": "よしっ。そうと決まれば、\\n帰りの旅装が要るわね。",
-   "en": "",
+   "en": "Good! Then that's settled, and we'll need clothes for the journey home.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:26",
    "jp": "梅雨時だからレインコートでも\\n新調しようかしら。",
-   "en": "",
+   "en": "It's the rainy season, so I wonder if I should buy a new raincoat.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:27",
    "jp": "……え？\\nまだ買い物するのですか？",
-   "en": "",
+   "en": "...What? You're going to do more shopping?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:28",
    "jp": "もちろんよ。せっかくだから、\\n辰弥さんもつき合ってくださいな。",
-   "en": "",
+   "en": "But of course. And while we're at it, do come along with me, Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:29",
    "jp": "あたし、辰弥さんのお洋服を\\n見立てて差し上げてよ。",
-   "en": "",
+   "en": "I'll pick out some clothes for you, Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:30",
    "jp": "そんな……私の服なんて、\\nなにを着ても似合いませんから。",
-   "en": "",
+   "en": "Oh, please... Don't trouble about my clothes. Nothing I wear ever suits me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:31",
    "jp": "なにをおっしゃるの。",
-   "en": "",
+   "en": "Why, what a thing to say!",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:32",
    "jp": "せっかく東屋の跡取り息子として\\n故郷に凱旋するのだから、",
-   "en": "",
+   "en": "You're going home in triumph, you know, as the son and heir of the House of the East,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:33",
    "jp": "恥ずかしくないような、\\nりっぱな旅装にしましょうよ。",
-   "en": "",
+   "en": "so let's find you a splendid traveling outfit that you needn't be ashamed of.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:34",
    "jp": "ぜんぶ、あたしにまかせてくださいな。\\nさあ、行きますわよ。",
-   "en": "",
+   "en": "Just leave everything to me. Come along, off we go!",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:35",
    "jp": "あ、美也子さん、待ってください。",
-   "en": "",
+   "en": "Oh, Miyako-san, please wait.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:36",
    "jp": "昭和二十×年六月二十五日\\n神戸・三宮駅",
-   "en": "",
+   "en": "June 25, 194X. Sannomiya Station, Kobe.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:39",
    "jp": "結局、警察の嘱託医が、丑松さんの\\n遺体を解剖したところ、",
-   "en": "",
+   "en": "So in the end, when the police surgeon performed the autopsy on Ushimatsu-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:40",
    "jp": "胃の中からカプセルが溶解した\\nゼラチンを発見したそうですね。",
-   "en": "",
+   "en": "he found gelatin from a dissolved capsule in the stomach, I hear.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:41",
    "jp": "おまけに丑松さんを殺した毒物は\\n非常に激しく舌を刺すもので、",
-   "en": "",
+   "en": "What's more, the poison that killed Ushimatsu-san stings the tongue so badly",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:42",
    "jp": "尋常な手段ではとても\\n服用させられないとか｡",
-   "en": "",
+   "en": "that you'd never get anyone to swallow it by ordinary means, they say.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:43",
    "jp": "カプセルに毒物が入っていたと見て\\n間違いなかろう、とのことでした。",
-   "en": "",
+   "en": "They told me there's hardly any doubt that the poison was in the capsule.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:44",
    "jp": "おそらく犯人は遠く八つ墓村で、",
-   "en": "",
+   "en": "Most likely the killer was far away in the Village of Eight Graves,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:45",
    "jp": "丑松さんの喘息の薬を\\n毒にすり替えたんでしょうな。",
-   "en": "",
+   "en": "and switched Ushimatsu-san's asthma medicine for poison there.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:46",
    "jp": "金田一先生には、ほんとうに\\nなんとお礼を言って良いやら……",
-   "en": "",
+   "en": "I really don't know how to thank you, Kindaichi-sensei...",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:47",
    "jp": "いや、それは……ははは。",
-   "en": "",
+   "en": "Oh, no, I... Ha ha ha.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:48",
    "jp": "お礼なら美也子さんに言ってください。",
-   "en": "",
+   "en": "If you want to thank someone, please thank Miyako-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:49",
    "jp": "彼女が、丑松さんの喘息と薬のことを\\n八つ墓村では誰一人知らぬ者は無いと、",
-   "en": "",
+   "en": "She testified that everyone in Eight Graves knew about Ushimatsu-san's asthma",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:50",
    "jp": "そう証言してくれたおかげです。",
-   "en": "",
+   "en": "and the medicine he took for it. Thanks to her testimony,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:51",
    "jp": "これで辰弥さんのみならず、\\n現場にいたわれわれも無事、",
-   "en": "",
+   "en": "Tatsuya-san and the rest of us who were there",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:52",
    "jp": "嫌疑の外におかれることに\\nなったんですからね。",
-   "en": "",
+   "en": "are now safely above suspicion, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:53",
    "jp": "たしかに美也さんのおかげですな。\\nははは。どうです、金田一先生。",
-   "en": "",
+   "en": "Yes, we do have Miya-san to thank. Ha ha ha. So, what do you say, Kindaichi-sensei?",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:54",
    "jp": "彼女、旦那さんを亡くしていて、\\nつまりは陽気な寡婦でしてね。",
-   "en": "",
+   "en": "She's lost her husband. In other words, she's a merry widow, you see.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:55",
    "jp": "目下、よい候補者を物色中というから\\n先生も手を挙げて見ちゃどうです？",
-   "en": "",
+   "en": "I hear she's looking over the likely candidates just now. Why not put your hand up too, Sensei?",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:57",
    "jp": "あ、や、や、や、ぼくなんてとても……",
-   "en": "",
+   "en": "Oh, n-n-no, someone like me could never...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:59",
    "jp": "幸い、金田一先生は、美也さんの\\nお義兄さんとも親しい事ですし……",
-   "en": "",
+   "en": "Luckily, you're on good terms with Miya-san's brother-in-law too, Kindaichi-sensei...",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:60",
    "jp": "美也子さんのお義兄さん？",
-   "en": "",
+   "en": "Miyako-san's brother-in-law?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:61",
    "jp": "野村荘吉ですよ。\\nひょっとしてご存知なかったんですか？",
-   "en": "",
+   "en": "Sokichi Nomura, of course. Don't tell me you didn't know?",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:62",
    "jp": "そうだったんですか！\\n全く知りませんでしたよ。",
-   "en": "",
+   "en": "Is that so! I had no idea at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:63",
    "jp": "ああいう活発で知的な女性もいるから\\n八つ墓村も馬鹿にはならないでしょう？",
-   "en": "",
+   "en": "With a lively, clever woman like that in it, you can't look down on the Village of Eight Graves, can you?",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:64",
    "jp": "もっとも彼女は東京へ行っていて\\n八つ墓村に来たのは終戦の年だから",
-   "en": "",
+   "en": "Mind you, she used to be in Tokyo. She only came to the Village of Eight Graves the year the war ended,",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:65",
    "jp": "まだ足かけ四年ぐらいですがね。",
-   "en": "",
+   "en": "so this is only her fourth year there.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:66",
    "jp": "ところで、その美也子さんはどこです？",
-   "en": "",
+   "en": "By the way, where is Miyako-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:71",
    "jp": "遅いですね……。\\nここで待ち合わせているのですが。",
-   "en": "",
+   "en": "They're late... This is where we agreed to meet.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:72",
    "jp": "女性の身支度は時間がかかると\\n言いますからね。しょうがないです。",
-   "en": "",
+   "en": "They do say it takes a lady time to get ready. We'll just have to be patient.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:73",
    "jp": "それより、先生。\\n例の件、考えていただけましたか？",
-   "en": "",
+   "en": "More to the point, Sensei, have you thought over that matter we discussed?",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:74",
    "jp": "ええ、まぁ。こうなった以上、\\nやむをえんでしょう。",
-   "en": "",
+   "en": "Well, yes. Now that things have come to this, I don't suppose I have much choice.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:75",
    "jp": "それに探偵として、このまま\\n引き下がる訳にもいきませんからね。",
-   "en": "",
+   "en": "Besides, as a detective, I can't very well back out now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:76",
    "jp": "おお、ありがとうございます。\\nきっと辰弥くんも喜びます。",
-   "en": "",
+   "en": "Oh, thank you so much. Tatsuya-kun will be delighted, I'm sure.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:77",
    "jp": "それにしても遅いですね……。",
-   "en": "",
+   "en": "They really are late, though...",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:78",
    "jp": "ちょっとその辺りを探してきます。",
-   "en": "",
+   "en": "I'll just go and look for them around here.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:81",
    "jp": "美也さんが来ていなければ\\nどうなっていた事やら……",
-   "en": "",
+   "en": "If Miya-san hadn't come, I hate to think where we'd be now...",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:82",
    "jp": "いや、面目ない……",
-   "en": "",
+   "en": "Yes, I'm thoroughly ashamed of myself...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:110",
    "jp": "諏訪さんは、辰弥さんが\\n心配でたまらないみたいだ。",
-   "en": "",
+   "en": "Suwa-san seems to be worried sick about Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:111",
    "jp": "諏訪さん自身が、面倒見のよい\\n性格というのもあるだろうが……",
-   "en": "",
+   "en": "I suppose it's partly that Suwa-san is the sort of man who likes to look after people...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:112",
    "jp": "おそらく、辰弥さん自身の境遇を聞いて\\n同情せずにはいられないのだろう。",
-   "en": "",
+   "en": "But most likely, having heard what Tatsuya-san has been through, he can't help feeling for him.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:114",
    "jp": "ああ、辰弥さん。\\nお待ちしていました。",
-   "en": "",
+   "en": "Ah, Tatsuya-san. We've been expecting you.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:115",
    "jp": "遅くなってすみません。\\n準備に手間取ったもので……",
-   "en": "",
+   "en": "I'm sorry I'm late. It took me longer than I thought to get ready...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:116",
    "jp": "見知らぬ土地へ行くのですからね。\\nやむをえませんよ。",
-   "en": "",
+   "en": "Well, you're going to a place you've never seen. It's only natural.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:117",
    "jp": "金田一さん、諏訪さんは？",
-   "en": "",
+   "en": "Kindaichi-san, where is Suwa-san?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:118",
    "jp": "あぁ、いましがた、お二人を探しに……",
-   "en": "",
+   "en": "Ah, he just went off to look for the two of you...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:119",
    "jp": "入れ違いでしたか。",
-   "en": "",
+   "en": "We must have just missed each other.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:120",
    "jp": "ところで、金田一さん。私の依頼は、\\n引き受けてもらえるのでしょうか。",
-   "en": "",
+   "en": "By the way, Kindaichi-san, about my request... Will you be able to take it on?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:121",
    "jp": "ええ、八つ墓村までお供しましょう。",
-   "en": "",
+   "en": "Yes, I'll go with you to the Village of Eight Graves.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:122",
    "jp": "あの奇妙な警告状に\\n井川老人の不可解な死。",
-   "en": "",
+   "en": "There's that strange warning letter, and old Ikawa-san's baffling death.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:123",
    "jp": "また老人を殺した犯人が\\n八つ墓村にいるかも知れない。",
-   "en": "",
+   "en": "And the one who killed the old man may be in the Village of Eight Graves.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:124",
    "jp": "そんな状況で、あなただけ\\n八つ墓村に行かせるわけには……",
-   "en": "",
+   "en": "With things as they are, I can't very well let you go to the Village of Eight Graves alone...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:125",
    "jp": "金田一さん、ありがとうございます。\\nこれで安心です。",
-   "en": "",
+   "en": "Thank you, Kindaichi-san. That sets my mind at ease.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:127",
    "jp": "辰弥さん、それじゃまるであたしが\\n頼りにならないみたいじゃありません？",
-   "en": "",
+   "en": "Why, Tatsuya-san, anyone would think you couldn't count on me!",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:128",
    "jp": "あたしというものがいることを\\n忘れないでちょうだい。",
-   "en": "",
+   "en": "Please don't forget that you have me.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:129",
    "jp": "美也子さん……",
-   "en": "",
+   "en": "Miyako-san...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:130",
    "jp": "美也子さんの印象がちがってみえる。\\n……そうか、新しい服か。",
-   "en": "",
+   "en": "Miyako-san looks different somehow. ...Oh, I see, new clothes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:135",
    "jp": "ところで、金田一さん。\\n私の依頼、引き受けてくれるのですか？",
-   "en": "",
+   "en": "By the way, Kindaichi-san, about my request... Are you going to take it on?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:140",
    "jp": "……信用してよろしいのですね。",
-   "en": "",
+   "en": "...I can trust you, then, can't I?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:142",
    "jp": "あ、はい……\\n信用してください。",
-   "en": "",
+   "en": "Ah, yes... Please trust me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:145",
    "jp": "あら、金田一さんもいらっしゃるの。\\n期待してますわ。",
-   "en": "",
+   "en": "Oh, are you coming too, Kindaichi-san? I shall expect great things of you.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:146",
    "jp": "でも、あたしというものがいることも\\n忘れないでちょうだい。",
-   "en": "",
+   "en": "But please don't forget that he has me, too.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:149",
    "jp": "二人とも神戸で旅装を整えたのか。\\nこりゃまた、ずいぶんりっぱな[x9]服装[/x]だ。",
-   "en": "",
+   "en": "So they both got their traveling clothes in Kobe. One [x9]outfit[/x] as fine as the other!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:150",
    "jp": "あたし、これで強いのよ。\\n負けるの大きらい。",
-   "en": "",
+   "en": "I'm stronger than I look, you know. I simply hate to lose.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:151",
    "jp": "男にも、誰にも負けやしないわ。\\nあたしがついてるから安心して。",
-   "en": "",
+   "en": "I won't be beaten by a man, or by anyone. I'm with you, so don't you worry.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:152",
    "jp": "……はい。",
-   "en": "",
+   "en": "...All right.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:153",
    "jp": "とにかく、あまり\\nくよくよしない方がいいわ。",
-   "en": "",
+   "en": "In any case, it's better not to brood too much.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:154",
    "jp": "こういうのは、なるようにしか\\nならないんだから。",
-   "en": "",
+   "en": "With this sort of thing, what will be will be, after all.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:155",
    "jp": "ね？",
-   "en": "",
+   "en": "Isn't that so?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:156",
    "jp": "心強いです、美也子さん。",
-   "en": "",
+   "en": "That's very reassuring, Miyako-san.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:157",
    "jp": "あと、ありがとうございます。\\n旅の準備からぜんぶしてくれて。",
-   "en": "",
+   "en": "And thank you for everything, even getting me ready for the journey.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:158",
    "jp": "さ、二人ともそろそろ行かないと\\n汽車に遅れるわ。",
-   "en": "",
+   "en": "Come, you two, we'd better be going, or we'll miss our train.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:159",
    "jp": "辰弥さん、行くわよ。",
-   "en": "",
+   "en": "Let's go, Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:160",
    "jp": "金田一さん、行きましょう。",
-   "en": "",
+   "en": "Shall we go, Kindaichi-san?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:162",
    "jp": "先に行ってください。\\nぼくは、ちょっと用事が。",
-   "en": "",
+   "en": "Please go on ahead. There's a little something I have to do.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:163",
    "jp": "わかりました。\\n汽車に乗って待ってます。",
-   "en": "",
+   "en": "All right. We'll wait for you on the train.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:166",
    "jp": "山陽線から伯備線で数時間。\\nさらにバスで一時間というからな。",
-   "en": "",
+   "en": "Several hours by the San'yo Line and then the Hakubi Line, and another hour by bus, they say.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:168",
    "jp": "店員さん。\\nそこの新聞、一部ね。",
-   "en": "",
+   "en": "Excuse me, miss. One of those newspapers, please.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:169",
    "jp": "はい、一円五十銭。",
-   "en": "",
+   "en": "Here you are. That's 1 yen 50 sen.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:171",
    "jp": "新聞を入手した。\\n「　六月二十五日　報日新聞\\n　　　ソ連、ベルリンを封鎖　」",
-   "en": "",
+   "en": "Obtained a newspaper: \"June 25, Honichi Shimbun - Soviets Blockade Berlin\"",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:172",
    "jp": "それにしても、辰弥さんも美也子さんも\\n素敵な洋装ですな。",
-   "en": "",
+   "en": "I must say, you both look splendid in Western clothes, Tatsuya-san and Miyako-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:173",
    "jp": "みんな美也子さんが整えてくれて。\\nなんてお礼したらいいか。",
-   "en": "",
+   "en": "Miyako-san arranged it all for me. I don't know how to thank her.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:174",
    "jp": "何も心配することないのよ。",
-   "en": "",
+   "en": "You needn't worry about a thing, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:175",
    "jp": "あなたの大伯母さまがたから\\nあずかってきたお金ですもの。",
-   "en": "",
+   "en": "The money was entrusted to me by your great-aunts, after all.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:176",
    "jp": "いい、辰弥さん。田舎では\\n第一印象が何より大切なのよ。",
-   "en": "",
+   "en": "Now listen, Tatsuya-san. In the country, first impressions matter more than anything.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:177",
    "jp": "こちらがへりくだっていたら、\\n図に乗って馬鹿にするわ。",
-   "en": "",
+   "en": "If you act humble, they'll take advantage of it and make a fool of you.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:178",
    "jp": "服装にしろ態度にしろ、\\nハッタリをきかさなきゃだめなのよ。",
-   "en": "",
+   "en": "In your clothes and in your manner, you simply must put up a bold front.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:179",
    "jp": "あなた、おどおどしてちゃだめよ。",
-   "en": "",
+   "en": "You mustn't be so timid, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:180",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:181",
    "jp": "や、これは……参りましたな。\\nぼくはどれも自信がない。",
-   "en": "",
+   "en": "Oh dear... That puts me in a fix. I'm afraid I fail on every count.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:182",
    "jp": "金田一さんは……",
-   "en": "",
+   "en": "As for you, Kindaichi-san...",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -893,70 +893,70 @@
   {
    "id": "s02_01_00:184",
    "jp": "こ、こ、こんな服装や態度で\\nおどおどしてはだめですかね？",
-   "en": "",
+   "en": "D-D-Do you think I'll pass, dressed like this, with my manners and my nerves?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:185",
    "jp": "金田一さんなら……\\nなんとかなるわよ……たぶん。",
-   "en": "",
+   "en": "In your case, Kindaichi-san... you'll manage somehow... perhaps.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:186",
    "jp": "村の東屋と西屋、田治見家と野村家の\\n共通のお客様だから。",
-   "en": "",
+   "en": "You're a guest of both families, Tajimi and Nomura, the House of the East and the House of the West.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:187",
    "jp": "……よかった。",
-   "en": "",
+   "en": "...What a relief.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:190",
    "jp": "それにひきかえ、こんな格好で同行して\\n大丈夫なんですかね……",
-   "en": "",
+   "en": "And then look at me. Will it be all right for me to go with you dressed like this...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:191",
    "jp": "大丈夫だと…思いますけど……",
-   "en": "",
+   "en": "I'm sure... it'll be all right... I suppose...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:192",
    "jp": "面目ない。",
-   "en": "",
+   "en": "I'm ashamed of myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:193",
    "jp": "店員さん、ぼくの服装はどうかね？",
-   "en": "",
+   "en": "Excuse me, miss, what do you think of my clothes?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:194",
    "jp": "突然、そんな事きかれましても……\\nどう、お答えしてよいものか。",
-   "en": "",
+   "en": "Oh, asking me that out of the blue... I really don't know what to say.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:195",
    "jp": "そ、そりゃ、そうですよね。\\n変な質問をして、すみません……",
-   "en": "",
+   "en": "N-No, of course you don't. I'm sorry for asking such a strange question...",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

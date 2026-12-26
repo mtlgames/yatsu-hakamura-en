@@ -4,56 +4,56 @@
   {
    "id": "s99_08_14:2",
    "jp": "……ふん。",
-   "en": "",
+   "en": "...Hmph.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_08_14:3",
    "jp": "面白いお話ね。",
-   "en": "",
+   "en": "What an interesting story.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_08_14:4",
    "jp": "でもあなたの憶測の域を\\n出てはいないわ。",
-   "en": "",
+   "en": "But it's still nothing more than guesswork on your part.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_08_14:5",
    "jp": "推理通りなら\\n私でも犯行が可能だったというだけね。",
-   "en": "",
+   "en": "If your reasoning is right, it only means that I could have done it too.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_08_14:6",
    "jp": "私が犯人だという証拠には\\nならないわ。",
-   "en": "",
+   "en": "It's no proof that I'm the killer.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_08_14:7",
    "jp": "ええ、もちろんです。\\n重々承知しています。",
-   "en": "",
+   "en": "Yes, of course. I'm perfectly well aware of that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_14:8",
    "jp": "だからこそ、ぼくも\\n犯人がだれなのか迷ったのです。",
-   "en": "",
+   "en": "That's exactly why I, too, was unsure who the killer was.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_14:9",
    "jp": "警察も[x9]里村慎太郎[/x]さんが犯人だと\\n思っているようですしね。",
-   "en": "",
+   "en": "The police also seem to believe the killer is [x9]Shintaro Satomura[/x]-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

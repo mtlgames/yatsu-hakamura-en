@@ -4,28 +4,28 @@
   {
    "id": "s99_01_05:2",
    "jp": "父は寺田虎造です。",
-   "en": "",
+   "en": "My father is Torazo Terada.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_01_05:3",
    "jp": "ああ、そうでした。そうでした。\\n寺田虎造さんのご長男でしたね。",
-   "en": "",
+   "en": "Ah, that's it, that's it. You're the eldest son of Torazo Terada-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_05:4",
    "jp": "はい。そうなのですが……",
-   "en": "",
+   "en": "Yes. That's true, but...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_01_05:5",
    "jp": "実はその人は本当の父ではないのです。\\n私は[x9]母の連れ子[/x]でした。",
-   "en": "",
+   "en": "To tell the truth, he isn't my real father. I was [x9]my mother's child[/x] from before they married.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

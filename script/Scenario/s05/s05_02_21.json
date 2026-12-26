@@ -4,665 +4,665 @@
   {
    "id": "s05_02_21:0",
    "jp": "こ、こ、これは！",
-   "en": "",
+   "en": "W-W-What's this!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:1",
    "jp": "わしが来たときには\\nすでに死んでました。",
-   "en": "",
+   "en": "She was already dead when I got here.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:2",
    "jp": "死因は？",
-   "en": "",
+   "en": "What was the cause of death?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:3",
    "jp": "絞殺です。\\nさきほど新居先生に診てもらいました。",
-   "en": "",
+   "en": "Strangulation. I had Dr. Arai examine her just now.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:4",
    "jp": "え？　絞殺？",
-   "en": "",
+   "en": "What? Strangled?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:5",
    "jp": "そうです。おそらく手ぬぐいで首を\\n絞められたのではないかと。",
-   "en": "",
+   "en": "Quite so. Most likely she was strangled with a hand towel, we think.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:6",
    "jp": "そして、死亡推定時刻は昨晩、\\n午後十二時頃となっております。",
-   "en": "",
+   "en": "And the estimated time of death is around 12 o'clock last night.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:7",
    "jp": "十二時……？",
-   "en": "",
+   "en": "12 o'clock...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:8",
    "jp": "確か昨晩、濃茶の尼寺の方向から\\n慎太郎さんが降りてきたのが……",
-   "en": "",
+   "en": "Last night, when Shintaro-san came down from the direction of the Koicha nun's hermitage...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:9",
    "jp": "十二時頃だったはずだ……",
-   "en": "",
+   "en": "I'm sure it was around 12 o'clock...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:10",
    "jp": "いや、しかし……",
-   "en": "",
+   "en": "No, but still...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:11",
    "jp": "十二時ですが、\\nそれが、なにか？",
-   "en": "",
+   "en": "12 o'clock, yes. Does that mean something to you?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:12",
    "jp": "いえ、なんでもありません。",
-   "en": "",
+   "en": "No, it's nothing.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:15",
    "jp": "……しかし、今回は毒殺ではない\\nというのが気にかかりますね。",
-   "en": "",
+   "en": "...Still, it bothers me that it wasn't poison this time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:16",
    "jp": "ええ、同感です。",
-   "en": "",
+   "en": "Yes, I feel the same.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:18",
    "jp": "神戸の諏訪法律事務所で殺された\\n井川丑松老人のときは、",
-   "en": "",
+   "en": "When old Ushimatsu Ikawa-san was murdered at the Suwa Law Office in Kobe,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:19",
    "jp": "喘息の薬のひとつに\\n毒が仕込まれていました。",
-   "en": "",
+   "en": "the poison had been planted in one dose of his asthma medicine.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:20",
    "jp": "次に東屋で殺された\\n田治見久弥ですが、",
-   "en": "",
+   "en": "Next was Hisaya Tajimi, murdered at the House of the East.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:21",
    "jp": "同じように、持病の肺病の薬に\\n毒が仕込まれていました。",
-   "en": "",
+   "en": "In the same way, poison had been planted in the medicine for his chronic lung disease.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:22",
    "jp": "そして一昨日。\\n法要に来た洪禅和尚が、",
-   "en": "",
+   "en": "Then, the day before yesterday, Abbot Kozen came for the memorial service,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:23",
    "jp": "本膳に入れられた毒で\\n殺害され、",
-   "en": "",
+   "en": "and was killed by poison in the food on his formal tray.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:24",
    "jp": "昨日はバンカチの慶勝院で\\n梅幸尼が、",
-   "en": "",
+   "en": "Yesterday, at Keisho-in in Bankachi, it was Sister Baiko.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:25",
    "jp": "東屋から届けられた会席膳で\\n同じように毒殺されています。",
-   "en": "",
+   "en": "She too ate poisoned food from a banquet tray sent over from the House of the East.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:26",
    "jp": "にも関わらず、\\n濃茶の尼は絞殺された。",
-   "en": "",
+   "en": "And yet the Koicha nun was strangled.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:27",
    "jp": "ええ。[x9]手ぬぐい[/x]のようなものによる\\n絞殺です。",
-   "en": "",
+   "en": "Quite so. Strangled with something like a [x9]hand towel[/x].",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:28",
    "jp": "そして、今までの殺人と\\n異なる点がもうひとつありますね。",
-   "en": "",
+   "en": "And there's one more point where this differs from the murders so far.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:29",
    "jp": "もうひとつ？",
-   "en": "",
+   "en": "One more?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:30",
    "jp": "メモです。梅幸尼と対になっていたのに\\n殺されているんです。",
-   "en": "",
+   "en": "The memo. She was paired with Sister Baiko, and yet she's been killed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:31",
    "jp": "た、たしかに。",
-   "en": "",
+   "en": "Y-You're right.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:32",
    "jp": "これまでは一組の名前の\\n片方だけが殺されていました。",
-   "en": "",
+   "en": "Until now, only one person in each pair on the list had been killed.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:33",
    "jp": "それなのに、梅幸尼と濃茶の尼と\\n二人続けて殺された。",
-   "en": "",
+   "en": "And yet Sister Baiko and the Koicha nun were both killed, one after the other.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:34",
    "jp": "いったいどうなっているんです？",
-   "en": "",
+   "en": "What in heaven's name is going on?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:35",
    "jp": "別の犯人の犯行か？\\nそれとも同一犯なのか？",
-   "en": "",
+   "en": "Is it the work of a different killer? Or is it the same one?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:36",
    "jp": "どう思います、金田一さん。",
-   "en": "",
+   "en": "What do you think, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:37",
    "jp": "まあまあ、警部。\\n結論を焦らずに。",
-   "en": "",
+   "en": "Now, now, Inspector. Let's not jump to conclusions.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:38",
    "jp": "現場に他の手がかりは\\nなかったのですか？",
-   "en": "",
+   "en": "Were there no other clues at the scene?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:39",
    "jp": "手がかり……いや、\\n特に変わったものは見当たらず……",
-   "en": "",
+   "en": "Clues... No, we found nothing out of the ordinary...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:40",
    "jp": "噂通り、庵室の中は\\n[x9]盗品[/x]の山でしたね。",
-   "en": "",
+   "en": "Just as the rumors said, the hermitage was piled high with [x9]stolen goods[/x].",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:41",
    "jp": "やっかいな盗癖というが、\\n村の人間もよく我慢したもんですよ。",
-   "en": "",
+   "en": "A troublesome case of light fingers, but it's a wonder the villagers put up with it so long.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:44",
    "jp": "おお、金田一さん、待ちかねましたよ。",
-   "en": "",
+   "en": "Well, Kindaichi-san! I thought you'd never get here!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:45",
    "jp": "……で、久野の家で\\nなにかわかりましたか？",
-   "en": "",
+   "en": "...So, did you learn anything at Kuno's house?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:46",
    "jp": "さて、どこから調査したものか……",
-   "en": "",
+   "en": "Now then, where shall I start looking...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:48",
    "jp": "ぼくはちょっと[x9]久野医師宅へ[/x]\\n行ってみます。",
-   "en": "",
+   "en": "I'm just going [x9]to Dr. Kuno's house[/x] for a bit.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:49",
    "jp": "金田一さん、ここはどうするんです？",
-   "en": "",
+   "en": "Kindaichi-san, what do we do about this place?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:50",
    "jp": "あちらを調べたら、また戻ってきます。\\nそれまで現場を保持してください。",
-   "en": "",
+   "en": "I'll be back once I've looked around over there. Please keep the scene as it is until then.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:51",
    "jp": "……あなたのことだから、\\nなにか考えがあるんでしょう。",
-   "en": "",
+   "en": "...Knowing you, I expect you have something in mind.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:52",
    "jp": "わかりました。\\nここで待っています。",
-   "en": "",
+   "en": "Very well. I'll wait here.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:53",
    "jp": "[x9]濃茶の尼寺へ[/x]尋問のお手伝いに\\n来たはずが、こんなことになるとは。",
-   "en": "",
+   "en": "I came [x9]to the hermitage[/x] of the Koicha nun to help question her. I never expected this.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:54",
    "jp": "で、金田一さんはどう思います？",
-   "en": "",
+   "en": "So, what do you make of it, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:55",
    "jp": "濃茶の尼の首を絞めた\\n手ぬぐいはどこに？",
-   "en": "",
+   "en": "Where is the hand towel the Koicha nun was strangled with?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:56",
    "jp": "現場には残されていませんでした。\\n犯人が持ち去ったんでしょう。",
-   "en": "",
+   "en": "It wasn't left at the scene. The killer must have taken it away.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:57",
    "jp": "盗品？",
-   "en": "",
+   "en": "Stolen goods?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:58",
    "jp": "盗品というより、がらくたの山ですよ。\\nろくなものがありゃあしません。",
-   "en": "",
+   "en": "More a mountain of junk than stolen goods. There's nothing decent in it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:59",
    "jp": "口のかけた土瓶だの、\\n柄の取れたひしゃくだの、",
-   "en": "",
+   "en": "A teapot with a chipped spout, a ladle with no handle,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:60",
    "jp": "たくあん石まで出てきました。",
-   "en": "",
+   "en": "even a stone for pressing pickles turned up.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:61",
    "jp": "ひどいもんですね。",
-   "en": "",
+   "en": "How dreadful.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:62",
    "jp": "久野医師宅の離れには\\nかなりの[x9]蔵書[/x]がありました。",
-   "en": "",
+   "en": "There was quite a [x9]book collection[/x] in the annex of Dr. Kuno's house.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:63",
    "jp": "読書家ですね、彼は。",
-   "en": "",
+   "en": "He's a great reader, that man.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:64",
    "jp": "ここには本どころか教典すら\\nろくに残っていませんでしたよ。",
-   "en": "",
+   "en": "There was hardly so much as a sutra left in this place, never mind books.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:65",
    "jp": "にわか尼と村人からばかにされても、\\n自業自得ですな。",
-   "en": "",
+   "en": "The villagers call her an \"instant nun.\" Well, she brought that on herself, I'd say.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:66",
    "jp": "濃茶の尼の[x9]布団[/x]は\\nどんな状態でしたか？",
-   "en": "",
+   "en": "What state was the Koicha nun's [x9]bedding[/x] in?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:67",
    "jp": "必死で抵抗したらしく\\nかなり乱れていました。",
-   "en": "",
+   "en": "Badly tossed about. She seems to have fought for her life.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:68",
    "jp": "寝込みをおそわれ抗ったが、\\n力およばなかったんでしょう。",
-   "en": "",
+   "en": "She was attacked in her sleep and struggled, but she wasn't strong enough, I suppose.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:69",
    "jp": "文机にはなにか入ってませんかね？",
-   "en": "",
+   "en": "Is there anything in the writing desk, I wonder?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:70",
    "jp": "[x9]文机[/x]？\\nそんなものはないですが……",
-   "en": "",
+   "en": "A [x9]writing desk[/x]? There's nothing of the kind here...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:71",
    "jp": "と、すいません。\\nぼくのカンチガイです。",
-   "en": "",
+   "en": "Oh, I'm sorry. My mistake.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:72",
    "jp": "[x9]ポケット日記[/x]ですが、\\n久野先生の家にはありませんでした。",
-   "en": "",
+   "en": "About the [x9]pocket diary[/x]... It wasn't in Dr. Kuno's house.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:73",
    "jp": "自分が不利になる証拠ですからな。\\n持ち去ったか、隠滅したんでしょう。",
-   "en": "",
+   "en": "Well, it's evidence against him. He'll have taken it with him or destroyed it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:74",
    "jp": "久野夫人によると、ポケット日記は\\n盗まれたカバンに入れていたと……",
-   "en": "",
+   "en": "According to Mrs. Kuno, the pocket diary was in the bag that was stolen...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:75",
    "jp": "カバン？",
-   "en": "",
+   "en": "Bag?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:76",
    "jp": "どうかしましたか？",
-   "en": "",
+   "en": "Is something the matter?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:77",
    "jp": "ちょっとここで待っていてください。",
-   "en": "",
+   "en": "Wait here a moment, would you?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:79",
    "jp": "警部、急に血相を変えて\\nどうしたのだろう？",
-   "en": "",
+   "en": "The Inspector went quite pale all of a sudden. What's come over him?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:81",
    "jp": "その盗まれたカバンというのは\\nもしかしてこの[x9]中折れカバン[/x]ですかね？",
-   "en": "",
+   "en": "That stolen bag, now... Could it be this [x9]folding bag[/x], by any chance?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:84",
    "jp": "このカバンは？",
-   "en": "",
+   "en": "Where did this bag come from?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:85",
    "jp": "濃茶の尼の庵室で見つけたんです。\\n盗品の中にまじっていました。",
-   "en": "",
+   "en": "We found it in the Koicha nun's hermitage. It was in among the stolen goods.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:86",
    "jp": "金田一さん、すみませんが\\n久野夫人に確認してくれませんかね。",
-   "en": "",
+   "en": "Kindaichi-san, I hate to ask, but would you check it with Mrs. Kuno for me?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:87",
    "jp": "増援が来るまで、\\nわしはここをはなれられんので。",
-   "en": "",
+   "en": "I can't leave this place until the reinforcements get here, you see.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:88",
    "jp": "わかりました。",
-   "en": "",
+   "en": "I understand.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:90",
    "jp": "例の[x9]中折れカバン[/x]の件ですが……",
-   "en": "",
+   "en": "About that [x9]folding bag[/x]...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:91",
    "jp": "久野夫人に確認していただけましたか？",
-   "en": "",
+   "en": "Did you check it with Mrs. Kuno?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:92",
    "jp": "いえ、まだです。",
-   "en": "",
+   "en": "No, not yet.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:93",
    "jp": "忘れず確認しておいてくださいよ。",
-   "en": "",
+   "en": "Don't forget to check it with her, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:94",
    "jp": "[x9]濃茶の尼寺へ[/x]来たんですが、\\nここがそうですよね？",
-   "en": "",
+   "en": "I've come [x9]to the hermitage[/x] of the Koicha nun. This is the place, isn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:95",
    "jp": "金田一さん、何をいっているんです？\\n当たり前の事を言わないでください。",
-   "en": "",
+   "en": "What are you talking about, Kindaichi-san? That goes without saying!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:96",
    "jp": "す、すみません。",
-   "en": "",
+   "en": "S-Sorry.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:98",
    "jp": "いましがた来たばかりなのに何を\\nおっしゃっているんです。",
-   "en": "",
+   "en": "You've only just arrived. What are you talking about?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:99",
    "jp": "まだ金田一さんのご意見も\\nお聞きしていないのに……",
-   "en": "",
+   "en": "And I haven't even heard your opinion yet, Kindaichi-san...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:103",
    "jp": "濃茶の尼の件と何か関係が？",
-   "en": "",
+   "en": "Does that have something to do with the Koicha nun's murder?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:104",
    "jp": "い、いえ、今のところ何も……",
-   "en": "",
+   "en": "N-No, nothing so far...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:105",
    "jp": "久野先生の離れはもぬけの殻でした。\\n[x9]布団[/x]も敷いたときのままで……",
-   "en": "",
+   "en": "Dr. Kuno's annex was deserted. The [x9]bedding[/x] was just as it had been laid out...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:108",
    "jp": "久野医師宅の離れに[x9]文机[/x]がありました。\\nぼくが思うに、久野先生は……",
-   "en": "",
+   "en": "There was a [x9]writing desk[/x] in the annex at Dr. Kuno's house. If you ask me, Dr. Kuno...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:111",
    "jp": "[x9]ポケット日記[/x]の件ですが……",
-   "en": "",
+   "en": "About that [x9]pocket diary[/x]...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:114",
    "jp": "ポケット日記は[x9]盗まれたカバン[/x]の中に\\n入れていたそうです。",
-   "en": "",
+   "en": "It seems he kept the pocket diary in the [x9]stolen bag[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_21:117",
    "jp": "いえ、あとでお話します。\\nとりあえず続きの話をさせてください。",
-   "en": "",
+   "en": "No, I'll tell you about that later. Let me finish what I was saying first.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

@@ -4,7 +4,7 @@
   {
    "id": "s99_99_90:1",
    "jp": "これで新聞にのっている問題は\\n全部解けたな！",
-   "en": "",
+   "en": "That's all the puzzles in the newspapers solved!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -18,42 +18,42 @@
   {
    "id": "s99_99_90:3",
    "jp": "う～ん、もう少しやりたいなぁ……",
-   "en": "",
+   "en": "Hmm, I'd like to do a few more...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_99_90:4",
    "jp": "あ！",
-   "en": "",
+   "en": "Ah!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_99_90:5",
    "jp": "そういえばこの前買った雑誌に\\n問題集が付いていたような……",
-   "en": "",
+   "en": "Come to think of it, that magazine I bought the other day came with a puzzle book...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_99_90:6",
    "jp": "えーっとカバンの中かな？",
-   "en": "",
+   "en": "Let's see, is it in my bag?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_99_90:7",
    "jp": "おお、あったあった。\\nこれだ！",
-   "en": "",
+   "en": "Oh, there it is. This is the one!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_99_90:8",
    "jp": "新聞一覧に\\n『クロスワードパヅル集』が\\n追加されました。",
-   "en": "",
+   "en": "\"Crossword Collection\" has been added to the Newspapers list.",
    "speaker": "",
    "box": "dialog"
   }

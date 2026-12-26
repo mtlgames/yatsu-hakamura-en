@@ -11,91 +11,91 @@
   {
    "id": "s03_04_02:4",
    "jp": "こういう席では\\n故人の話に花を咲かせるものだが、",
-   "en": "",
+   "en": "At a gathering like this, people usually swap stories about the departed,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:5",
    "jp": "……事件への恐れが\\nそうさせないのだろう。",
-   "en": "",
+   "en": "...but I suppose they're too frightened by what's been happening.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:6",
    "jp": "久弥さんの死に方などの\\n話題を避けているようだ。",
-   "en": "",
+   "en": "They seem to be avoiding any talk of how Hisaya-san died, or anything of the kind.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:7",
    "jp": "まぁ無理もない。",
-   "en": "",
+   "en": "Well, I can't blame them.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:8",
    "jp": "殺人鬼はこの村に、\\nいや、ここにいるかもしれないのだ。",
-   "en": "",
+   "en": "The murderer could be here in the village... Why, even here in this very room.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:9",
    "jp": "そう思うと、\\n無闇に触れられないのだろう……。",
-   "en": "",
+   "en": "With that on their minds, I suppose they don't dare touch on it...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:11",
    "jp": "うぅ……！",
-   "en": "",
+   "en": "Uugh...!",
    "speaker": "洪禅",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:14",
    "jp": "あっ、こ、これ、どうなされた！",
-   "en": "",
+   "en": "Oh! Wh-What is it? What ails you!?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:15",
    "jp": "ぐっ……うううっ……",
-   "en": "",
+   "en": "Ngh... Uuugh...",
    "speaker": "洪禅",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:16",
    "jp": "あ、く、くるしい！\\n……み、水……",
-   "en": "",
+   "en": "Ah... I-I can't breathe! W-Water...",
    "speaker": "洪禅",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:17",
    "jp": "これ、洪禅さん、ど、どうした？\\nしっかりせんか。",
-   "en": "",
+   "en": "Here, Kozen-san, wh-what's the matter? Pull yourself together, man!",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:23",
    "jp": "く、苦しい……胸が……胸が……",
-   "en": "",
+   "en": "I-I can't breathe... My chest... My chest...",
    "speaker": "洪禅",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:24",
    "jp": "ぐぐぐっ……がああああっ！",
-   "en": "",
+   "en": "Gggh... Gaaaaah!",
    "speaker": "洪禅",
    "box": "dialog"
   },
@@ -109,70 +109,70 @@
   {
    "id": "s03_04_02:26",
    "jp": "洪禅さん！？　大丈夫ですか！？",
-   "en": "",
+   "en": "Kozen-san!? Are you all right!?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:30",
    "jp": "久野先生、\\nちょっとお手を貸して下さい。",
-   "en": "",
+   "en": "Dr. Kuno, please lend me a hand here.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:33",
    "jp": "はっ！？　あっ、はい……",
-   "en": "",
+   "en": "Huh!? Oh, y-yes...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:35",
    "jp": "久野先生？　どうしたんです？",
-   "en": "",
+   "en": "Dr. Kuno? What's the matter?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:36",
    "jp": "あ、いえ。なんでも。",
-   "en": "",
+   "en": "Ah, no. It's nothing.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:38",
    "jp": "だれか、恐れ入りますが、\\n玄関に私のカバンがありますから……",
-   "en": "",
+   "en": "Would somebody be so kind? My bag is in the entrance hall...",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:41",
    "jp": "あたし、取ってきます。",
-   "en": "",
+   "en": "I'll go and fetch it.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:42",
    "jp": "おねがいします。",
-   "en": "",
+   "en": "Thank you.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:44",
    "jp": "がっ……くはッ！！！",
-   "en": "",
+   "en": "Gah... Ack!!!",
    "speaker": "洪禅",
    "box": "dialog"
   },
   {
    "id": "s03_04_02:45",
    "jp": "洪禅さん！",
-   "en": "",
+   "en": "Kozen-san!",
    "speaker": "野村荘吉",
    "box": "dialog"
   }

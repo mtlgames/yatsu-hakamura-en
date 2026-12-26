@@ -4,35 +4,35 @@
   {
    "id": "s08_99_51:0",
    "jp": "かすかだが風の音が聞こえる……",
-   "en": "",
+   "en": "I can hear the wind, very faintly...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_99_51:1",
    "jp": "風の音が聞こえる。\\n出口に近づいているのかな……",
-   "en": "",
+   "en": "I can hear the wind. Maybe I'm getting closer to a way out...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_99_51:2",
    "jp": "強い風の音が聞こえる。\\n出口はこの先だな。",
-   "en": "",
+   "en": "I can hear a strong wind. The way out must be just ahead.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_99_51:3",
    "jp": "吉蔵たちが待ち構えている鬼火の淵や、\\n木霊の辻へ行ったとは思えない。",
-   "en": "",
+   "en": "Kichizo's lot are lying in wait at the Will-o'-the-Wisp Pool and the Crossroads of Echoes. He can't have gone there.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_99_51:4",
    "jp": "狐の穴のどこかに隠れているはずだ。",
-   "en": "",
+   "en": "He must be hiding somewhere in the Fox's Den.",
    "speaker": "",
    "box": "dialog"
   }

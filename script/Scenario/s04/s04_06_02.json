@@ -4,308 +4,308 @@
   {
    "id": "s04_06_02:2",
    "jp": "部屋の真ん中にある大きな長持。\\nかけがねが壊れて斜めに外れている。",
-   "en": "",
+   "en": "A big chest in the middle of the room. The latch is broken and hanging off at an angle.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:3",
    "jp": "どう見ても、これがあやしい。",
-   "en": "",
+   "en": "Any way you look at it, this is suspicious.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:4",
    "jp": "その上、昨夜は\\nこの真下から足音がしたからな。",
-   "en": "",
+   "en": "What's more, those footsteps last night came from right below here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:5",
    "jp": "こいつを開いてみよう。",
-   "en": "",
+   "en": "Let's open it up.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:6",
    "jp": "長持の中は、絹の夜具があるだけか。\\nほかには……",
-   "en": "",
+   "en": "Is there only silk bedding in the chest? Anything else...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:7",
    "jp": "おや！？",
-   "en": "",
+   "en": "Hello!?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:8",
    "jp": "固いテコのようなものが……",
-   "en": "",
+   "en": "There's something hard here, like a lever...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:9",
    "jp": "……押してみよう。",
-   "en": "",
+   "en": "...Let's try pushing it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:11",
    "jp": "長持の底が……\\nここが抜け孔だったんだ。",
-   "en": "",
+   "en": "The bottom of the chest... So this was the secret passage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:12",
    "jp": "よし、降りてみよう。",
-   "en": "",
+   "en": "Right, down I go.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:14",
    "jp": "かなり長い石段が続いているな。",
-   "en": "",
+   "en": "These stone steps go on for quite a way.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:15",
    "jp": "昨夜、小梅様、小竹様は\\nここを通っていったのか。",
-   "en": "",
+   "en": "So this is the way Koume-sama and Kotake-sama went last night.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:16",
    "jp": "だが、いったいどこへ？",
-   "en": "",
+   "en": "But where on earth to?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:17",
    "jp": "行ってみよう。",
-   "en": "",
+   "en": "Let's go and see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:18",
    "jp": "……と、その前に、この抜け孔を\\n開けたままでは、まずいな。",
-   "en": "",
+   "en": "...But before that, it won't do to leave the secret passage open like this.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:19",
    "jp": "さっきのテコを逆に押したら\\n閉まるんじゃないか？",
-   "en": "",
+   "en": "If I push that lever the other way, maybe it'll close?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:21",
    "jp": "わっ、しまった！",
-   "en": "",
+   "en": "Whoa! Oh, no!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:22",
    "jp": "灯り、灯り……なにか無いか？",
-   "en": "",
+   "en": "A light, a light... Isn't there anything?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:23",
    "jp": "マッチとロウソクを\\n持ち歩いていたはずだが……",
-   "en": "",
+   "en": "I'm sure I was carrying matches and a candle...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:24",
    "jp": "……暗くて、見つからん。",
-   "en": "",
+   "en": "...It's so dark, I can't find them.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:25",
    "jp": "……ふう。助かった。",
-   "en": "",
+   "en": "...Phew. Saved.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:26",
    "jp": "ロウソクの火が揺れている……",
-   "en": "",
+   "en": "The candle flame is flickering...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:27",
    "jp": "ということは、どこかで外気と\\n接しているんだな。",
-   "en": "",
+   "en": "Which means there's an opening to the outside air somewhere.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:28",
    "jp": "よし、行くぞ。",
-   "en": "",
+   "en": "Right, here I go.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:31",
    "jp": "ずいぶん長い石段だったが、\\nさして険しくもない。",
-   "en": "",
+   "en": "That was a long flight of stone steps, but not all that steep.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:32",
    "jp": "これなら小梅様や小竹様でも、\\n杖をたよりに上り下りできるな。",
-   "en": "",
+   "en": "Even Koume-sama and Kotake-sama could go up and down it with their canes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:33",
    "jp": "今度は横孔か……まるで鍾乳洞だ。",
-   "en": "",
+   "en": "Now it runs level... It's just like a limestone cave.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:34",
    "jp": "完全に人工の抜け孔だが、\\n自然に鍾乳石ができたのだな。",
-   "en": "",
+   "en": "This secret passage is entirely man-made, but stalactites have formed here naturally.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:35",
    "jp": "先へ進もう。",
-   "en": "",
+   "en": "Let's press on.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:40",
    "jp": "ずいぶん、歩いたような気がするが……",
-   "en": "",
+   "en": "I feel as if I've walked a very long way...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:41",
    "jp": "おや、登り階段か？",
-   "en": "",
+   "en": "Hello, are those steps going up?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:42",
    "jp": "なにやら地上に開けた\\n外気孔のようでしかないが……",
-   "en": "",
+   "en": "It looks like nothing more than an air hole opening to the surface...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:43",
    "jp": "ほかに行くところはない。\\nこれを登るしかないのか。",
-   "en": "",
+   "en": "There's nowhere else to go. So I'll just have to climb it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:44",
    "jp": "ん？　いま手をついた岩壁に\\n違和感が……",
-   "en": "",
+   "en": "Hm? That rock wall I just put my hand on... Something's odd about it...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:45",
    "jp": "この壁、動くぞ。",
-   "en": "",
+   "en": "This wall moves.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:47",
    "jp": "ロウソクの火が揺れている。\\n壁の隙間から風が来ているのだ。",
-   "en": "",
+   "en": "The candle flame is flickering. There's a draft coming through a crack in the wall.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:48",
    "jp": "……もしや、ここにも抜け孔が？",
-   "en": "",
+   "en": "...Could there be a secret passage here too?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:49",
    "jp": "よし、調べてみよう。",
-   "en": "",
+   "en": "Right, let's take a look.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:50",
    "jp": "階段の下に数本の\\n鍾乳筍（しょうにゅうじゅん）がある。",
-   "en": "",
+   "en": "There are several stalagmites at the foot of the steps.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:51",
    "jp": "これは……",
-   "en": "",
+   "en": "This is...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:52",
    "jp": "一本だけ、鉄でできたテコがある。",
-   "en": "",
+   "en": "Just one of them is a lever, made of iron.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:53",
    "jp": "これを押してみよう。",
-   "en": "",
+   "en": "Let's try pushing it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:54",
    "jp": "やっと人が通れるぐらいの道が開いた。",
-   "en": "",
+   "en": "A way has opened, just barely wide enough for a person.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_02:55",
    "jp": "この先は本物の鍾乳洞か……\\nよし、行ってみよう。",
-   "en": "",
+   "en": "Is it a real limestone cave from here on...? Right, let's go and see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

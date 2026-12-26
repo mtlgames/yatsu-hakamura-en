@@ -4,630 +4,630 @@
   {
    "id": "s07_04_20:1",
    "jp": "西屋の離れか……\\nここへ来るのも久しぶりだ。",
-   "en": "",
+   "en": "The annex of the House of the West... It's been a while since I was here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:2",
    "jp": "最初に来たときは確か、\\n辰弥さんといっしょだったな。",
-   "en": "",
+   "en": "The first time I came, if I remember rightly, I was with Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:3",
    "jp": "濃茶の尼に怒鳴られて、\\n閉口したもんだ。",
-   "en": "",
+   "en": "The Koicha nun screamed at us, and I was at my wits' end.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:5",
    "jp": "あら、金田一さん、どうなすったの？",
-   "en": "",
+   "en": "Oh my, Kindaichi-san, what brings you here?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:6",
    "jp": "東屋はいまたいへんな騒ぎと\\n聞きましてよ。",
-   "en": "",
+   "en": "I hear there's a dreadful uproar at the House of the East just now.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:7",
    "jp": "ええ、その件なんですが……",
-   "en": "",
+   "en": "Yes, it's about that...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:8",
    "jp": "騒ぎの首謀者が西屋の若者頭だと\\nわかりましたので……",
-   "en": "",
+   "en": "I've learned that the ringleader is the head of the young hands at the House of the West, you see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:9",
    "jp": "まあ、周さんが？",
-   "en": "",
+   "en": "Oh my, Shu-san?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:10",
    "jp": "それに吉蔵が言うには、\\n美也子さんが辰弥さんを見限ったと。",
-   "en": "",
+   "en": "And according to Kichizo, you've given up on Tatsuya-san, Miyako-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:11",
    "jp": "最初のうちはかばっていたが、\\n最近では口にするのも嫌がると。",
-   "en": "",
+   "en": "That you stood up for him at first, but lately you don't even like to speak of him.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:12",
    "jp": "そう言ってたものですから。",
-   "en": "",
+   "en": "That's what he was saying, so I...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:13",
    "jp": "まあ、ひどい。金田一さんは\\n吉蔵の話をうのみにして、",
-   "en": "",
+   "en": "Oh, how unkind. So you swallowed Kichizo's story whole, Kindaichi-san,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:14",
    "jp": "あたしが辰弥さんを落とし入れようと\\nしてるって言いたいんですの？",
-   "en": "",
+   "en": "and you mean to say that I'm trying to entrap Tatsuya-san?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:15",
    "jp": "あ、いや……\\nしかし彼らがそう言っていたので……",
-   "en": "",
+   "en": "Oh, n-no... It's just that they were saying so...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:16",
    "jp": "むしろ、あたしがなにを言っても、\\nあの人たちは聞きゃあしないわ。",
-   "en": "",
+   "en": "If anything, those people won't listen to me, whatever I say.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:17",
    "jp": "辰弥さんがあやしい。\\nあいつが来てから、おかしい。",
-   "en": "",
+   "en": "\"Tatsuya-san's suspicious. Things have been strange ever since he came.\"",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:18",
    "jp": "理由を聞いても、要蔵の子だから。\\nそんなのばっかりなんですもの。",
-   "en": "",
+   "en": "Ask them why, and it's \"because he's Yozo's child.\" I never hear anything else, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:19",
    "jp": "彼らの話では、美也子さんは\\n犯人を知っていると。",
-   "en": "",
+   "en": "According to them, Miyako-san, you know who the culprit is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:20",
    "jp": "それは久野先生だと思っていたから。",
-   "en": "",
+   "en": "That's because I thought it was Dr. Kuno.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:21",
    "jp": "辰弥さんだなんて、一言も\\nいってやしないわ。",
-   "en": "",
+   "en": "I never said one word about its being Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:22",
    "jp": "それなのに、あの人たち\\n役所の前に貼り紙があったとか、",
-   "en": "",
+   "en": "And yet those people go on about a poster in front of the village office,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:23",
    "jp": "警察署に匿名の投書が届いたとか\\n勝手に辰弥さんを犯人扱いして……",
-   "en": "",
+   "en": "or an anonymous letter to the police, and take it upon themselves to brand Tatsuya-san a murderer...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:24",
    "jp": "田舎の人たちって、ああいう雰囲気に\\n流されやすくていやになっちゃうわ。",
-   "en": "",
+   "en": "Country people are so easily swept along by that sort of thing. It's quite exasperating.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:25",
    "jp": "その通りですが、よく投書のことまで\\nご存知でしたね。",
-   "en": "",
+   "en": "You're right, but I'm surprised you even know about the anonymous letter.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:26",
    "jp": "あれはまだ警察署の中に\\n厳重に保管してあるはずですが……",
-   "en": "",
+   "en": "It should still be under lock and key inside the police station...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:27",
    "jp": "人の口に戸は立てられないわよ。\\n前にも言ったでしょう。",
-   "en": "",
+   "en": "Oh, you can't stop tongues from wagging. I've told you before, haven't I?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:28",
    "jp": "だれかに漏らしたが最後、\\n村中に広まってしまうって。",
-   "en": "",
+   "en": "Let a thing slip to just one person, and it's all over the village.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:29",
    "jp": "どうやら扇動者の方が、\\nぼくより上手のようです。",
-   "en": "",
+   "en": "It seems that whoever is stirring them up is a step ahead of me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:30",
    "jp": "どうにも、この事件に関しては\\n後手後手になってしまいます。",
-   "en": "",
+   "en": "In this case, I always seem to be one move too late, whatever I do.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:31",
    "jp": "まったく面目ない……",
-   "en": "",
+   "en": "I'm thoroughly ashamed of myself...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:32",
    "jp": "そんなことありませんわよ。\\n金田一さんはよくやってますわ。",
-   "en": "",
+   "en": "Why, that isn't so at all. You're doing very well, Kindaichi-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:33",
    "jp": "こんな恐ろしく謎めいた事件、\\nだれにもわけがわかりませんもの。",
-   "en": "",
+   "en": "Such a frightful, mysterious case... I don't see how anyone could make sense of it.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:34",
    "jp": "金田一さんのせいじゃありません。",
-   "en": "",
+   "en": "It isn't your fault, Kindaichi-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:35",
    "jp": "や、そういってもらえると\\n多少は罪悪感もやわらぎますが……",
-   "en": "",
+   "en": "Oh, well, it eases my guilt a little to hear you say so, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:36",
    "jp": "真犯人を見つけ出さないことには\\n辰弥さんの身が危ないですから。",
-   "en": "",
+   "en": "Tatsuya-san's life is in danger until we find the real culprit.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:37",
    "jp": "あたし、ちょっと行ってきます。",
-   "en": "",
+   "en": "I'm just going out for a moment.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:38",
    "jp": "えっ、ど、どちらへ？",
-   "en": "",
+   "en": "Huh? Wh-Where to?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:39",
    "jp": "もちろん、騒ぎを起こしている\\n周さんのところですわ。",
-   "en": "",
+   "en": "Why, to see Shu-san, of course, since he's the one making all this trouble.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:40",
    "jp": "あたしの態度を勝手に誤解して、\\n辰弥さんを追い回すなんて、",
-   "en": "",
+   "en": "To go and misread my attitude like that, and chase Tatsuya-san about...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:41",
    "jp": "このまま放っておけませんわ。",
-   "en": "",
+   "en": "I can't simply leave things as they are.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:42",
    "jp": "美也子さんのせいでもありませんよ。\\n西屋のご主人も……",
-   "en": "",
+   "en": "It isn't your fault either, Miyako-san. And the master of the House of the West...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:43",
    "jp": "荘吉さんも犯人を確信していると\\nそう言われてました。",
-   "en": "",
+   "en": "They were saying that Sokichi-san is sure who the culprit is, too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:44",
    "jp": "義兄さんも？\\nどういうことかしら？",
-   "en": "",
+   "en": "My brother-in-law as well? Now what could that mean, I wonder?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:45",
    "jp": "とにかく、あたし行ってきます。",
-   "en": "",
+   "en": "At any rate, I'm going.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:46",
    "jp": "美也子さん、危険です。\\n彼らは殺気立ってます。",
-   "en": "",
+   "en": "Miyako-san, it's dangerous. Those men are out for blood.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:47",
    "jp": "ご心配なく。あたしに手を上げることは\\n決してありませんわ。",
-   "en": "",
+   "en": "Please don't worry. They would never raise a hand against me.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:48",
    "jp": "いや、しかし……",
-   "en": "",
+   "en": "No, but still...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:49",
    "jp": "かえって、女の方が安全ですわ。",
-   "en": "",
+   "en": "In fact, it's safer for a woman.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:50",
    "jp": "あら、そうそう、義兄に御用でしたら\\n母屋の方ですわ、それじゃ。",
-   "en": "",
+   "en": "Oh, by the way, if you want my brother-in-law, he's in the main house. Goodbye, then.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:53",
    "jp": "あっ、美也子さん……\\n行ってしまった。",
-   "en": "",
+   "en": "Oh, Miyako-san... She's gone.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:54",
    "jp": "さすがの吉蔵も美也子さんに\\n手を出すことはあるまい。",
-   "en": "",
+   "en": "Not even Kichizo would lay a hand on Miyako-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:55",
    "jp": "さて、ぼくも\\n荘吉さんに話を聞きに行かないと。",
-   "en": "",
+   "en": "Now then, I'd better go and talk to Sokichi-san myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:58",
    "jp": "失礼します。\\n金田一ですが。",
-   "en": "",
+   "en": "Excuse me. It's Kindaichi.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:60",
    "jp": "おや、金田一先生。",
-   "en": "",
+   "en": "Ah, Kindaichi-sensei.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:61",
    "jp": "村中、大騒ぎだそうだな。\\nうちの周あたりが迷惑かけておらんか？",
-   "en": "",
+   "en": "The whole village is in an uproar, I hear. I trust our Shu and his lot aren't making trouble for you?",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:62",
    "jp": "実はその件でうかがったんですが、",
-   "en": "",
+   "en": "As a matter of fact, that's what I came about.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:63",
    "jp": "野村さんも辰弥さんが\\n犯人だと思っておられるのですか？",
-   "en": "",
+   "en": "Do you also believe that Tatsuya-san is the culprit, Nomura-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:64",
    "jp": "いや、そんなことはない。\\n誰だね、そんなことを言うのは？",
-   "en": "",
+   "en": "No, nothing of the sort. Who has been saying such a thing?",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:65",
    "jp": "吉蔵が言っていました。\\n西屋の使用人連中がうわさしていると。",
-   "en": "",
+   "en": "Kichizo told me. He said it's the talk among the servants at the House of the West.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:66",
    "jp": "西屋のご主人は犯人を\\n確信しているようだと。",
-   "en": "",
+   "en": "That the master of the House of the West seems sure who the culprit is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:67",
    "jp": "それは誤解だ。",
-   "en": "",
+   "en": "That is a misunderstanding.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:68",
    "jp": "わしとて今回の事件に\\n思うところはある。",
-   "en": "",
+   "en": "I do have my own thoughts about this case, to be sure.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:69",
    "jp": "犯人は誰なのだろうと、\\n考えることもある。",
-   "en": "",
+   "en": "There are times when I ask myself who the culprit might be.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:70",
    "jp": "しかし、それはしょせん\\n素人の当てずっぽうにすぎんよ。",
-   "en": "",
+   "en": "But that is an amateur's guesswork, nothing more.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:71",
    "jp": "思いこみや感情で、辰弥くんを\\nやり玉にあげている村人たちと同じだ。",
-   "en": "",
+   "en": "No better than the villagers, who pillory Tatsuya-kun out of prejudice and emotion.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:72",
    "jp": "では、野村さんは誰が\\n犯人だと思うのですか？",
-   "en": "",
+   "en": "Then who do you think the culprit is, Nomura-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:73",
    "jp": "いまの村の状況を見てくれたまえ。",
-   "en": "",
+   "en": "Consider the state the village is in at present, my good man.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:74",
    "jp": "証拠も無しに\\nへたなことは言えんよ。",
-   "en": "",
+   "en": "Without proof, I can't go saying anything rash.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:75",
    "jp": "たしかにそうですが……",
-   "en": "",
+   "en": "That's true, of course, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:76",
    "jp": "金田一先生！\\nえらいことになりました。",
-   "en": "",
+   "en": "Kindaichi-sensei, sir! Something awful's happened!",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:80",
    "jp": "どうしました？\\n辰弥さんに何かあったんですか？",
-   "en": "",
+   "en": "What is it? Has something happened to Tatsuya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:81",
    "jp": "ちがいます。\\n東屋の春代さんが……",
-   "en": "",
+   "en": "No, sir. It's Haruyo-san, of the House of the East...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:82",
    "jp": "春代さんがどうかしましたか。",
-   "en": "",
+   "en": "What about Haruyo-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:83",
    "jp": "……鍾乳洞の中で殺されました。",
-   "en": "",
+   "en": "...She's been murdered, sir. Inside the limestone cave.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:85",
    "jp": "な、な……なんですって！？",
-   "en": "",
+   "en": "Wh-Wh... What did you say!?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:86",
    "jp": "しかも、殺したのは\\n……辰弥さんです。",
-   "en": "",
+   "en": "And the one who killed her... is Tatsuya-san.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:87",
    "jp": "辰弥さんが……！",
-   "en": "",
+   "en": "Tatsuya-san...!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:88",
    "jp": "犯人の目的はなんだと思われますか？",
-   "en": "",
+   "en": "What do you think the culprit's goal is?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:89",
    "jp": "あたしにはまるっきりわからないわ。",
-   "en": "",
+   "en": "I can't make head or tail of it.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:90",
    "jp": "最初は辰弥さんの周りの人が\\n次々に殺されていき、",
-   "en": "",
+   "en": "First, the people around Tatsuya-san were killed, one after another,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:91",
    "jp": "あの殺人メモが理由かと思えば、\\n書いた久野先生も亡くなって、",
-   "en": "",
+   "en": "and just when I thought that murder note explained it all, its author, Dr. Kuno, died too.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:92",
    "jp": "もう、お手上げよ。",
-   "en": "",
+   "en": "Really, I give up.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:93",
    "jp": "騒ぎを起こした村人の気持ちも\\nわかる気がするわ。",
-   "en": "",
+   "en": "You know, I can almost understand how those villagers feel, making such a commotion.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:94",
    "jp": "理由もなく、人が殺されていくのは\\n本当に怖いもの。",
-   "en": "",
+   "en": "People being killed for no reason at all... It truly is frightening.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:95",
    "jp": "なんでもいいから、答えがほしいの。\\nたとえ、それが間違っていてもね。",
-   "en": "",
+   "en": "They want an answer, any answer. Even if it happens to be the wrong one.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:96",
    "jp": "間違っていても、ですか？",
-   "en": "",
+   "en": "Even if it's wrong?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:97",
    "jp": "それを信じている間は\\n安心できるでしょう。",
-   "en": "",
+   "en": "As long as they believe in it, they can feel safe, can't they?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:98",
    "jp": "……そういうものですか。",
-   "en": "",
+   "en": "...I suppose that's how it is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:100",
    "jp": "そんなことは、わしにはわからんし、\\n興味もない。",
-   "en": "",
+   "en": "I know nothing of such things, nor do they interest me.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:101",
    "jp": "わしが願っておるのは\\n犯人を捕らえ、罰を与えることだけだ。",
-   "en": "",
+   "en": "All I wish is to see the culprit caught and punished.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
@@ -641,224 +641,224 @@
   {
    "id": "s07_04_20:103",
    "jp": "辰弥さんが疑われて、一番得をするのが\\n慎太郎さんなのです。",
-   "en": "",
+   "en": "With Tatsuya-san under suspicion, the one who gains the most is Shintaro-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:104",
    "jp": "どう思われますか？",
-   "en": "",
+   "en": "What do you think of that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:105",
    "jp": "慎太郎さんを疑ってらっしゃるの？",
-   "en": "",
+   "en": "Do you suspect Shintaro-san?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:106",
    "jp": "たしかに慎太郎さんは\\n戦争のせいで変わってしまったわ。",
-   "en": "",
+   "en": "It's true that the war has changed Shintaro-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:107",
    "jp": "以前とはまるっきり別の方のようで\\nあたしにはもうわからないわ。",
-   "en": "",
+   "en": "He's like a different person altogether. I'm afraid I don't understand him anymore.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:108",
    "jp": "でも……もし、金田一さんの\\n言うように、東屋の跡取り問題で",
-   "en": "",
+   "en": "But... suppose it is as you say, Kindaichi-san, and it's all about the heir to the House of the East,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:109",
    "jp": "慎太郎さんが恐ろしい犯罪を\\n起こしているのだとしたら、",
-   "en": "",
+   "en": "and Shintaro-san is the one committing these dreadful crimes...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:110",
    "jp": "少し、おかしいのじゃないかしら？",
-   "en": "",
+   "en": "Isn't there something a little odd about that, I wonder?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:111",
    "jp": "おかしい、とは？",
-   "en": "",
+   "en": "Odd? In what way?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:112",
    "jp": "慎太郎さんが跡取りになるためなら、\\n問題は辰弥さんだけでしょう？",
-   "en": "",
+   "en": "If Shintaro-san wanted to become the heir, the only obstacle would be Tatsuya-san, wouldn't it?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:113",
    "jp": "伯母さまがたにしても、\\n久弥さんにしても、その……",
-   "en": "",
+   "en": "As for his great-aunts, and Hisaya-san too, well...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:114",
    "jp": "待っていれば、慎太郎さんより先に、\\n……でしょう？",
-   "en": "",
+   "en": "If he only waited, they would all go before Shintaro-san... wouldn't they?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:115",
    "jp": "なぜ関係のない方を\\n殺める必要があるのかしら？",
-   "en": "",
+   "en": "Then why would he need to kill people who have nothing to do with it?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:116",
    "jp": "そうです、そこが不思議でした。",
-   "en": "",
+   "en": "Exactly. That's what has been puzzling me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:117",
    "jp": "事件の結果、得をしそうなのは\\n慎太郎さんなのですが、",
-   "en": "",
+   "en": "Shintaro-san is the one who seems to gain from all this,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:118",
    "jp": "この一連の殺人事件との\\n関連づけるのがむずかしいのです。",
-   "en": "",
+   "en": "but it's hard, you see, to connect that with this whole string of murders.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:121",
    "jp": "慎太郎くんが犯人なのかね？\\nそれなら早く捕まえなさい。",
-   "en": "",
+   "en": "So Shintaro-kun is the culprit? Then hurry up and arrest him.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:122",
    "jp": "まだ、そうだと決まったわけでは……",
-   "en": "",
+   "en": "W-Well, that hasn't been settled yet...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:123",
    "jp": "跡取りを狙っていたにしては、\\n慎太郎さんの行動は不自然です。",
-   "en": "",
+   "en": "For a man out to become the heir, Shintaro-san's behavior isn't natural.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:125",
    "jp": "東屋西屋と並び称されてはおるが、\\n田治見家の財産は莫大だ。",
-   "en": "",
+   "en": "People speak of the House of the East and the House of the West as equals, but the Tajimi fortune is immense.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:126",
    "jp": "それが原因で殺人の一つや二つ\\n起こってもわしは驚かんが……",
-   "en": "",
+   "en": "A murder or two on account of it would not surprise me...",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:127",
    "jp": "それにしては人が死に過ぎるのぅ。",
-   "en": "",
+   "en": "But even so, too many people have died. Hmph.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:128",
    "jp": "得をするのが慎太郎くんだからといって\\n犯人が慎太郎くんとは限るまい。",
-   "en": "",
+   "en": "That Shintaro-kun stands to gain does not necessarily make Shintaro-kun the culprit.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:129",
    "jp": "よく考えることだな。",
-   "en": "",
+   "en": "You had better think it over carefully.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:130",
    "jp": "村中に広がったこの騒ぎを鎮めるには\\n高僧の説得しかないと思うんです。",
-   "en": "",
+   "en": "The whole village is in an uproar. I think only a high priest's word could calm it down.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:131",
    "jp": "それはいい考えだと思うわ。\\nでも……",
-   "en": "",
+   "en": "Why, I think that's a fine idea. But...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:132",
    "jp": "村を説得できるのは麻呂尾寺の\\n長英さんぐらいだけれど、",
-   "en": "",
+   "en": "The only one who could win the village over is Choei-san of Maroo-ji,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:133",
    "jp": "あの方は病で伏せって、\\nきっとすぐには無理よ。",
-   "en": "",
+   "en": "and he's ill in bed, you know. I'm sure he couldn't come right away.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:134",
    "jp": "うーん、困りましたな。",
-   "en": "",
+   "en": "Hmm... That is a problem.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:136",
    "jp": "麻呂尾寺の長英さんかね？\\nたしかに長英さんなら安心だが、",
-   "en": "",
+   "en": "Choei-san of Maroo-ji, you say? With Choei-san, to be sure, we could rest easy,",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:137",
    "jp": "このところ伏せりがちと\\n聞いておるぞ。大丈夫なのか？",
-   "en": "",
+   "en": "but I hear he has been in bed a good deal of late. Is he well enough?",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s07_04_20:138",
    "jp": "なんとか来てもらうしか\\n辰弥さんを救う方法はありません。",
-   "en": "",
+   "en": "We must get him to come somehow. There's no other way to save Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

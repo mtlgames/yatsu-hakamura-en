@@ -4,154 +4,154 @@
   {
    "id": "s06_04_20:0",
    "jp": "数時間後",
-   "en": "",
+   "en": "Several hours later",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:3",
    "jp": "昨夜、東屋の小梅様が\\n殺されたのはご存知ですね。",
-   "en": "",
+   "en": "You're aware that Koume-sama of the House of the East was murdered last night, aren't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:4",
    "jp": "ええ、典子から聞きました。",
-   "en": "",
+   "en": "Yes. Noriko told me.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:5",
    "jp": "私を呼びに来た川瀬刑事が\\n典子にいろいろ尋ねたので",
-   "en": "",
+   "en": "Detective Kawase came to fetch me, and asked Noriko a number of questions.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:6",
    "jp": "おおまかに状況は\\n理解しているつもりです。",
-   "en": "",
+   "en": "I believe I have a general grasp of the situation.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:7",
    "jp": "では、典子さんと辰弥さんのことも？",
-   "en": "",
+   "en": "Then you know about Noriko-san and Tatsuya-san, too?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:8",
    "jp": "どうも典子の方だけ\\nのぼせあがっているようですが……",
-   "en": "",
+   "en": "It appears that only Noriko has lost her head...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:9",
    "jp": "早産で発育の遅かった妹が\\n近頃めっきり女らしくなって",
-   "en": "",
+   "en": "My sister was born early and slow to develop. Of late, she has become quite womanly.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:10",
    "jp": "兄としては幸せになってくれれば\\n言うことはありません。",
-   "en": "",
+   "en": "As her brother, I ask for nothing more than her happiness.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:11",
    "jp": "本家も小梅様の葬儀で\\nたいへんでしょうから、",
-   "en": "",
+   "en": "The main family will have its hands full with Koume-sama's funeral.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:12",
    "jp": "このあと妹と手伝いに行くつもりです。",
-   "en": "",
+   "en": "I intend to go and help after this, with my sister.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:13",
    "jp": "丑松さんといい、久弥さん、小梅様と\\n次々に近親者を亡くして、",
-   "en": "",
+   "en": "Ushimatsu-san, then Hisaya-san and Koume-sama. He has lost one close relative after another.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:14",
    "jp": "辰弥くんも気落ちしているでしょうから\\n元気づけてあげないと。",
-   "en": "",
+   "en": "Tatsuya-kun must be downhearted. We should try to cheer him up.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:15",
    "jp": "たしかにそうですね。",
-   "en": "",
+   "en": "Yes, you're quite right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:16",
    "jp": "それで、私に聞きたい話とは\\nなんでしょう？",
-   "en": "",
+   "en": "Well? What is it you want to ask me?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:17",
    "jp": "さて、どこから話しはじめたものか……",
-   "en": "",
+   "en": "Now then, where should I begin...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:18",
    "jp": "濃茶の尼が殺された晩、\\nどこにいました？",
-   "en": "",
+   "en": "Where were you on the night the Koicha nun was killed?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:19",
    "jp": "それは家に……",
-   "en": "",
+   "en": "I was at home...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:20",
    "jp": "本当ですか？",
-   "en": "",
+   "en": "Is that true?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:21",
    "jp": "え、ええ……",
-   "en": "",
+   "en": "Y-Yes...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:23",
    "jp": "……実はですね、\\nぼく慎太郎さんを見ているんですよ。",
-   "en": "",
+   "en": "...The fact is, Shintaro-san, I saw you.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:24",
    "jp": "あなたはつるはしを持って、\\n尼寺の方から下りてきましたよね？",
-   "en": "",
+   "en": "You had a pickaxe, and you came down from the direction of the hermitage, didn't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -165,35 +165,35 @@
   {
    "id": "s06_04_20:26",
    "jp": "わ、私じゃない！\\n濃茶の尼を殺したりしていない。",
-   "en": "",
+   "en": "I-It wasn't me! I did not kill the Koicha nun.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:27",
    "jp": "では、なにをしていたんですか？\\nあんな時間に。",
-   "en": "",
+   "en": "Then what were you doing, at that hour of the night?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:28",
    "jp": "正直に話してもらえませんか。",
-   "en": "",
+   "en": "Won't you tell me honestly?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:29",
    "jp": "尼寺の近くで鳥打帽をかぶった\\n慎太郎さんを見た人がいるんですが。",
-   "en": "",
+   "en": "There's someone who saw you near the hermitage, Shintaro-san, wearing a flat cap.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:30",
    "jp": "つるはしを持ち、恐ろしい顔で\\n尼寺の方から下ってきたと。",
-   "en": "",
+   "en": "They saw you coming down from that direction, pickaxe in hand, with a grim look on your face.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -207,560 +207,560 @@
   {
    "id": "s06_04_20:32",
    "jp": "典子さんにも聞いてみましょうか？\\nその日、あなたが家にいたか。",
-   "en": "",
+   "en": "Shall I ask Noriko-san as well? Whether you were at home that night?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:34",
    "jp": "では、どこにいたのですか？",
-   "en": "",
+   "en": "Then where were you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:35",
    "jp": "典子さんは毎晩のように、\\n洞窟へ来ているそうですが、",
-   "en": "",
+   "en": "I hear that Noriko-san comes to the cave nearly every night.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:36",
    "jp": "あなたはどこへ出かけているのです？\\n正直に話してもらえませんか。",
-   "en": "",
+   "en": "And where is it that you go? Won't you tell me honestly?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:38",
    "jp": "お恥ずかしい話ですが……\\n落武者の埋蔵金を探していたのです。",
-   "en": "",
+   "en": "I am ashamed to say it... I was searching for the fugitive warriors' buried gold.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:39",
    "jp": "え？　埋蔵金？",
-   "en": "",
+   "en": "What? Buried gold?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:40",
    "jp": "それは八つ墓村に伝わる、\\n例の三千両の黄金というやつですか？",
-   "en": "",
+   "en": "You mean those 3,000 ryo in gold, the ones in the legend of Eight Graves?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:41",
    "jp": "ええ、そうです……",
-   "en": "",
+   "en": "Yes. That is correct...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:42",
    "jp": "それを探すため、\\n夜になると出歩いていたのです……",
-   "en": "",
+   "en": "I have been going out at night to search for it...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:43",
    "jp": "つるはしを持っていたのは\\nそのためですか……",
-   "en": "",
+   "en": "So that's why you were carrying a pickaxe...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:44",
    "jp": "それにしても元軍人のあなたが、\\nうさんくさい埋蔵金探しとは……",
-   "en": "",
+   "en": "Even so, a former military man like you, hunting for some dubious buried treasure...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:45",
    "jp": "……日本が戦争に負けて、私は\\n生き甲斐をなくしてしまいました。",
-   "en": "",
+   "en": "...When Japan lost the war, I lost my reason for living.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:46",
    "jp": "再起しようにも、元手がありません。",
-   "en": "",
+   "en": "I would make a fresh start, but I have no capital.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:47",
    "jp": "東屋を頼ろうにも、なぜか私は\\n嫌われていて……",
-   "en": "",
+   "en": "I cannot turn to the House of the East. For some reason, I am disliked there...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:48",
    "jp": "このままでは自分の結婚どころか\\n典子を嫁にやることすらできません。",
-   "en": "",
+   "en": "As things stand, I cannot even arrange a marriage for Noriko, let alone take a wife.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:49",
    "jp": "それで伝説の黄金を求めて\\nあちこち掘り返していたと？",
-   "en": "",
+   "en": "And so you've been digging here, there and everywhere for the legendary gold?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:50",
    "jp": "あの日もそうして山を歩いていたら、\\n尼寺から[x9]逃げ出す人影[/x]が見えて、",
-   "en": "",
+   "en": "I was walking the hills that night, too, when I saw a [x9]figure running away[/x] from the hermitage.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:51",
    "jp": "その上、窓の灯りが消えていたので、\\n不思議に思い、立ち寄っただけです。",
-   "en": "",
+   "en": "What is more, the light in the window was out. I thought it strange and stopped to look. That is all.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:52",
    "jp": "灯りが消えていると、\\nなぜ不思議なのですか？",
-   "en": "",
+   "en": "Why is it strange for the light to be out?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:53",
    "jp": "濃茶の尼はいつも電気をつけたまま\\n寝ているのです。",
-   "en": "",
+   "en": "The Koicha nun always sleeps with the electric light on.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:54",
    "jp": "行って灯りをつけてみたら、\\n濃茶の尼が死んでいて……",
-   "en": "",
+   "en": "I went in and turned on the light, and there was the Koicha nun, dead...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:55",
    "jp": "恐ろしくなって、その場から\\n立ち去ったのです。",
-   "en": "",
+   "en": "I was seized with fear, and left the scene.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:56",
    "jp": "犯人らしき人物を目撃しておきながら\\nなぜ警察に届けなかったのです。",
-   "en": "",
+   "en": "You saw someone who was very likely the culprit. Why didn't you report it to the police?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:57",
    "jp": "それは……",
-   "en": "",
+   "en": "Because...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:58",
    "jp": "宝探しを、村人に知られたら、\\n笑われるのが落ちです。",
-   "en": "",
+   "en": "If the villagers learned of my treasure hunting, I would only end up a laughingstock.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:59",
    "jp": "そんな理由で？",
-   "en": "",
+   "en": "For a reason like that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:60",
    "jp": "まさか、犯人を知っていて、\\nかばってるんじゃないでしょうね？",
-   "en": "",
+   "en": "You wouldn't happen to know who the culprit is, and be covering up for them, would you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:61",
    "jp": "そんなことありません！",
-   "en": "",
+   "en": "Nothing of the sort!",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:62",
    "jp": "影を見たところ、\\n暗くて、細身の男でしたし……",
-   "en": "",
+   "en": "It was dark, and from the shape I saw, it was a man of slender build...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:63",
    "jp": "それに……恐ろしかったのです。",
-   "en": "",
+   "en": "Besides... I was afraid.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:64",
    "jp": "恐ろしい？　なにがですか？",
-   "en": "",
+   "en": "Afraid? What of?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:65",
    "jp": "身の回りで起きる殺人事件に\\n巻き込まれてしまうのが……",
-   "en": "",
+   "en": "Of being drawn into the murders that are happening all around me...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:66",
    "jp": "優秀な軍人だった、あなたが？",
-   "en": "",
+   "en": "You, who were such an outstanding soldier?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:67",
    "jp": "……心配なのは、妹の典子です。",
-   "en": "",
+   "en": "...The one I worry about is my sister, Noriko.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:68",
    "jp": "かつて八つ墓村に起きた騒ぎを\\n体験していない、あなたには……",
-   "en": "",
+   "en": "You did not live through the horror that once struck Eight Graves...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:69",
    "jp": "きっと、おわかりにならないでしょう。",
-   "en": "",
+   "en": "so I doubt that you can understand",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:70",
    "jp": "あの騒ぎで母は早産し、亡くなり、\\n妹も危なかった兄の気持ちは。",
-   "en": "",
+   "en": "how I felt. Mother went into labor early and died. I nearly lost my little sister, too.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:71",
    "jp": "なるほど、そうですか……",
-   "en": "",
+   "en": "I see. So that's how it was...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:72",
    "jp": "この[x9]格子縞の鳥打帽[/x]なんですが、\\n見覚えありませんか？",
-   "en": "",
+   "en": "About this [x9]checked flat cap[/x]... Do you recognize it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:75",
    "jp": "あなたがかぶっていたものと\\n似ているらしいですが。",
-   "en": "",
+   "en": "I'm told it looks like the one you were wearing.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:76",
    "jp": "いえ、私のじゃありません。",
-   "en": "",
+   "en": "No. It is not mine.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:77",
    "jp": "たしかですか？",
-   "en": "",
+   "en": "Are you certain?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:78",
    "jp": "自分のは家にありますから。\\nなんなら持ってきましょうか？",
-   "en": "",
+   "en": "Mine is at home. Shall I go and fetch it?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:79",
    "jp": "いえ、大丈夫です。\\nわかりました。",
-   "en": "",
+   "en": "No, that won't be necessary. I understand.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:80",
    "jp": "洞窟の中に鎧武者があるのは\\nご存知ですか？",
-   "en": "",
+   "en": "Did you know there's an armored warrior in the cave?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:81",
    "jp": "典子から聞きました。",
-   "en": "",
+   "en": "Noriko told me.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:82",
    "jp": "洞窟の中に安置されているとは\\nおどろきです。",
-   "en": "",
+   "en": "I was surprised to hear that such a thing was enshrined in the cave.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:83",
    "jp": "木霊の辻を探していたときに\\n英泉さんを見かけましてね……",
-   "en": "",
+   "en": "We were looking for the Crossroads of Echoes when we caught sight of Eisen-san, you see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:84",
    "jp": "英泉さんが、なぜあんなところに\\nいたんだと思います？",
-   "en": "",
+   "en": "Why do you think Eisen-san would be in a place like that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:85",
    "jp": "私は英泉さんじゃないから\\nわかりません。",
-   "en": "",
+   "en": "I am not Eisen-san. I have no idea.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:86",
    "jp": "そうですか……\\nなにかわかるかと思ったんですが。",
-   "en": "",
+   "en": "I see... I thought you might be able to shed some light on it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:88",
    "jp": "洞窟の中で耳をすましたら、\\n何が聞こえると思いますか？",
-   "en": "",
+   "en": "If you were to listen closely inside the cave, what do you suppose you'd hear?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:89",
    "jp": "……何のことでしょう？",
-   "en": "",
+   "en": "...What are you referring to?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:90",
    "jp": "木霊の辻という場所がありましてね。\\n不思議なことに音が反響するのです。",
-   "en": "",
+   "en": "There's a place called the Crossroads of Echoes, you see, where sounds echo in the strangest way.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:91",
    "jp": "鍾乳洞には不思議なことが\\nたくさんありますね。",
-   "en": "",
+   "en": "There are many strange things in a limestone cave.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:92",
    "jp": "ええ、なかなか興味深い体験でした。",
-   "en": "",
+   "en": "Yes, it was quite a fascinating experience.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:93",
    "jp": "それで……なぜ、私は\\nここに呼ばれたんでしょう？",
-   "en": "",
+   "en": "Well... Why have I been called here?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:94",
    "jp": "ああ、すみません。\\nいくつか聞きたいことがありまして……",
-   "en": "",
+   "en": "Oh, I'm sorry. There are a few things I wanted to ask you...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:95",
    "jp": "小梅様がさらわれたとき、\\n英泉さんが洞窟にいたんです。",
-   "en": "",
+   "en": "When Koume-sama was carried off, Eisen-san was in the cave.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:96",
    "jp": "典子が言うには、恐ろしい形相で\\n春代さんが寝込んだのは、",
-   "en": "",
+   "en": "According to Noriko, the reason that Haruyo-san took to her bed",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:97",
    "jp": "英泉さんの顔を見たからだと、\\n言い張るのです。",
-   "en": "",
+   "en": "was the sight of Eisen-san's face, with that terrible look on it. She insists on it.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:98",
    "jp": "英泉さんがそれを聞いたら\\nどう思うだろう。",
-   "en": "",
+   "en": "I wonder what Eisen-san would think if he heard that.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:99",
    "jp": "ふむ……話がそれましたね。\\n戻しましょう。",
-   "en": "",
+   "en": "Hmm... We've wandered off the subject. Let's get back to it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:100",
    "jp": "この格子縞の鳥打帽なんですが、\\n見覚えありませんか？",
-   "en": "",
+   "en": "About this checked flat cap... Do you recognize it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:103",
    "jp": "久野先生がかぶっていたという\\n人がいるのですが。",
-   "en": "",
+   "en": "There's someone who says that Dr. Kuno used to wear it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:104",
    "jp": "ああ、そう言えば……久野さんが\\nいつもかぶっていた帽子です。",
-   "en": "",
+   "en": "Ah, now that you mention it... That is the cap Kuno-san always wore.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:105",
    "jp": "やはり、そうだったのですか。",
-   "en": "",
+   "en": "So it was his after all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:106",
    "jp": "それがわかれば大丈夫です。\\nありがとうございます。",
-   "en": "",
+   "en": "That's all I needed to know. Thank you very much.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:107",
    "jp": "そうですか？",
-   "en": "",
+   "en": "Is it?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:108",
    "jp": "少し拍子抜けですが、\\nもうよろしいのならこれで失礼します。",
-   "en": "",
+   "en": "That is something of an anticlimax. But if we are finished, I will be going.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:111",
    "jp": "やはりあの帽子は\\n久野先生のものだったか……",
-   "en": "",
+   "en": "So that cap was Dr. Kuno's after all...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:112",
    "jp": "ふむ……",
-   "en": "",
+   "en": "Hmm...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:113",
    "jp": "鍾乳洞を調査して\\n久野先生が発見されれば",
-   "en": "",
+   "en": "if we search the limestone cave and Dr. Kuno is found,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:114",
    "jp": "いろいろと明らかになるだろう……",
-   "en": "",
+   "en": "a good many things should become clear...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:127",
    "jp": "あなたも濃茶の尼が殺された晩、\\nおそろしい顔だったそうですよ。",
-   "en": "",
+   "en": "I hear that you had a terrible look on your face too, the night the Koicha nun was killed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:128",
    "jp": "……どういう意味です？",
-   "en": "",
+   "en": "...What do you mean by that?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:139",
    "jp": "あなたがかぶっていたものと\\n似ているという人がいるのですが。",
-   "en": "",
+   "en": "There's someone who says it looks like the one you were wearing.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:143",
    "jp": "そうですか。",
-   "en": "",
+   "en": "I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:149",
    "jp": "そんなことありません！\\n暗くて、細身の男だとしか……",
-   "en": "",
+   "en": "Nothing of the sort! It was dark. All I could make out was a man of slender build...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_20:152",
    "jp": "恐ろしい？\\n優秀な軍人だった、あなたが？",
-   "en": "",
+   "en": "Afraid? You, who were such an outstanding soldier?",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

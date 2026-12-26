@@ -4,119 +4,119 @@
   {
    "id": "s99_02_13:3",
    "jp": "どなたも心当たりがない？",
-   "en": "",
+   "en": "So nobody comes to mind?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:4",
    "jp": "ええ。あたしには見当もつきませんわ。",
-   "en": "",
+   "en": "No. I haven't the faintest idea.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:5",
    "jp": "ううむ……だとすると困りましたね。\\nぼくにはひとりしか思いつきません。",
-   "en": "",
+   "en": "Hmm... That's a problem, then. I can only think of one person myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:6",
    "jp": "えっ！　どなたです？",
-   "en": "",
+   "en": "What!? Who is it?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:7",
    "jp": "まさか金田一さんはお祖父さんを\\n殺した犯人がもうわかったのですか？",
-   "en": "",
+   "en": "Kindaichi-san, you don't mean you already know who killed my grandfather?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:8",
    "jp": "や、や、や、早まらないでください。",
-   "en": "",
+   "en": "N-N-No, no, please don't jump to conclusions.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:9",
    "jp": "ぼくはあくまでも現時点で、辰弥さんに\\n八つ墓村に来てもらいたくない人物、",
-   "en": "",
+   "en": "All I'm saying is that, as things stand, when I ask who wouldn't want Tatsuya-san to come to Eight Graves,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:10",
    "jp": "その心当たりがある人が\\nひとりしか思いつかないだけです。",
-   "en": "",
+   "en": "there's only one person who comes to my mind.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:11",
    "jp": "誰です、その人は？",
-   "en": "",
+   "en": "Who? Who is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:12",
    "jp": "辰弥さんの従兄弟の……\\n里村慎太郎さん、でしたっけ？",
-   "en": "",
+   "en": "Tatsuya-san's cousin... Shintaro Satomura-san, wasn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:13",
    "jp": "ああ、諏訪さんが言ってましたね。\\n元軍人で少佐だったとかいう……",
-   "en": "",
+   "en": "Oh, yes, Suwa-san mentioned him. The former soldier, a major or something...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:14",
    "jp": "諏訪さんの話では、辰弥さんが\\n田治見家へ帰り、跡を継がなければ、",
-   "en": "",
+   "en": "According to Suwa-san, if Tatsuya-san doesn't come home to take his place as the Tajimi heir,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:15",
    "jp": "いずれ久弥さん、春代さんが亡くなれば\\n田治見家は慎太郎さんのものになる。",
-   "en": "",
+   "en": "then once Hisaya-san and Haruyo-san pass away, the Tajimi estate will go to Shintaro-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:16",
    "jp": "それをきらった人々が辰弥さんを探して\\n跡継ぎにしようとしている。",
-   "en": "",
+   "en": "Some people disliked that idea, so they searched for Tatsuya-san, to make him the heir.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:17",
    "jp": "辰弥さんに帰られて一番困るのは\\n慎太郎さんなのです。",
-   "en": "",
+   "en": "The person most inconvenienced by Tatsuya-san's return is Shintaro-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:18",
    "jp": "……今のところは。",
-   "en": "",
+   "en": "...For now, at least.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_13:19",
    "jp": "でも[x9]慎太郎[/x]さんが？　まさか！",
-   "en": "",
+   "en": "But, [x9]Shintaro[/x]-san? Never!",
    "speaker": "森美也子",
    "box": "dialog"
   }

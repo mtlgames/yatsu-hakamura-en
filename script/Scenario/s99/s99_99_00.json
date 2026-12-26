@@ -4,28 +4,28 @@
   {
    "id": "s99_99_00:1",
    "jp": "各項目のつまみを動かすことで",
-   "en": "",
+   "en": "By moving the slider for each item,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_99_00:2",
    "jp": "設定を変更することができます。",
-   "en": "",
+   "en": "you can change the settings.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_99_00:3",
    "jp": "初期状態に戻すをタッチすると",
-   "en": "",
+   "en": "If you touch \"Restore Defaults\",",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_99_00:4",
    "jp": "設定を初期状態に戻します。",
-   "en": "",
+   "en": "the settings go back to how they were at the start.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

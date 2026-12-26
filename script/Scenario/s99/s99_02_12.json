@@ -4,56 +4,56 @@
   {
    "id": "s99_02_12:3",
    "jp": "……そうすると、やはり村の人全体が\\n私を憎んでいるんですね。",
-   "en": "",
+   "en": "...Then the whole village really does hate me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_02_12:4",
    "jp": "憎んでいるだなんて、そんな\\n大げさにお考えにならないで。",
-   "en": "",
+   "en": "Hate you? Oh, please, you mustn't make so much of it.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_02_12:5",
    "jp": "もし、あたしの話がそう聞こえたなら\\n訂正しておかなければなりませんわ。",
-   "en": "",
+   "en": "If that's how I made it sound, then I really must take it back.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_02_12:6",
    "jp": "しかし辰弥さんに来たこの警告状と、\\n井川老人が殺されたことの間には、",
-   "en": "",
+   "en": "Still, between this warning letter to Tatsuya-san and the murder of old Ikawa-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_12:7",
    "jp": "なにか関係があるかも知れません。\\nたとえば……",
-   "en": "",
+   "en": "there may well be some connection. For example...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_12:8",
    "jp": "辰弥さんを八つ墓村から遠ざけたい。\\n村に近づけたくない。",
-   "en": "",
+   "en": "Someone wants to keep Tatsuya-san away from Eight Graves. Wants him nowhere near the village.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_12:9",
    "jp": "そういった深い根底があるのでは\\nないでしょうか？",
-   "en": "",
+   "en": "Couldn't that be the motive behind both incidents?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_12:10",
    "jp": "そういった人物に\\nどなたか[x9]心当たり[/x]はございませんか？",
-   "en": "",
+   "en": "Do you have [x9]anyone in mind[/x] who might feel that way?",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

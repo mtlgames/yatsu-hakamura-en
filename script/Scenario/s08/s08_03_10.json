@@ -4,441 +4,441 @@
   {
    "id": "s08_03_10:2",
    "jp": "これは……落盤事故の跡か？",
-   "en": "",
+   "en": "Is this... from a cave-in?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:3",
    "jp": "様子を見る限り、最近、\\n崩れ落ちたようだが……",
-   "en": "",
+   "en": "By the look of it, it came down quite recently...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:4",
    "jp": "なんだか、やけに油臭い\\n焦げたようなにおいがする。",
-   "en": "",
+   "en": "There's an awfully oily smell in here, like something scorched.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:5",
    "jp": "これは、もしや……松明の臭いか？",
-   "en": "",
+   "en": "Could it be... the smell of a torch?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:6",
    "jp": "そういえば、洞窟であったとき\\n吉蔵が手にしていたような……",
-   "en": "",
+   "en": "Come to think of it, I believe Kichizo was holding one when we met in the cave...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:8",
    "jp": "もしや、吉蔵がここにいたのか？\\nだとすると……辰弥さんも？",
-   "en": "",
+   "en": "Was Kichizo here, then? And if he was... Tatsuya-san too?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:9",
    "jp": "おーい、辰弥さん！",
-   "en": "",
+   "en": "Hello! Tatsuya-san!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:10",
    "jp": "おーい、辰弥さん！\\nいるなら返事をしてくれたまえ！",
-   "en": "",
+   "en": "Hello! Tatsuya-san! If you're there, please answer me!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:12",
    "jp": "金田一さん！",
-   "en": "",
+   "en": "Kindaichi-san!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:13",
    "jp": "ここです！\\n私はこの岩の向こうです！",
-   "en": "",
+   "en": "Here! I'm on the other side of these rocks!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:14",
    "jp": "辰弥さん！\\nよかった。無事だったんですね。",
-   "en": "",
+   "en": "Tatsuya-san! Thank goodness. You're safe!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:15",
    "jp": "待っていてください。\\nいま助けを呼んできます！",
-   "en": "",
+   "en": "Wait there, please. I'll go and get help right now!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:17",
    "jp": "ぼくは警部とともに救出隊を組織し、\\n昼夜問わず、作業を続けた。",
-   "en": "",
+   "en": "The inspector and I organized a rescue party, and we worked on day and night without a break.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:18",
    "jp": "そして三日後……",
-   "en": "",
+   "en": "And three days later...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:19",
    "jp": "おーい！　開いたぞ！",
-   "en": "",
+   "en": "Hey! We're through!",
    "speaker": "村人",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:20",
    "jp": "辰弥さん！　いま行きます！",
-   "en": "",
+   "en": "Tatsuya-san! I'm coming!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:21",
    "jp": "もう少しの辛抱です！",
-   "en": "",
+   "en": "Hold on just a little longer!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:30",
    "jp": "辰弥さん！　それに典子さん。\\n無事でなによりです。",
-   "en": "",
+   "en": "Tatsuya-san! And Noriko-san too. I'm so glad you're both safe.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:31",
    "jp": "典ちゃんのおかげで、\\nなんとか生き延びました。",
-   "en": "",
+   "en": "It's thanks to Nori-chan that I managed to stay alive.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:32",
    "jp": "典子さん、お兄さんに\\nあまり心配をかけてはいけませんよ。",
-   "en": "",
+   "en": "Noriko-san, you mustn't worry your brother so.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:33",
    "jp": "ごめんなさい。",
-   "en": "",
+   "en": "I'm sorry.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:35",
    "jp": "それより、金田一さん、\\nあれを見てください。",
-   "en": "",
+   "en": "Never mind that, Kindaichi-san. Please look at that.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:36",
    "jp": "あれ？",
-   "en": "",
+   "en": "At what?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:37",
    "jp": "ほら、あそこです……。",
-   "en": "",
+   "en": "There, you see? Over there...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:38",
    "jp": "あ、あ……あれは……！",
-   "en": "",
+   "en": "Ah... Ah... That's...!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:39",
    "jp": "まさか、尼子の落人の伝説の……\\n黄金三千両……",
-   "en": "",
+   "en": "It can't be... The legend of the Amago fugitives... the 3,000 ryo in gold...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:40",
    "jp": "ここに迷い込んだときに\\n見つけたのです。",
-   "en": "",
+   "en": "We found it when we lost our way and ended up here.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:41",
    "jp": "お兄さまが見つけたんだから、\\nお兄さまのものよね。",
-   "en": "",
+   "en": "You found it, Oniisama, so it's yours, isn't it?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:42",
    "jp": "ふたりで見つけたんだから、\\nふたりのものだよ。",
-   "en": "",
+   "en": "We found it together, so it belongs to us both.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:49",
    "jp": "ということは、ここが\\n竜のあぎとと呼ばれる場所なんですね。",
-   "en": "",
+   "en": "Then this must be the place they call the Dragon's Jaws.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:50",
    "jp": "ええ。",
-   "en": "",
+   "en": "Yes.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:51",
    "jp": "みほとけの　宝の山に　入るひとは\\n竜のあぎとの　恐ろしさ知れ……",
-   "en": "",
+   "en": "\"You who enter the Buddha's mountain of treasure, know the terror of the Dragon's Jaws...\"",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:52",
    "jp": "ここが私の守り袋にあった歌の\\n竜のあぎとにあたるのでしょう。",
-   "en": "",
+   "en": "I suppose this is the Dragon's Jaws from the verse in my amulet pouch.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:53",
    "jp": "竜のあぎと……たびたび、入り口で\\n落石があったのかもしれません。",
-   "en": "",
+   "en": "The Dragon's Jaws... Perhaps rocks have often fallen at the entrance.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:54",
    "jp": "ついにあの地図の謎を\\n解き明かしたのですね。",
-   "en": "",
+   "en": "So you've solved the riddle of that map at last.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:55",
    "jp": "偶然、黄金を見つけたから\\n思いついただけです。",
-   "en": "",
+   "en": "It only came to me because we happened to find the gold.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:56",
    "jp": "考える時間だけはありましたから。",
-   "en": "",
+   "en": "If nothing else, I had plenty of time to think.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:57",
    "jp": "それよりも、事件の方は？",
-   "en": "",
+   "en": "But more importantly, what about the case?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:58",
    "jp": "もう大丈夫ですよ。\\n安心してください。",
-   "en": "",
+   "en": "Everything's all right now. You can set your mind at rest.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:59",
    "jp": "真犯人は見つかり、\\nあなたの無罪は証明されたのです。",
-   "en": "",
+   "en": "The real killer has been found, and your innocence has been proved.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:60",
    "jp": "本当ですか！",
-   "en": "",
+   "en": "Is that true!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:62",
    "jp": "あとでゆっくり説明しましょう。",
-   "en": "",
+   "en": "I'll explain it all later, when there's time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:68",
    "jp": "辰弥さん、無事でなによりです。",
-   "en": "",
+   "en": "Tatsuya-san, I'm so glad you're safe.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:69",
    "jp": "ありがとうございます。\\nほんとうにありがとうございます。",
-   "en": "",
+   "en": "Thank you. Thank you, from the bottom of my heart.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:70",
    "jp": "怪我などはありませんか？\\n体調の方は？",
-   "en": "",
+   "en": "You're not hurt, are you? How do you feel?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:71",
    "jp": "少しふらつきますが、\\n大丈夫ですよ。",
-   "en": "",
+   "en": "I'm a little unsteady on my feet, but I'm all right.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:77",
    "jp": "ここに迷い込んだときに\\n偶然見つけたのです。",
-   "en": "",
+   "en": "We came across it by chance when we lost our way and ended up here.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:78",
    "jp": "本当に存在するとは……",
-   "en": "",
+   "en": "To think it really existed...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:97",
    "jp": "え？　そ、そうだったんですか？",
-   "en": "",
+   "en": "What? I-Is that how it was?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:98",
    "jp": "ああ、いえ。すいません。違います。\\nなにを言ってるんでしょうね、ぼくは。",
-   "en": "",
+   "en": "Ah, no. Excuse me. That's wrong. What on earth am I saying?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:99",
    "jp": "真犯人のことは\\n辰弥さんにとって酷なことだろうが、",
-   "en": "",
+   "en": "It will be cruel for Tatsuya-san to hear about the real killer,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:100",
    "jp": "ここを出たら、\\nちゃんと説明しないとな……",
-   "en": "",
+   "en": "but once we're out of here, I'll have to explain it to him properly...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:101",
    "jp": "え？　容疑者？　なんの話です？？",
-   "en": "",
+   "en": "What? A suspect? What do you mean??",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:105",
    "jp": "辰弥さんを助けられて\\nほんとうによかった。",
-   "en": "",
+   "en": "I'm truly glad we were able to save you, Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:106",
    "jp": "すべて金田一さんのおかげです。\\nありがとうございました。",
-   "en": "",
+   "en": "It's all thanks to you, Kindaichi-san. I'm very grateful.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:107",
    "jp": "いくら感謝しても、足りません。",
-   "en": "",
+   "en": "I could never thank you enough.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:108",
    "jp": "吉蔵はどうしたのですか？",
-   "en": "",
+   "en": "What happened to Kichizo?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:109",
    "jp": "周と二人で、追いかけて……\\n殺そうとして……",
-   "en": "",
+   "en": "He and Shu came after us... They tried to kill us, and...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:110",
    "jp": "……その落盤の下敷きに。",
-   "en": "",
+   "en": "...they were buried under that cave-in.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:111",
    "jp": "そうだったのですか。",
-   "en": "",
+   "en": "Oh, so that's what it was.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:112",
    "jp": "西屋の荘吉さんも\\nあなたのことを心配していました。",
-   "en": "",
+   "en": "Sokichi-san of the House of the West was worried about you too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:113",
    "jp": "西屋の荘吉さんが？",
-   "en": "",
+   "en": "Sokichi-san of the House of the West was?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:114",
    "jp": "それで美也子さんは……？",
-   "en": "",
+   "en": "And what about Miyako-san...?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -452,189 +452,189 @@
   {
    "id": "s08_03_10:116",
    "jp": "あなたの体調が回復したら\\nすべてお話ししましょう。",
-   "en": "",
+   "en": "When you've got your strength back, I'll tell you everything.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:117",
    "jp": "長英さんが村人たちを\\n説得してくだすったのです。",
-   "en": "",
+   "en": "Choei-san was good enough to make the villagers see reason.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:118",
    "jp": "あとでお礼を\\n言わなくてはいけませんね。",
-   "en": "",
+   "en": "I'll have to thank him later, won't I?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:119",
    "jp": "ええ。ですが……",
-   "en": "",
+   "en": "Yes. But...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:120",
    "jp": "辰弥さんの体力も精神力も、\\n限界のはずです。",
-   "en": "",
+   "en": "You must be at the end of your strength, Tatsuya-san, in body and in spirit.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:121",
    "jp": "まずは、体力の回復に専念しましょう。",
-   "en": "",
+   "en": "First of all, let's concentrate on getting your strength back.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:122",
    "jp": "ここを出たら、一度新居先生に\\n診てもらった方がいいですよ。",
-   "en": "",
+   "en": "Once we're out of here, you really ought to have Dr. Arai take a look at you.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:123",
    "jp": "そんな大げさな……",
-   "en": "",
+   "en": "Oh, I don't think there's any need for that...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:124",
    "jp": "いまは気が張っているから\\n大丈夫ですが、",
-   "en": "",
+   "en": "You're all right now because you're keyed up,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:125",
    "jp": "体力も精神力も、限界のはずです。\\nご自愛なさってください。",
-   "en": "",
+   "en": "but you must be at the end of your strength, body and spirit. Please look after yourself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:126",
    "jp": "……はい。ありがとうございます。",
-   "en": "",
+   "en": "...Yes. Thank you.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:127",
    "jp": "最初から、あなたに\\n犯行の機会はなかった。",
-   "en": "",
+   "en": "From the very beginning, you had no opportunity to commit the crimes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:129",
    "jp": "ぼくがもっと早く、\\nそれを証明できていれば……",
-   "en": "",
+   "en": "If only I'd been able to prove it sooner...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:130",
    "jp": "金田一さんのせいじゃありません。\\nあまり気に病まないでください。",
-   "en": "",
+   "en": "It isn't your fault, Kindaichi-san. Please don't take it so much to heart.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:131",
    "jp": "井川老人の喘息薬に辰弥さんが\\n毒を入れられたはずがないのです。",
-   "en": "",
+   "en": "You couldn't possibly have put the poison in old Ikawa-san's asthma medicine, Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:133",
    "jp": "それをもっと強く訴えられれば\\n辰弥さんの無罪は……",
-   "en": "",
+   "en": "If only I'd pressed that point harder, I might have proved your innocence, Tatsuya-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:134",
    "jp": "あの状況では、なにをいっても\\n信じてもらえませんでしたよ。",
-   "en": "",
+   "en": "The way things were, nobody would have believed us, whatever we said.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:135",
    "jp": "村中が恐怖に支配されていたのです。\\n二十六年前の悪夢に。",
-   "en": "",
+   "en": "The whole village was in the grip of fear. Of the nightmare of twenty-six years ago.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:136",
    "jp": "三百年来の八つ墓村の伝説に\\nとらわれていたのです。",
-   "en": "",
+   "en": "They were in the grip of the three-hundred-year-old legend of Eight Graves.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:137",
    "jp": "こうして、神戸から始まった\\n八つ墓村の事件は\\n一応の解決を果たした。",
-   "en": "",
+   "en": "And so the Eight Graves case, which had begun in Kobe, was settled, after a fashion.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:138",
    "jp": "体力を消耗した辰弥さんは\\n高熱を出して寝込んだが、",
-   "en": "",
+   "en": "Tatsuya-san, his strength spent, took to his bed with a high fever,",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:139",
    "jp": "新居先生と典子さんがつきそって\\n次第に回復していった。",
-   "en": "",
+   "en": "but with Dr. Arai and Noriko-san at his side, he slowly recovered.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:140",
    "jp": "一方、事件の真犯人だった\\n森美也子は……",
-   "en": "",
+   "en": "Meanwhile Miyako Mori, the real killer in the case...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:141",
    "jp": "供述を終えた途端に\\n突如苦しみ出し、\\n\\nほどなくして絶命した。",
-   "en": "",
+   "en": "The moment she finished her statement, she was suddenly seized with pain,\\n\\nand before long she was dead.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:142",
    "jp": "美也子の断末魔の苦しみは、\\n想像を絶するものだったという。",
-   "en": "",
+   "en": "They say the agony Miyako suffered as she died was beyond imagining.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:143",
    "jp": "骨肉を食い荒らすような、\\n凄まじい苦痛にうめきながら\\n\\n最期の息を引き取ったのだ。",
-   "en": "",
+   "en": "Moaning in a terrible pain that seemed to devour her flesh and bone,\\n\\nshe drew her last breath.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_03_10:144",
    "jp": "それはまるで……\\n春代の復讐のようであり、\\n無意味に殺された被害者の\\n恨みのようでもあり、\\n\\n天罰のようでもあったという。",
-   "en": "",
+   "en": "It was, they said... like Haruyo's revenge, and like the grudge of the victims who had been killed for nothing,\\n\\nand like divine punishment.",
    "speaker": "",
    "box": "dialog"
   }

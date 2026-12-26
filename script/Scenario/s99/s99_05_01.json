@@ -4,42 +4,42 @@
   {
    "id": "s99_05_01:2",
    "jp": "昨日、濃茶の尼を呼び出して尋問したら\\nだんまりを決め込まれてしまって……",
-   "en": "",
+   "en": "Yesterday I called in the Koicha nun and questioned her, but she just clammed up on me...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s99_05_01:3",
    "jp": "あとで磯川警部に\\nしこたまどやされましてね。",
-   "en": "",
+   "en": "Afterwards I got a real dressing-down from Inspector Isokawa.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s99_05_01:4",
    "jp": "金田一先生が手伝ってくれれば\\nこっちとしては安心できるんですが。",
-   "en": "",
+   "en": "It'd be a load off my mind if you gave us a hand, Kindaichi-sensei.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s99_05_01:5",
    "jp": "川瀬刑事の言う通り、久野医師宅へ\\nポケット日記の件を捜査に行くか、",
-   "en": "",
+   "en": "Do I go to Dr. Kuno's house, as Detective Kawase says, and look into the pocket diary?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_05_01:6",
    "jp": "しかし、濃茶の尼の件も気になる。\\n事件の第一発見者かも知れない。",
-   "en": "",
+   "en": "But the Koicha nun is on my mind too. She may have been the first to find the body.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_05_01:7",
    "jp": "[x9]濃茶の尼寺へ[/x]行って、磯川警部と\\n彼女の証言を聞くか、",
-   "en": "",
+   "en": "Do I go [x9]to the hermitage[/x] of the Koicha nun, and hear her testimony with Inspector Isokawa?",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

@@ -158,28 +158,28 @@
   {
    "id": "CWQ_00_06:200",
    "jp": "白マスをタッチで選択",
-   "en": "",
+   "en": "Touch a white square to select it.",
    "speaker": "",
    "box": "clue"
   },
   {
    "id": "CWQ_00_06:201",
    "jp": "入力枠にカタカナを書くと",
-   "en": "",
+   "en": "Write a capital letter in the box",
    "speaker": "",
    "box": "clue"
   },
   {
    "id": "CWQ_00_06:202",
    "jp": "選択したマスに文字が入ります",
-   "en": "",
+   "en": "and it goes into the selected square.",
    "speaker": "",
    "box": "clue"
   },
   {
    "id": "CWQ_00_06:203",
    "jp": "完成したら解答照合をタッチします",
-   "en": "",
+   "en": "When you finish, touch Check Answers.",
    "speaker": "",
    "box": "clue"
   }

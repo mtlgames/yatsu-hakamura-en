@@ -4,217 +4,217 @@
   {
    "id": "s05_01_01:2",
    "jp": "おはようございます、金田一先生。",
-   "en": "",
+   "en": "Good morning, Kindaichi-sensei.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:3",
    "jp": "ええっと、きみはたしか\\n磯川警部の部下の……",
-   "en": "",
+   "en": "Um, let me see, you're one of Inspector Isokawa's men, aren't you...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:4",
    "jp": "岡山県警の川瀬であります。",
-   "en": "",
+   "en": "Kawase of the Okayama police, sir!",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:5",
    "jp": "磯川警部は？",
-   "en": "",
+   "en": "And Inspector Isokawa?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:6",
    "jp": "警部は、濃茶の尼の事情聴取を\\n行うため、そちらへ。",
-   "en": "",
+   "en": "The Inspector has gone to the Koicha nun's place, to question her.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:7",
    "jp": "自分は警部から命じられ、金田一先生に\\n捜査状況を報告するために参りました。",
-   "en": "",
+   "en": "He ordered me to come and report to you on the investigation, Kindaichi-sensei.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:8",
    "jp": "で、捜査の進展は？",
-   "en": "",
+   "en": "So, is there any progress?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:9",
    "jp": "慶勝院で発見されたメモに使われていた\\n紙についてですが",
-   "en": "",
+   "en": "It's about the paper used for the memo found at Keisho-in, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:10",
    "jp": "あれは昨年末、とある銀行が得意先に\\n配ったポケット日記の一ページでした。",
-   "en": "",
+   "en": "It was a page from a pocket diary that a certain bank gave its good customers late last year.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:11",
    "jp": "八つ墓村に、そのポケット日記を\\nもらった人はいるのかい？",
-   "en": "",
+   "en": "Did anyone in Eight Graves receive that pocket diary?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:12",
    "jp": "この村でもらった家は\\n三軒しかありません。",
-   "en": "",
+   "en": "Only three houses in this village were given one.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:13",
    "jp": "この田治見家と野村家、あとは\\n医師の久野先生のお宅です。",
-   "en": "",
+   "en": "The Tajimi family here, the Nomura family, and the family of Dr. Kuno, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:14",
    "jp": "そこで筆跡を鑑定した結果、あのメモは\\n久野先生の字だとわかりました。",
-   "en": "",
+   "en": "So we had the handwriting examined, and it turned out the memo is in Dr. Kuno's hand.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:15",
    "jp": "久野先生の……！",
-   "en": "",
+   "en": "Dr. Kuno's...!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:16",
    "jp": "そういえば、あのメモを久野先生に\\n見せたとき、かなり動揺していたな。",
-   "en": "",
+   "en": "Come to think of it, Dr. Kuno was badly shaken when we showed him that memo.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:17",
    "jp": "自分はこれから久野先生を\\n問いただしに行くんですが、",
-   "en": "",
+   "en": "I'm on my way to question Dr. Kuno about it now, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:18",
    "jp": "よろしければ先生も\\nご同行ねがえませんか？",
-   "en": "",
+   "en": "If you don't mind, Sensei, would you come along with me?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:19",
    "jp": "昨日、濃茶の尼を呼び出して尋問したら\\nだんまりを決め込まれてしまって……",
-   "en": "",
+   "en": "Yesterday I called in the Koicha nun and questioned her, but she just clammed up on me...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:20",
    "jp": "あとで磯川警部に\\nしこたまどやされましてね。",
-   "en": "",
+   "en": "Afterwards I got a real dressing-down from Inspector Isokawa.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:21",
    "jp": "金田一先生が手伝ってくれれば\\nこっちとしては安心できるんですが。",
-   "en": "",
+   "en": "It'd be a load off my mind if you gave us a hand, Kindaichi-sensei.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:22",
    "jp": "川瀬刑事の言う通り、[x9]久野医師宅へ[/x]\\nポケット日記の件を捜査に行くか、",
-   "en": "",
+   "en": "Do I go [x9]to Dr. Kuno's house[/x], as Detective Kawase says, and look into the pocket diary?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:23",
    "jp": "しかし、濃茶の尼の件も気になる。\\n事件の第一発見者かも知れない。",
-   "en": "",
+   "en": "But the Koicha nun is on my mind too. She may have been the first to find the body.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:24",
    "jp": "[x9]濃茶の尼寺へ[/x]行って、磯川警部と\\n彼女の証言を聞くか、",
-   "en": "",
+   "en": "Do I go [x9]to the hermitage[/x] of the Koicha nun, and hear her testimony with Inspector Isokawa?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:25",
    "jp": "現場に残された手がかりを追うか、\\n第一発見者の話を聞くか、",
-   "en": "",
+   "en": "Follow up the clue left at the scene, or hear from the person who found the body?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:26",
    "jp": "どちらから取りかかるか。",
-   "en": "",
+   "en": "Which do I tackle first?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:27",
    "jp": "わかりました。いっしょに\\n[x9]久野医師宅へ[/x]行きましょう。",
-   "en": "",
+   "en": "All right. Let's go [x9]to Dr. Kuno's house[/x] together.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:28",
    "jp": "ご協力、感謝します！\\nご案内します。",
-   "en": "",
+   "en": "Thank you for your cooperation, sir! I'll show you the way.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:31",
    "jp": "いっしょに行きたいところですが、\\nまずは[x9]濃茶の尼寺へ[/x]行ってみます。",
-   "en": "",
+   "en": "I'd like to go with you, but first I'm going [x9]to the hermitage[/x] of the Koicha nun.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:32",
    "jp": "そうですか……",
-   "en": "",
+   "en": "I see, sir...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:33",
    "jp": "ご安心ください。\\nあとでそちらへも行きますから。",
-   "en": "",
+   "en": "Please don't worry. I'll join you there later.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_01:34",
    "jp": "ありがとうございます。\\nお待ちしております。",
-   "en": "",
+   "en": "Thank you very much, sir. I'll be waiting for you.",
    "speaker": "川瀬",
    "box": "dialog"
   }

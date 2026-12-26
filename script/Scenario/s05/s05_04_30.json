@@ -4,105 +4,105 @@
   {
    "id": "s05_04_30:0",
    "jp": "まあ、変ねえ、だれがこんなところへ\\n持ってきて据えたんでしょう。",
-   "en": "",
+   "en": "Goodness, how strange. Who can have brought it to a place like this and set it up?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:1",
    "jp": "え？　姉さん、\\nこの鎧をご存知なんですか？",
-   "en": "",
+   "en": "What? Sister, do you know this armor?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:2",
    "jp": "ずっとまえに一度、見たことがあるわ。\\n離れの裏にあるお社のご神体よ。",
-   "en": "",
+   "en": "I saw it once, long ago. It's the sacred object from the shrine behind the annex.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:3",
    "jp": "ご神体？　この鎧が？",
-   "en": "",
+   "en": "A sacred object? This armor?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:4",
    "jp": "……大昔にこの村の人たちに殺された\\n尼子の大将のものなのよ。",
-   "en": "",
+   "en": "...It belonged to the Amago general the villagers killed long ago.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:5",
    "jp": "いまから十五、六年前に盗まれて\\nその時分に騒ぎになったんだけど……",
-   "en": "",
+   "en": "It was stolen some fifteen or sixteen years ago, and there was quite a stir about it then...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:6",
    "jp": "でも、変ねえ。どうして、\\nこんなところにあるのかしら？",
-   "en": "",
+   "en": "But how strange. Why would it be in a place like this?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:7",
    "jp": "姉さん、鎧の由来はよくわかりました。\\nそれよりも兜の下をよく見てください。",
-   "en": "",
+   "en": "Sister, I understand about the armor now. But please, take a good look under the helmet.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:8",
    "jp": "兜の……下？",
-   "en": "",
+   "en": "Under... the helmet?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:9",
    "jp": "だれか鎧の中にいるでしょう。\\nいったい、これはだれなんです？",
-   "en": "",
+   "en": "There's someone inside the armor. Who on earth is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:10",
    "jp": "まあ、いやですよ。辰弥さん、\\nおどかさないでくださいよ。",
-   "en": "",
+   "en": "Oh, please, no. Don't frighten me like that, Tatsuya-san.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:11",
    "jp": "わたしは心臓が悪いんだから……",
-   "en": "",
+   "en": "I have a weak heart, you know...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:12",
    "jp": "姉さん、うそじゃありません。",
-   "en": "",
+   "en": "I'm not making it up, Sister.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:13",
    "jp": "よく見てください。\\nたしかにだれかいるんですよ。",
-   "en": "",
+   "en": "Look closely. There really is someone in there.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:14",
    "jp": "……わかりました。\\n見てみましょう。",
-   "en": "",
+   "en": "...Very well. I'll take a look.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -116,455 +116,455 @@
   {
    "id": "s05_04_30:16",
    "jp": "こ、これは……",
-   "en": "",
+   "en": "Th-This is...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:17",
    "jp": "どうですか、姉さん？",
-   "en": "",
+   "en": "Well, Sister?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:18",
    "jp": "暗くて……よく見えないわ……",
-   "en": "",
+   "en": "It's so dark... I can't see very well...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:19",
    "jp": "お兄さま！　ちょっと来て！",
-   "en": "",
+   "en": "Oniisama! Come here a minute!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:22",
    "jp": "お兄さま、これ！",
-   "en": "",
+   "en": "Oniisama, look at this!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:25",
    "jp": "なんだい、典ちゃん？\\nいまはそれどころじゃないんだ。",
-   "en": "",
+   "en": "What is it, Nori-chan? This isn't the time.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:27",
    "jp": "いいから見て。こんなところに\\n何か書いてあるわ。",
-   "en": "",
+   "en": "Just look! There's something written here.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:28",
    "jp": "石に……なにか書いてある……？",
-   "en": "",
+   "en": "Something written... on the stone...?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:30",
    "jp": "猿の……腰掛？",
-   "en": "",
+   "en": "Monkey's... Seat?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:31",
    "jp": "ん？　どこかで聞いた気がするぞ。",
-   "en": "",
+   "en": "Hm? I have a feeling I've heard that somewhere.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:34",
    "jp": "た、た、辰弥さん！\\nそ、それはもしや……",
-   "en": "",
+   "en": "T-T-Tatsuya-san! C-Could that be...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:35",
    "jp": "猿の腰掛、天狗の鼻。",
-   "en": "",
+   "en": "Monkey's Seat, Tengu's Nose.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:36",
    "jp": "田治見家にはじめて行ったとき、\\n春代さんが話してくれた。",
-   "en": "",
+   "en": "Haruyo-san told us about them when we first came to the Tajimi house.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:37",
    "jp": "ああ！",
-   "en": "",
+   "en": "Oh!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:38",
    "jp": "姉さんが言っていた、\\n離れへの侵入者が落とした地図！",
-   "en": "",
+   "en": "The map my sister talked about, the one the intruder in the annex dropped!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:39",
    "jp": "そうです、その地名です。",
-   "en": "",
+   "en": "That's right. Those were the place names on it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:42",
    "jp": "キャッ！",
-   "en": "",
+   "en": "Eek!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:43",
    "jp": "姉さん？　どうしました？",
-   "en": "",
+   "en": "Sister? What's wrong?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:45",
    "jp": "ああ、辰弥さん、辰弥さん！\\nいったいこれはどうしたというの？",
-   "en": "",
+   "en": "Oh, Tatsuya-san, Tatsuya-san! What is the meaning of this?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:46",
    "jp": "どうしたんですか。\\nこ、これがだれか知ってるんですか！？",
-   "en": "",
+   "en": "What's wrong? D-Do you know who this is!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:47",
    "jp": "わたしはどうかしてしまったの？\\nそれともわたし夢を見てるの？",
-   "en": "",
+   "en": "Have I lost my mind? Or am I dreaming?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:48",
    "jp": "姉さん、しっかりしてください。",
-   "en": "",
+   "en": "Sister, please, pull yourself together.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:49",
    "jp": "これはだれなんです？",
-   "en": "",
+   "en": "Who is this?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:51",
    "jp": "……これは？",
-   "en": "",
+   "en": "...Who is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:52",
    "jp": "これは……お、お父さんです！",
-   "en": "",
+   "en": "This is... F-Father!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:53",
    "jp": "二十六年前に山へ逃げこんで、\\n行方不明だったお父さんです！",
-   "en": "",
+   "en": "It's Father, who fled into the mountains twenty-six years ago and was never found!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:54",
    "jp": "な、なんですって！？",
-   "en": "",
+   "en": "W-What did you say!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:55",
    "jp": "これは、わたしのお父さん、\\n田治見要蔵です！",
-   "en": "",
+   "en": "This is my father, Yozo Tajimi!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:60",
    "jp": "な、なんで……\\nなんで、こ、こんな……",
-   "en": "",
+   "en": "W-Why... Why is he... l-like this...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:61",
    "jp": "姉さん、しっかりしてください。\\nほんとうに顔色が悪いですよ。",
-   "en": "",
+   "en": "Sister, please, try to be strong. You really do look pale.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:62",
    "jp": "ええ、ありがとう。\\n心臓が悪いって意気地のないものね。",
-   "en": "",
+   "en": "Yes, thank you. How helpless a weak heart makes one, doesn't it?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:63",
    "jp": "あまりに驚いたものだから……",
-   "en": "",
+   "en": "It was just such a terrible shock...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:64",
    "jp": "しかし、姉さん、あれがお父さんだって\\nほんとうのことですか？",
-   "en": "",
+   "en": "But Sister, is it really true that that's Father?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:65",
    "jp": "まちがいありません。\\n何度も何度も見直しましたから……",
-   "en": "",
+   "en": "There is no mistake. I looked again, over and over...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:66",
    "jp": "お父さんが山へ逃げこんだのは\\nわたしが八つの時でした。",
-   "en": "",
+   "en": "I was eight years old when Father fled into the mountains.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:67",
    "jp": "でも、わたしはいまでも、ハッキリ\\nお父さんの顔を覚えているんですよ。",
-   "en": "",
+   "en": "But even now, I remember his face quite clearly.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:68",
    "jp": "しかし……不思議ではありませんか？",
-   "en": "",
+   "en": "But... isn't it strange?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:69",
    "jp": "二十何年も経っているのに、あの死人は\\n腐りもせず、昔の姿のままです。",
-   "en": "",
+   "en": "More than twenty years have passed, yet he hasn't decayed. He looks just as he did then.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:70",
    "jp": "さあ、それは……わたしのような\\n無学なものには、わかりませんが、",
-   "en": "",
+   "en": "Well, I'm not an educated woman, so I couldn't tell you, but...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:71",
    "jp": "木乃伊（ミイラ）とか、\\n屍蝋（しろう）とかではないかしら……",
-   "en": "",
+   "en": "might it be a mummy, or what they call grave wax...?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:72",
    "jp": "……なんて不可思議な光景なんだ。",
-   "en": "",
+   "en": "...What an uncanny sight.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:73",
    "jp": "うっ……",
-   "en": "",
+   "en": "Ugh...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:74",
    "jp": "姉さん？　だ、大丈夫ですか？",
-   "en": "",
+   "en": "Sister? A-Are you all right?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:75",
    "jp": "少し、気分が……うぅ。",
-   "en": "",
+   "en": "I feel a little faint... Ohh.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:77",
    "jp": "典ちゃん、少しの間、\\n姉さんをみていてくれ。",
-   "en": "",
+   "en": "Nori-chan, look after my sister for a little while.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:80",
    "jp": "いいわよ。\\nでも、お兄さまは？",
-   "en": "",
+   "en": "All right. But what about you, Oniisama?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:81",
    "jp": "もう一度、鎧を調べてみる。\\n金田一さんもおねがいします。",
-   "en": "",
+   "en": "I'll examine the armor once more. Kindaichi-san, would you help me?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:90",
    "jp": "金田一さん、どう思われますか？\\nこれがほんとうに父なんでしょうか？",
-   "en": "",
+   "en": "What do you think, Kindaichi-san? Is this really my father?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:91",
    "jp": "肌がまるで石けんのような\\n色つやをしていますね。",
-   "en": "",
+   "en": "The skin has the color and sheen of soap, hasn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:92",
    "jp": "春代さんの言うように\\n屍蝋かも知れません。",
-   "en": "",
+   "en": "It may well be grave wax, as Haruyo-san said.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:93",
    "jp": "屍蝋って、\\nいったいどんな現象なんです？",
-   "en": "",
+   "en": "Grave wax? What sort of thing is that?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:94",
    "jp": "まれに死体の脂肪が分解され、\\n石けんに化成してしまう現象です。",
-   "en": "",
+   "en": "In rare cases, the fat in a dead body breaks down and turns into soap.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:95",
    "jp": "このあたりの地下水は、カルシウムや\\nマグネシウムに富んでいるのでしょう。",
-   "en": "",
+   "en": "The groundwater around here must be rich in calcium and magnesium.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:96",
    "jp": "そのおかげで、信じられないほど長く\\n原形を留めたのではないでしょうか。",
-   "en": "",
+   "en": "That may be what has kept him in his original form for such an incredibly long time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:97",
    "jp": "なるほど。",
-   "en": "",
+   "en": "I see.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:98",
    "jp": "おや？　この鎧が座っているのは\\n石棺のようですね。",
-   "en": "",
+   "en": "What's this? The armored figure seems to be sitting on a stone coffin.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:99",
    "jp": "石棺ですか？",
-   "en": "",
+   "en": "A stone coffin?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:100",
    "jp": "ええ。蓋のようなものが\\nあるみたいです。",
-   "en": "",
+   "en": "Yes. It seems to have a sort of lid.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:101",
    "jp": "開けてみましょう。父だとわかる、\\n手がかりがあるかも知れない。",
-   "en": "",
+   "en": "Let's open it. There may be something in it to show that he's my father.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:102",
    "jp": "金田一さん……銃が……",
-   "en": "",
+   "en": "Kindaichi-san... A gun...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:103",
    "jp": "決まりですね。",
-   "en": "",
+   "en": "That settles it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:104",
    "jp": "古い猟銃に日本刀、\\n壊れた懐中電灯もある。",
-   "en": "",
+   "en": "An old hunting rifle, a Japanese sword, and a broken flashlight too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:105",
    "jp": "じゃあ、さっきの死体はまちがいなく、\\n二十六年前に八つ墓村で事件を起こし、",
-   "en": "",
+   "en": "Then there's no doubt. That's the man behind the tragedy in Eight Graves twenty-six years ago,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:106",
    "jp": "山で行方不明になった私の父、\\n要蔵なんですね……",
-   "en": "",
+   "en": "the man who disappeared in the mountains. My father, Yozo...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:107",
    "jp": "これらの遺留品を見る限り、\\n間違いないでしょう。",
-   "en": "",
+   "en": "Judging by what was left here with him, there can be no mistake.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -578,476 +578,476 @@
   {
    "id": "s05_04_30:109",
    "jp": "証拠に手を触れるわけにも\\nいきませんので、もう閉めましょうか。",
-   "en": "",
+   "en": "We mustn't touch the evidence, so shall we close it up again?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:110",
    "jp": "待ってください。\\nいま、なにか他のものが……",
-   "en": "",
+   "en": "Wait. Just now, I saw something else...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:111",
    "jp": "他の、もの？",
-   "en": "",
+   "en": "Something... else?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:112",
    "jp": "…………あ……あ……。",
-   "en": "",
+   "en": "......Ah... Ah...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:113",
    "jp": "こ……これは！？",
-   "en": "",
+   "en": "Wh-What's this!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:114",
    "jp": "金田一さん、これは！？",
-   "en": "",
+   "en": "Kindaichi-san, is this...!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:115",
    "jp": "大判金貨！？",
-   "en": "",
+   "en": "Are these oban, the old gold coins!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:116",
    "jp": "そ、そのようですね。\\n枚数は……三枚ですか。",
-   "en": "",
+   "en": "S-So it seems. And there are... three of them, are there?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:117",
    "jp": "ひょっとすると、これは\\n八つ墓村の伝説にある、",
-   "en": "",
+   "en": "Could this be the gold in the legend of Eight Graves?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:118",
    "jp": "尼子の落人が再挙のため\\n持ってきた軍資金三千両では！？",
-   "en": "",
+   "en": "The 3,000 ryo in war funds that the Amago fugitives brought here to rise again!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:119",
    "jp": "しかし、この中には三枚しか\\nないようですね。",
-   "en": "",
+   "en": "But there only seem to be three coins in here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:120",
    "jp": "きっと、この地下道のどこかに……",
-   "en": "",
+   "en": "Then somewhere in this underground passage, there must be...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:121",
    "jp": "お兄さま、たいへんよ！\\nお姉さまが……！",
-   "en": "",
+   "en": "Oniisama, it's terrible! Your sister...!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:122",
    "jp": "え！？　ね、姉さん！？",
-   "en": "",
+   "en": "What!? S-Sister!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:129",
    "jp": "姉さん、どうしました？",
-   "en": "",
+   "en": "Sister, what's wrong?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:130",
    "jp": "お兄さま、さっきからお姉さまの\\n様子がへんなの。",
-   "en": "",
+   "en": "Oniisama, your sister's been acting strange for a while now.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:131",
    "jp": "お体がすごく熱くて、\\nうわごとみたいなこと言うの。",
-   "en": "",
+   "en": "She's burning hot, and she keeps talking as if she's delirious.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:138",
    "jp": "姉さん、大丈夫ですか？\\nしっかりしてください。",
-   "en": "",
+   "en": "Sister, are you all right? Please, stay with me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:139",
    "jp": "辰弥さん……怖い……\\nわたし、怖いわ。",
-   "en": "",
+   "en": "Tatsuya-san... I'm scared... I'm so scared.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:141",
    "jp": "やっぱり、そうだわ。\\nきっとそれにちがいないんだわ。",
-   "en": "",
+   "en": "I knew it. That's what it was. I'm sure that's what it must have been.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:142",
    "jp": "姉さん、どうしたんです。\\n何がそうなんです？",
-   "en": "",
+   "en": "Sister, what's the matter? What are you so sure of?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:143",
    "jp": "恐ろしい毒で……\\n[x9]伯母さまがお父さまを[/x]……",
-   "en": "",
+   "en": "With a terrible poison... [x9]My aunts... Father...[/x]",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:144",
    "jp": "捕まったら死刑だからって……\\nあれは夢じゃなかったんだわ！",
-   "en": "",
+   "en": "They said he'd be executed if they caught him... So it wasn't a dream!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:145",
    "jp": "なんですって！",
-   "en": "",
+   "en": "What did you say!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:146",
    "jp": "それはどういうことですか。\\n大伯母さまがたが何をしたんですか？",
-   "en": "",
+   "en": "What do you mean by that? What did our great-aunts do?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:147",
    "jp": "怖い、怖いの……\\n辰弥さん、わたし怖いわ。",
-   "en": "",
+   "en": "I'm scared, I'm scared... Tatsuya-san, I'm so scared.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:152",
    "jp": "あっ、姉さん、待って！",
-   "en": "",
+   "en": "Ah, Sister, wait!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:153",
    "jp": "春代さんはどうしたんですか？\\nあきらかに様子がおかしい。",
-   "en": "",
+   "en": "What happened to Haruyo-san? She's clearly not herself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:154",
    "jp": "急に熱を出したようです。\\n話などしている場合では……",
-   "en": "",
+   "en": "It seems she's come down with a sudden fever. This is no time for talk...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:155",
    "jp": "心配ですね。\\n追いかけましょう。",
-   "en": "",
+   "en": "That's worrying. Let's go after her.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:156",
    "jp": "はい！",
-   "en": "",
+   "en": "Yes!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:157",
    "jp": "姉さん、待ってください。\\n姉さん！",
-   "en": "",
+   "en": "Sister, please wait! Sister!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:162",
    "jp": "待って、お兄さま！",
-   "en": "",
+   "en": "Wait for me, Oniisama!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:164",
    "jp": "辰弥さん、聞いておきたいことが\\nあるのですが……",
-   "en": "",
+   "en": "Tatsuya-san, there's something I'd like to ask you...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:165",
    "jp": "金田一さん！\\n今、それどころではないんです！",
-   "en": "",
+   "en": "Kindaichi-san! This isn't the time for that!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:166",
    "jp": "春代さん、聞いておきたいことが\\nあるのですが……",
-   "en": "",
+   "en": "Haruyo-san, there's something I'd like to ask you...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:167",
    "jp": "いえ、まさか……\\nでも……そんな恐ろしいこと……",
-   "en": "",
+   "en": "No, surely not... And yet... such a terrible thing...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:173",
    "jp": "小竹様たちが要蔵さんに\\n何をしたというんですか！？",
-   "en": "",
+   "en": "What are you saying Kotake-sama and Koume-sama did to Yozo-san!?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:174",
    "jp": "これは、ここにいる人だけの胸に\\nしまっておいてください……",
-   "en": "",
+   "en": "I beg you, let this go no further than those of us who are here...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:175",
    "jp": "はい、絶対に他言いたしません。",
-   "en": "",
+   "en": "Of course. I won't breathe a word to anyone.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:176",
    "jp": "お父さまが事件をおこした当時\\nわたしはまだ八つでした。",
-   "en": "",
+   "en": "I was only eight years old at the time of Father's crime.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:177",
    "jp": "わたし、お母さまが殺されるところを\\n目撃してしまって",
-   "en": "",
+   "en": "I saw my mother being killed with my own eyes,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:178",
    "jp": "ひどい恐怖症にとりつかれて\\nいたんです。",
-   "en": "",
+   "en": "and I was left with a dreadful terror of everything.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:179",
    "jp": "毎晩真夜中になると、ものにおびえて\\n火のつくように泣き出すわたしを",
-   "en": "",
+   "en": "Every night, at midnight, I would take fright at something and start to scream and cry.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:180",
    "jp": "二人の伯母さまたちは、ふびんがって\\nわたしを抱いて寝てくれました。",
-   "en": "",
+   "en": "My two aunts took pity on me, and they would hold me in their arms as we slept.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:181",
    "jp": "ほぉ、あのお二方が……",
-   "en": "",
+   "en": "Really, those two ladies...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:182",
    "jp": "わたしは、毎晩、二人の間に入って\\n寝ていたのです。",
-   "en": "",
+   "en": "Every night, I slept in between the two of them.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:183",
    "jp": "ところが、真夜中に伯母さまたちが\\nどこかへ見えなくなることがあって",
-   "en": "",
+   "en": "But sometimes, in the middle of the night, my aunts would disappear somewhere,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:184",
    "jp": "泣きわめきながら、家じゅうを\\n探し回った事があったんです。",
-   "en": "",
+   "en": "and once I went all through the house looking for them, wailing and crying.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:185",
    "jp": "それからというもの、二人いっしょに\\n見えなくなる事はなくなったのですが",
-   "en": "",
+   "en": "After that, the two of them never disappeared at the same time again,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:186",
    "jp": "それでも、かわるがわる、毎晩\\nどちらかがいなくなるんです。",
-   "en": "",
+   "en": "but even so, every night, by turns, one or the other would be gone.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:187",
    "jp": "なにぶん子供だったもので\\n深く訳など聞くこともなかったのですが",
-   "en": "",
+   "en": "I was only a child, so I never asked them the reason for it.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:188",
    "jp": "ある時、伯母さまたちの恐ろしい話を\\n聞いてしまったのです。",
-   "en": "",
+   "en": "Then, one night, I overheard my aunts talking about something terrible.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:189",
    "jp": "そ、それは……",
-   "en": "",
+   "en": "W-Well, that was...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:190",
    "jp": "その日も私は、二人の間で\\n寝ていたのですが",
-   "en": "",
+   "en": "That night too, I was asleep between the two of them,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:191",
    "jp": "二人のヒソヒソ話の声に\\n眼を覚ましてしまいました。",
-   "en": "",
+   "en": "when I was woken by the sound of their whispering.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:192",
    "jp": "二人の話しぶりが辺りをはばかる様子\\nだったので、寝たふりして聞いていると",
-   "en": "",
+   "en": "They spoke as if afraid of being overheard, so I pretended to be asleep and listened.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:193",
    "jp": "先ず、毒という言葉が\\n耳に入ってきました。",
-   "en": "",
+   "en": "The first thing that reached my ears was the word 'poison.'",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:194",
    "jp": "それから、いつまでもこんな事は\\n続けていられないとか",
-   "en": "",
+   "en": "Then they said that they couldn't go on like this forever,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:195",
    "jp": "つかまったら死刑にきまっているとか",
-   "en": "",
+   "en": "that if he were caught, he would certainly be sentenced to death,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:196",
    "jp": "あいにく、あの様子では、\\nなかなか死にそうもないとか",
-   "en": "",
+   "en": "that unfortunately, he showed no sign of dying any time soon,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:197",
    "jp": "また、暴れだしたら大騒動だとか……",
-   "en": "",
+   "en": "and that if he went on another rampage, there would be a terrible uproar...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:198",
    "jp": "それは、要蔵さんの事だと……",
-   "en": "",
+   "en": "And you thought they meant Yozo-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:199",
    "jp": "ええ、そうだと思いました。",
-   "en": "",
+   "en": "Yes, I thought it must be him.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:200",
    "jp": "そして最後に、いっそお弁当に毒を\\n仕込んでという言葉が聞こえた時には",
-   "en": "",
+   "en": "And at the very end, I heard them say, 'We'd better just put poison in his lunch box,'",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:201",
    "jp": "私、恐ろしさのあまり全身\\n汗びっしょりで……",
-   "en": "",
+   "en": "and I was so terrified that I was drenched in sweat from head to foot...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:202",
    "jp": "だから、ちかごろ色んな人が\\n死ぬでしょ、恐ろしい毒で……",
-   "en": "",
+   "en": "And now, you see, so many people have been dying lately, of a terrible poison...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:203",
    "jp": "私……",
-   "en": "",
+   "en": "I...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -1061,28 +1061,28 @@
   {
    "id": "s05_04_30:211",
    "jp": "辰弥さんは、小竹様たちが要蔵さんに\\n何をしたのだと思いますか？",
-   "en": "",
+   "en": "Tatsuya-san, what do you think Kotake-sama and Koume-sama did to Yozo-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:212",
    "jp": "金田一さん、今、それどころじゃ\\nありませんよ。",
-   "en": "",
+   "en": "Kindaichi-san, this isn't the time for that.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:213",
    "jp": "姉さんを追わないと！",
-   "en": "",
+   "en": "We have to go after my sister!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_04_30:214",
    "jp": "そ、そうですね……\\n追いかけましょう！",
-   "en": "",
+   "en": "Y-Yes, of course... Let's go after her!",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

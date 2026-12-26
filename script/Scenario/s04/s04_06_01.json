@@ -4,217 +4,217 @@
   {
    "id": "s04_06_01:2",
    "jp": "さて、これからどうするか？",
-   "en": "",
+   "en": "Now then, what shall I do next?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:3",
    "jp": "辰弥さんと春代さんの\\n[x9]二人きりの話[/x]も気になるが……",
-   "en": "",
+   "en": "That [x9]talk between the two[/x] of them... What are Tatsuya-san and Haruyo-san saying, I wonder?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:4",
    "jp": "このすきに離れの納戸にある\\n[x9]抜け孔を探す[/x]のはどうだろう？",
-   "en": "",
+   "en": "Or shall I take this chance to [x9]look for the secret passage[/x] in the annex storeroom?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:5",
    "jp": "辰弥さん春代さんの様子を見にいくか、\\n抜け孔を探しに行くか……",
-   "en": "",
+   "en": "Look in on Tatsuya-san and Haruyo-san, or go and look for the secret passage...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:6",
    "jp": "金田一先生？\\nどうかされました？",
-   "en": "",
+   "en": "Kindaichi-sensei? Is something the matter?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:7",
    "jp": "この家に、尻切れ草履を\\n履いている人はいますか？",
-   "en": "",
+   "en": "Does anyone in this house wear worn-out sandals?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:8",
    "jp": "かかとのすれた草履のことですか？\\nそんなの奉公人にもいませんよ。",
-   "en": "",
+   "en": "Straw sandals with the heels worn away? Not even the servants wear those!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:9",
    "jp": "村中探したって、そんなの履くのは\\n濃茶の尼ぐらいじゃないかしら。",
-   "en": "",
+   "en": "Search the whole village, and I doubt you'd find anyone in them but the Koicha nun.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:10",
    "jp": "濃茶の尼くらい……\\nそうですか……",
-   "en": "",
+   "en": "Only the Koicha nun... I see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:11",
    "jp": "やはり慶勝院に侵入したのは、\\n濃茶の尼なのか？",
-   "en": "",
+   "en": "So was it the Koicha nun who broke into Keisho-in after all?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:12",
    "jp": "犯人が濃茶の尼を装ったのではなく、\\n本当に濃茶の尼があらわれた。",
-   "en": "",
+   "en": "It wasn't the killer dressed up as the Koicha nun. The real Koicha nun turned up.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:13",
    "jp": "……犯人にとってもそんな状況は\\n誤算なのではないだろうか。",
-   "en": "",
+   "en": "...Then perhaps the killer hadn't reckoned on that either.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:14",
    "jp": "どうかなさったんですか？",
-   "en": "",
+   "en": "Is something wrong, Sensei?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:15",
    "jp": "あ、いえいえ、少々考えごとを。",
-   "en": "",
+   "en": "Oh, no, no. I was just thinking.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:16",
    "jp": "大きな風呂敷包みはありますか？",
-   "en": "",
+   "en": "Do you have a big cloth for making a bundle?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:17",
    "jp": "そりゃ、あると思いますけど、\\n何にお使いですか？",
-   "en": "",
+   "en": "Well, I should think so, but whatever do you want it for?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:18",
    "jp": "どれぐらいのものが入るのか、\\n調べてみようと思いまして。",
-   "en": "",
+   "en": "I thought I'd find out how much a cloth bundle like that can hold.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:19",
    "jp": "はあ、そうですか……。\\n風呂敷ねぇ……。",
-   "en": "",
+   "en": "Oh, I see... A wrapping cloth, now...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:20",
    "jp": "もしかしたら納戸に\\nあったかもしれません。",
-   "en": "",
+   "en": "There may have been one in the storeroom.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:21",
    "jp": "ちょっと探してきますね。",
-   "en": "",
+   "en": "I'll just go and have a look.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:22",
    "jp": "あ、ちょっと待って下さい。",
-   "en": "",
+   "en": "Oh, wait a moment, please.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:25",
    "jp": "はい？",
-   "en": "",
+   "en": "Yes?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:26",
    "jp": "納戸か……。",
-   "en": "",
+   "en": "The storeroom, eh...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:27",
    "jp": "これは……風呂敷を探すふりをして\\n抜け孔を見つけるチャンスじゃないか？",
-   "en": "",
+   "en": "Isn't this my chance? I could find the secret passage while pretending to look for the cloth.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:28",
    "jp": "お島さんの手をわずらわせるのも\\n悪いですし、",
-   "en": "",
+   "en": "I'd hate to put you to any trouble, Oshima-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:29",
    "jp": "ぼくが探しておきますよ。",
-   "en": "",
+   "en": "so I'll look for it myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:30",
    "jp": "いいんですよ。お客様の手を\\nわずらわせる方が悪いですし。",
-   "en": "",
+   "en": "Not at all. It'd be worse to put a guest to any trouble.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:31",
    "jp": "いや、本当に。",
-   "en": "",
+   "en": "No, really.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:32",
    "jp": "あの……あれです。",
-   "en": "",
+   "en": "Um... It's, well, that thing.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:33",
    "jp": "あれ？",
-   "en": "",
+   "en": "What thing?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:35",
    "jp": "あの……ほら……。",
-   "en": "",
+   "en": "Um... You know...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -228,616 +228,616 @@
   {
    "id": "s04_06_01:37",
    "jp": "いつもお島さんには\\n世話になってばかりなので、",
-   "en": "",
+   "en": "You're always doing so much for me, Oshima-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:38",
    "jp": "たまには、\\nゆっくりお休みになってください。",
-   "en": "",
+   "en": "so please, take it easy for once.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:39",
    "jp": "そう……ですか。",
-   "en": "",
+   "en": "Well... if you say so.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:40",
    "jp": "ええ。自分のことは自分で\\nなんとかしますよ。",
-   "en": "",
+   "en": "I do. I can look after myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:42",
    "jp": "お気遣いありがとうございます。",
-   "en": "",
+   "en": "That's very thoughtful of you, Sensei.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:43",
    "jp": "では、お言葉に甘えて\\n休ませてもらいますね。",
-   "en": "",
+   "en": "Then I'll take you at your word and have a rest.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:44",
    "jp": "はい、ゆっくりして下さい。",
-   "en": "",
+   "en": "Yes, please do take your time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:45",
    "jp": "じゃあ、失礼しますね。",
-   "en": "",
+   "en": "I'll be going, then. Good night.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:47",
    "jp": "濃茶の尼の言う通り、辰弥さんの\\n行くさきざきで人が殺されています。",
-   "en": "",
+   "en": "It's just as the Koicha nun says. Wherever Tatsuya-san goes, people are murdered.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:48",
    "jp": "本当に辰弥様、おかわいそうです。\\nきっと奥様も心配のことでしょう。",
-   "en": "",
+   "en": "Poor Tatsuya-sama, truly. The mistress must be worried about him too.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:49",
    "jp": "辰弥さんと春代さんは、いったい二人で\\n何を話しているんだろう。",
-   "en": "",
+   "en": "What on earth are Tatsuya-san and Haruyo-san talking about, just the two of them?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:50",
    "jp": "ちょっと聞きに行ってみよう。",
-   "en": "",
+   "en": "I think I'll go and listen for a bit.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:52",
    "jp": "金田一先生、あのっ、どちらへ？",
-   "en": "",
+   "en": "Um, Kindaichi-sensei! Where are you going?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:53",
    "jp": "ちょっと様子を見てきます。",
-   "en": "",
+   "en": "Just to see how things are.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:54",
    "jp": "辰弥さん、だいじょうぶでしょうか？\\n自分を責めたりしないといいんですが。",
-   "en": "",
+   "en": "Will Tatsuya-san be all right? I do hope he isn't blaming himself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:55",
    "jp": "春代様がついてらっしゃるから\\n平気ですよ。",
-   "en": "",
+   "en": "Haruyo-sama is with him, so he'll be fine.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:56",
    "jp": "でも、心配です。\\nちょっと様子を見てきます。",
-   "en": "",
+   "en": "Still, I'm worried. I'll just go and see how he is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:58",
    "jp": "あっ、金田一先生……",
-   "en": "",
+   "en": "Oh, Kindaichi-sensei...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:59",
    "jp": "姉弟水入らずで\\n話させてあげればいいのに……",
-   "en": "",
+   "en": "Honestly, he might let a sister and brother have their talk in private...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:60",
    "jp": "すべての発端はなんだろう？",
-   "en": "",
+   "en": "Where did it all begin, I wonder?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:61",
    "jp": "あの……何のお話ですか？",
-   "en": "",
+   "en": "Um... What are you talking about?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:62",
    "jp": "八つ墓村の惨劇はすべて、\\nこの田治見家が発端になっている。",
-   "en": "",
+   "en": "Every tragedy in Eight Graves has its beginnings here, in the Tajimi house.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:63",
    "jp": "戦国時代の落ち武者にまつわる伝説も、\\n二十六年前の要蔵の事件も、",
-   "en": "",
+   "en": "The legend of the fugitive warriors in the age of civil wars, Yozo's crime 26 years ago...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:64",
    "jp": "すべての発端は、この田治見家だ。",
-   "en": "",
+   "en": "It all began with this house, the house of Tajimi.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:65",
    "jp": "そして、その離れに隠された抜け孔。",
-   "en": "",
+   "en": "And then there's the secret passage hidden in its annex.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:66",
    "jp": "抜け孔を調べることが、事件解決への\\n最短の道なのかもしれない。",
-   "en": "",
+   "en": "Exploring that secret passage may be the shortest road to solving the case.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:67",
    "jp": "よし！",
-   "en": "",
+   "en": "Right!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:68",
    "jp": "先生、どうかしました？\\n急に大声を上げて……",
-   "en": "",
+   "en": "What is it, Sensei? Shouting all of a sudden like that...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:70",
    "jp": "あ、いや……気合いを入れたのです。",
-   "en": "",
+   "en": "Oh, n-no... I was just working up my fighting spirit.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:71",
    "jp": "気合いってなんのためですか。",
-   "en": "",
+   "en": "Fighting spirit? Whatever for?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:72",
    "jp": "いや、なに……\\n部屋で新聞を読むため……ですかね。",
-   "en": "",
+   "en": "Oh, nothing much... For reading the newspaper in my room... I suppose.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:73",
    "jp": "……はぁ……",
-   "en": "",
+   "en": "...I see...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:74",
    "jp": "では、もう下がってもよろしいですか？",
-   "en": "",
+   "en": "Will that be all for tonight, then?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:75",
    "jp": "ええ、どうぞどうぞ。",
-   "en": "",
+   "en": "Yes, yes, please, go ahead.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:77",
    "jp": "それでは失礼しますが、\\n用事があったら呼んでくださいね。",
-   "en": "",
+   "en": "I'll be off, then, but do call me if you need anything.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:79",
    "jp": "二人のうち一人……か。",
-   "en": "",
+   "en": "One out of the two... eh?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:80",
    "jp": "えっと……\\nなんのことですか？",
-   "en": "",
+   "en": "Um... What do you mean?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:81",
    "jp": "梅幸尼の遺体のそばに落ちていた\\nメモの二人のうち一人は殺された。",
-   "en": "",
+   "en": "The memo by Sister Baiko's body lists names in pairs. One of each pair has been killed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:82",
    "jp": "次はいったい誰が殺されるのか……\\nのんびりしている場合じゃない。",
-   "en": "",
+   "en": "Who will be killed next...? This is no time to be taking it easy.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:83",
    "jp": "考えて考えて考え抜かねば！",
-   "en": "",
+   "en": "I've got to think, think, and think it through!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:84",
    "jp": "あのっ……金田一先生、\\nどうかしましたか？",
-   "en": "",
+   "en": "Um... Kindaichi-sensei, is something wrong?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:85",
    "jp": "いえ……考え事があるので\\nしばらくひとりにしてください。",
-   "en": "",
+   "en": "No... I have some thinking to do, so please leave me alone for a while.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:86",
    "jp": "はあ……では、下がりますね。\\n何かあったら呼んでください。",
-   "en": "",
+   "en": "Oh... Then I'll leave you to it. Call me if you need anything.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:88",
    "jp": "辰弥さんと春代さんの二人きりで\\n何を話してるんでしょう？",
-   "en": "",
+   "en": "What can Tatsuya-san and Haruyo-san be talking about, all by themselves?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:89",
    "jp": "さあ……私にはわかりかねますが。",
-   "en": "",
+   "en": "Well now... I'm afraid I couldn't say.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:90",
    "jp": "二人きりで暗い話に\\nなっていないといいが……",
-   "en": "",
+   "en": "I just hope it hasn't turned gloomy, with only the two of them there...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:94",
    "jp": "いまのうちに抜け孔を探しておくのも\\nいいかも知れないな。",
-   "en": "",
+   "en": "It might not be a bad idea to look for the secret passage while I can.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:95",
    "jp": "は？　なにかおっしゃいましたか？",
-   "en": "",
+   "en": "Pardon? Did you say something?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:96",
    "jp": "いえ、いえ、なんでもありません。",
-   "en": "",
+   "en": "No, no, nothing at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:97",
    "jp": "のんびり新聞でも読みますので、\\nひとりにしてください。",
-   "en": "",
+   "en": "I'm going to take it easy and read the newspaper, so please leave me to myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:98",
    "jp": "はい。それじゃ、おやすみなさい。",
-   "en": "",
+   "en": "Yes, Sensei. Good night, then.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:100",
    "jp": "お島さん、ようやく解りましたよ。\\n今回の事件は、[x9]久野が犯人[/x]です。",
-   "en": "",
+   "en": "Oshima-san, I've finally worked it out. In this case, [x9]Kuno is the killer[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:101",
    "jp": "先生、冗談が過ぎますよ。",
-   "en": "",
+   "en": "Now, now, Sensei, that's taking a joke too far.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:102",
    "jp": "お医者の久野先生が人を殺す訳が\\nないじゃありませんか。",
-   "en": "",
+   "en": "Dr. Kuno is a physician. As if he would go and kill people!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:103",
    "jp": "いや、しかしですね……",
-   "en": "",
+   "en": "Well, yes, but you see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:104",
    "jp": "で、何の話をしてたんでしたっけ……\\nあぁ、そうそう。",
-   "en": "",
+   "en": "Now, what were we talking about...? Oh yes, that's right.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:105",
    "jp": "お島さん、やはり今回の事件、\\n[x9]久野が犯人[/x]でしょう。",
-   "en": "",
+   "en": "Oshima-san, I still say that in this case, [x9]Kuno is the killer[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:106",
    "jp": "金田一先生、冗談は\\n何度も言うものじゃありませんよ。",
-   "en": "",
+   "en": "Kindaichi-sensei, a joke isn't something you go on repeating.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:107",
    "jp": "いえ、ぼくは本気です。久野先生には\\nいくつものあやしい点があるのです。",
-   "en": "",
+   "en": "No, I'm serious. There are a number of suspicious things about Dr. Kuno.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:108",
    "jp": "そんな……どうして久野先生が\\n久弥様や丑松さんを……",
-   "en": "",
+   "en": "Oh, no... Why would Dr. Kuno do that to Hisaya-sama, and to Ushimatsu-san...?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:109",
    "jp": "ほんとうに久野先生があんな\\n恐ろしいことをしたのでしょうか？",
-   "en": "",
+   "en": "Did Dr. Kuno really do such terrible things?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:110",
    "jp": "私にはまだ信じられません。\\nとてもお優しい先生なんですよ。",
-   "en": "",
+   "en": "I still can't believe it. He's such a kind doctor.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:111",
    "jp": "村ではいろいろ言う人もいますが、\\n虫も殺せぬような小心な人なんです。",
-   "en": "",
+   "en": "Some in the village do talk, but he's a timid man who couldn't hurt a fly.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:112",
    "jp": "どうか、もう一度だけ\\n考え直してください。",
-   "en": "",
+   "en": "Please, won't you think it over just once more?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:113",
    "jp": "しかし、そう言われても……",
-   "en": "",
+   "en": "Well, I'm afraid it isn't quite that simple...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:114",
    "jp": "おねがいします。",
-   "en": "",
+   "en": "I beg you, Sensei.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:115",
    "jp": "うーん……",
-   "en": "",
+   "en": "Hmm...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:116",
    "jp": "お島さん、考え直してみたのですが、\\n犯人は久野としか考えられません。",
-   "en": "",
+   "en": "Oshima-san, I have thought it over again, and the killer can only be Kuno.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:117",
    "jp": "ほんとうに……そうなのですか？",
-   "en": "",
+   "en": "Is it really... true?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:118",
    "jp": "久野先生は、久弥さんの主治医です。\\n毒が入っていた薬を処方していました。",
-   "en": "",
+   "en": "Dr. Kuno was Hisaya-san's physician. He prescribed the medicine that had the poison in it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:119",
    "jp": "そして、薬品の知識にも長けていて\\n入手も容易なのです。",
-   "en": "",
+   "en": "What's more, he knows a great deal about drugs, and he can easily get hold of them.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:120",
    "jp": "それは……たしかにそうですが、\\nでも……",
-   "en": "",
+   "en": "Well... yes, that's certainly so, but...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:121",
    "jp": "決め手は、今日の梅幸尼の\\n遺体近くにあったメモです。",
-   "en": "",
+   "en": "What settled it was the memo we found today near Sister Baiko's body.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:122",
    "jp": "それを見た久野先生の態度は\\n明らかに動揺していました。",
-   "en": "",
+   "en": "When Dr. Kuno saw it, he was plainly shaken.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:123",
    "jp": "ああ、そんな……",
-   "en": "",
+   "en": "Oh, no... It can't be...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:124",
    "jp": "事は一刻を争います。",
-   "en": "",
+   "en": "There isn't a moment to lose.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:125",
    "jp": "これ以上、死人を出さないためにも\\n久野の身柄を拘束しなければ……",
-   "en": "",
+   "en": "Before anyone else dies, we have to take Kuno into custody...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:126",
    "jp": "お島さん、\\n磯川警部を呼んでください",
-   "en": "",
+   "en": "Oshima-san, please call Inspector Isokawa.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:127",
    "jp": "はい……わかりました。",
-   "en": "",
+   "en": "Yes... Right away.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:132",
    "jp": "どうして姉さんは、私が美也子さんと\\nいっしょだったことを気にするのです？",
-   "en": "",
+   "en": "Why does it trouble you so, Sister, that I was with Miyako-san?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:133",
    "jp": "それは……",
-   "en": "",
+   "en": "That's...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:137",
    "jp": "……なんだか不穏な空気だぞ。",
-   "en": "",
+   "en": "...There's something uneasy in the air.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:138",
    "jp": "二人には気づかれていないようだから、\\nしばらく部屋の外から様子を見よう。",
-   "en": "",
+   "en": "They don't seem to have noticed me. I'll watch from outside the room for a while.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:143",
    "jp": "あの美也子さんという人は賢い人です。\\n男にも負けないくらい利口な人です。",
-   "en": "",
+   "en": "That Miyako-san is a clever woman. She has as good a head as any man.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:144",
    "jp": "でも、わたしにはなんだか、あの人が\\n恐ろしく思われてなりません。",
-   "en": "",
+   "en": "And yet, somehow, I cannot help finding her frightening.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:145",
    "jp": "そんな、怖いだなんて……",
-   "en": "",
+   "en": "Frightening? Surely not...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:146",
    "jp": "現に里村の慎太郎さんなども……",
-   "en": "",
+   "en": "Why, just look at Shintaro-san, of the Satomuras...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:147",
    "jp": "慎太郎さんがどうかしたのですか？",
-   "en": "",
+   "en": "Did something happen to Shintaro-san?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -851,357 +851,357 @@
   {
    "id": "s04_06_01:149",
    "jp": "あの人にさんざん利用されたのだという\\n評判がありますわ。",
-   "en": "",
+   "en": "They say that she used him for all he was worth.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:150",
    "jp": "まだ、戦争があんなことにならないで、\\n慎太郎さんが参謀本部にいた時分、",
-   "en": "",
+   "en": "Before the war went the way it did, when Shintaro-san was still at the General Staff,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:151",
    "jp": "美也子さんのごきげんのとりようったら\\nなかったということです。",
-   "en": "",
+   "en": "Miyako-san simply couldn't do enough to please him, or so I'm told.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:152",
    "jp": "慎太郎さんもつい、うかうかと\\nそれに乗ぜられて……",
-   "en": "",
+   "en": "And Shintaro-san was careless enough to be taken in by it...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:153",
    "jp": "あの方の旦那様が亡くなってから、\\n美也子さんの家に入り浸りになって、",
-   "en": "",
+   "en": "After her husband passed away, he was forever at Miyako-san's house.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:154",
    "jp": "一時は美也子さんは、慎太郎さんと\\n結婚するのだろうという評判が、",
-   "en": "",
+   "en": "At one time there was talk that Miyako-san would marry Shintaro-san.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:155",
    "jp": "こんな田舎まで\\n聞こえてきたくらいです。",
-   "en": "",
+   "en": "It even reached our ears, all the way out here in the country.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:158",
    "jp": "ところがどうでしょう。",
-   "en": "",
+   "en": "And then, what do you suppose?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:159",
    "jp": "戦争がこんなことになって、\\n慎太郎さんが尾羽打ち枯らすと、",
-   "en": "",
+   "en": "The war ended as it did, and once Shintaro-san was down and out,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:160",
    "jp": "美也子さんはもう\\n見向きもしなくなったのです。",
-   "en": "",
+   "en": "Miyako-san no longer gave him so much as a glance.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:161",
    "jp": "亡くなった旦那様の遺産もあり、\\n戦争中にダイヤモンドを買い占めて、",
-   "en": "",
+   "en": "She has what her late husband left her, and she bought up diamonds during the war,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:162",
    "jp": "いまではどんなインフレにも\\nびくともしないご身分でしょうけれど、",
-   "en": "",
+   "en": "so I dare say no inflation can touch her now, however bad it gets.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:163",
    "jp": "その財産だって、慎太郎さんが\\n忠告して買わせたものだと評判なのに。",
-   "en": "",
+   "en": "But they say it was Shintaro-san who advised her to buy those very diamonds.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:164",
    "jp": "同じ村なのに他人以上によそよそしくて\\nろくに口さえきかないなんて……",
-   "en": "",
+   "en": "And now they live in the same village, colder than strangers, and barely even speak...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:165",
    "jp": "姉さん、あまり興奮すると\\nお体に障ります……",
-   "en": "",
+   "en": "Sister, it isn't good for you to get so worked up...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:167",
    "jp": "わたし、つまらないことを\\nいってしまったわ。",
-   "en": "",
+   "en": "Oh, I've been saying such silly things.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:168",
    "jp": "辰弥さん、あなた、さぞ\\n気を悪くなすったことでしょうね。",
-   "en": "",
+   "en": "Tatsuya-san, I'm so sorry. I must have offended you.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:169",
    "jp": "いいえ。",
-   "en": "",
+   "en": "Not at all.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:170",
    "jp": "美也子さんの悪口をいわれたからって\\nぼくが気を悪くするわけありませんよ。",
-   "en": "",
+   "en": "Why would I be offended, just because someone speaks ill of Miyako-san?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:171",
    "jp": "そう？　それならばわたし、\\nうれしいんだけど……",
-   "en": "",
+   "en": "Really? If that's so, then I'm glad...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:172",
    "jp": "とにかく、人は見かけに\\nよらぬものだというから……",
-   "en": "",
+   "en": "In any case, they do say you can't judge people by how they look...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:173",
    "jp": "でも、意外でした。",
-   "en": "",
+   "en": "I was surprised, though.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:174",
    "jp": "なにがですか？",
-   "en": "",
+   "en": "By what?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:175",
    "jp": "この家の人は、みんな慎太郎さんを\\n憎んでいるとばかり思っていました。",
-   "en": "",
+   "en": "I'd always supposed that everyone in this house hated Shintaro-san.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:176",
    "jp": "大伯母様も、亡くなった兄さんも\\n慎太郎さんを嫌っていたようだから。",
-   "en": "",
+   "en": "My great-aunts, and my late brother too, all seemed to dislike Shintaro-san.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:178",
    "jp": "……情けない話です。",
-   "en": "",
+   "en": "...It's a shameful story.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:179",
    "jp": "慎太郎さんのお父さんの修二さんが\\n弟の分際で、すぐれた方だったから、",
-   "en": "",
+   "en": "Shintaro-san's father, Shuji-san, was a fine man, though he was only the younger brother.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:180",
    "jp": "本家を継ぐべき、わたしの父より\\nはるかにまっとうな人間だったから、",
-   "en": "",
+   "en": "He was far more decent than my father, who was to become head of the main family.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:181",
    "jp": "伯母さまがたはくやしいのです。",
-   "en": "",
+   "en": "That is what my aunts can't bear.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:182",
    "jp": "そして、慎太郎さんの代で\\nさらにはっきりしてしまったから。",
-   "en": "",
+   "en": "And in Shintaro-san's generation, the difference became plainer still.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:183",
    "jp": "この田治見家のものはみんなだめです。\\n兄もわたしも一人前には通用しません。",
-   "en": "",
+   "en": "Everyone in the Tajimi family is a failure. Neither my brother nor I can stand on our own.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:185",
    "jp": "……しませんでした。",
-   "en": "",
+   "en": "...Or rather, my brother never could.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:186",
    "jp": "姉さん、そんなことはありません。",
-   "en": "",
+   "en": "Sister, that isn't true.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:187",
    "jp": "いいえ、なにもいわないで。\\nわたしが一番よくわかっています。",
-   "en": "",
+   "en": "No, please don't say anything. I know it better than anyone.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:188",
    "jp": "それに比べて、里村の慎太郎さんは\\nりっぱです。",
-   "en": "",
+   "en": "Compared with us, Shintaro-san of the Satomuras is a fine man.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:189",
    "jp": "人間のりっぱさでは、とても\\n兄とは比べものになりませんでした。",
-   "en": "",
+   "en": "My brother could never have matched him for strength of character.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:190",
    "jp": "伯母さまがたはそれがくやしかった。\\n兄さんはそれがねたましかった。",
-   "en": "",
+   "en": "My aunts couldn't bear that. My brother was jealous of it.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:191",
    "jp": "この田治見の家は弱いもの、\\n一人前でないものの集まりだから。",
-   "en": "",
+   "en": "The Tajimi family is full of weak people, people who cannot stand on their own.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:192",
    "jp": "慎太郎さんみたいなしっかりした人には\\n恐ろしさを感じるのです。",
-   "en": "",
+   "en": "Someone as steady as Shintaro-san frightens us.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:193",
    "jp": "伯母さまがたや、兄さんが慎太郎さんを\\n憎んでいたのは、ひがみです。",
-   "en": "",
+   "en": "When my aunts and my brother hated Shintaro-san, it was out of envy.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:194",
    "jp": "劣った者が、優れた者に対する、\\nひがみから憎んでいるのです。",
-   "en": "",
+   "en": "It's the envy that inferior people feel for their betters. That is why they hate him.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:197",
    "jp": "辰弥さん、あなたはちがいます。\\nあなたはりっぱな一人前の人です。",
-   "en": "",
+   "en": "Tatsuya-san, you are different. You are a fine, capable man.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:198",
    "jp": "わたしはなにより、それが\\nうれしくてしかたないの。",
-   "en": "",
+   "en": "That makes me happier than anything else in the world.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:199",
    "jp": "姉さん……ありがとう。",
-   "en": "",
+   "en": "Sister... thank you.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:200",
    "jp": "そろそろお疲れでしょう。\\nお部屋でお休みになってください。",
-   "en": "",
+   "en": "You must be tired by now. Please, go and rest in your room.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:204",
    "jp": "立ち入った話なので、\\n声をかけそびれてしまった……",
-   "en": "",
+   "en": "It was such a private talk that I missed my chance to speak up...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:205",
    "jp": "これではまるで盗み聞きを\\nしていたみたいだ。",
-   "en": "",
+   "en": "Now it looks for all the world as if I'd been eavesdropping.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:206",
    "jp": "さて、離れに戻ろうか。",
-   "en": "",
+   "en": "Well then, back to the annex.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:216",
    "jp": "部屋には誰もいない、\\nそして人がやってくる気配もない。",
-   "en": "",
+   "en": "Nobody in the room, and no sign of anyone coming.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:217",
    "jp": "いまがチャンスだ。",
-   "en": "",
+   "en": "Now's my chance.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_06_01:218",
    "jp": "縁側から納戸へ行こう。",
-   "en": "",
+   "en": "I'll go along the veranda to the storeroom.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

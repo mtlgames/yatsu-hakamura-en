@@ -4,42 +4,42 @@
   {
    "id": "s99_06_13:2",
    "jp": "あの洞窟を地下道として使えば\\n半分の時間で済むのです。",
-   "en": "",
+   "en": "If one uses that cave as an underground passage, it can be done in half the time.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s99_06_13:3",
    "jp": "なるほど。\\nずいぶんお詳しいですな。",
-   "en": "",
+   "en": "I see. You're very well informed about it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_13:4",
    "jp": "地下道はむかしから\\nよく利用されていたのですか？",
-   "en": "",
+   "en": "Has that underground passage been in regular use since the old days?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_13:5",
    "jp": "そんなことはありません！",
-   "en": "",
+   "en": "Nothing of the kind!",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s99_06_13:6",
    "jp": "いま話したことはみな、住職の長英様に\\n教えていただいたのです。",
-   "en": "",
+   "en": "All that I have just told you, I learned from our head priest, Choei-sama.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s99_06_13:7",
    "jp": "……私は[x9]終戦後[/x]に\\nこちらへ来たものですから。",
-   "en": "",
+   "en": "...For I myself only came here [x9]after the war[/x].",
    "speaker": "英泉",
    "box": "dialog"
   }

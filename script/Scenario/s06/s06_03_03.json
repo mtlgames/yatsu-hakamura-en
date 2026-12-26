@@ -4,189 +4,189 @@
   {
    "id": "s06_03_03:9",
    "jp": "警部！",
-   "en": "",
+   "en": "Inspector!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:12",
    "jp": "ここが木霊の辻です。",
-   "en": "",
+   "en": "This is the Crossroads of Echoes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:13",
    "jp": "……木霊の辻です。",
-   "en": "",
+   "en": "...the Crossroads of Echoes.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:14",
    "jp": "……辻です。",
-   "en": "",
+   "en": "...of Echoes.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:15",
    "jp": "洞窟の材質や構造によって\\n自然に反響するようです。",
-   "en": "",
+   "en": "It seems the rock and the shape of the cave make it echo naturally.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:16",
    "jp": "……ようです。",
-   "en": "",
+   "en": "...echo naturally.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:17",
    "jp": "……です。",
-   "en": "",
+   "en": "...naturally.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:19",
    "jp": "うるさくてかなわん。\\n早く行こう。",
-   "en": "",
+   "en": "I can't stand this racket. Let's get going.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:20",
    "jp": "……早く行こう。",
-   "en": "",
+   "en": "...Let's get going.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:21",
    "jp": "……行こう。",
-   "en": "",
+   "en": "...get going.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:25",
    "jp": "警部！　鎧武者が……",
-   "en": "",
+   "en": "Inspector! The armored warrior...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:26",
    "jp": "鎧武者が……",
-   "en": "",
+   "en": "The armored warrior...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:27",
    "jp": "が……",
-   "en": "",
+   "en": "...warrior...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:28",
    "jp": "えっ？　なんだって？",
-   "en": "",
+   "en": "Eh? What did you say?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:29",
    "jp": "……なんだって？",
-   "en": "",
+   "en": "...What did you say?",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:30",
    "jp": "……って？",
-   "en": "",
+   "en": "...you say?",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:31",
    "jp": "警部！　木霊の辻は……",
-   "en": "",
+   "en": "Inspector! The Crossroads of Echoes...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:32",
    "jp": "木霊の辻は……",
-   "en": "",
+   "en": "The Crossroads of Echoes...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:33",
    "jp": "辻は……",
-   "en": "",
+   "en": "...of Echoes...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:37",
    "jp": "[x9]英泉さんが洞窟に[/x]いたのです。",
-   "en": "",
+   "en": "I tell you, we saw [x9]Eisen-san in the cave[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:38",
    "jp": "……たのです。",
-   "en": "",
+   "en": "...in the cave.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:43",
    "jp": "警部、耳をすましてください。",
-   "en": "",
+   "en": "Inspector, please listen closely.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:44",
    "jp": "……すましてください。",
-   "en": "",
+   "en": "...please listen closely.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:45",
    "jp": "……ください。",
-   "en": "",
+   "en": "...closely.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:46",
    "jp": "この場所の音が反響して、\\n他へ伝わるんです。",
-   "en": "",
+   "en": "Any sound made here echoes, and carries to other places.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:47",
    "jp": "……他へ伝わるんです。",
-   "en": "",
+   "en": "...carries to other places.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_03_03:48",
    "jp": "……わるんです。",
-   "en": "",
+   "en": "...other places.",
    "speaker": "",
    "box": "dialog"
   }

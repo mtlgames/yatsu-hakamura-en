@@ -14,7 +14,7 @@ headline	px	192	work/qa/shots/headline.png	-	FontBase	1
 confirm	px	220	work/qa/shots/confirm.png	Yes / No below	FontBase	3
 list_help	px	232	work/qa/shots/list_help.png	-	FontBase	2
 puzzle_kind	px	78	work/qa/shots/puzzle_kind.png	grade stamp follows	FontBase	1
-chapter	px	92	work/qa/shots/chapter.png	tags of the save slot's chapter list; also on the save card	FontBase	1
+chapter	px	96	work/qa/shots/chapter.png	tags (x 28 to 124) of the save slot's chapter list; also on the save card	FontBase	1
 quote_mark	px	12	work/qa/shots/quote_mark.png	exactly 1 character	FontBase	1
 notice	px	224	work/qa/shots/notice.png	Test:22 (name entry) has 3 lines	FontBase	6
 save_slot	px	88	work/qa/shots/save_slot.png	-	FontBase	1

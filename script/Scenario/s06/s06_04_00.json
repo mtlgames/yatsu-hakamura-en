@@ -4,252 +4,252 @@
   {
    "id": "s06_04_00:3",
    "jp": "久野先生を探す洞窟狩りは\\n村人総出でおねがいしておきます。",
-   "en": "",
+   "en": "I'll ask the whole village to turn out for the cave hunt and look for Dr. Kuno.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:4",
    "jp": "わしは小竹様や春代さんからも\\n事情聴取をしないと……",
-   "en": "",
+   "en": "Meanwhile, I have to take statements from Kotake-sama and Haruyo-san...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:5",
    "jp": "あの……姉さんは昨夜のショックで\\n体調が思わしくありません。",
-   "en": "",
+   "en": "Um... My sister isn't at all well, after the shock she had last night.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:6",
    "jp": "なるべくお手柔らかにおねがいします。",
-   "en": "",
+   "en": "Please, if you could, be as gentle with her as possible.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:7",
    "jp": "たしか心臓が悪いのでしたな。",
-   "en": "",
+   "en": "She has a weak heart, if I remember rightly.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:8",
    "jp": "ちょうど新居先生もおられるので\\n立ち会ってもらいましょう。",
-   "en": "",
+   "en": "Dr. Arai happens to be here, so I'll ask him to sit in.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:9",
    "jp": "お気遣いありがとうございます。",
-   "en": "",
+   "en": "Thank you, that's very thoughtful of you.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:10",
    "jp": "ただし、辰弥くん、きみは別だ。",
-   "en": "",
+   "en": "You, however, Tatsuya-kun, are another matter.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:11",
    "jp": "え？",
-   "en": "",
+   "en": "Pardon?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:12",
    "jp": "洗いざらい話してもらうから\\nそのつもりでいてくれたまえ。",
-   "en": "",
+   "en": "You're going to tell me every last thing you know, so be prepared for that.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:14",
    "jp": "はい……",
-   "en": "",
+   "en": "Yes, it was...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:15",
    "jp": "金田一さん、これから久野夫人を\\n駐在所に呼ぼうと思うのですが、",
-   "en": "",
+   "en": "Kindaichi-san, I'm thinking of calling Mrs. Kuno to the police post now.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:16",
    "jp": "格子縞の鳥打帽が、久野のものか\\n確認をおねがいできますか？",
-   "en": "",
+   "en": "Could I ask you to find out from her whether the checked flat cap is Kuno's?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:17",
    "jp": "そうですねぇ……",
-   "en": "",
+   "en": "Well, let me think...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:18",
    "jp": "あの鳥打帽は慎太郎さんのものだと、\\n辰弥さんは言っていたが……",
-   "en": "",
+   "en": "Tatsuya-san did say that flat cap was Shintaro-san's, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:19",
    "jp": "状況から判断すると\\n久野先生の確率が高そうだ……",
-   "en": "",
+   "en": "Judging from the circumstances, it's more likely to be Dr. Kuno's...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:20",
    "jp": "だが、話を聞くとして、\\n久野夫人か、慎太郎さんか……",
-   "en": "",
+   "en": "But if I'm to question someone, should it be Mrs. Kuno, or Shintaro-san...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:21",
    "jp": "事件の真実に迫れそうなのは\\nどっちだろう。",
-   "en": "",
+   "en": "Which of them is likely to bring me closer to the truth of this case?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:22",
    "jp": "それとも、それ以外の\\n第三者を選ぶべきなんだろうか……",
-   "en": "",
+   "en": "Or ought I to choose somebody else, some third person...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:23",
    "jp": "鎧武者の中で屍蝋となっていた要蔵は\\n洞窟の中に潜んでいたのでしょう。",
-   "en": "",
+   "en": "Yozo, who was turned to grave wax inside that armored warrior, must have been hiding in the cave.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:24",
    "jp": "その時も山狩りをしたはずです。",
-   "en": "",
+   "en": "They must have combed the mountains that time, too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:25",
    "jp": "ええ、当時の記録に残っています。\\nそれがなにか？",
-   "en": "",
+   "en": "Yes, it's there in the records of the day. What about it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:26",
    "jp": "山狩りをしたのは、村の人たちです。\\n当然、鍾乳洞の中も調べたはず。",
-   "en": "",
+   "en": "It was the villagers who did the searching. Naturally, they'd have looked in the limestone cave, too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:27",
    "jp": "それでも要蔵さんを\\n見つけることができなかった。",
-   "en": "",
+   "en": "And even so, they weren't able to find Yozo-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:28",
    "jp": "そうなると、久野先生を見つけるのも\\n同じくらい大仕事かもしれません。",
-   "en": "",
+   "en": "In that case, finding Dr. Kuno may turn out to be every bit as big a job.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:29",
    "jp": "なるほど、気を引き締めて\\n作業を進めましょう。",
-   "en": "",
+   "en": "I see. Then we'd better keep our wits about us during the search.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:30",
    "jp": "小梅様がさらわれたとき、\\n英泉さんが洞窟にいたんです。",
-   "en": "",
+   "en": "When Koume-sama was carried off, Eisen-san was in the cave.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:31",
    "jp": "恐ろしい凶悪な形相でした。",
-   "en": "",
+   "en": "He had a terrible, savage look on his face.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:32",
    "jp": "あの人が……そんな……",
-   "en": "",
+   "en": "That man...? Surely not...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:33",
    "jp": "金田一さんは英泉があやしいと\\nにらんでいるわけですか？",
-   "en": "",
+   "en": "So you have your eye on Eisen as a suspect, do you, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:34",
    "jp": "少なくとも、なにかを見たか、\\n聞いたかしたはずです。",
-   "en": "",
+   "en": "At the very least, he must have seen or heard something.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:38",
    "jp": "……わかりました。",
-   "en": "",
+   "en": "...Very well.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:39",
    "jp": "川瀬君をやって駐在所へ\\nひっぱりましょう。",
-   "en": "",
+   "en": "I'll send Kawase-kun and have him pulled in to the police post.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:40",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:41",
    "jp": "辰弥さんが言っていた、慎太郎さんの\\n鳥打帽も気になりますね。",
-   "en": "",
+   "en": "That flat cap of Shintaro-san's that Tatsuya-san spoke of bothers me, too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:42",
    "jp": "いったいどこで見たのかね？",
-   "en": "",
+   "en": "Just where was it that you saw it, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -263,294 +263,294 @@
   {
    "id": "s06_04_00:44",
    "jp": "辰弥さん、心配しなくても大丈夫です。",
-   "en": "",
+   "en": "Tatsuya-san, it's all right. There's no need to worry.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:45",
    "jp": "こうなったら、なにもかも\\n警部さんに打ち明けた方がいい。",
-   "en": "",
+   "en": "Now that it's come to this, you'd better make a clean breast of everything to the Inspector.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:48",
    "jp": "実は……慎太郎さんが鳥打帽を\\nかぶっているのを見たのは……",
-   "en": "",
+   "en": "To tell the truth... when I saw Shintaro-san wearing a flat cap...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:49",
    "jp": "[x9]濃茶の尼が殺された晩[/x]なのです。",
-   "en": "",
+   "en": "it was [x9]the night the Koicha nun died[/x].",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:50",
    "jp": "なんだって！？",
-   "en": "",
+   "en": "What did you say!?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:51",
    "jp": "いっしょにいた典ちゃんが尼寺の窓に\\n鳥打帽をかぶった人影を見た、と。",
-   "en": "",
+   "en": "Nori-chan was with me, and she said she saw a figure in a flat cap at the hermitage window.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:52",
    "jp": "その帰り道に見かけた慎太郎さんが\\n鳥打帽をかぶっていました。",
-   "en": "",
+   "en": "And Shintaro-san, when we saw him on the way back from there, was wearing a flat cap.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:53",
    "jp": "手にはつるはしを持ち、\\nすごい形相で斜面を駆け下りて……",
-   "en": "",
+   "en": "He had a pickaxe in his hand, and a terrible look on his face, and he came running down the slope...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:57",
    "jp": "辰弥くん、きみは次から次へと\\n隠し事がでてくるね。",
-   "en": "",
+   "en": "Tatsuya-kun, you're a fellow with one secret after another, aren't you?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:59",
    "jp": "すみません。",
-   "en": "",
+   "en": "I'm sorry.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:61",
    "jp": "その晩のことを慎太郎さんに\\n尋ねたいんですが……",
-   "en": "",
+   "en": "I'd like to ask Shintaro-san about that night...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:62",
    "jp": "そいつを、ぼくに\\nまかせちゃもらえませんか？",
-   "en": "",
+   "en": "Do you think you could leave that to me?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:63",
    "jp": "わかりました。川瀬君にいって\\n慎太郎を駐在所へひっぱります。",
-   "en": "",
+   "en": "Very well. I'll tell Kawase-kun to pull Shintaro in to the police post.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:64",
    "jp": "そのへんのことを\\nくわしく聞いておいてください。",
-   "en": "",
+   "en": "Please question him about all that in detail.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:65",
    "jp": "[x9]濃茶の尼が殺された晩[/x]に、尼寺の近くで\\n鳥打帽をかぶった慎太郎さんが、",
-   "en": "",
+   "en": "On [x9]the night the Koicha nun died[/x], Shintaro-san was near the hermitage, wearing a flat cap.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:66",
    "jp": "辰弥さんに目撃されています。",
-   "en": "",
+   "en": "Tatsuya-san saw him there.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:67",
    "jp": "そのあたりのことを慎太郎さんに\\n尋ねたいんですが。",
-   "en": "",
+   "en": "I'd like to ask Shintaro-san about all that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:70",
    "jp": "わかりました。久野夫人に\\n鬼火の淵で見つかった",
-   "en": "",
+   "en": "Very well. Mrs. Kuno, then. I'll take the cap found at the Will-o'-the-Wisp Pool,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:71",
    "jp": "あの格子縞の鳥打帽を見せて\\n久野のものか確認を取りましょう。",
-   "en": "",
+   "en": "show her that checked flat cap, and have her confirm whether it's Kuno's.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:72",
    "jp": "やっていただけますか？\\nそれは助かります。",
-   "en": "",
+   "en": "You'd do that for me? That would be a great help.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:73",
    "jp": "川瀬君に診療所までひとっ走り、\\n迎えに行ってもらいます。",
-   "en": "",
+   "en": "I'll have Kawase-kun run over to the clinic and fetch her.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:74",
    "jp": "駐在所へ呼びますので、\\n金田一さん、確認をおねがいします。",
-   "en": "",
+   "en": "I'll have her brought to the police post, so please get her to confirm it, Kindaichi-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:75",
    "jp": "警部、木霊の辻を探しましょう。",
-   "en": "",
+   "en": "Inspector, let's look for the Crossroads of Echoes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:76",
    "jp": "はぁ？　金田一さん、木霊の辻に\\nなにか手がかりがあるんですか？",
-   "en": "",
+   "en": "Eh? Kindaichi-san, is there some clue at the Crossroads of Echoes?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:77",
    "jp": "天狗の鼻でぼくが聞いた悲鳴は\\n小梅様のものだと思うんです。",
-   "en": "",
+   "en": "I believe the scream I heard at the Tengu's Nose was Koume-sama's.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:78",
    "jp": "しかし、だとしたら、殺害現場は\\n木霊の辻ではないでしょう？",
-   "en": "",
+   "en": "But if so, then the murder wasn't done at the Crossroads of Echoes, was it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:79",
    "jp": "その時点で、小梅様は\\n生きているわけですから。",
-   "en": "",
+   "en": "After all, at that point Koume-sama was still alive.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:80",
    "jp": "……その通りです。\\nどうやら、カンが鈍ったようです。",
-   "en": "",
+   "en": "...You're quite right. My instincts seem to have gone rusty.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:81",
    "jp": "警部、耳をすましてみましょう。\\nなにか聞こえませんか？",
-   "en": "",
+   "en": "Inspector, let's listen closely. Can't you hear something?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:83",
    "jp": "いや、なにも……",
-   "en": "",
+   "en": "No, not a thing...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:84",
    "jp": "金田一さん、ここはもう\\n洞窟じゃないんですから、",
-   "en": "",
+   "en": "Kindaichi-san, we're not in the cave any more.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:85",
    "jp": "木霊の辻の音なんて\\n聞こえませんよ。",
-   "en": "",
+   "en": "You can't hear the sounds of the Crossroads of Echoes from here.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:86",
    "jp": "や、や、これは申し訳ない。\\nぼくとしたことが……",
-   "en": "",
+   "en": "Oh! Oh dear, I do beg your pardon. How silly of me...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:87",
    "jp": "警部、鎧武者を調べましょう。",
-   "en": "",
+   "en": "Inspector, let's examine the armored warrior.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:88",
    "jp": "鎧武者というと……中に屍蝋となった\\n要蔵が入っているという？",
-   "en": "",
+   "en": "The armored warrior... You mean the one with Yozo inside, turned to grave wax?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:89",
    "jp": "いま、そんなことをしている\\n場合ですか？",
-   "en": "",
+   "en": "Is this really the time for that sort of thing?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:90",
    "jp": "あの洞窟に、かつて騒ぎを起こした\\n要蔵がいたとなったら、",
-   "en": "",
+   "en": "If it gets out that Yozo, the man behind all that trouble in the past, was in that cave,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:91",
    "jp": "村中、大騒ぎになって、\\n洞窟狩りどころじゃなくなります。",
-   "en": "",
+   "en": "the whole village will be in an uproar, and we can forget about any cave hunt.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:92",
    "jp": "しばらくは伏せておいた方が\\n賢明ですよ。",
-   "en": "",
+   "en": "We'd be wiser to keep it quiet for a while.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:103",
    "jp": "わかりました。",
-   "en": "",
+   "en": "Very well.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:138",
    "jp": "久野夫人に鬼火の淵で見つかった\\n格子縞の鳥打帽を見せて",
-   "en": "",
+   "en": "Let's show Mrs. Kuno the checked flat cap that was found at the Will-o'-the-Wisp Pool,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_00:139",
    "jp": "久野のものか確認を取りましょう。",
-   "en": "",
+   "en": "and have her confirm whether it's Kuno's.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

@@ -4,119 +4,119 @@
   {
    "id": "s03_03_21:2",
    "jp": "おや、お帰りの支度ですか？",
-   "en": "",
+   "en": "Oh, are you getting ready to go home?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:6",
    "jp": "いまお斎をさしあげようと\\n思っておりますのに。",
-   "en": "",
+   "en": "But we were just about to serve you the memorial meal.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:7",
    "jp": "いいえ、そうしていると遅くなります。",
-   "en": "",
+   "en": "Oh, no. If I were to stay for that, it would grow late.",
    "speaker": "梅幸",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:8",
    "jp": "私は年寄りですから、\\nこれで失礼させていただきます。",
-   "en": "",
+   "en": "I am an old woman, so I must ask you to excuse me.",
    "speaker": "梅幸",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:14",
    "jp": "辰弥さま。一度…………\\n…………。",
-   "en": "",
+   "en": "Tatsuya-sama. Some time soon, you must......",
    "speaker": "梅幸",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:15",
    "jp": "えっ！？",
-   "en": "",
+   "en": "What!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:16",
    "jp": "いいですか。きっとですよ。\\n来るときは……",
-   "en": "",
+   "en": "Do you understand? You must be sure to. And when you come...",
    "speaker": "梅幸",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:17",
    "jp": "……じゃ、忘れぬようにね。\\nこのことは……",
-   "en": "",
+   "en": "...Well then, you will not forget, will you? As for this matter...",
    "speaker": "梅幸",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:18",
    "jp": "では、明日にでも……\\nお待ちしています。",
-   "en": "",
+   "en": "Tomorrow, then, if you can... I shall be waiting for you.",
    "speaker": "梅幸",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:21",
    "jp": "では、また明日。",
-   "en": "",
+   "en": "Until tomorrow, then.",
    "speaker": "梅幸",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:27",
    "jp": "お兄さま……",
-   "en": "",
+   "en": "Oniisama...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:28",
    "jp": "ご院主さまのお膳、あとから\\n若い衆にとどけさせるといいわ。",
-   "en": "",
+   "en": "We can have one of the young men take the Sister's tray over to her later.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:31",
    "jp": "あ、ああ……そうしましょう。",
-   "en": "",
+   "en": "Oh... yes... Let's do that.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:32",
    "jp": "……ご院主さま、いま、\\nなにをおっしゃってましたの？",
-   "en": "",
+   "en": "...What was the Sister saying to you just now?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:33",
    "jp": "ああ、いや……",
-   "en": "",
+   "en": "Oh, well...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:34",
    "jp": "なんだか、さっぱりわけがわからない。",
-   "en": "",
+   "en": "To tell the truth, I can't make head or tail of it.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:35",
    "jp": "変なお兄さま。",
-   "en": "",
+   "en": "You're being strange, Oniisama.",
    "speaker": "里村典子",
    "box": "dialog"
   },
@@ -130,364 +130,364 @@
   {
    "id": "s03_03_21:37",
    "jp": "ぼくもぜひ、その話を\\nうかがっておきたいですね。",
-   "en": "",
+   "en": "I'd very much like to hear about that myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:40",
    "jp": "金田一さん！",
-   "en": "",
+   "en": "Kindaichi-san!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:41",
    "jp": "梅幸尼はあなたに\\n何を話したのです？",
-   "en": "",
+   "en": "What did Sister Baiko say to you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:42",
    "jp": "……それがおかしな話なのです。",
-   "en": "",
+   "en": "...It's an odd story, I'm afraid.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:43",
    "jp": "私の身の上に関したことで、\\nたいへん大事な事実を知っている…と",
-   "en": "",
+   "en": "She said she knew something very important about me...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:44",
    "jp": "梅幸尼が？\\nなぜそんなことを知っているのですか？",
-   "en": "",
+   "en": "Sister Baiko does? Why would she know a thing like that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:45",
    "jp": "わかりません。あの方と麻呂尾寺の\\nお住持さまが知っているだけなので、",
-   "en": "",
+   "en": "I'm not sure. She said that only she and the head priest of Maroo-ji know about it,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:46",
    "jp": "私だけに話をしたい、\\nそう言ってました。",
-   "en": "",
+   "en": "and that she wants to tell it to me, and nobody else.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:47",
    "jp": "私は姉の手伝いがありますので、\\nこれで。",
-   "en": "",
+   "en": "I have to go and help my sister, so if you'll excuse me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:48",
    "jp": "お兄さま、あたしも。",
-   "en": "",
+   "en": "I'll come too, Oniisama.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:51",
    "jp": "辰弥さんの身の上の……秘密？\\nいったいなんなのだろう。",
-   "en": "",
+   "en": "A secret about Tatsuya-san...? What on earth could it be?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:52",
    "jp": "……ふむ。",
-   "en": "",
+   "en": "...Hmm.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:53",
    "jp": "さて、席にもどるか。",
-   "en": "",
+   "en": "Now then, back to my seat.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:55",
    "jp": "あ、あ、あの……\\n少し聞きたいことが……",
-   "en": "",
+   "en": "U-U-Um... There's something I'd like to ask you...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:56",
    "jp": "えっと、あの……\\nすみません、今忙しいんです……",
-   "en": "",
+   "en": "Well, um... I'm sorry, but I'm busy just now...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:57",
    "jp": "ところで、\\n八つ墓明神はどうでした？",
-   "en": "",
+   "en": "By the way, how was the Eight Graves Shrine?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:59",
    "jp": "拝殿と八つの塚を見てきました。\\nいたって普通の神社でしたね。",
-   "en": "",
+   "en": "We saw the worship hall and the eight mounds. It was a perfectly ordinary shrine, I suppose.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:60",
    "jp": "あとは双生児杉もありました。\\n一本落雷で折れていて……",
-   "en": "",
+   "en": "The Twin Cedars were there, too. One of them had been struck by lightning and broken...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:61",
    "jp": "ちょうど、そこで梅幸尼さんと\\n会ったのでいっしょに帰ってきました。",
-   "en": "",
+   "en": "We happened to meet Sister Baiko there, so we all came back together.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:62",
    "jp": "ふむ。そうだったのですか。",
-   "en": "",
+   "en": "Hmm. So that's how it was.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:65",
    "jp": "ところで辰弥さん、\\n双生児杉についてどう思います？",
-   "en": "",
+   "en": "By the way, Tatsuya-san, what do you think about the Twin Cedars?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:67",
    "jp": "どうって言われても……",
-   "en": "",
+   "en": "What do I think? Well...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:68",
    "jp": "立派な木だなぁとか、\\n迷信めいたものがあるんだなぁとか。",
-   "en": "",
+   "en": "That they're fine trees, I suppose, and that there really are superstitions like that.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:69",
    "jp": "それくらいの感想しか\\n持ち合わせていないですね。",
-   "en": "",
+   "en": "I'm afraid that's about all I can say.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:70",
    "jp": "そうですか……ふむ。",
-   "en": "",
+   "en": "I see... Hmm.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:81",
    "jp": "辰弥さん、毒殺事件について、\\nどう思いますか？",
-   "en": "",
+   "en": "Tatsuya-san, what do you think about the poisonings?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:83",
    "jp": "……犯人はぼくに\\n恨みでもあるのでしょうか。",
-   "en": "",
+   "en": "...I wonder if the killer has some grudge against me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:84",
    "jp": "よそ者で味方も少ないので、\\n早く犯人を捕まえてほしいです。",
-   "en": "",
+   "en": "I'm an outsider here, with few people on my side, so I hope the killer will be caught soon.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:85",
    "jp": "……もちろん、そのための努力を\\nさせていただきますよ。",
-   "en": "",
+   "en": "...Of course. I'll do everything I can to see to that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:86",
    "jp": "ありがとうございます……",
-   "en": "",
+   "en": "Thank you very much...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:89",
    "jp": "辰弥さん、蓮光寺について、\\nどう思いますか？",
-   "en": "",
+   "en": "Tatsuya-san, what do you think about Renko-ji?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:91",
    "jp": "田治見家の菩提寺らしいですね。\\n姉さんから聞きました。",
-   "en": "",
+   "en": "I gather it's the Tajimi family temple. My sister told me so.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:92",
    "jp": "それしか知らないので、\\n何も感想はないですね。",
-   "en": "",
+   "en": "That's all I know about it, so I don't really have any opinion.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:95",
    "jp": "辰弥さん、麻呂尾寺について、\\nどう思いますか？",
-   "en": "",
+   "en": "Tatsuya-san, what do you think about Maroo-ji?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:97",
    "jp": "久弥兄さんがそこの長英様を\\n慕っていたそうで、",
-   "en": "",
+   "en": "I'm told my brother Hisaya was devoted to Choei-sama there,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:98",
    "jp": "それで読経をお願いしたらしいです。\\n姉さんから聞きました。",
-   "en": "",
+   "en": "and that's why they asked the temple to chant the sutras. My sister told me so.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:102",
    "jp": "辰弥さん、長英さんについて、\\nどう思いますか？",
-   "en": "",
+   "en": "Tatsuya-san, what do you think about Choei-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:104",
    "jp": "久弥兄さんが慕っていたそうで、",
-   "en": "",
+   "en": "I'm told my brother Hisaya was devoted to him,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:109",
    "jp": "辰弥さん、英泉さんについて、\\nどう思いますか？",
-   "en": "",
+   "en": "Tatsuya-san, what do you think about Eisen-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:111",
    "jp": "どうと言われても……",
-   "en": "",
+   "en": "What do I think? Well...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:112",
    "jp": "今日初めて見たので、\\nなにも感想はないですが……",
-   "en": "",
+   "en": "Today was the first time I ever saw him, so I don't really have any opinion...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:115",
    "jp": "辰弥さん、洪禅さんについて、\\nどう思いますか？",
-   "en": "",
+   "en": "Tatsuya-san, what do you think about Kozen-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:122",
    "jp": "ぼくですか？",
-   "en": "",
+   "en": "Me?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:123",
    "jp": "ええ。ご[x9]自分の席に着く[/x]ようにと\\nお島さんも言われてましたし。",
-   "en": "",
+   "en": "Yes. Oshima-san did ask you to [x9]take your seat[/x], after all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:124",
    "jp": "ちょっと手伝いがありますので、\\n後で席につきますよ。",
-   "en": "",
+   "en": "I have a few things to help with, so I'll take my seat later.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:128",
    "jp": "姉さんの様子ですか？",
-   "en": "",
+   "en": "How my sister is feeling?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:129",
    "jp": "台所に用事があるので、\\nぼくが見ておきますよ。",
-   "en": "",
+   "en": "I have something to do in the kitchen, so I'll keep an eye on her.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:132",
    "jp": "辰弥さん、典子さんと\\n話させてもらっていいですか？",
-   "en": "",
+   "en": "Tatsuya-san, would you mind if I had a talk with Noriko-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:134",
    "jp": "あ、ぼくはかまいませんが……",
-   "en": "",
+   "en": "Oh, I don't mind, but...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:136",
    "jp": "……[w60]あたし、[w30]いや。\\nこの方、目がこわいわ。",
-   "en": "",
+   "en": "...[w60]I[w30] don't want to. This man has scary eyes.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:138",
    "jp": "い、い、いや。\\nそ、そ、そうですかね？",
-   "en": "",
+   "en": "N-N-No! D-D-Do I really?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_21:140",
    "jp": "ははは、\\n典子さんに警戒されているようですね。",
-   "en": "",
+   "en": "Ha ha ha. It looks as if Noriko-san is wary of you.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

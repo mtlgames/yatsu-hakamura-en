@@ -4,133 +4,133 @@
   {
    "id": "s06_05_03:0",
    "jp": "うっ……こ、これは……",
-   "en": "",
+   "en": "Ugh... Th-This is...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:1",
    "jp": "なんて……無残な……",
-   "en": "",
+   "en": "How... how horrible...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:2",
    "jp": "おまけに、こりゃあ、ひどい臭いだ。\\n死臭というより、腐敗臭だな。",
-   "en": "",
+   "en": "And good heavens, what a stench. That's not just the smell of death, that's rot.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:3",
    "jp": "埋葬が完全じゃなかったんで\\n臭気を防ぐことができなかったんです。",
-   "en": "",
+   "en": "He wasn't buried properly, so there was nothing to keep the smell in.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:4",
    "jp": "そのおかげで、\\nぼくも探り当てられたんですが……",
-   "en": "",
+   "en": "That's how I managed to track him down...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:5",
    "jp": "これはやはり……\\n久野先生……ですか？",
-   "en": "",
+   "en": "Then this really is... Dr. Kuno...?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:6",
    "jp": "ええ、おそらくそうでしょう。",
-   "en": "",
+   "en": "Yes, I'm afraid it must be.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:7",
    "jp": "顔は腐り落ちているが、\\nこの服装や髪の毛は久野先生のそれだ。",
-   "en": "",
+   "en": "The face has rotted away, but the clothes and the hair are Dr. Kuno's.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:8",
    "jp": "それに……。",
-   "en": "",
+   "en": "Besides...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:9",
    "jp": "それに？",
-   "en": "",
+   "en": "Besides?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:10",
    "jp": "死体の上に、\\nメモが残されていましたからね。",
-   "en": "",
+   "en": "There was a note left on top of the body.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:11",
    "jp": "なんだって！　またメモが？\\n金田一さん、見せてください。",
-   "en": "",
+   "en": "What's that!? Another note? Kindaichi-san, let me see it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:14",
    "jp": "医者\\n　久野恒実\\n　新居修平",
-   "en": "",
+   "en": "Doctors: Tsunemi Kuno, Shuhei Arai",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:15",
    "jp": "久野さんの名前の上に\\n赤インクで線が引かれています。",
-   "en": "",
+   "en": "There's a line in red ink drawn through Kuno-san's name.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:16",
    "jp": "と、いうことは、\\n間違いないか……。",
-   "en": "",
+   "en": "Which means there's no mistake about it, eh...?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:17",
    "jp": "ええ……。",
-   "en": "",
+   "en": "No, there isn't...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:18",
    "jp": "死因はなんだと思います？",
-   "en": "",
+   "en": "What do you think killed him?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:21",
    "jp": "食べかけの握り飯が落ちています。\\nまた例の毒物でしょう。",
-   "en": "",
+   "en": "There's a half-eaten rice ball on the ground. I expect it's that same poison again.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_03:22",
    "jp": "犯人だと思われていた\\n久野が死んでしまうなんて……",
-   "en": "",
+   "en": "And here we all thought Kuno was the culprit. Now he's dead himself...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

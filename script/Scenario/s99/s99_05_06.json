@@ -4,70 +4,70 @@
   {
    "id": "s99_05_06:3",
    "jp": "奥さんは、昨年、銀行からもらった\\nポケット日記についてご存知ですか？",
-   "en": "",
+   "en": "Ma'am, do you know about the pocket diary he was given by the bank last year?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_05_06:4",
    "jp": "ええ、主人が気に入って使っていて、\\nつねにカバンの中に入れていました。",
-   "en": "",
+   "en": "Yes, my husband was fond of it and used it. He always kept it in his bag.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_05_06:5",
    "jp": "いつも持ち歩いているカバンですか？",
-   "en": "",
+   "en": "The bag he always carries around with him?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_05_06:6",
    "jp": "はい。ですが……\\n盗まれてしまいました。",
-   "en": "",
+   "en": "Yes. But... it was stolen.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_05_06:7",
    "jp": "盗まれたってポケット日記をですか？",
-   "en": "",
+   "en": "Stolen? You mean the pocket diary?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_05_06:8",
    "jp": "いえ、カバンごと盗まれたんです。",
-   "en": "",
+   "en": "No, the whole bag was stolen.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_05_06:9",
    "jp": "自転車にカバンをつけたまま\\n患者の家に寄っていたら、",
-   "en": "",
+   "en": "He'd left the bag on his bicycle while he called at a patient's house,",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_05_06:10",
    "jp": "そのスキに盗まれたと、\\n肩を落として帰ってきました。",
-   "en": "",
+   "en": "and he came home quite crestfallen, saying it had been stolen while he was inside.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_05_06:14",
    "jp": "やけに大げさに心配するので\\nよく覚えています。",
-   "en": "",
+   "en": "He was so terribly worried about it that I remember it well.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_05_06:15",
    "jp": "ポケット日記ごと[x9]盗まれたカバン[/x]、か。",
-   "en": "",
+   "en": "A [x9]stolen bag[/x], with the pocket diary inside...",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

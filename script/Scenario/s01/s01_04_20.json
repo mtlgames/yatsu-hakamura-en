@@ -4,91 +4,91 @@
   {
    "id": "s01_04_20:14",
    "jp": "さて、順を追って納得のいくご説明を\\n願いましょうか。",
-   "en": "",
+   "en": "Now then, let's hear a convincing explanation. Start at the beginning.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:15",
    "jp": "ぼくにも嫌疑が\\nかかってしまったようだな……。",
-   "en": "",
+   "en": "It looks as if I'm under suspicion too...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:16",
    "jp": "こんな事なら[x9]野村荘吉さんの依頼[/x]を\\n断らなければ良かったか……",
-   "en": "",
+   "en": "If I'd known, I'd never have turned down [x9]Nomura-san's request[/x]...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:17",
    "jp": "しかし幸か不幸か、ぼくから先に\\n取り調べるみたいだな。",
-   "en": "",
+   "en": "Still, for better or worse, it seems he means to question me first.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:18",
    "jp": "強引な取り調べを受けたら、\\n脅えている辰弥さんは、",
-   "en": "",
+   "en": "Tatsuya-san's already frightened. If they put him through a rough interrogation,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:19",
    "jp": "やってない殺人まで\\n認めてしまうかも知れない。",
-   "en": "",
+   "en": "he might even confess to a murder he didn't commit.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:20",
    "jp": "話がややこしくなる前に\\nぼくら二人の嫌疑を晴らさなければ……",
-   "en": "",
+   "en": "I have to clear us both of suspicion before things get complicated...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:21",
    "jp": "これは責任重大だ。",
-   "en": "",
+   "en": "Good heavens, there's a lot riding on me here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:22",
    "jp": "まずは、自分の嫌疑を晴らさねば。",
-   "en": "",
+   "en": "First of all, I have to clear myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:23",
    "jp": "刑事さん、日東ビルはご存知ですか？",
-   "en": "",
+   "en": "Detective, do you know the Nitto Building?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:24",
    "jp": "日東ビル……現場の建物か？\\nそれがどうかしたのか？",
-   "en": "",
+   "en": "The Nitto Building... Where it happened, you mean? What about it?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:25",
    "jp": "そもそも僕が日東ビルを訪れたのは\\n今日が初めてでして",
-   "en": "",
+   "en": "To begin with, today was the very first time I ever visited the Nitto Building, and...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:26",
    "jp": "だから、なんだと言うんだ！？",
-   "en": "",
+   "en": "So what about it!?",
    "speaker": "沢井",
    "box": "dialog"
   },
@@ -102,1141 +102,1141 @@
   {
    "id": "s01_04_20:28",
    "jp": "関係のないことを聞いて\\n刑事の心証を悪くしてしまった。",
-   "en": "",
+   "en": "That irrelevant question only made the detective think worse of me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:29",
    "jp": "まずは、ぼくが現場で辰弥さんに\\n同席していたわけを説明しなくては。",
-   "en": "",
+   "en": "First I have to explain why I was there in the room with Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:30",
    "jp": "刑事さん、寺田虎造をご存知ですか？",
-   "en": "",
+   "en": "Detective, have you heard of a man named Torazo Terada?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:31",
    "jp": "寺田……虎造？　知らんな。",
-   "en": "",
+   "en": "Torazo... Terada? Never heard of him.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:32",
    "jp": "寺田辰弥さんの養父の名前です。",
-   "en": "",
+   "en": "That's the name of Tatsuya Terada-san's stepfather.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:33",
    "jp": "それがあんたと何の関係があるんだ？",
-   "en": "",
+   "en": "And what's that got to do with you?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:34",
    "jp": "関係なさそうですね。",
-   "en": "",
+   "en": "I'm afraid I don't see any connection after all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:35",
    "jp": "本官を馬鹿にしているのか！？",
-   "en": "",
+   "en": "Are you trying to make a fool of me!?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:38",
    "jp": "辰弥さんのほんとうの父親、\\n要蔵さんをご存知ですか？",
-   "en": "",
+   "en": "Do you know of Tatsuya-san's real father, Yozo-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:39",
    "jp": "要蔵？　知らんな。\\nそれがあんたと何の関係があるんだ？",
-   "en": "",
+   "en": "Yozo? Never heard of him. What's that got to do with you?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:44",
    "jp": "刑事さん、まずは、ぼくがあの場に\\n居合わせたそもそもの訳を",
-   "en": "",
+   "en": "Detective, first let me explain how I came to be there at all,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:45",
    "jp": "最初から説明させていただきます。",
-   "en": "",
+   "en": "right from the beginning.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:46",
    "jp": "なるほど。\\n聴こうじゃないか。",
-   "en": "",
+   "en": "All right. Let's hear it.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:47",
    "jp": "そもそも、ぼくはですね。\\n野村荘吉という方から、",
-   "en": "",
+   "en": "To begin with, you see, a gentleman by the name of Sokichi Nomura",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:48",
    "jp": "別の事件を依頼されていたのです。\\n戦時中の事件の調査をね。",
-   "en": "",
+   "en": "had asked me to look into a different case. Something that happened during the war.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:49",
    "jp": "気が進まないので断ろうとしたら\\n遠縁の[x9]諏訪弁護士[/x]を紹介され、",
-   "en": "",
+   "en": "When I tried to decline, he introduced me to a distant relative, [x9]Suwa the lawyer[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:50",
    "jp": "強引に頼まれて、\\n事務所へ行ったのです。",
-   "en": "",
+   "en": "He wouldn't take no for an answer, and so I went to the office.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:51",
    "jp": "ほう……\\nそもそもあの場に居合わせたのは",
-   "en": "",
+   "en": "Oh? So the fact that you were there at all",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:52",
    "jp": "単なる偶然だったと…\\nそうおっしゃりたい訳ですな。",
-   "en": "",
+   "en": "was pure coincidence... That's what you'd like me to believe, is it?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:53",
    "jp": "まさしく、その通りなのです！",
-   "en": "",
+   "en": "Yes, that's it exactly!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:54",
    "jp": "刑事さん、野村荘吉という方を\\nご存知ですか？",
-   "en": "",
+   "en": "Detective, do you know a gentleman named Sokichi Nomura?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:55",
    "jp": "知らんな……\\n今回の事件と何か関係があるのか！？",
-   "en": "",
+   "en": "Never heard of him... Has he got something to do with this case!?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:56",
    "jp": "いえ、直接の関係は……",
-   "en": "",
+   "en": "No, not directly...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:57",
    "jp": "関係ない話をするな！",
-   "en": "",
+   "en": "Then don't waste my time with it!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:59",
    "jp": "さっき聞いたばかりだ！\\n本官を馬鹿にしているのか！？",
-   "en": "",
+   "en": "You only just told me that! Are you trying to make a fool of me!?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:60",
    "jp": "うかつなことを聞いて\\n刑事の心証を悪くしてしまった。",
-   "en": "",
+   "en": "That careless question only made the detective think worse of me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:62",
    "jp": "野村荘吉という方から頼まれたとおり、\\n諏訪弁護士の事務所を訪ねたところ",
-   "en": "",
+   "en": "At Sokichi Nomura's request, I went to see Suwa-san the lawyer at his office and learned",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:63",
    "jp": "既に探していた[x9]寺田辰弥[/x]さんが\\n自ら名乗り出ていた。",
-   "en": "",
+   "en": "that [x9]Tatsuya Terada[/x]-san, the man they were looking for, had already come forward.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:64",
    "jp": "……そこまでの流れと被害者の死亡が\\n全くもって結びつかんな。",
-   "en": "",
+   "en": "...I fail to see how any of that leads to the victim's death.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:65",
    "jp": "はい、その時点では、ぼくも\\nこの様な事態を想像だにしていません。",
-   "en": "",
+   "en": "No, at that point I never dreamed that it would come to this, either.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:66",
    "jp": "元々ぼくは、寺田辰弥さんを\\n探すために事務所に呼ばれたんです。",
-   "en": "",
+   "en": "I was called to the office in the first place to look for Tatsuya Terada-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:67",
    "jp": "で？",
-   "en": "",
+   "en": "And?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:68",
    "jp": "事務所に辿り着いてみると、\\n辰弥さんも事務所に来ていたんです。",
-   "en": "",
+   "en": "And when I got to the office, Tatsuya-san had come there too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:69",
    "jp": "じゃあ、あの場にあんたがいる必要は\\nなかったんじゃないのか？",
-   "en": "",
+   "en": "Then there was no need for you to be there, was there?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:70",
    "jp": "なのにいたということは……。",
-   "en": "",
+   "en": "But there you were. Which means...",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:71",
    "jp": "他の目的があったから、\\nということじゃないのか？",
-   "en": "",
+   "en": "you had some other reason for being there. Am I wrong?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:72",
    "jp": "ぼくも辰弥さんがいたので\\n帰ろうとしたんです。",
-   "en": "",
+   "en": "I did mean to go home, since Tatsuya-san was already there.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:73",
    "jp": "役目は終わったのですから。",
-   "en": "",
+   "en": "My job was done, after all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:74",
    "jp": "しかし、辰弥さんが本物かどうか\\n見極めて欲しいと諏訪弁護士から頼まれ",
-   "en": "",
+   "en": "But Suwa-san the lawyer asked me to establish whether he really was Tatsuya-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:75",
    "jp": "気はすすみませんでしたが\\n引き受けることになりました。",
-   "en": "",
+   "en": "and though I wasn't keen, I ended up agreeing to it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:76",
    "jp": "ぼくの口から、詳しい話は控えますが\\n辰弥さんは、複雑な出自の様で",
-   "en": "",
+   "en": "It isn't for me to give the details, but Tatsuya-san's origins seem to be complicated,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:77",
    "jp": "身元を完全に特定できる証拠も\\nなかなか見当たらず",
-   "en": "",
+   "en": "and it was hard to find any evidence that would fully prove who he is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:78",
    "jp": "辰弥さんとの面会に訪れていた\\n丑松さんとの会話を聴けば",
-   "en": "",
+   "en": "Ushimatsu-san had come to meet Tatsuya-san, so I thought that if I heard them talk,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:79",
    "jp": "なにか糸口が見つかるかと\\n同席を申し出たという次第で……",
-   "en": "",
+   "en": "I might find some sort of clue. And that's why I asked to sit in...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:80",
    "jp": "井川老人の死は\\n中毒死のようでしたが？",
-   "en": "",
+   "en": "Old Ikawa-san's death looked to me like poisoning. Was it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:81",
    "jp": "死体は県立病院に移され、\\n警察の嘱託医によって解剖されておる。",
-   "en": "",
+   "en": "The body's been moved to the prefectural hospital. The police surgeon's doing the autopsy.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:82",
    "jp": "あんた、何故そう思うんだ？",
-   "en": "",
+   "en": "And what makes you think so?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:83",
    "jp": "いえ、職業柄、以前にも同じ様な\\n場面に出くわしていますので。",
-   "en": "",
+   "en": "Well, in my line of work, I've come across scenes like that before, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:84",
    "jp": "見ていただけで判別できるとは\\n信じられん。",
-   "en": "",
+   "en": "You could tell just by looking? I don't believe it.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:85",
    "jp": "ますます怪しい。",
-   "en": "",
+   "en": "I'm beginning to suspect you more and more.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:86",
    "jp": "まずい。\\n余計に疑われてしまった。",
-   "en": "",
+   "en": "Oh, no. Now he suspects me even more.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:88",
    "jp": "井川老人の死因ですが、\\n持病の発作ということはありませんか？",
-   "en": "",
+   "en": "About how old Ikawa-san died... Could it have been an attack of some chronic illness?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:89",
    "jp": "持病？　なんの病気だ？",
-   "en": "",
+   "en": "Chronic illness? What illness?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:90",
    "jp": "たとえば、肺や心臓を患っていて\\nそれが急に悪化して、発作を起こし……",
-   "en": "",
+   "en": "Well, say he had bad lungs, or a bad heart, and it suddenly got worse and brought on an attack...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:91",
    "jp": "被害者は持病があったのか？",
-   "en": "",
+   "en": "Did the victim have an illness like that?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:92",
    "jp": "いえ、それは……これから調べれば\\nもしかしたら……",
-   "en": "",
+   "en": "No, well... If you were to look into it now, then perhaps...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:93",
    "jp": "だめだ、だめだ。それじゃ話にならん。",
-   "en": "",
+   "en": "No, no, no. That won't get us anywhere.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:94",
    "jp": "被害者が不審な変死を遂げた以上、\\n解剖に回す。",
-   "en": "",
+   "en": "The victim died a suspicious death, so he goes for autopsy.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:95",
    "jp": "毒物が出てきたら、被害者のそばにいた\\nあんたたちが第一容疑者だ。",
-   "en": "",
+   "en": "If poison turns up, you two are our prime suspects. You were right beside the victim.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:98",
    "jp": "死ぬ直前の井川老人に会いましたがね、\\n少し気になることがあるんです。",
-   "en": "",
+   "en": "I met old Ikawa-san just before he died, and something has been bothering me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:99",
    "jp": "なんだ、言ってみろ。",
-   "en": "",
+   "en": "What, then? Spit it out.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:100",
    "jp": "イヤな咳をしてたんですよ。\\nありゃあ喘息を患ってますな。",
-   "en": "",
+   "en": "He had a nasty cough, you see. That man was suffering from asthma.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:101",
    "jp": "被害者の[x9]喘息[/x]とあんたの疑惑と\\n何の関係があるというんだ！！",
-   "en": "",
+   "en": "What's the victim's [x9]asthma[/x] got to do with why I suspect you!?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:102",
    "jp": "関係ない証言で誤魔化そうなどという\\n考えじゃなかろうな！",
-   "en": "",
+   "en": "You'd better not be trying to fob me off with some irrelevant statement!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:103",
    "jp": "ぼくの潔白を先に証明しなければ\\nまともに話を聴いてくれそうもない。",
-   "en": "",
+   "en": "He won't listen to me properly until I've proved my own innocence.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:104",
    "jp": "なるほど…\\nつじつまはあっているようだが",
-   "en": "",
+   "en": "I see... Your story does seem to hang together.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:105",
    "jp": "そういう事ならば、\\n裏をとらせてもらうとしよう。",
-   "en": "",
+   "en": "In that case, I'll be checking up on it.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:106",
    "jp": "諏訪弁護士なら、今ぼくが言った事を\\nきっと証言してくれます。",
-   "en": "",
+   "en": "Suwa-san the lawyer will confirm everything I've just told you, I'm sure.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:107",
    "jp": "現場となった事務所の弁護士か？",
-   "en": "",
+   "en": "The lawyer from the office where it happened?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:108",
    "jp": "はい、そうです。",
-   "en": "",
+   "en": "Yes, that's right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:109",
    "jp": "しまった、最初から諏訪さんに\\n証言を頼めばよかったものを…",
-   "en": "",
+   "en": "Good grief, I should have asked Suwa-san to vouch for me in the first place...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:110",
    "jp": "余計な時間を使ってしまった。",
-   "en": "",
+   "en": "What a waste of time that was.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:111",
    "jp": "とりあえず、今日はもう\\n帰ってもらって結構だ。",
-   "en": "",
+   "en": "All right, you can go home for today.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:112",
    "jp": "あ、それは、ちょっと……",
-   "en": "",
+   "en": "Ah, well, about that...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:113",
    "jp": "まだ、何かあるのか？",
-   "en": "",
+   "en": "What, there's more?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:114",
    "jp": "いえね、丑松さんの死因に関して\\n気になる事があるんです。",
-   "en": "",
+   "en": "You see, there's something that bothers me about how Ushimatsu-san died.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:115",
    "jp": "ナニっ！それは何だ！",
-   "en": "",
+   "en": "What! Well, what is it!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:116",
    "jp": "よし、これで辰弥さんの疑惑を\\n晴らせれば、ぼくの責任は果たせる。",
-   "en": "",
+   "en": "Good. If I can clear Tatsuya-san of suspicion now, I'll have done my duty.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:120",
    "jp": "それは、さっきのあんたの証言で\\nおおかたの察しはつくが……",
-   "en": "",
+   "en": "I can more or less guess that from what you told me just now...",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:121",
    "jp": "確かにそうでした。",
-   "en": "",
+   "en": "Ah, yes. Of course you can.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:127",
    "jp": "それが今回の事件と\\nなにか関係があるのか？",
-   "en": "",
+   "en": "And that's got something to do with this case?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:128",
    "jp": "あります！",
-   "en": "",
+   "en": "It has!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:131",
    "jp": "……ある、ような気がしたんですが。",
-   "en": "",
+   "en": "...Well, I had a feeling there was, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:134",
    "jp": "言いたいことはそれだけか。",
-   "en": "",
+   "en": "Is that all you've got to say?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:135",
    "jp": "あ、あ、あ……ちょっと待って。\\n今のは無し。もう一度、機会を！",
-   "en": "",
+   "en": "Ah, w-w-wait a moment... Forget I said that. Please, give me another chance!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:136",
    "jp": "ええい、聞く耳持たんわ。",
-   "en": "",
+   "en": "Bah! I've heard enough out of you.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:138",
    "jp": "井川老人の死因について\\n聞いてみなければ……",
-   "en": "",
+   "en": "I have to ask him about the cause of old Ikawa-san's death...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:140",
    "jp": "ぼくは要蔵さんが、この事件の\\nカギを握っている、と考えています。",
-   "en": "",
+   "en": "I believe that Yozo-san holds the key to this case, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:141",
    "jp": "ほう、どういうことだ？",
-   "en": "",
+   "en": "Oh? And how's that?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:142",
    "jp": "整理して考えてみましょう。",
-   "en": "",
+   "en": "Let's go through it in order.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:143",
    "jp": "辰弥さんが今の境遇になったのは\\n要蔵さんが原因なんです。",
-   "en": "",
+   "en": "Yozo-san is the reason Tatsuya-san is in the position he is in today.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:144",
    "jp": "彼が亡くなり、辰弥さんのお母さんが\\n家を出たことですべてが始まった。",
-   "en": "",
+   "en": "It all began when he died, and Tatsuya-san's mother left the house.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:145",
    "jp": "これが事件の遠因です。",
-   "en": "",
+   "en": "That's how this whole affair got started, indirectly.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:146",
    "jp": "……で？",
-   "en": "",
+   "en": "...And?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:147",
    "jp": "で……そこまでです。\\n今はそこまでしかわかりません。",
-   "en": "",
+   "en": "And... that's as far as it goes. That's all I know for now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:150",
    "jp": "金田一とか言ったな。\\n私立探偵だか名探偵だか知らんが、",
-   "en": "",
+   "en": "Kindaichi, was it? I don't care if you're a private detective or a great detective,",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:151",
    "jp": "途中までの考えで\\n警察の捜査を邪魔するな！",
-   "en": "",
+   "en": "don't you hold up a police investigation with some half-finished idea!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:152",
    "jp": "これ以上、言うと公務執行妨害で\\n現行犯逮捕するからな！",
-   "en": "",
+   "en": "One more word and I'll arrest you on the spot for obstructing an officer!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:153",
    "jp": "……しまった。実父の話は\\n辰弥さんの不利になるじゃないか。",
-   "en": "",
+   "en": "...Oh, no. Bringing up his real father only makes things worse for Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:154",
    "jp": "ここで考えなければいけないのは\\n井川老人の変死の原因だ。",
-   "en": "",
+   "en": "What I have to work out here is the cause of old Ikawa-san's strange death.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:157",
    "jp": "死因はまだはっきりしとらんが、\\n毒物による中毒死と見てよかろう。",
-   "en": "",
+   "en": "Cause of death isn't definite yet, but it's safe to call it poisoning.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:158",
    "jp": "苦しみだして、すぐに死んだようなので\\n強い毒物が使われた可能性が高い。",
-   "en": "",
+   "en": "Seems he died as soon as the pain started, so it was most likely something strong.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:159",
    "jp": "やはり劇毒による中毒死ですか。\\nだとすると……",
-   "en": "",
+   "en": "So it was a deadly poison after all. In that case...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:160",
    "jp": "被害者に飲ませることができたのは\\nあんたと寺田辰弥だけだ。",
-   "en": "",
+   "en": "The only ones who could've made the victim swallow it are you and Tatsuya Terada.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:161",
    "jp": "ぼくも辰弥さんも毒物を飲ませる\\n機会などなかった。",
-   "en": "",
+   "en": "Neither Tatsuya-san nor I had any chance to give him poison.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:162",
    "jp": "もし毒物が含まれているとすれば\\nそれは、きっと……",
-   "en": "",
+   "en": "If there was poison in something, it must have been...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:171",
    "jp": "そうだ。たしかにあれは\\n発作なんかじゃなかった。",
-   "en": "",
+   "en": "That's right. That was certainly no attack.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:172",
    "jp": "あの死に方は毒物による中毒死だ。\\nそして、その毒物はおそらく……",
-   "en": "",
+   "en": "A death like that means poisoning. And the poison was most likely...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:173",
    "jp": "辰弥さんと井川老人の対面に同席して\\n少し気になることがあるんです。",
-   "en": "",
+   "en": "I sat in when Tatsuya-san met old Ikawa-san, and something has been bothering me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:175",
    "jp": "井川老人がイヤな咳をしてたんですよ。\\nありゃあ喘息を患ってますな。",
-   "en": "",
+   "en": "Old Ikawa-san had a nasty cough, you see. That man was suffering from asthma.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:176",
    "jp": "それがどうした！　まさか喘息で\\n死んだとでも言うつもりか？",
-   "en": "",
+   "en": "So what! Don't tell me you think he died of asthma!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:177",
    "jp": "そうじゃありません。ただ……",
-   "en": "",
+   "en": "No, that's not it. It's just...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:178",
    "jp": "喘息患者なら、発作に備えて\\n薬を持ってると思うんですがね。",
-   "en": "",
+   "en": "Someone with asthma would carry medicine in case of an attack, I should think.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:179",
    "jp": "喘息の薬？",
-   "en": "",
+   "en": "Asthma medicine?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:180",
    "jp": "あれは興奮したりすると、\\n激しく咳き込む場合がありますからね。",
-   "en": "",
+   "en": "When people like that get excited, you see, it can bring on violent coughing.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:181",
    "jp": "もし井川老人が喘息なら、\\n咳止めの薬を持ち歩いているはずです。",
-   "en": "",
+   "en": "If old Ikawa-san had asthma, he must have carried cough medicine with him.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:182",
    "jp": "その咳止めの薬がなんだと言うんだ。",
-   "en": "",
+   "en": "And what about this cough medicine?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:183",
    "jp": "まあ、これはぼくの推理……\\nいや、思いつきに過ぎませんがね。",
-   "en": "",
+   "en": "Well, this is just my deduction... No, only a passing idea, really.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:184",
    "jp": "仮に井川老人の咳止め薬が\\nカプセルだとしたら……",
-   "en": "",
+   "en": "Suppose old Ikawa-san's cough medicine came in capsules...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:185",
    "jp": "劇毒はそこに入ってた可能性も\\nあるんじゃないかと思ったのです。",
-   "en": "",
+   "en": "Then it struck me that the poison might have been inside one of them.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:186",
    "jp": "単なる想像だろう、それは！",
-   "en": "",
+   "en": "That's pure imagination!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:187",
    "jp": "ええ、想像です。\\nですが、もし辰弥さんが犯人だとして、",
-   "en": "",
+   "en": "Yes, it is. But supposing Tatsuya-san were the killer,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:188",
    "jp": "なぜ毒で殺すんですか？",
-   "en": "",
+   "en": "why would he use poison?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:189",
    "jp": "その上、目の前で殺して逃げもしない。\\nどう考えたって捕まるに決まってます。",
-   "en": "",
+   "en": "And why kill him face to face, and not even run? He was bound to be caught.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:190",
    "jp": "そんなことに頭が回らなかったんだ。\\nただ、殺せればよかったんだろ！",
-   "en": "",
+   "en": "He never thought that far! He just wanted the man dead, that's all!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:191",
    "jp": "それです。そんな粗暴な犯人なら\\nわざわざ毒なんて方法を取りますか。",
-   "en": "",
+   "en": "That's just it. Would a brute like that go to the trouble of using poison?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:192",
    "jp": "手近な鈍器で殴る。首を絞める。\\n刃物で刺す。それで十分です。",
-   "en": "",
+   "en": "Grab a blunt object and hit him. Strangle him. Stab him with a knife. Any of those would do.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:193",
    "jp": "入手が困難で、飲ませるのも大変な\\n毒をわざわざ使ってるんです。",
-   "en": "",
+   "en": "Yet the killer went out of his way to use poison, hard to get and hard to make a man swallow.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:194",
    "jp": "単なる自暴自棄な殺人狂とは\\n思えないんですよ……ぼくにはね。",
-   "en": "",
+   "en": "I can't see the killer as some desperate homicidal maniac... That's my feeling, anyway.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:196",
    "jp": "念のため、井川老人の荷物を\\n調べてもらえませんか？",
-   "en": "",
+   "en": "Just to be sure, could you have old Ikawa-san's belongings searched?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:197",
    "jp": "たいした手間ではないでしょう。",
-   "en": "",
+   "en": "It can't be all that much trouble.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:198",
    "jp": "オイ、被害者の荷物はどこだ？\\n薬を持ってないか、調べろ。",
-   "en": "",
+   "en": "Hey, where are the victim's things? See if he had any medicine on him.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:199",
    "jp": "ありました！",
-   "en": "",
+   "en": "Found it, sir!",
    "speaker": "係官",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:202",
    "jp": "確かにボンボンのカンの中に\\n薬のカプセルが三つ入っている。",
-   "en": "",
+   "en": "You're right. There are three capsules of medicine in this candy tin.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:203",
    "jp": "オイ、これを県立病院に届けて\\n警察の嘱託医に調べてもらえ。",
-   "en": "",
+   "en": "Hey, get this to the prefectural hospital and have the police surgeon test it.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:204",
    "jp": "ハイ！",
-   "en": "",
+   "en": "Yes, sir!",
    "speaker": "係官",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:205",
    "jp": "カプセル、ありました？",
-   "en": "",
+   "en": "So there were capsules?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:206",
    "jp": "まだ毒入りだと\\n決まったわけではない。",
-   "en": "",
+   "en": "That doesn't prove they're poisoned. Not yet.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:207",
    "jp": "そうですが、\\nこれで犯人の可能性は広がった。",
-   "en": "",
+   "en": "True, but now there are many more people who could have done it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:208",
    "jp": "初対面で、たまたま目の前にいた\\n我々だけが犯行可能とはならない。",
-   "en": "",
+   "en": "It needn't be the two of us, who only happened to be there and had never met him before.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:209",
    "jp": "……いいだろう。だが、もしも\\n解剖の結果、新しい事実がわかったら",
-   "en": "",
+   "en": "...Fine. But if the autopsy turns up anything new,",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:210",
    "jp": "必ず、あの男をしょっぴいてやるぞ。",
-   "en": "",
+   "en": "I'll haul that man in, you can count on it.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:211",
    "jp": "今日は、もういいから\\nとっとと帰れ。",
-   "en": "",
+   "en": "That's enough for today. Go on, get out of here.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:212",
    "jp": "それでは、失礼します。",
-   "en": "",
+   "en": "Well then, if you'll excuse me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:214",
    "jp": "とりあえず解放されたぼくは、\\n同じく解放された辰弥さんと\\n諏訪法律事務所へと向かった。",
-   "en": "",
+   "en": "Free for the time being, Tatsuya-san and I set out for the Suwa Law Office.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:219",
    "jp": "金田一先生！\\nご無事でしたか！",
-   "en": "",
+   "en": "Kindaichi-sensei! Are you all right?",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:220",
    "jp": "は、はい、どうにか……",
-   "en": "",
+   "en": "Y-Yes, somehow or other...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:221",
    "jp": "ご紹介しておきましょう。\\nこちらは森美也子（もりみやこ）さん。",
-   "en": "",
+   "en": "Allow me to introduce you. This is Miyako Mori-san.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:224",
    "jp": "われわれにとっては救いの神ですよ。\\nちょうど八つ墓村から出てきていて",
-   "en": "",
+   "en": "She's been a godsend to us. She just happened to be here from the Village of Eight Graves,",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:225",
    "jp": "警察の丑松さん殺しの\\n疑問を一挙に解いてくれたのです。",
-   "en": "",
+   "en": "and in one stroke she answered the police's questions about Ushimatsu-san's murder.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:226",
    "jp": "金田一先生、驚かないでくださいよ。",
-   "en": "",
+   "en": "Now, don't be too startled, Kindaichi-sensei.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:227",
    "jp": "毒物は井川老人の喘息の薬に\\n入っていた可能性があるのです。",
-   "en": "",
+   "en": "The poison may have been in old Ikawa-san's asthma medicine!",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:228",
    "jp": "や、そ、そ、それは……",
-   "en": "",
+   "en": "Oh, w-w-well, that's...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:229",
    "jp": "いや、びっくりしました。",
-   "en": "",
+   "en": "Well now, it gave me quite a turn.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:230",
    "jp": "こうなると犯人は、八つ墓村にいる\\n可能性すらありますから。",
-   "en": "",
+   "en": "It means the killer might even be in the Village of Eight Graves, you see.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:231",
    "jp": "一応、ぼくの方も、警察には\\nその様な推理を……",
-   "en": "",
+   "en": "As it happens, I suggested something of the sort to the police myself...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:232",
    "jp": "さすが、金田一先生！\\n推理でそこまで辿り着いていたとは！",
-   "en": "",
+   "en": "Bravo, Kindaichi-sensei! To think you'd got that far by deduction alone!",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:233",
    "jp": "諏訪さんから聞いていた通りの\\n名探偵ですわね、金田一さん。",
-   "en": "",
+   "en": "You're every bit the great detective Suwa-san told me about, Kindaichi-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:234",
    "jp": "きょ、恐縮です。",
-   "en": "",
+   "en": "Y-You're too kind.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:235",
    "jp": "ところで辰弥さんはどちらかしら？",
-   "en": "",
+   "en": "By the way, where is Tatsuya-san, I wonder?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:236",
    "jp": "ぼくと一緒に戻ってきてます。",
-   "en": "",
+   "en": "He came back here with me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:237",
    "jp": "それじゃ、私が呼んできましょう。",
-   "en": "",
+   "en": "Then I'll go and call him.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:241",
    "jp": "はい、取調室！",
-   "en": "",
+   "en": "Interrogation room! Go ahead.",
    "speaker": "沢井",
    "box": "dialog"
   },
@@ -1250,1435 +1250,1435 @@
   {
    "id": "s01_04_20:243",
    "jp": "なにっ！",
-   "en": "",
+   "en": "What!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:244",
    "jp": "いったい何を話しているんだ？",
-   "en": "",
+   "en": "What on earth are they talking about?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:245",
    "jp": "な、なんだと！　それは本当か！\\nくそっ、こうしちゃいられん。",
-   "en": "",
+   "en": "Wh-What! Is that true? Damn, I've got to get moving!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:246",
    "jp": "あんたは、もう帰ってもらって結構だ。",
-   "en": "",
+   "en": "You there, you can go home now.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:247",
    "jp": "しかし、まだ疑いが晴れた訳じゃない\\nという事を忘れるな。",
-   "en": "",
+   "en": "But don't forget, you're not in the clear yet.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:248",
    "jp": "あ、あの……",
-   "en": "",
+   "en": "Um, excuse me...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:251",
    "jp": "やれやれ。\\nとりあえずは解放された様だ。",
-   "en": "",
+   "en": "Good grief. It seems I'm a free man, for the time being.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:253",
    "jp": "金田一さん！",
-   "en": "",
+   "en": "Kindaichi-san!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:254",
    "jp": "辰弥さん。\\n君も釈放されたんだね。",
-   "en": "",
+   "en": "Tatsuya-san. So they've let you go too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:255",
    "jp": "金田一さんのお陰で、\\nとりあえずは……",
-   "en": "",
+   "en": "Thanks to you, Kindaichi-san. For the time being, at least...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:256",
    "jp": "いや、ぼくは、なにも……",
-   "en": "",
+   "en": "Oh, no, I didn't do anything...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:257",
    "jp": "どうやら、あの刑事は、まだ我々を\\n疑っているらしい。",
-   "en": "",
+   "en": "It seems that detective still suspects us.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:258",
    "jp": "その様ですね。",
-   "en": "",
+   "en": "So it seems.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:259",
    "jp": "とりあえず、諏訪法律事務所へ\\n戻るとしよう。",
-   "en": "",
+   "en": "Let's go back to the Suwa Law Office for now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:275",
    "jp": "ひょっとして、警察にそれを……",
-   "en": "",
+   "en": "You don't mean you told the police that...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:276",
    "jp": "そのとおりです。",
-   "en": "",
+   "en": "That's right.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:277",
    "jp": "それで警察は、我々を釈放したのか。",
-   "en": "",
+   "en": "So that's why the police let us go.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:278",
    "jp": "ようやく疑問が解けた。",
-   "en": "",
+   "en": "That clears up the mystery at last.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:279",
    "jp": "きっと今頃、警察署は蜂の巣を\\nつついたような大騒ぎになってますよ。",
-   "en": "",
+   "en": "I'll bet the police station's buzzing like a kicked beehive by now.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:280",
    "jp": "まったく美也さんのおかげで\\n助かったよ。",
-   "en": "",
+   "en": "You really saved us, Miya-san.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:281",
    "jp": "いえ、あたしなんて\\n大したことしてませんのよ。",
-   "en": "",
+   "en": "Oh no, I hardly did anything at all, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:282",
    "jp": "丑松さんの喘息は、村では知らぬ人が\\nないくらい有名ですもの。",
-   "en": "",
+   "en": "Why, Ushimatsu-san's asthma was so well known, there wasn't a soul in the village who hadn't heard of it.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:283",
    "jp": "あたし、その話をして丑松さんの\\n荷物を調べるよう頼んだだけですわ。",
-   "en": "",
+   "en": "I only told them about that, and asked them to look through Ushimatsu-san's belongings.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:284",
    "jp": "いや、恩に着るよ。辰弥くんが\\n犯人あつかいされてまいってたんだ。",
-   "en": "",
+   "en": "No, I'm in your debt. They were treating Tatsuya-kun as the killer, and I was at my wits' end.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:285",
    "jp": "あらでも、おかしいわね。\\nあたしが荘吉さんから聞いた話では、",
-   "en": "",
+   "en": "Oh, but how strange. From what Sokichi-san told me,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:286",
    "jp": "東京の有名な探偵さんが\\n辰弥さん探しを手伝っているって。",
-   "en": "",
+   "en": "a famous detective from Tokyo was helping in the search for Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:287",
    "jp": "そう聞いたんですけど、\\nその人はいったい……",
-   "en": "",
+   "en": "That's what I heard, at least, so where on earth is he...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:289",
    "jp": "いやあ、まったく面目ない。",
-   "en": "",
+   "en": "Ah, well, I'm thoroughly ashamed of myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:290",
    "jp": "あら、あなただったの？\\nほほほほほ……ごめんなさいね。",
-   "en": "",
+   "en": "Oh, was that you? Oh ho ho ho... Do forgive me.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:297",
    "jp": "金田一さん。ご心配おかけしました。\\nどうもありがとうございました。",
-   "en": "",
+   "en": "Kindaichi-san, I'm sorry to have worried you. Thank you so much.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:298",
    "jp": "や、ぼくは礼を言われるほどのことを\\nしちゃいません。",
-   "en": "",
+   "en": "Oh, no, I haven't done anything worth thanking me for.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:299",
    "jp": "お礼なら、こちらの森美也子さんに。",
-   "en": "",
+   "en": "If you want to thank someone, thank Miyako Mori-san here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:300",
    "jp": "美也子さん、こちらが例の\\n寺田辰弥さん。",
-   "en": "",
+   "en": "Miyako-san, this is Tatsuya Terada-san, the man in question.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:301",
    "jp": "森美也子……さん……",
-   "en": "",
+   "en": "Miyako Mori... -san...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:302",
    "jp": "はじめまして。辰弥さん。",
-   "en": "",
+   "en": "How do you do, Tatsuya-san?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:303",
    "jp": "は、初めまして。寺田辰弥です。",
-   "en": "",
+   "en": "H-How do you do? I'm Tatsuya Terada.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:304",
    "jp": "そんな緊張なさらないで。",
-   "en": "",
+   "en": "Oh, please, there's no need to be so nervous.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:305",
    "jp": "は……はい。",
-   "en": "",
+   "en": "Y... Yes.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:306",
    "jp": "あたし、あなたを迎えに\\n参りましたのよ。",
-   "en": "",
+   "en": "I've come to fetch you, you see.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:307",
    "jp": "私を……迎えに？",
-   "en": "",
+   "en": "You've come... for me?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:308",
    "jp": "お祖父さま、お気の毒でしたわね。",
-   "en": "",
+   "en": "I was so sorry to hear about your grandfather.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:309",
    "jp": "こんなことになるなら、初めから\\nあたしがお迎えに来ればよかったわ。",
-   "en": "",
+   "en": "If I'd known it would come to this, I'd have come for you myself from the start.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:310",
    "jp": "辰弥さん、いっしょに\\n来てくださいますわね。",
-   "en": "",
+   "en": "You will come with me, won't you, Tatsuya-san?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:311",
    "jp": "あたしと……八つ墓村へ。",
-   "en": "",
+   "en": "With me... to the Village of Eight Graves.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:312",
    "jp": "八つ墓村……。",
-   "en": "",
+   "en": "The Village of Eight Graves...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:313",
    "jp": "貴様、やはり怪しいな……\\n当分帰れんと思え。",
-   "en": "",
+   "en": "You are a suspicious one, all right... Don't expect to go home any time soon.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:315",
    "jp": "やや、これは困った事になった。\\n自分の嫌疑も晴らせぬようでは",
-   "en": "",
+   "en": "Oh, dear, now I'm in trouble. If I can't even clear myself of suspicion,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:316",
    "jp": "辰弥さんの身の潔白なぞ、\\n明かせる訳もない……",
-   "en": "",
+   "en": "how could I ever prove that Tatsuya-san is innocent...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:319",
    "jp": "貴様の様な探偵風情の与太に\\n付き合った本官の間違いだった。",
-   "en": "",
+   "en": "My mistake, wasting time on the drivel of some two-bit detective like you.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:320",
    "jp": "貴様との話は、お終いだ。\\nもう行け。",
-   "en": "",
+   "en": "I'm through talking to you. Now get going.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:322",
    "jp": "オイ、寺田辰弥を連れて来い！",
-   "en": "",
+   "en": "Hey, bring in Tatsuya Terada!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:323",
    "jp": "はい、ただいま！",
-   "en": "",
+   "en": "Yes, sir, right away!",
    "speaker": "係官",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:324",
    "jp": "ちょ、ちょっと待ってください。\\nもう少し、話を……",
-   "en": "",
+   "en": "W-Wait a moment, please. Let me just explain a little more...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:325",
    "jp": "貴様、何をしている！？\\nとっとと、ここから出て行け。",
-   "en": "",
+   "en": "What do you think you're doing!? Go on, get out of here.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:326",
    "jp": "は、はい……",
-   "en": "",
+   "en": "Y-Yes, sir...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:328",
    "jp": "刑事さん、日東ビルはご存知で……",
-   "en": "",
+   "en": "Detective, are you familiar with the Nitto Building--",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:329",
    "jp": "次は、寺田辰弥の番だ。",
-   "en": "",
+   "en": "Tatsuya Terada's next.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:330",
    "jp": "貴様と話す事など何も無い！\\nとっとと、ここから出て行け！",
-   "en": "",
+   "en": "I've got nothing to say to you! Go on, get out of here!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:343",
    "jp": "そう言えば、辰弥さん\\n日東ビルへはどうやって来ましたか？",
-   "en": "",
+   "en": "Come to think of it, Tatsuya-san, how did you get to the Nitto Building?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:344",
    "jp": "はい。職場が近くなので上司に頼んで\\nひまをもらってきました。",
-   "en": "",
+   "en": "Well, I work nearby, so I asked my boss to let me have some time off.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:345",
    "jp": "日東ビルから半時間もかからない\\n化粧品会社です。",
-   "en": "",
+   "en": "It's a cosmetics company, not even half an hour from the Nitto Building.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:346",
    "jp": "そこには以前からお勤めで？",
-   "en": "",
+   "en": "Have you worked there long?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:347",
    "jp": "いえ。戦争前は商事会社に。ですが、\\n復員して帰ったら、つぶれてまして…",
-   "en": "",
+   "en": "No. Before the war I was with a trading company, but when I came home from the army, it had gone under...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:348",
    "jp": "今の会社は商業学校時代の友人が\\n世話してくれたものです。",
-   "en": "",
+   "en": "A friend from my commercial school days found me the job I have now.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:349",
    "jp": "ところで、それが何か？",
-   "en": "",
+   "en": "But, um, why do you ask?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:350",
    "jp": "あ、いえ、気にしないでください。",
-   "en": "",
+   "en": "Oh, no, please don't let it bother you.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:351",
    "jp": "あの、あなたはこの日東ビル\\nにどうやって来たんですか？",
-   "en": "",
+   "en": "Um, how did you find your way here to the Nitto Building?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:352",
    "jp": "え？　わたし？\\n諏訪さんの事務所を調べただけよ。",
-   "en": "",
+   "en": "Oh? Me? I simply looked up Suwa-san's office.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:353",
    "jp": "ああ、そうですか。",
-   "en": "",
+   "en": "Ah, I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:354",
    "jp": "ええ。",
-   "en": "",
+   "en": "Yes.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:355",
    "jp": "美也子さん。\\nこのビルは、日東ビルというんですよ。",
-   "en": "",
+   "en": "Miyako-san, this building is called the Nitto Building, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:356",
    "jp": "それが何か？",
-   "en": "",
+   "en": "And what of it?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:357",
    "jp": "あ、いえ、別に何も……",
-   "en": "",
+   "en": "Oh, no, it's nothing...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:364",
    "jp": "そう言えば、辰弥さん。\\n日東ビルへはどうやって来ましたか？",
-   "en": "",
+   "en": "Come to think of it, Tatsuya-san, how did you get to the Nitto Building?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:381",
    "jp": "余計な事は、喋るな！\\n貴様は本官の質問に答えれば良いのだ。",
-   "en": "",
+   "en": "Stop babbling! All you've got to do is answer my questions.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:383",
    "jp": "そもそも寺田辰弥さんはですね……",
-   "en": "",
+   "en": "To begin with, Tatsuya Terada-san, you see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:386",
    "jp": "そもそもぼくは\\n野村荘吉という方から……",
-   "en": "",
+   "en": "To begin with, a gentleman by the name of Sokichi Nomura...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:387",
    "jp": "その話は、もう聞いた。\\n同じ話を何度するつもりだ？",
-   "en": "",
+   "en": "I've heard that one already. How many times do you mean to tell me?",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:388",
    "jp": "そ、そうでしたね。",
-   "en": "",
+   "en": "Y-Yes, so you have.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:392",
    "jp": "辰弥さんが無事でよかった\\nこれで野村荘吉さんにも面目がたつ。",
-   "en": "",
+   "en": "I'm glad Tatsuya-san is safe. Now I can look Sokichi Nomura-san in the eye.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:393",
    "jp": "本当になんとお礼を言ったらよいか……",
-   "en": "",
+   "en": "I really don't know how to thank you...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:394",
    "jp": "あ、あの……あなたは\\n野村荘吉さんをご存知ですか？",
-   "en": "",
+   "en": "Um, excuse me... Do you know Sokichi Nomura-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:395",
    "jp": "え？　わたし？\\nええ。一緒に住んでますからね。",
-   "en": "",
+   "en": "Oh? Me? Yes, of course. We live in the same house, after all.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:396",
    "jp": "え？　そ、そうなんですか？",
-   "en": "",
+   "en": "Huh? Y-You do?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:398",
    "jp": "あ、あの……美也子さん、あなた\\n野村荘吉さんをご存知ですか？",
-   "en": "",
+   "en": "Um, Miyako-san... Do you know Sokichi Nomura-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:399",
    "jp": "ぼくは野村荘吉さんから、\\nこの仕事を是非にと頼まれたのです。",
-   "en": "",
+   "en": "Sokichi Nomura-san was most insistent that I take this job, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:400",
    "jp": "ええ、存じておりますわよ。",
-   "en": "",
+   "en": "Yes, I know him very well.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:401",
    "jp": "だって、荘吉はあたしの義兄ですもの。",
-   "en": "",
+   "en": "Sokichi is my brother-in-law, after all.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:402",
    "jp": "義理の……お兄さん……",
-   "en": "",
+   "en": "Your... brother-in-law...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:403",
    "jp": "や、や、や！　それは失敬。\\nたいへん失礼しました。",
-   "en": "",
+   "en": "Oh, d-dear! How rude of me. I do beg your pardon.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:419",
    "jp": "そもそもぼくは野村荘吉さんから……",
-   "en": "",
+   "en": "To begin with, Sokichi Nomura-san asked me...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:423",
    "jp": "貴様と話す事など何も無い！",
-   "en": "",
+   "en": "I've got nothing to say to you!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:425",
    "jp": "刑事さん、寺田虎造をご存じで……",
-   "en": "",
+   "en": "Detective, does the name Torazo Terada mean anything to you--",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:434",
    "jp": "いえ、特に関係は……",
-   "en": "",
+   "en": "No, there's no particular connection...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:440",
    "jp": "辰弥さん、さきほど聞き忘れましたが、\\n一ついいですか？",
-   "en": "",
+   "en": "Tatsuya-san, there's something I forgot to ask you earlier. May I?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:441",
    "jp": "はい。何でしょう？",
-   "en": "",
+   "en": "Yes. What is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:442",
    "jp": "あなたの養父に当たる\\n寺田虎造さんはどんな方でした？",
-   "en": "",
+   "en": "What sort of man was your stepfather, Torazo Terada-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:443",
    "jp": "血のつながりはありませんが、\\n私にはよくしてくれました。",
-   "en": "",
+   "en": "We weren't related by blood, but he was good to me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:444",
    "jp": "小さいときは\\n本当に父だと思ってました。",
-   "en": "",
+   "en": "When I was small, I truly believed he was my father.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:445",
    "jp": "学校を卒業した後、父と衝突して\\n家を出たのが悔やまれます。",
-   "en": "",
+   "en": "After I left school, we quarreled and I moved out. I regret that now.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:448",
    "jp": "あの……辰弥さんの養父は\\n寺田虎造さんというのです。",
-   "en": "",
+   "en": "Um... Tatsuya-san's stepfather is a man named Torazo Terada-san, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:449",
    "jp": "はぁ。あの……それが何か？",
-   "en": "",
+   "en": "I see. And... what about him?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:450",
    "jp": "いや、えっと、あなたは\\n虎造さんの関係者ですか？",
-   "en": "",
+   "en": "Well, um, are you connected with Torazo-san in some way?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:451",
    "jp": "え？　違いますけど……",
-   "en": "",
+   "en": "What? No, I'm not...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:454",
    "jp": "虎造というと、ぼくは広沢虎造を\\n連想するのですが、あなたは？",
-   "en": "",
+   "en": "The name Torazo makes me think of Torazo Hirosawa. How about you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:455",
    "jp": "広沢虎造……ああ、浪曲の。\\nそりゃ名前ぐらい存じておりますけど。",
-   "en": "",
+   "en": "Torazo Hirosawa... Oh, the rokyoku ballad singer. Well, I do know the name, of course.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:456",
    "jp": "それが、何か？",
-   "en": "",
+   "en": "And what of it?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:457",
    "jp": "やっぱり、辰弥さんの養父の虎造さんも\\n浪花節が好きだったんですかね？",
-   "en": "",
+   "en": "Do you suppose Tatsuya-san's stepfather, Torazo-san, was fond of those ballads too?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:459",
    "jp": "あの、関係のないお話は\\nやめていただけます？",
-   "en": "",
+   "en": "Would you be so kind as to stick to the matter at hand?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:460",
    "jp": "や、や、や、これはつまらんことを。\\n忘れてください。",
-   "en": "",
+   "en": "Oh, dear, dear, what a silly thing to say. Please forget it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:461",
    "jp": "いったい……ぼくは何を聞いてるんだ。\\n血迷ったとしか思えない。",
-   "en": "",
+   "en": "What on earth... am I asking her? I must have taken leave of my senses.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:462",
    "jp": "ぼくは森美也子さんの美しさに\\n心を乱されているのだろうか……",
-   "en": "",
+   "en": "Could it be Miyako Mori-san's beauty that has me so flustered...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:494",
    "jp": "丑松さんは発作などで\\n亡くなった訳では……",
-   "en": "",
+   "en": "Ushimatsu-san did not die of an attack or...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:499",
    "jp": "丑松さんは発作などで亡くなった訳では\\n決してないと思うのです。",
-   "en": "",
+   "en": "I'm quite certain Ushimatsu-san did not die of an attack or anything of the kind.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:500",
    "jp": "[x9]発作[/x]かどうかは、今こちらで\\n調べさせているところだ。",
-   "en": "",
+   "en": "Whether it was an [x9]attack[/x] or not, I've got people looking into that right now.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:503",
    "jp": "あ、あの……蒸し返すようで\\n悪いのですが、",
-   "en": "",
+   "en": "U-Um... I'm sorry to bring this up again, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:504",
    "jp": "辰弥さんのお母さんの\\n発作というのは？",
-   "en": "",
+   "en": "Tatsuya-san, what were these attacks your mother had?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:505",
    "jp": "母は、夜中などに突然、\\n激しい発作を起こしていたのですが……",
-   "en": "",
+   "en": "My mother used to suffer sudden, violent attacks in the middle of the night...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:506",
    "jp": "恐怖に引きつった顔で早口に\\nわけのわからぬことをしゃべったり、",
-   "en": "",
+   "en": "Her face would be stiff with terror, and she'd babble things that made no sense...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:507",
    "jp": "枕に突っ伏して泣き続けたり……",
-   "en": "",
+   "en": "...or bury her face in her pillow and cry on and on...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:508",
    "jp": "そんなときは母の名を呼んでも\\n体をゆさぶってもダメでした。",
-   "en": "",
+   "en": "At times like that, it was no use calling her name or shaking her.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:509",
    "jp": "なるほど……そうですか。",
-   "en": "",
+   "en": "I see... So that's how it was.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:511",
    "jp": "や、これは失敬。\\nどうしても気になったもので。",
-   "en": "",
+   "en": "Oh, I do beg your pardon. It was bothering me, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:512",
    "jp": "丑松さんの死因は\\n喘息の発作などではなさそうですが、",
-   "en": "",
+   "en": "It doesn't look as if Ushimatsu-san died of an asthma attack,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:513",
    "jp": "もしかしたら、\\n他の持病の発作という可能性も……",
-   "en": "",
+   "en": "but it might have been an attack of some other chronic illness...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:514",
    "jp": "その心配はいりませんわ。",
-   "en": "",
+   "en": "You needn't worry about that.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:515",
    "jp": "丑松さんは喘息しか患って\\nいないようでしたから。",
-   "en": "",
+   "en": "Asthma seems to have been the only thing Ushimatsu-san suffered from, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:516",
    "jp": "丑松さんを知ってるんですか？\\n持病のことまで？",
-   "en": "",
+   "en": "You know Ushimatsu-san? Even what illnesses he had?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:517",
    "jp": "ええ。だって、同じ村の人間よ。\\nそれくらい知ってるわ。",
-   "en": "",
+   "en": "Yes. Why, we're from the same village. Of course I know that much.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:518",
    "jp": "え？　いったいあなたは\\nどういった人なんです？",
-   "en": "",
+   "en": "Oh? Forgive me, but just who are you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:519",
    "jp": "井川老人の死因ですが、喘息以外の\\n持病の発作ということはありませんか？",
-   "en": "",
+   "en": "Could old Ikawa-san have had an attack brought on by a chronic illness other than asthma?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:520",
    "jp": "さあ。丑松さんと言えば喘息以外に\\n持病は聞いたことありませんわ。",
-   "en": "",
+   "en": "Well, I've never heard of Ushimatsu-san having any chronic illness besides asthma.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:521",
    "jp": "そうですか。だとすると\\nやはり劇毒の中毒死か……",
-   "en": "",
+   "en": "I see. Then it must have been a deadly poison after all...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:522",
    "jp": "いったい誰がこんなことを……",
-   "en": "",
+   "en": "Who on earth would do such a thing...?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:523",
    "jp": "恐ろしく、冷酷な犯人です。\\nそして頭も切れる。",
-   "en": "",
+   "en": "A terribly cold-blooded killer. And a clever one, too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:524",
    "jp": "それより、何のお話でしたかしら？",
-   "en": "",
+   "en": "But never mind that. What were we talking about, I wonder?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:529",
    "jp": "母は、夜中などに突然、\\n激しい[x9]発作[/x]を起こしていたのですが……",
-   "en": "",
+   "en": "My mother would have violent [x9]attacks[/x], all of a sudden, often in the middle of the night...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:536",
    "jp": "発作？　いきなりなんですの？",
-   "en": "",
+   "en": "An attack? What's this, all of a sudden?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:537",
    "jp": "ああ、いや。丑松さんの死因の件で、\\n持病の発作もありえるんじゃないかと、",
-   "en": "",
+   "en": "Oh, no, I was thinking of how Ushimatsu-san died. An attack of some chronic illness is possible, too...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:538",
    "jp": "ふと、思ったのです。",
-   "en": "",
+   "en": "It just crossed my mind, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:539",
    "jp": "わたしにそんなこと言われても\\n意味がわからないけど……",
-   "en": "",
+   "en": "I'm afraid I don't see why you're telling me that...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:540",
    "jp": "丑松さんは喘息以外に\\n持病はなかったと思うわ。",
-   "en": "",
+   "en": "I don't believe Ushimatsu-san had any chronic illness besides his asthma.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:541",
    "jp": "丑松さんをご存知なのですか？",
-   "en": "",
+   "en": "Do you know Ushimatsu-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:542",
    "jp": "ええ、もちろん。\\n同じ村の人間ですもの。",
-   "en": "",
+   "en": "Yes, of course. We're from the same village, after all.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:543",
    "jp": "同じ、村？",
-   "en": "",
+   "en": "The same... village?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:559",
    "jp": "夜中などに突然、激しい発作を……\\nいきなり起き出すと、",
-   "en": "",
+   "en": "A sudden, violent attack in the dead of night... She would spring out of bed,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:560",
    "jp": "恐怖に引きつった舌で早口に\\nわけのわからぬことしゃべりながら、",
-   "en": "",
+   "en": "babble things that made no sense, her tongue stiff with terror,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:561",
    "jp": "枕に突っ伏して泣き続けるのです。",
-   "en": "",
+   "en": "and bury her face in her pillow and cry on and on.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:588",
    "jp": "辰弥さんのほんとうの父親、\\n要蔵さんを……",
-   "en": "",
+   "en": "Tatsuya-san's real father, Yozo-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:594",
    "jp": "要蔵？　知らんな。",
-   "en": "",
+   "en": "Yozo? Never heard of him.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:601",
    "jp": "要蔵さん……",
-   "en": "",
+   "en": "Yozo-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:602",
    "jp": "あなたのほんとうのお父さんは\\nもう亡くなっているようだが……",
-   "en": "",
+   "en": "I understand your real father has passed away, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:603",
    "jp": "父が死に、母が出ていった家に\\n私がいまさら帰ったところで……",
-   "en": "",
+   "en": "My father is dead, and my mother walked out of that house. If I go back there now...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:604",
    "jp": "歓迎されないのは、よくわかってます。",
-   "en": "",
+   "en": "I know very well that I won't be welcome.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:605",
    "jp": "そんなことはないでしょう。",
-   "en": "",
+   "en": "Oh, I don't think that's so.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:606",
    "jp": "現にあなたの大伯母さんたちは\\nこうやって探しているわけだから。",
-   "en": "",
+   "en": "After all, your great-aunts have gone to all this trouble to look for you.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:608",
    "jp": "あの……辰弥さんの実父は\\n要蔵さんというのです。",
-   "en": "",
+   "en": "Um... Tatsuya-san's real father is a man named Yozo-san, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:609",
    "jp": "え？　いきなりなに？",
-   "en": "",
+   "en": "What? Where did that come from?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:610",
    "jp": "そんなこと、\\n知ってるわ。",
-   "en": "",
+   "en": "I know that, of course.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:611",
    "jp": "え？　知ってる？\\nなぜです？",
-   "en": "",
+   "en": "Huh? You know? How?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:612",
    "jp": "あの村の人間で\\n知らない者はいないわよ。",
-   "en": "",
+   "en": "There isn't a soul in that village who doesn't.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:613",
    "jp": "要蔵さん……でしたよね。\\n辰弥さんのほんとうのお父さん。",
-   "en": "",
+   "en": "Yozo-san... That was the name, wasn't it? Of Tatsuya-san's real father.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:614",
    "jp": "もう亡くなったようなのですが、\\n何かご存知ですか？",
-   "en": "",
+   "en": "I gather he has passed away. Do you know anything about him?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:616",
    "jp": "諏訪弁護士も教えてくれないし、\\n井川老人も亡くなってしまって",
-   "en": "",
+   "en": "Suwa-san the lawyer won't tell me, and now old Ikawa-san is dead,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:617",
    "jp": "結局、どういう方なのか\\nわからずじまいなのです。",
-   "en": "",
+   "en": "so in the end I never found out what sort of man he was.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:619",
    "jp": "金田一さん、亡くなった方のこと\\nあまり詮索するものではなくってよ。",
-   "en": "",
+   "en": "Kindaichi-san, one really shouldn't pry too much into the affairs of the dead, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:620",
    "jp": "なんでも知りたがるのは\\n探偵のサガというやつでして。",
-   "en": "",
+   "en": "I'm afraid it's in a detective's nature to want to know everything.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:621",
    "jp": "どうか無礼を見逃してください。",
-   "en": "",
+   "en": "Please overlook my bad manners.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:622",
    "jp": "あたしも言い過ぎましたわ。",
-   "en": "",
+   "en": "No, I put it too strongly myself.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:623",
    "jp": "でも、辰弥さんより先に他の方に\\nお話しするのは気が進まなくて。",
-   "en": "",
+   "en": "But I'd rather not speak of it to anyone else before Tatsuya-san has heard.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:654",
    "jp": "丑松さんは、喘息をお持ちの\\n様でしたが……",
-   "en": "",
+   "en": "Ushimatsu-san does seem to have had asthma, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:659",
    "jp": "丑松さんは、喘息をお持ちの様でしたが\\nあの症状は、それではありません。",
-   "en": "",
+   "en": "Ushimatsu-san does seem to have had asthma, but those symptoms were something else.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:660",
    "jp": "[x9]喘息[/x]かどうかは、こちらで調べる！",
-   "en": "",
+   "en": "Whether it was [x9]asthma[/x] or not is for us to find out!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:662",
    "jp": "そういった事は、\\n今調べさせているところだ。",
-   "en": "",
+   "en": "I've got people looking into all that right now.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:663",
    "jp": "丑松さんの喘息の症状が酷くなければ\\nもっと多くの事が聞けたかも知れない。",
-   "en": "",
+   "en": "If Ushimatsu-san's asthma hadn't been so bad, we might have been able to ask him much more.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:664",
    "jp": "残念でしたね、辰弥さん……",
-   "en": "",
+   "en": "It's a great pity, Tatsuya-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:665",
    "jp": "はい……",
-   "en": "",
+   "en": "Yes, it was...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:666",
    "jp": "喘息？　いきなりなんですの？",
-   "en": "",
+   "en": "Asthma? What's this, all of a sudden?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:667",
    "jp": "ああ、いや。丑松さんが\\n喘息を患っていたようなので、",
-   "en": "",
+   "en": "Oh, no, it's just that Ushimatsu-san seems to have suffered from asthma,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:668",
    "jp": "なにかご存知かなと思いまして。",
-   "en": "",
+   "en": "and I wondered if you might know something about it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:669",
    "jp": "はぁ……なんで、そう思ったのかは\\nわかりませんけど、",
-   "en": "",
+   "en": "I see... I don't know what made you think I would,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:670",
    "jp": "村で丑松さんの喘息のことを\\n知らない人はいないんじゃないかしら。",
-   "en": "",
+   "en": "but I doubt there's anyone in the village who doesn't know about Ushimatsu-san's asthma.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:671",
    "jp": "村？　と言いますと？",
-   "en": "",
+   "en": "The village? What village would that be?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:672",
    "jp": "井川老人は喘息持ちでしたが、\\n他に喘息の方はご存知ですか？",
-   "en": "",
+   "en": "Old Ikawa-san had asthma. Do you know of anyone else who has it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:673",
    "jp": "さあ、あたしの知り合いでは\\n丑松さんぐらいしか……それが何か？",
-   "en": "",
+   "en": "Well, among the people I know, there's only Ushimatsu-san... Why do you ask?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:674",
    "jp": "いや、もしかしたら丑松さんは、誰かと\\n間違われて殺されたかと、",
-   "en": "",
+   "en": "Oh, I thought Ushimatsu-san might have been mistaken for someone else and killed,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:675",
    "jp": "そう思ったんですが、ちがうようです。",
-   "en": "",
+   "en": "but it seems I was wrong.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:679",
    "jp": "丑松さんは、何らかの毒による\\n中毒死……",
-   "en": "",
+   "en": "Ushimatsu-san was killed by some kind of poison...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:684",
    "jp": "丑松さんは、何らかの毒による中毒死。\\nぼくも何度か見たことがある。",
-   "en": "",
+   "en": "Ushimatsu-san was killed by some kind of poison. I've seen it a few times myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:685",
    "jp": "[x9]中毒死[/x]だと！そんな事は警察で調べる！",
-   "en": "",
+   "en": "[x9]Death by poison[/x], you say! That's for the police to look into!",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:687",
    "jp": "そんな事は、今調べさせている。",
-   "en": "",
+   "en": "I've got people looking into that right now.",
    "speaker": "沢井",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:688",
    "jp": "丑松さんは、何らかの毒による中毒死。\\nしかし、いったい誰が何の為に……",
-   "en": "",
+   "en": "Ushimatsu-san was killed by some kind of poison. But who on earth did it, and what for...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:689",
    "jp": "金田一さん、\\nあとは警察に任せましょう。",
-   "en": "",
+   "en": "Kindaichi-san, I suppose we should leave the rest to the police.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:690",
    "jp": "丑松さんの死に方、\\nなんらかの中毒死だと思うんです。",
-   "en": "",
+   "en": "The way Ushimatsu-san died, I believe he was poisoned by something.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:691",
    "jp": "毒ってことかしら？",
-   "en": "",
+   "en": "Poison, you mean?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:692",
    "jp": "ええ。あの死に様は\\n恐らくそうでしょう。",
-   "en": "",
+   "en": "Yes. Judging by how he died, that's most likely it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:693",
    "jp": "さすがね、金田一さん。",
-   "en": "",
+   "en": "You live up to your name, Kindaichi-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:694",
    "jp": "ぼくのことをご存知で？\\nあなたは？",
-   "en": "",
+   "en": "You know who I am? And you are...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:695",
    "jp": "美也子さんも、井川老人の死は\\n中毒死だと思われますか？",
-   "en": "",
+   "en": "Do you agree, Miyako-san, that old Ikawa-san died of poisoning?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:696",
    "jp": "むつかしいことはわかりませんが、\\n村を出たときは丑松さん、元気でした。",
-   "en": "",
+   "en": "I'm no expert, of course, but Ushimatsu-san was quite well when he left the village.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:697",
    "jp": "それが、こんなことになるなんて……",
-   "en": "",
+   "en": "And now, for it to come to this...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:705",
    "jp": "あたしと同じ考えみたいね\\n金田一さん。",
-   "en": "",
+   "en": "It seems you and I are of the same mind, Kindaichi-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:706",
    "jp": "警察の前でそれがひらめいていれば、\\n本当は良かったのですが……",
-   "en": "",
+   "en": "If only I'd thought of it while I was talking to the police...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:708",
    "jp": "って、ぼくのことをご存知で？\\nあなたは？",
-   "en": "",
+   "en": "Wait, you know who I am? And you are...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_04_20:716",
    "jp": "そもそも、ぼくは諏訪弁護士に……",
-   "en": "",
+   "en": "To begin with, Suwa-san the lawyer and I...",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

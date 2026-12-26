@@ -4,189 +4,189 @@
   {
    "id": "s05_03_00:0",
    "jp": "先生！　金田一先生！\\n起きてください。",
-   "en": "",
+   "en": "Sensei! Kindaichi-sensei! Please wake up!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:3",
    "jp": "ああ、お島さん、おはよう。\\nもう朝ですか。",
-   "en": "",
+   "en": "Oh, Oshima-san, good morning. Is it morning already?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:4",
    "jp": "何を言ってるんですか、先生。\\nまだ夜です。",
-   "en": "",
+   "en": "What are you talking about, Sensei? It's still night.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:5",
    "jp": "そんなことより、川瀬さんとおっしゃる\\n刑事さんがお見えです。",
-   "en": "",
+   "en": "Never mind that! There's a detective here to see you by the name of Kawase-san.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:10",
    "jp": "ふわぁぁ、や、失礼。\\n半端な時間に寝入ったもので……",
-   "en": "",
+   "en": "Haaah... Oh, excuse me. I went and fell asleep at an odd hour...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:11",
    "jp": "お疲れのところ、申し訳ありません。",
-   "en": "",
+   "en": "I'm sorry to disturb you when you're tired, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:12",
    "jp": "で、久野先生の足取りは\\nつかめましたか？",
-   "en": "",
+   "en": "So, did you manage to pick up Dr. Kuno's trail?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:13",
    "jp": "はい。\\n逃亡した久野医師の件ですが……",
-   "en": "",
+   "en": "Yes, sir. Regarding Dr. Kuno's flight...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:14",
    "jp": "最寄り駅で調べたところ、\\n目撃者がおりました。",
-   "en": "",
+   "en": "I made inquiries at the nearest station, and there was a witness.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:17",
    "jp": "昨夜、午後十時五十分の上り列車に\\n久野先生が乗ったようなのです。",
-   "en": "",
+   "en": "It seems Dr. Kuno boarded the inbound train at 10:50 last night.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:18",
    "jp": "午後十時五十分！\\nそれは本当ですか？",
-   "en": "",
+   "en": "10:50 at night! Are you sure of that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:19",
    "jp": "それらしき風体の人物が\\n乗るのを見たと。",
-   "en": "",
+   "en": "The witness saw a person of that description getting on.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:22",
    "jp": "次の駅で降りたとしても、\\nもう連絡する下り列車はありません。",
-   "en": "",
+   "en": "Even if he got off at the next station, there was no outbound train left to bring him back.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:23",
    "jp": "歩いて戻るにしても、とても\\n十二時には戻れませんよ。",
-   "en": "",
+   "en": "And on foot, there's no way he could have made it back by midnight.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:24",
    "jp": "ということは、昨夜、十二時の\\n濃茶の尼殺しは不可能。",
-   "en": "",
+   "en": "Which means he couldn't have killed the Koicha nun at midnight last night.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:25",
    "jp": "久野先生は完全なアリバイを\\n持つことになりますね。",
-   "en": "",
+   "en": "That gives Dr. Kuno a perfect alibi.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:26",
    "jp": "やはり、そうなりますか……",
-   "en": "",
+   "en": "So that's what it comes to, after all...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:27",
    "jp": "まいりました。\\n磯川警部になんと報告しよう。",
-   "en": "",
+   "en": "This is awkward. What am I going to tell Inspector Isokawa?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:28",
    "jp": "ははっ、それはありのまま\\n伝えるほかないでしょう。",
-   "en": "",
+   "en": "Ha ha, I'm afraid you'll just have to tell him the plain truth.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:29",
    "jp": "……でしょうね。",
-   "en": "",
+   "en": "...I suppose so, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:30",
    "jp": "ところで帰る前に一つ\\n確認したいことがあるんですが。",
-   "en": "",
+   "en": "By the way, there's one thing I'd like to check before I go.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:31",
    "jp": "なんでしょう？",
-   "en": "",
+   "en": "What is it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:32",
    "jp": "辰弥くんを呼んでいただけますか。",
-   "en": "",
+   "en": "Would you call Tatsuya-kun for me?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:36",
    "jp": "濃茶の尼が昨夜十二時ごろ\\n尼寺で殺されたのは知ってるかね？",
-   "en": "",
+   "en": "You're aware that the Koicha nun was killed at her hermitage around midnight last night?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:37",
    "jp": "……はい。姉から聞きました。",
-   "en": "",
+   "en": "...Yes. My sister told me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:38",
    "jp": "それなら話が早い。\\n単刀直入に聞こう。",
-   "en": "",
+   "en": "That makes this easier. I'll come straight to the point.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:39",
    "jp": "あんた、昨晩十二時、どこにいた？",
-   "en": "",
+   "en": "Where were you at midnight last night?",
    "speaker": "川瀬",
    "box": "dialog"
   },
@@ -200,133 +200,133 @@
   {
    "id": "s05_03_00:41",
    "jp": "真夜中の十二時にどこにいたんだね？",
-   "en": "",
+   "en": "Where were you at twelve o'clock, in the middle of the night?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:42",
    "jp": "あんたのお姉さんは離れで寝ていたと\\n証言しているが、",
-   "en": "",
+   "en": "Your sister has stated that you were asleep in the annex,",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:43",
    "jp": "隠れて、そっと抜け出したり\\nしていないだろうね？",
-   "en": "",
+   "en": "but you didn't slip out on the quiet, by any chance?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:46",
    "jp": "ちょ、ちょっと待ってください。",
-   "en": "",
+   "en": "J-Just a moment, please.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:47",
    "jp": "辰弥さんのいる離れには\\nぼくも泊まっているのです。",
-   "en": "",
+   "en": "I'm staying in the annex too, you see, with Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:48",
    "jp": "えっ、そうなのですか？",
-   "en": "",
+   "en": "Oh, are you, sir?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:49",
    "jp": "金田一先生がそうおっしゃるなら\\n問題ありませんね。",
-   "en": "",
+   "en": "Well, if you say so, Kindaichi-sensei, then there's no problem.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:50",
    "jp": "……ええ、まあ。",
-   "en": "",
+   "en": "...Yes, well.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:52",
    "jp": "これは失礼しました。",
-   "en": "",
+   "en": "I beg your pardon.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:53",
    "jp": "あくまで念のためなので\\n気になさらず。",
-   "en": "",
+   "en": "It was purely a formality, so please don't take it to heart.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:54",
    "jp": "あ、いえ……",
-   "en": "",
+   "en": "Oh, no, not at all...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:61",
    "jp": "辰弥さん、刑事さんはお帰りになった？",
-   "en": "",
+   "en": "Tatsuya-san, has the detective gone home?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:62",
    "jp": "ええ、ついさきほど。",
-   "en": "",
+   "en": "Yes, just a moment ago.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:63",
    "jp": "わたしも刑事さんに\\n辰弥さんのことを尋ねられて、",
-   "en": "",
+   "en": "The detective asked me about you as well, Tatsuya-san,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:64",
    "jp": "あなたは昨夜早くから離れへ入って、\\n決して外へ出なかったって。",
-   "en": "",
+   "en": "and I told him you went to the annex early last night and never once set foot outside.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:65",
    "jp": "そう言っておいたけど……",
-   "en": "",
+   "en": "That is what I told him, but...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:66",
    "jp": "辰弥さん、あなた、ほんとうに\\nどこへも行きゃあしなかったわね？",
-   "en": "",
+   "en": "Tatsuya-san, you really didn't go anywhere, did you?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:68",
    "jp": "も、もちろん、私はどこへも\\n行きはしませんでした。",
-   "en": "",
+   "en": "O-Of course not. I didn't go anywhere at all.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:69",
    "jp": "疲れていたものだから、\\n早く寝床に入って……",
-   "en": "",
+   "en": "I was tired, so I went to bed early, and...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -340,672 +340,672 @@
   {
    "id": "s05_03_00:73",
    "jp": "辰弥さん、あなた……",
-   "en": "",
+   "en": "Tatsuya-san, you...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:75",
    "jp": "……いえ、なんでもないわ。",
-   "en": "",
+   "en": "...No, it's nothing.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:76",
    "jp": "なんですか、姉さん？",
-   "en": "",
+   "en": "What is it, Sister?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:78",
    "jp": "何か言いたいことがあったら、\\nわたしに何でも言ってくださいね。",
-   "en": "",
+   "en": "If there is ever anything you want to say, please tell me, whatever it may be.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:79",
    "jp": "わたしはあなたの味方です。",
-   "en": "",
+   "en": "I am on your side.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:80",
    "jp": "世界中の人があなたを疑っても、\\n私だけはあなたを信用しますよ。",
-   "en": "",
+   "en": "Even if everyone in the world should doubt you, I alone will believe in you.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:81",
    "jp": "そのことだけはきっと忘れないでね。",
-   "en": "",
+   "en": "Please, promise me you'll never forget that.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:84",
    "jp": "……ありがとう、姉さん。",
-   "en": "",
+   "en": "...Thank you, Sister.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:85",
    "jp": "金田一さん、弟のこと\\nくれぐれもよろしく頼みます。",
-   "en": "",
+   "en": "Kindaichi-san, I beg you, please take good care of my brother.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:86",
    "jp": "はい。わかりました。",
-   "en": "",
+   "en": "Of course. I will.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:89",
    "jp": "今日はなんだか疲れましたね。",
-   "en": "",
+   "en": "It's been a tiring day, somehow.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:90",
    "jp": "そうですね……。\\nぼくは歩き回ったのでクタクタです。",
-   "en": "",
+   "en": "It has... I've been on my feet all day, and I'm exhausted.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:91",
    "jp": "では、お先に。\\nおやすみなさい。",
-   "en": "",
+   "en": "Well, I'll turn in first, then. Good night.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:92",
    "jp": "おやすみなさい。",
-   "en": "",
+   "en": "Good night.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:96",
    "jp": "辰弥さん、元気がないように\\n見えたが大丈夫だろうか？",
-   "en": "",
+   "en": "Tatsuya-san seemed low. I wonder if he's all right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:97",
    "jp": "昨晩はぼくと同じように\\n遅くまで出歩いていたわけだし、",
-   "en": "",
+   "en": "He was out walking until late last night, the same as I was,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:98",
    "jp": "それに……",
-   "en": "",
+   "en": "and besides...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:99",
    "jp": "濃茶の尼殺害のアリバイについて\\n嘘をついてしまったのだからな。",
-   "en": "",
+   "en": "he went and lied about his alibi for the Koicha nun's murder.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:100",
    "jp": "それはぼくも同じか……",
-   "en": "",
+   "en": "Then again, so did I...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:101",
    "jp": "さてと、ぼくもそろそろ寝るか。",
-   "en": "",
+   "en": "Now then, time I got some sleep too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:102",
    "jp": "これから濃茶の尼寺へ行きます。",
-   "en": "",
+   "en": "I'm off to the Koicha nun's hermitage now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:103",
    "jp": "先生、寝ぼけてらっしゃるんですか？",
-   "en": "",
+   "en": "Are you still half asleep, Sensei?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:107",
    "jp": "お客様がみえてますってば。",
-   "en": "",
+   "en": "You have a visitor, I tell you!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:109",
    "jp": "磯川警部には自分から\\n報告しておきます。",
-   "en": "",
+   "en": "I'll report to Inspector Isokawa myself.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:110",
    "jp": "それより、聞いてくださいよ。",
-   "en": "",
+   "en": "But first, please hear what I have to say.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:112",
    "jp": "濃茶の尼寺へ行って\\n磯川警部を呼んできます。",
-   "en": "",
+   "en": "I'll go to the Koicha nun's hermitage and fetch Inspector Isokawa.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:113",
    "jp": "もうそこにはいませんよ。\\n警部には自分から報告します。",
-   "en": "",
+   "en": "He's not there anymore, sir. I'll report to the Inspector myself.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:116",
    "jp": "そこまでしていただいては……",
-   "en": "",
+   "en": "Oh, we couldn't possibly ask you to go to such trouble...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:118",
    "jp": "さきほど刑事さんの尋問に\\n口添えしてくださっただけで十分です。",
-   "en": "",
+   "en": "You spoke up for me when the detective was questioning me. That's more than enough.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:119",
    "jp": "辰弥のために……すみません。",
-   "en": "",
+   "en": "You did that for Tatsuya... I'm so grateful to you.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:120",
    "jp": "ご無理はなさらず、今日は\\n離れでお休みください。",
-   "en": "",
+   "en": "Please don't push yourself. Do get some rest in the annex tonight.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:122",
    "jp": "濃茶の尼寺へ行ってきます。",
-   "en": "",
+   "en": "I'm going to the Koicha nun's hermitage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:123",
    "jp": "えっ、いまからですか！",
-   "en": "",
+   "en": "What, at this hour?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:124",
    "jp": "それは……やめておいた方が\\nあの辺りは暗いですよ。",
-   "en": "",
+   "en": "I'm not sure... that's a good idea. It's dark around there.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:125",
    "jp": "なぜ、ご存知なんですか？\\n濃茶の尼寺付近が暗いって。",
-   "en": "",
+   "en": "How do you know that? That it's dark around the Koicha nun's hermitage?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:126",
    "jp": "あ、いや、たぶん。\\nそうじゃないかと思って。",
-   "en": "",
+   "en": "Oh, well, probably. I just thought it might be.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:127",
    "jp": "ぼくはちょっと久野医師宅へ\\n行ってみます。",
-   "en": "",
+   "en": "I'm just going over to Dr. Kuno's house.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:134",
    "jp": "あれだけ調べたんですから、\\nもう何も出てきませんよ。",
-   "en": "",
+   "en": "We've searched it so thoroughly, there's nothing left to find.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:135",
    "jp": "それより、自分の話を聞いてください。",
-   "en": "",
+   "en": "Never mind that, sir. Please listen to my report.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:139",
    "jp": "それより、ここで立ち会ってください。",
-   "en": "",
+   "en": "Never mind that, sir. I'd like you to be present for this.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:142",
    "jp": "いまからですか？",
-   "en": "",
+   "en": "Oh, at this hour?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:145",
    "jp": "いくらなんでも、夜遅くじゃ\\n先方に迷惑なのでは……",
-   "en": "",
+   "en": "It's awfully late at night. Wouldn't it be an imposition on them?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:146",
    "jp": "明日にしたほうが\\nよいと思いますよ。",
-   "en": "",
+   "en": "I think it would be better to leave it until tomorrow.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:147",
    "jp": "うーん、そうなんですが……",
-   "en": "",
+   "en": "Hmm, yes, I suppose so, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:148",
    "jp": "それにしても久野おじは\\nなぜ逃げたんでしょうか？",
-   "en": "",
+   "en": "All the same, I wonder why Uncle Kuno ran away.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:149",
    "jp": "そりゃ、あんなバカバカしいことを\\n手帳に書いたってことだけでも、",
-   "en": "",
+   "en": "Well, just for having written such nonsense in his pocket diary,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:150",
    "jp": "とても村にゃいられますまいね。\\n逃げ出す理由は十分ありますよ。",
-   "en": "",
+   "en": "he could hardly show his face in the village. He had every reason to run.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:151",
    "jp": "久野先生の蔵書をご存知ですか？",
-   "en": "",
+   "en": "Do you know Dr. Kuno's book collection?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:152",
    "jp": "……はあ？\\nまだ夢うつつですか？",
-   "en": "",
+   "en": "...Pardon? Are you still dreaming, Sensei?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:153",
    "jp": "川瀬さんとおっしゃる刑事さんが\\nお見えなので、こちらへ。",
-   "en": "",
+   "en": "A detective named Kawase-san is here to see you. Come along, please.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:154",
    "jp": "久野先生の蔵書、興味深かったねえ。\\n探偵小説はなかなか勉強になるよ。",
-   "en": "",
+   "en": "Dr. Kuno's book collection was fascinating, you know. Detective novels can teach you a lot.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:155",
    "jp": "はあ、そうですか。\\n自分は読みませんもので……",
-   "en": "",
+   "en": "Is that so, sir? I don't read them myself...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:156",
    "jp": "それより、その蔵書の持ち主の\\n久野医師なんですが……",
-   "en": "",
+   "en": "But about Dr. Kuno, the owner of that book collection...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:160",
    "jp": "そんなことより、\\n辰弥くんのアリバイの件ですよ。",
-   "en": "",
+   "en": "Never mind that, sir. It's Tatsuya-kun's alibi I'm asking about.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:162",
    "jp": "実は、久野先生の蔵書は、\\n探偵小説ばかりでした。",
-   "en": "",
+   "en": "As a matter of fact, Dr. Kuno's book collection was nothing but detective novels.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:163",
    "jp": "昔からおばさんがこぼしてましたわ。\\n世間に決まりが悪いって。",
-   "en": "",
+   "en": "Aunt Kuno has complained about it for years. She says she can hardly face the neighbors.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:164",
    "jp": "でも、いくら人殺しの小説を\\n読んだからって、",
-   "en": "",
+   "en": "But even if he does read novels about murder,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:165",
    "jp": "久野のおじさまが、小説のまねを\\nするなんて、信じられませんわ。",
-   "en": "",
+   "en": "I simply cannot believe that Uncle Kuno would copy what he read in them.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:166",
    "jp": "少なくとも、濃茶の尼に関しては\\nアリバイが見つかりましたからね。",
-   "en": "",
+   "en": "Well, for the Koicha nun's murder, at least, he turns out to have an alibi.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:167",
    "jp": "じゃあ、いったい誰が……",
-   "en": "",
+   "en": "Then who on earth could have...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:168",
    "jp": "久野先生の蔵書を調べてみると、\\n探偵小説ばかりでしたよ。",
-   "en": "",
+   "en": "I had a look at Dr. Kuno's book collection, and it was all detective novels.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:169",
    "jp": "探偵小説ですか、それなら私も\\n読みますけれど……",
-   "en": "",
+   "en": "Detective novels? Well, I read those myself, but...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:170",
    "jp": "まさか、それに触発されて\\n殺人計画を立てるなんて……",
-   "en": "",
+   "en": "Surely he wasn't inspired by them to plan a murder...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:171",
    "jp": "ありうることなんでしょうか？",
-   "en": "",
+   "en": "Could such a thing really happen?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:172",
    "jp": "現実に、久野先生の筆跡の\\nメモが見つかってるわけでして……",
-   "en": "",
+   "en": "The fact is, we do have a note in Dr. Kuno's handwriting...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:173",
    "jp": "たいへん具合の悪い状態ですな。",
-   "en": "",
+   "en": "That puts him in a very bad position.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:174",
    "jp": "ただ、今回の事件に限っていえば\\nアリバイがあります。",
-   "en": "",
+   "en": "But as far as this latest murder goes, he has an alibi.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:175",
    "jp": "では、久野おじが犯人では\\nないということですね。",
-   "en": "",
+   "en": "Then Uncle Kuno isn't the killer, is he?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:176",
    "jp": "しかし、他の毒殺事件に関しては、\\n警察は怪しんでいるようです。",
-   "en": "",
+   "en": "Even so, the police seem to suspect him of the other murders, the poisonings.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:177",
    "jp": "まだ布団から出たくない……",
-   "en": "",
+   "en": "I don't want to get out of bed yet...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:178",
    "jp": "わがまま言わないでください。",
-   "en": "",
+   "en": "Now, now, don't be difficult.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:179",
    "jp": "川瀬さんとおっしゃる刑事さんが\\nお見えですよ。急いでください。",
-   "en": "",
+   "en": "A detective named Kawase-san is here to see you. Please hurry!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:180",
    "jp": "ぼくの寝る布団も離れに\\nあるんですよ。",
-   "en": "",
+   "en": "My bedding is in the annex too, you know.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:181",
    "jp": "と、言いますと？",
-   "en": "",
+   "en": "Meaning what, sir?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:182",
    "jp": "ですから、辰弥さんと\\n同じ部屋で寝てるんです。ぼくは。",
-   "en": "",
+   "en": "I mean that I sleep in the same room as Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:184",
    "jp": "なるほど……\\nそうだったんですか。",
-   "en": "",
+   "en": "I see... So that's how it is.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:185",
    "jp": "布団に戻りたくなった……",
-   "en": "",
+   "en": "I feel like going back to bed...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:186",
    "jp": "せ、先生、そう言わずに\\n話を聞いてください。",
-   "en": "",
+   "en": "S-Sensei, please don't say that. Hear me out.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:187",
    "jp": "そうそう。ぼくの寝る布団も\\n用意してもらったんですよ。",
-   "en": "",
+   "en": "Oh, yes. They've laid out bedding for me too, you know.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:188",
    "jp": "は？　何の話ですか、とつぜん。",
-   "en": "",
+   "en": "Sorry? What's this about, all of a sudden?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:189",
    "jp": "いや、だからね……",
-   "en": "",
+   "en": "Well, what I'm saying is...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:192",
    "jp": "辰弥さんのアリバイは\\nぼくが保証します。",
-   "en": "",
+   "en": "I'll vouch for Tatsuya-san's alibi.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:197",
    "jp": "すみませんが、離れに布団を\\n敷いてもらえませんか。",
-   "en": "",
+   "en": "I'm sorry to ask, but could someone lay out my bedding in the annex?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:198",
    "jp": "まだ眠くて眠くて……",
-   "en": "",
+   "en": "I can still hardly keep my eyes open...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:199",
    "jp": "ついさっき、お島に\\n用意するよう言いつけておきました。",
-   "en": "",
+   "en": "I told Oshima to get it ready only a moment ago.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:200",
    "jp": "ここであれこれ言ってても始まらない。\\n布団にくるまって寝ちまいましょう。",
-   "en": "",
+   "en": "Talking it over here won't get us anywhere. Let's tuck ourselves in and go to sleep.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:201",
    "jp": "はあ……",
-   "en": "",
+   "en": "Well...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:202",
    "jp": "久野医師宅の離れに文机がありました。\\nぼくが思うに……",
-   "en": "",
+   "en": "There was a writing desk in the annex of Dr. Kuno's house. In my opinion...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:203",
    "jp": "文机がどうかしたんですか？",
-   "en": "",
+   "en": "Is there something about a writing desk?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:205",
    "jp": "そんなことより、\\nお客様いかがいたします？",
-   "en": "",
+   "en": "Never mind that. What shall I do about your visitor?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:206",
    "jp": "あ、はい、急いで用意して向かいます。",
-   "en": "",
+   "en": "Oh, yes, I'll get ready and come right away.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:207",
    "jp": "久野医師宅の離れに文机が置いて\\nありましたね。",
-   "en": "",
+   "en": "There was a writing desk in the annex of Dr. Kuno's house, wasn't there?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:208",
    "jp": "確かにありましたね。\\nそれより、その久野医師なんですが……",
-   "en": "",
+   "en": "There was, sir. But about Dr. Kuno himself...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:210",
    "jp": "あ、話の腰を折ってしまって、\\nすみません……",
-   "en": "",
+   "en": "Oh, I interrupted you. I'm sorry...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:214",
    "jp": "確かにありましたね。",
-   "en": "",
+   "en": "Yes, sir, there was.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:215",
    "jp": "ええ。",
-   "en": "",
+   "en": "Yes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1019,490 +1019,490 @@
   {
    "id": "s05_03_00:220",
    "jp": "……そんなことより、\\n辰弥くんのアリバイの件ですよ。",
-   "en": "",
+   "en": "...Never mind that, sir. It's Tatsuya-kun's alibi I'm asking about.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:223",
    "jp": "その文机がどうかしたのですか？",
-   "en": "",
+   "en": "Is there something about that writing desk?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:224",
    "jp": "あ、いえ何、なかなかの逸品かも\\n知れないと……",
-   "en": "",
+   "en": "Oh, no, I was only thinking it might be quite a fine piece...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:228",
    "jp": "久野先生が持っていたポケット日記に\\n関して、何かご存知ですか？",
-   "en": "",
+   "en": "Do you know anything about the pocket diary that Dr. Kuno had?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:229",
    "jp": "ああ、銀行の。\\nあれでしたら、この家も頂きましたよ。",
-   "en": "",
+   "en": "Oh, the one from the bank. We were given one of those in this house too, you know.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:230",
    "jp": "そういえば、そうでしたね。",
-   "en": "",
+   "en": "Yes, now you mention it, you were.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:231",
    "jp": "でも、その程度の事しか。",
-   "en": "",
+   "en": "But that's really all I know about it.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:232",
    "jp": "そうですか……",
-   "en": "",
+   "en": "I see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:236",
    "jp": "例のポケット日記の件なのですが……",
-   "en": "",
+   "en": "About that pocket diary...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:237",
    "jp": "何か新しい情報でも！？",
-   "en": "",
+   "en": "Do you have some new information, sir!?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:239",
    "jp": "いえ、特には……",
-   "en": "",
+   "en": "No, not really...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:241",
    "jp": "そうですか。",
-   "en": "",
+   "en": "I see.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:252",
    "jp": "ポケット日記の件ですが……",
-   "en": "",
+   "en": "About the pocket diary...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:253",
    "jp": "ポケット日記ですか？",
-   "en": "",
+   "en": "A pocket diary?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:255",
    "jp": "あ、いえ、春代さんには\\n関係のない話でした。",
-   "en": "",
+   "en": "Oh, no, it's nothing that concerns you, Haruyo-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:258",
    "jp": "あ、いえ、辰弥さんには\\n関係のない話でした。",
-   "en": "",
+   "en": "Oh, no, it's nothing that concerns you, Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:259",
    "jp": "久野先生の盗まれたカバンについて\\n何かご存知ありませんか？",
-   "en": "",
+   "en": "Do you know anything about the bag that was stolen from Dr. Kuno?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:260",
    "jp": "久野先生のカバンが盗まれたんですか？\\n私、初めて聞きました。",
-   "en": "",
+   "en": "Dr. Kuno's bag was stolen? That's the first I've heard of it!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:265",
    "jp": "例の盗まれたカバンについてですが…",
-   "en": "",
+   "en": "About that stolen bag...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:282",
    "jp": "いえ、何も……",
-   "en": "",
+   "en": "No, nothing at all...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:287",
    "jp": "濃茶の尼の寺で盗品と思われる\\n中折れカバンが見つかったのです。",
-   "en": "",
+   "en": "A folding bag was found at the Koicha nun's hermitage. We believe it was stolen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:288",
    "jp": "ああ、あの人の事だから\\n確かに盗んだものかもしれませんね。",
-   "en": "",
+   "en": "Ah, well, knowing her, I dare say it was stolen, yes.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:289",
    "jp": "やはり、お島さんもそう思われますか。",
-   "en": "",
+   "en": "So you think so too, Oshima-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:290",
    "jp": "あの人の手くせは有名ですからねぇ。",
-   "en": "",
+   "en": "Well, everyone knows about her light fingers, don't they?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:294",
    "jp": "濃茶の尼寺で、中折れカバンが\\n見つかったのですが。",
-   "en": "",
+   "en": "A folding bag was found at the Koicha nun's hermitage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:295",
    "jp": "なるほど……\\nカバンといえば久野医師の事なのですが",
-   "en": "",
+   "en": "I see... Speaking of bags, sir, about Dr. Kuno...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:297",
    "jp": "ああ、そうでした。\\n本題に戻りましょう。",
-   "en": "",
+   "en": "Oh, yes, of course. Let's get back to the matter at hand.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:300",
    "jp": "濃茶の尼寺で、中折れカバンが\\n見つかりましたね。",
-   "en": "",
+   "en": "A folding bag was found at the Koicha nun's hermitage, wasn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:301",
    "jp": "ええ。そうですね。",
-   "en": "",
+   "en": "Yes, sir. It was.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:303",
    "jp": "……あの、それがなにか？",
-   "en": "",
+   "en": "...Um, what about it?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:307",
    "jp": "……話を続けましょう。\\n辰弥くんのアリバイの件ですよ。",
-   "en": "",
+   "en": "...Let's get on, sir. It's Tatsuya-kun's alibi I'm asking about.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:310",
    "jp": "あの方の手くせの話は、\\n私も聞きました。",
-   "en": "",
+   "en": "I have heard about that lady's light fingers too.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:311",
    "jp": "事件に何か関係がある様な気が\\nするのですが……",
-   "en": "",
+   "en": "I have a feeling it's connected with the case somehow...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:312",
    "jp": "一体、どの様な？",
-   "en": "",
+   "en": "In what way, may I ask?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:313",
    "jp": "いえ、まだ、そこまでは……",
-   "en": "",
+   "en": "Well, I haven't got that far yet...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:319",
    "jp": "手ぬぐいありますか？",
-   "en": "",
+   "en": "Do you have a hand towel?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:320",
    "jp": "お顔を洗いたいんですか？\\n今すぐご用意します。",
-   "en": "",
+   "en": "Would you like to wash your face? I'll have everything ready right away.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:321",
    "jp": "川瀬さんとおっしゃる刑事さんが\\nお見えなので、急いでください。",
-   "en": "",
+   "en": "A detective named Kawase-san is here to see you, so please hurry.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:322",
    "jp": "濃茶の尼を殺した凶器の\\n手ぬぐいは見つかりましたか？",
-   "en": "",
+   "en": "Did you find the hand towel that was used to kill the Koicha nun?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:323",
    "jp": "そちらは磯川警部が調べてます。",
-   "en": "",
+   "en": "Inspector Isokawa is looking into that, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:326",
    "jp": "この家にも手ぬぐいぐらい\\nいくらでもあります。",
-   "en": "",
+   "en": "There must be any number of hand towels in this house too.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:328",
    "jp": "濃茶の尼だけが手ぬぐいで\\n殺されているんですが、どう思います？",
-   "en": "",
+   "en": "The Koicha nun is the only one killed with a hand towel. What do you make of that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:329",
    "jp": "そんな恐ろしいこと……\\nわたしには、わかりません。",
-   "en": "",
+   "en": "Such a dreadful thing... I'm afraid I couldn't say.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:331",
    "jp": "手口がちがうということは別の犯人？\\nいままでの事件とは関係がない？",
-   "en": "",
+   "en": "A different method means a different killer? So it has nothing to do with the other murders?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:332",
    "jp": "突発的な犯行で、毒を仕込む時間が\\nなかったのかも知れません。",
-   "en": "",
+   "en": "It may have been done on the spur of the moment, with no time to prepare poison.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:333",
    "jp": "凶悪な犯罪のはびこる都会なら\\nいざしらず……",
-   "en": "",
+   "en": "In a big city, where vicious crimes are rife, it might be another story...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:334",
    "jp": "ここのような小さな村で\\n無関係な殺人が起こるとは思えません。",
-   "en": "",
+   "en": "But in a small village like this, I can't believe an unrelated murder would just happen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:335",
    "jp": "濃茶の尼に盗まれた盗品が……",
-   "en": "",
+   "en": "The goods stolen by the Koicha nun...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:336",
    "jp": "まあ、夢の中でも捜査ですか？",
-   "en": "",
+   "en": "Goodness, are you on the case even in your dreams?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:337",
    "jp": "川瀬さんとおっしゃる\\n刑事さんがお見えですよ。",
-   "en": "",
+   "en": "A detective named Kawase-san is here to see you, Sensei.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:338",
    "jp": "いかがいたしましょう？",
-   "en": "",
+   "en": "What would you like me to do?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:341",
    "jp": "濃茶の尼の盗品からは\\nなにかわかりそうかい？",
-   "en": "",
+   "en": "Does it look as if the Koicha nun's stolen goods will tell us anything?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:342",
    "jp": "どうでしょう？　磯川警部が\\n調べていると思いますが、",
-   "en": "",
+   "en": "I couldn't say, sir. I believe Inspector Isokawa is going through them,",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:343",
    "jp": "あまりにも数が多い上に\\nわけのわからん品が多すぎて……",
-   "en": "",
+   "en": "but there are far too many, and half of them make no sense at all...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:344",
    "jp": "事件と関係するものが\\n見つかるかどうか、わかりません。",
-   "en": "",
+   "en": "I don't know if he'll find anything connected with the case.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:345",
    "jp": "まあ、そうだろうね。",
-   "en": "",
+   "en": "No, I suppose not.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:346",
    "jp": "で、久野医師の方ですが……",
-   "en": "",
+   "en": "Now, regarding Dr. Kuno, sir...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:347",
    "jp": "うん。",
-   "en": "",
+   "en": "Yes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:354",
    "jp": "で、辰弥くん、話の続きだが……",
-   "en": "",
+   "en": "Now, Tatsuya-kun, as I was saying...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:356",
    "jp": "濃茶の尼の盗品から\\n久野先生のカバンが見つかりました。",
-   "en": "",
+   "en": "Dr. Kuno's bag was found among the things the Koicha nun stole.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:357",
    "jp": "ほんとうに困った方ですわね、\\nなんでもくすねてしまって。",
-   "en": "",
+   "en": "She really was a trial to us all, making off with anything and everything.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:358",
    "jp": "いやだわ……わたし……\\n亡くなった方を悪く言うなんて。",
-   "en": "",
+   "en": "Oh, how awful of me... To speak ill of the dead like that.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:359",
    "jp": "あの人があんまり辰弥さんのことを\\n悪く言うものだから……",
-   "en": "",
+   "en": "It's only that she said such terrible things about Tatsuya-san...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:361",
    "jp": "そして、そのカバンの中には、\\nポケット日記が入っていたそうです。",
-   "en": "",
+   "en": "And I'm told that the pocket diary was in that bag.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:362",
    "jp": "そう、久野夫人が証言していました。",
-   "en": "",
+   "en": "That's what Mrs. Kuno told us, at any rate.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:363",
    "jp": "では、あの殺人計画が書かれていた\\nメモはいったい……？",
-   "en": "",
+   "en": "Then what about that note with the murder plan written on it...?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:364",
    "jp": "筆跡は確かに久野おじの\\nものだったんでしょう？",
-   "en": "",
+   "en": "It really was in Uncle Kuno's handwriting, wasn't it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:365",
    "jp": "そこがポイントなんですが、\\n久野先生がいないことには……",
-   "en": "",
+   "en": "That's the crux of it, but without Dr. Kuno here...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:366",
    "jp": "なにをどう考えても、\\n単なる推論にしかならんのです。",
-   "en": "",
+   "en": "however I turn it over in my mind, it's nothing more than guesswork.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_03_00:367",
    "jp": "久野のおじさんは、いったい\\nどこへ行ってしまったんだろう。",
-   "en": "",
+   "en": "Where on earth can Uncle Kuno have gone?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

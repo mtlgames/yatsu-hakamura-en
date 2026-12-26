@@ -4,140 +4,140 @@
   {
    "id": "s08_04_50:4",
    "jp": "うまく逃げおおせたみたいですね。",
-   "en": "",
+   "en": "It looks as if we've given them the slip.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:5",
    "jp": "吉蔵たちがこちらへ来ている隙に、\\n鬼火の淵から逃げましょう。",
-   "en": "",
+   "en": "Let's get away by the Will-o'-the-Wisp Pool, while Kichizo and Shu are over this way.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:6",
    "jp": "わかりました。急ぎましょう。",
-   "en": "",
+   "en": "All right. Let's hurry.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:9",
    "jp": "聞いてください。[x9]犯人は慎太郎[/x]さんかも\\n知れないのです！",
-   "en": "",
+   "en": "Please listen. It may be that the [x9]killer is Shintaro[/x]-san!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:10",
    "jp": "金田一さん、いまはそんなことを\\nいっている場合ではありません。",
-   "en": "",
+   "en": "Kindaichi-san, this is no time to be saying such things!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:11",
    "jp": "[x9]他に容疑者はいない[/x]か\\nよく考えてみましょう。",
-   "en": "",
+   "en": "Let's think it over. Are we quite sure there are [x9]no other suspects[/x]?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:12",
    "jp": "それどころじゃありません。\\n逃げることだけ考えてください。",
-   "en": "",
+   "en": "We can't worry about that now. Please think only of getting away!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:13",
    "jp": "犯人の左の小指を噛んだと、\\n春代さんが言ったんですね？",
-   "en": "",
+   "en": "Haruyo-san said she'd bitten the killer's left little finger, is that right?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:14",
    "jp": "たしかにそう言いました。\\n犯人は[x9]左の小指を噛まれ[/x]ています。",
-   "en": "",
+   "en": "Yes, that's what I said. The killer has a [x9]bitten left pinky[/x].",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:15",
    "jp": "しかし、ここを逃げ延びなければ\\n意味がありません……",
-   "en": "",
+   "en": "But it means nothing unless we get out of here alive...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:16",
    "jp": "博労の吉蔵は辰弥さんを\\n逆恨みしているのです。",
-   "en": "",
+   "en": "Kichizo, the cattle trader, blames you for something you never did, Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:17",
    "jp": "誤解を解くには真犯人を\\n探し出すしかありません。",
-   "en": "",
+   "en": "The only way to clear up the misunderstanding is to find the real killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:18",
    "jp": "逃げて生き延びなければ、\\nそれもできません。",
-   "en": "",
+   "en": "We can't do that either, unless we escape and stay alive.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:19",
    "jp": "……その通りです。",
-   "en": "",
+   "en": "...You're quite right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:20",
    "jp": "西屋の野村荘吉さんについて\\n知っていることはありませんか？",
-   "en": "",
+   "en": "Is there anything you know about Sokichi Nomura-san of the House of the West?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:22",
    "jp": "長英さんに英泉さんですが……",
-   "en": "",
+   "en": "Now, Choei-san and Eisen-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:24",
    "jp": "新居医師について\\n何か気づいたことはありますか？",
-   "en": "",
+   "en": "Have you noticed anything about Dr. Arai?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:26",
    "jp": "美也子さんについてどう思いますか？",
-   "en": "",
+   "en": "What do you think of Miyako-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:28",
    "jp": "[x9]犯人は美也子[/x]さんだと\\nようやくわかったのに……",
-   "en": "",
+   "en": "Just when we've finally learned that the [x9]killer is Miyako[/x]-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_50:29",
    "jp": "ええ。だからこそ、\\n逃げ延びましょう。",
-   "en": "",
+   "en": "Yes. That's exactly why we have to get away.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

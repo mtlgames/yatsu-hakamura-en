@@ -4,161 +4,161 @@
   {
    "id": "s04_99_00:0",
    "jp": "思ったよりも足場が\\nぬかるんでいるな……。",
-   "en": "",
+   "en": "The footing's muddier than I thought...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:1",
    "jp": "よし、ここは慎重に\\n進んでいくとしよう。",
-   "en": "",
+   "en": "Right, I'll take it slowly and carefully from here.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:2",
    "jp": "移動するにはまず、\\n下画面の「前進」をタッチで、",
-   "en": "",
+   "en": "First, how do I move? If I touch \"Forward\" on the lower screen,",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:5",
    "jp": "鍾乳洞の奥へと進める。",
-   "en": "",
+   "en": "I go deeper into the limestone cave.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:6",
    "jp": "次に、下画面の「後退」をタッチで、",
-   "en": "",
+   "en": "Next, if I touch \"Back\" on the lower screen,",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:9",
    "jp": "後ろに下がれる。",
-   "en": "",
+   "en": "I step backward.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:10",
    "jp": "向きを変えたいときは\\n下画面の「右回転」をタッチすれば、",
-   "en": "",
+   "en": "When I want to face another way, I touch \"Turn Right\" on the lower screen,",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:13",
    "jp": "その場で時計回りに\\n向きを変えられるぞ。",
-   "en": "",
+   "en": "and I turn clockwise on the spot.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:14",
    "jp": "下画面の「左回転」をタッチで、",
-   "en": "",
+   "en": "If I touch \"Turn Left\" on the lower screen,",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:17",
    "jp": "今度は反時計回りに\\n向きを変えられるぞ。",
-   "en": "",
+   "en": "I turn counterclockwise instead.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:18",
    "jp": "それでは、足元に気をつけて\\n奥へと進んでみるかな。",
-   "en": "",
+   "en": "Well then, I'd better watch my step as I head further in.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:19",
    "jp": "どうも嫌な予感がする。",
-   "en": "",
+   "en": "I have a bad feeling about this.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:20",
    "jp": "念のため、ここまでの進行を\\n記録しておいた方がよさそうだ。",
-   "en": "",
+   "en": "Just in case, I'd better save my progress so far.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:22",
    "jp": "下画面にある\\n「メニュー」をタッチした後に、",
-   "en": "",
+   "en": "If I touch \"Menu\" on the lower screen,",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:23",
    "jp": "「保存」をタッチして、\\n出てきた確認の文章から",
-   "en": "",
+   "en": "then touch \"Save\", and when the confirmation message appears,",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:24",
    "jp": "「はい」をタッチで\\n鍾乳洞内でも記録を残せるぞ。",
-   "en": "",
+   "en": "touch \"Yes\", I can save my progress even inside the limestone cave.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:25",
    "jp": "あ、そうそう",
-   "en": "",
+   "en": "Oh, that's right.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:26",
    "jp": "道に迷った時は\\nメニューの中の「地図」をタッチで",
-   "en": "",
+   "en": "If I lose my way, I can touch \"Map\" in the menu",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:27",
    "jp": "自分が鍾乳洞の\\nどこにいるかを確認しよう。",
-   "en": "",
+   "en": "to check where I am in the limestone cave.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:28",
    "jp": "それでは、奥を探索してみるかな。",
-   "en": "",
+   "en": "Well then, let's explore further in.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:30",
    "jp": "ん、深い穴があるな\\nこれ以上すすむのは危険だな…",
-   "en": "",
+   "en": "Hm, there's a deep pit here. It'd be dangerous to go any further...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:31",
    "jp": "背中から寒気がする…\\n後ろに何かあるのかな？",
-   "en": "",
+   "en": "I feel a chill down my back... Is there something behind me?",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_99_00:32",
    "jp": "奥を探索してみよう。",
-   "en": "",
+   "en": "Let's explore further in.",
    "speaker": "",
    "box": "dialog"
   }

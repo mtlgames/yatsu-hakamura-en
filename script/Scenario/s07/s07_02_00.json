@@ -4,812 +4,812 @@
   {
    "id": "s07_02_00:2",
    "jp": "辰弥さんも、彼を追いかけたという\\n村人たちも見かけないが……",
-   "en": "",
+   "en": "No sign of Tatsuya-san, or of the villagers who are supposed to have gone after him...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:4",
    "jp": "しまった、野郎、それじゃ、いまここを\\nもぐっていきゃあがったにちがいない。",
-   "en": "",
+   "en": "Damn! Then the bastard must've just crawled through here!",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:5",
    "jp": "この岩はどうしたら動くんだ？",
-   "en": "",
+   "en": "How d'you get this rock to move?",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:6",
    "jp": "待て待て、おれに見せろ。",
-   "en": "",
+   "en": "Hold on, hold on, let me have a look.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:10",
    "jp": "鍾乳洞の中を反響して、\\nささやき声がかすかに聞こえてくる。",
-   "en": "",
+   "en": "I can hear faint whispers, echoing through the limestone cave.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:11",
    "jp": "どうやら、村人たちは\\n辰弥さんが抜け孔を逃げると思い、",
-   "en": "",
+   "en": "It seems the villagers expected Tatsuya-san to escape through the secret passage,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:12",
    "jp": "あらかじめ手分けして、各地にある\\n入り口で待ち伏せしていたようだ。",
-   "en": "",
+   "en": "so they'd split up beforehand and were lying in wait at every entrance.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:13",
    "jp": "急がないと、辰弥さんが\\n捕まってしまうかも知れない。",
-   "en": "",
+   "en": "If I don't hurry, they might catch Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:16",
    "jp": "こっちへ逃げてきたとしたら、\\nもうそろそろ出会いそうなもんだが……",
-   "en": "",
+   "en": "If he came runnin' this way, we oughta be bumpin' into him about now...",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:17",
    "jp": "まさか途中で行き違いになったのに、\\n気づかなかったんじゃあるめえな。",
-   "en": "",
+   "en": "You don't suppose we passed him on the way and never noticed, do you?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:18",
    "jp": "馬鹿なこといっちゃいけねえ。\\nそれほど広い孔でもねえよ。",
-   "en": "",
+   "en": "Don't talk daft. This hole ain't that wide.",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:19",
    "jp": "そうだな。するとまだ来ねえのかな？",
-   "en": "",
+   "en": "True enough. So he ain't got here yet, huh?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:20",
    "jp": "いまの声は辰弥さんを追ってきた\\n村人たちか？",
-   "en": "",
+   "en": "Those voices... Are those the villagers who came after Tatsuya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:21",
    "jp": "見つかったら、面倒だ。\\nどこか身を隠す場所はないか？",
-   "en": "",
+   "en": "If they find me, there'll be trouble. Isn't there anywhere to hide?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:22",
    "jp": "……あれだ！",
-   "en": "",
+   "en": "...Up there!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:23",
    "jp": "ひとまず、あの鼻の上に隠れて、\\nやりすごそう。",
-   "en": "",
+   "en": "For now, I'll hide on top of that nose and let them pass.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:29",
    "jp": "あれはたしか……\\n吉蔵とかいう博労じゃないか。",
-   "en": "",
+   "en": "If I'm not mistaken, that's... the cattle trader. Kichizo, or whatever his name is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:30",
    "jp": "やっこさん、灯をつけるわけにも\\nいくめえから、",
-   "en": "",
+   "en": "That fella can't go and light a lamp, see,",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:31",
    "jp": "暗がりの中を手探りで\\n逃げてやがんだよ。",
-   "en": "",
+   "en": "so he's runnin' in the dark, gropin' his way along.",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:32",
    "jp": "それだとするとひまがかかるぜ。",
-   "en": "",
+   "en": "And if that's how it is, he'll be a good while yet.",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:33",
    "jp": "ふむ、これは鉄のいうとおり\\nかもしれねえな。",
-   "en": "",
+   "en": "Hmph. Tetsu might just be right about that.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:34",
    "jp": "それじゃここらで待ち伏せするか。",
-   "en": "",
+   "en": "Then let's lie in wait for him right here.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:35",
    "jp": "まだ辰弥さんを見つけては\\nいないようだ。",
-   "en": "",
+   "en": "It seems they haven't found Tatsuya-san yet.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:36",
    "jp": "少し様子をうかがおう。",
-   "en": "",
+   "en": "I'll watch them for a bit.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:39",
    "jp": "それにしても、とっつぁん……",
-   "en": "",
+   "en": "Still and all, Pops...",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:40",
    "jp": "天狗の鼻とはよくいったものだな。\\nまったくよくできてやがる。",
-   "en": "",
+   "en": "Tengu's Nose, they call it, and they ain't wrong. It's a damn good likeness.",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:41",
    "jp": "ほんにな。しかもあれが自然にできた\\nというんだから不思議なもんだ。",
-   "en": "",
+   "en": "It sure is. And they say it got that way all on its own. Strange old world.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:42",
    "jp": "とっつぁん、あの鼻の上は大丈夫かな。\\nあんなところにかくれているんじゃ……",
-   "en": "",
+   "en": "Pops, what about up on that nose? You don't reckon he's hidin' up there...",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:43",
    "jp": "……な、なんだって！？",
-   "en": "",
+   "en": "...W-What did he say!?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:44",
    "jp": "馬鹿なことをいっちゃいけねえ、ほら。",
-   "en": "",
+   "en": "Don't talk daft. Look.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:45",
    "jp": "誰かいるとしたら見えねえはずはねえ。\\nつまらねえことはいわねえものだ。",
-   "en": "",
+   "en": "If there was anybody up there, we'd see him, sure as day. Quit your foolish talk.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:50",
    "jp": "ガタン！",
-   "en": "",
+   "en": "Clatter!",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:51",
    "jp": "しまった……身を乗り出しすぎた。",
-   "en": "",
+   "en": "Oh, no... I leaned out too far.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:52",
    "jp": "誰だ、そこに隠れてやがるのは？",
-   "en": "",
+   "en": "Who's that hidin' up there!?",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:53",
    "jp": "ついに見つけたぞ、\\n叩き殺してやる！",
-   "en": "",
+   "en": "Got you at last! I'll beat you to death!",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:57",
    "jp": "や、や、どうもどうも。",
-   "en": "",
+   "en": "W-Well, hello there, hello.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:58",
    "jp": "あんたぁ、たしか辰弥が村へ来たとき\\nいっしょだった……",
-   "en": "",
+   "en": "Hey, ain't you the one who was with Tatsuya when he came to the village...?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:59",
    "jp": "金田一耕助です。\\n東京の私立探偵の。",
-   "en": "",
+   "en": "I'm Kosuke Kindaichi. The private detective from Tokyo.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:60",
    "jp": "辰弥にやとわれたやつが\\n何の用だ？",
-   "en": "",
+   "en": "Tatsuya's hired man, huh? What do you want?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:61",
    "jp": "ずいぶん、物騒なことになってると\\n聞きましてね。",
-   "en": "",
+   "en": "I heard that things were getting rather ugly, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:62",
    "jp": "いくらなんでも証拠も何もないのに、\\n辰弥さんを殺したら、人殺しだ。",
-   "en": "",
+   "en": "There's no proof, none whatsoever. If you kill Tatsuya-san, that's murder.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:63",
    "jp": "馬鹿なまねはおやめなさい。",
-   "en": "",
+   "en": "Don't do anything so foolish.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:64",
    "jp": "とっつぁん、どうする？\\nまずいんじゃないか？",
-   "en": "",
+   "en": "What do we do, Pops? This don't look good, does it?",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:65",
    "jp": "こいつは洞窟狩りの時も\\n警察に顔が利いてたぜ。",
-   "en": "",
+   "en": "This fella's in with the police. I saw it at the cave hunt, too.",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:66",
    "jp": "これ以上大騒ぎして、あの若僧を\\n追うこたぁねえと思うんだが……",
-   "en": "",
+   "en": "I don't reckon we need to kick up any more fuss, chasin' after that whelp...",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:67",
    "jp": "こっからは警察の旦那に\\n任せちゃいけねえのか？",
-   "en": "",
+   "en": "Can't we leave it to the police from here on?",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:68",
    "jp": "鉄、てめえ若えくせに、\\nやけに警察御信心なんだな。",
-   "en": "",
+   "en": "Tetsu, for a young punk, you sure do worship the police, don't you?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:69",
    "jp": "だが、よく聞け。",
-   "en": "",
+   "en": "Well, you listen to me, and listen good.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:70",
    "jp": "警察なんてものは\\n当てにはならねえもんだ。",
-   "en": "",
+   "en": "The police ain't nothin' you can count on.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:71",
    "jp": "二十六年前のあのときだって、\\n要蔵は一晩、暴れ回ったんだぜ。",
-   "en": "",
+   "en": "That time 26 years ago, Yozo was on the rampage the whole damn night.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:72",
    "jp": "警察がもっと早く駆けつけてくれたら、\\n死人やけが人は半分ですんだんだ。",
-   "en": "",
+   "en": "If the police had only got here sooner, there'd have been half as many dead and hurt.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:73",
    "jp": "その時とは状況が違います。",
-   "en": "",
+   "en": "Things are different now from what they were then.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:75",
    "jp": "よそ者はだまってろ！",
-   "en": "",
+   "en": "You shut your mouth, outsider!",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:76",
    "jp": "鉄、おめえも\\n二十六年前のようなことが……",
-   "en": "",
+   "en": "Tetsu, you tellin' me that if what happened 26 years ago...",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:77",
    "jp": "もう一度村に起こっても\\nかまわねえというのか。",
-   "en": "",
+   "en": "was to happen to this village all over again, you wouldn't care?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:78",
    "jp": "そうはいわねえけどよ、\\nとっつぁん。",
-   "en": "",
+   "en": "I ain't sayin' that, Pops.",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:79",
    "jp": "鉄、おまえは\\nあのときいくつだった？",
-   "en": "",
+   "en": "How old was you back then, Tetsu?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:80",
    "jp": "三つだが……",
-   "en": "",
+   "en": "Three, but...",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:81",
    "jp": "それじゃ、あのときの恐ろしさを、\\n覚えてねえのも無理はねえ。",
-   "en": "",
+   "en": "Then it's no wonder you don't remember how terrible it was.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:82",
    "jp": "おれはあのとき二十三でよ。\\n六つ年下の十七の嫁をもらってよ。",
-   "en": "",
+   "en": "Me, I was 23. I'd got myself a wife, 17 years old, six years younger than me.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:83",
    "jp": "そりゃかわいい女で、吉っつあんには\\n過ぎたものだといわれてたもんだ。",
-   "en": "",
+   "en": "Pretty little thing, she was. Too good for Kichi-san, that's what they all used to say.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:84",
    "jp": "それが、おまえ……",
-   "en": "",
+   "en": "And then, damn it all...",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:85",
    "jp": "あの晩、ズドンと一発よ。",
-   "en": "",
+   "en": "That night, bang. One shot.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:86",
    "jp": "なんの恨みもねえものを、野郎、\\n虫ケラみたいに殺しゃあがった。",
-   "en": "",
+   "en": "She'd never done him no wrong, and the bastard killed her like she was a bug.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:87",
    "jp": "あのときのことを思うと、おらあ\\nいまでも腹が煮えくりかえる。",
-   "en": "",
+   "en": "When I think back on it, my blood boils to this very day.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:95",
    "jp": "その騒ぎで身内を亡くされた方の\\n恐れはわかりますが……",
-   "en": "",
+   "en": "I understand the fear of those who lost their families in that tragedy, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:96",
    "jp": "辰弥さんは無関係です。\\n二十六年前のようなことには……",
-   "en": "",
+   "en": "Tatsuya-san had no part in it. What happened 26 years ago won't...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:97",
    "jp": "おめえ、それを保障するか。\\n起こらねえと保障できるか？",
-   "en": "",
+   "en": "You guarantee that, do you? Can you guarantee it won't happen?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:98",
    "jp": "現にこの間から起こってる\\n事件はどうなんだ？",
-   "en": "",
+   "en": "What about these killin's that's been goin' on lately, huh?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:99",
    "jp": "二十六年前のあの一件以来、\\n人殺しなんて一度もなかったこの村に、",
-   "en": "",
+   "en": "Since that business 26 years ago, there wasn't one single murder in this village.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:100",
    "jp": "あの若僧が来てから、\\n何人殺された？",
-   "en": "",
+   "en": "Then that whelp shows up, and how many's been killed?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:101",
    "jp": "あいつは悪魔の申し子だ。\\nおら最初からそう思っていたんだ。",
-   "en": "",
+   "en": "He's the devil's own child. I thought so from the very start.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:102",
    "jp": "あやしいというだけで\\n犯人と決めつけるのは間違っています。",
-   "en": "",
+   "en": "It's wrong to decide that a man is guilty just because he looks suspicious.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:103",
    "jp": "じゃあ、誰が犯人だっていうんだ？",
-   "en": "",
+   "en": "Then who did it, huh? You tell me.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:104",
    "jp": "久野先生じゃねえってことは\\n辰弥が一番あやしいだろうが！",
-   "en": "",
+   "en": "If it ain't Dr. Kuno, then Tatsuya's the most suspicious one there is, damn it!",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:105",
    "jp": "そりゃ、とっつぁんにゃ\\n重なる恨みがあるからな。",
-   "en": "",
+   "en": "Well, Pops, you've got more than one grudge against him.",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:106",
    "jp": "どういうことです？",
-   "en": "",
+   "en": "How do you mean?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:107",
    "jp": "おめぇ濃茶の尼の妙蓮と、\\nよろしくやってたっていうじゃねえか。",
-   "en": "",
+   "en": "They say you and Myoren, the Koicha nun, was gettin' along real nice.",
    "speaker": "鉄",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:108",
    "jp": "いけねえか。\\n妙蓮といい仲になったのが悪いか。",
-   "en": "",
+   "en": "So what? What's wrong with me and Myoren bein' sweet on each other?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:109",
    "jp": "どうせ割れ鍋にトジぶたよ。",
-   "en": "",
+   "en": "A cracked pot and a patched-up lid, that's us. A fine pair, ain't we?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:111",
    "jp": "それを、それを……あの若僧め！",
-   "en": "",
+   "en": "And then, and then... that damn whelp!",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:112",
    "jp": "濃茶の尼、妙蓮と博労の吉蔵に\\nそんなつながりが……",
-   "en": "",
+   "en": "So there was something like that between Myoren, the Koicha nun, and Kichizo the cattle trader...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:113",
    "jp": "二十六年前の事件への恐怖で、\\n八つ墓明神の祟りを信じ、",
-   "en": "",
+   "en": "His terror of what happened 26 years ago makes him believe in the curse of the gods of the Eight Graves,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:114",
    "jp": "さらには濃茶の尼と仲間割れ、\\nあるいは痴情のもつれで……",
-   "en": "",
+   "en": "and perhaps he and the Koicha nun fell out as accomplices, or as lovers...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:115",
    "jp": "吉蔵が犯人である可能性も……",
-   "en": "",
+   "en": "It's possible that Kichizo is the culprit...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:116",
    "jp": "だが、粗暴なこの男が毒殺などという、\\n回りくどいことをするだろうか？",
-   "en": "",
+   "en": "But would a rough fellow like this go about it in such a roundabout way, with poison?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:117",
    "jp": "それに動機は？",
-   "en": "",
+   "en": "And what about a motive?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:118",
    "jp": "丑松は商売敵なので、\\n恨む理由はあるかも知れない。",
-   "en": "",
+   "en": "Ushimatsu was his rival in business, so he may have had reason to resent him.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:119",
    "jp": "濃茶の尼、妙蓮も男女の仲であるなら\\n憎しみがうまれることもあるだろう。",
-   "en": "",
+   "en": "And if he and Myoren, the Koicha nun, were lovers, that could have turned to hatred too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:120",
    "jp": "しかし、他の人間を殺す理由がない。",
-   "en": "",
+   "en": "But he has no reason to kill the others.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:121",
    "jp": "だいたいだなぁ、おれ一人が\\n辰弥を犯人扱いしてるようにいうが、",
-   "en": "",
+   "en": "Anyhow, you talk like I'm the only one callin' Tatsuya the killer,",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:122",
    "jp": "今回の一件で、先頭に立って\\n動いてるのは……",
-   "en": "",
+   "en": "but the fella who's out in front, leadin' this whole thing...",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:123",
    "jp": "西屋の若者頭の周（しゅう）さんよ。",
-   "en": "",
+   "en": "is Shu-san, the head of the young hands at the House of the West.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:124",
    "jp": "西屋の……それじゃ、美也子さんや、\\nご主人の野村荘吉さんまでもが、",
-   "en": "",
+   "en": "The House of the West...? Then even Miyako-san, and the master, Sokichi Nomura-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:125",
    "jp": "この騒ぎの後押しをしてるって\\nいうのかね？",
-   "en": "",
+   "en": "are behind this uproar? Is that what you're saying?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:126",
    "jp": "さてね。西屋の連中の話じゃ\\n若御料人様も、ご主人も、",
-   "en": "",
+   "en": "Who knows? But accordin' to the House of the West's people, the young mistress and the master both",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:127",
    "jp": "犯人を確信してる素振りだって\\n話だぜ。",
-   "en": "",
+   "en": "act like they're dead sure who did it. So I hear.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:128",
    "jp": "なんですって！\\n二人とも辰弥さんが犯人だとでも？",
-   "en": "",
+   "en": "What!? You mean they both think it's Tatsuya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:129",
    "jp": "そりゃあ、二人ともたしなみがあるから\\nめったなことは口にしねえよ。",
-   "en": "",
+   "en": "Well, they're both well-bred folk. They don't go sayin' a thing like that lightly.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:130",
    "jp": "ただ、若御寮人様は神戸まで\\nあいつを迎えに行ったからか、",
-   "en": "",
+   "en": "Only, the young mistress went all the way to Kobe to fetch him, and maybe that's why",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:131",
    "jp": "しばらくはムキになって、あの若僧を\\nかばってたらしいけどな。",
-   "en": "",
+   "en": "she stuck up for that whelp real fierce for a good while, they say.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:132",
    "jp": "最近じゃ、見限ったのか\\n話をするのも嫌がってるさ。",
-   "en": "",
+   "en": "Lately, though, she don't even like talkin' about him. Maybe she's given up on him.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:133",
    "jp": "ご主人の荘吉さんも\\n同じなのかね？",
-   "en": "",
+   "en": "And is it the same with the master, Sokichi-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:134",
    "jp": "西屋のご主人なんか、もっと怒ってる。\\nなんで早く犯人を捕まえないんだって、",
-   "en": "",
+   "en": "The master of the House of the West's even angrier. Why ain't they caught the killer yet, he says.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:135",
    "jp": "金田一さん、あんたの能なしぶりに\\n呆れているって話だぜ。",
-   "en": "",
+   "en": "Way I hear it, Kindaichi-san, he's fed up with how useless you are.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:136",
    "jp": "ぼ、ぼくの……？",
-   "en": "",
+   "en": "H-How useless I am...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:143",
    "jp": "いったい、どういうことだ？",
-   "en": "",
+   "en": "What on earth does this mean?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:144",
    "jp": "単に犯人が捕まらない殺人事件に\\n業を煮やしているのか？",
-   "en": "",
+   "en": "Are they simply losing patience with a murder case where nobody gets caught?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:145",
    "jp": "あるいは、それとも……",
-   "en": "",
+   "en": "Or else...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:146",
    "jp": "あの二人はぼくの知らない、\\n重大な事実を知っているというのか？",
-   "en": "",
+   "en": "do those two know some vital fact that I don't?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:147",
    "jp": "話はぁ、ここまでだ。\\nかえって警察でもなんでも伝えろ！",
-   "en": "",
+   "en": "That's all the talkin' I'm doin'. Go home and tell the police or whoever you like!",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:148",
    "jp": "おれたちゃ、あの若僧をとっ捕まえて\\n本当のことを言わせるまでは、",
-   "en": "",
+   "en": "Till we've got our hands on that whelp and made him spit out the truth,",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:149",
    "jp": "絶対に引き下がらねえ。",
-   "en": "",
+   "en": "we ain't backin' down, no way.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:150",
    "jp": "二十六年前の事件を繰り返すなら、\\nこっちが先に始末してやる。",
-   "en": "",
+   "en": "If he's goin' to do what was done 26 years ago all over again, we'll finish him first.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:151",
    "jp": "邪魔するやつらはようしゃしねえ。",
-   "en": "",
+   "en": "And anybody who gets in our way won't get no mercy.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:152",
    "jp": "わかったか！",
-   "en": "",
+   "en": "You got that!?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
@@ -823,35 +823,35 @@
   {
    "id": "s07_02_00:154",
    "jp": "吉蔵は本気だ。\\n帰らないと、殴り殺されかねない。",
-   "en": "",
+   "en": "Kichizo means it. If I don't leave, he may well beat me to death.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:155",
    "jp": "ここは辰弥さんの無事を信じて、\\n一度、戻るしかない……",
-   "en": "",
+   "en": "I'll just have to trust that Tatsuya-san is safe, and go back for now...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:156",
    "jp": "わかったのか、どうなんだ！",
-   "en": "",
+   "en": "You got that or not!?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:157",
    "jp": "わかりました。",
-   "en": "",
+   "en": "I understand.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_02_00:158",
    "jp": "辰弥さんもいないようですし、\\nいったん帰りましょう。",
-   "en": "",
+   "en": "Tatsuya-san doesn't seem to be here either, so I'll go home for now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

@@ -4,49 +4,49 @@
   {
    "id": "s99_03_00:2",
    "jp": "昨日の新聞ですけど、福井の方で\\nたいへんな災害があったみたいですよ。",
-   "en": "",
+   "en": "It's yesterday's paper, but it looks like there was a terrible disaster over in Fukui.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s99_03_00:3",
    "jp": "ああ、これはどうも。",
-   "en": "",
+   "en": "Ah, thank you very much.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_03_00:4",
    "jp": "それより辰弥さんはどうしてます？",
-   "en": "",
+   "en": "More to the point, how is Tatsuya-san doing?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_03_00:5",
    "jp": "ああ、それなら手伝いに来た\\n西屋の若奥様とお出かけに。",
-   "en": "",
+   "en": "Oh, he's gone out with the young mistress of the House of the West. She came over to help.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s99_03_00:6",
    "jp": "若奥様というと……美也子さんですか？",
-   "en": "",
+   "en": "The young mistress... Would that be Miyako-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_03_00:7",
    "jp": "ええ、そうです。",
-   "en": "",
+   "en": "Yes, that's right.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s99_03_00:8",
    "jp": "なんでも「[x9]八つ墓明神[/x]を見たい」\\nと、辰弥さんが言い出したそうで。",
-   "en": "",
+   "en": "It seems it was Tatsuya-san's idea. He said he wanted to see the [x9]Eight Graves Shrine[/x].",
    "speaker": "お島",
    "box": "dialog"
   }

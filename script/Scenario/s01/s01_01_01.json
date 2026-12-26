@@ -4,294 +4,294 @@
   {
    "id": "s01_01_01:1",
    "jp": "ふぁ～あ……\\nやっと神戸に着いたか。",
-   "en": "",
+   "en": "Haaah... Kobe at last.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:4",
    "jp": "事件の依頼を断ったら\\n別のヤボ用を頼まれるとは……",
-   "en": "",
+   "en": "I turn down a case, and what do I get? Some other tiresome errand...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:5",
    "jp": "どうにも気が進まないが\\nやむをえまい。",
-   "en": "",
+   "en": "I can't say I'm keen on it, but there's no getting out of it now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:6",
    "jp": "まずはどこかで道を聞くか……。",
-   "en": "",
+   "en": "First, I'd better ask someone the way...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:12",
    "jp": "お尋ねしたいんですが\\n諏訪法律事務所はこの辺かな？",
-   "en": "",
+   "en": "Excuse me, I wonder if you could help me. Is the Suwa Law Office around here?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:13",
    "jp": "……諏訪法律事務所ですか？",
-   "en": "",
+   "en": "...The Suwa Law Office?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:14",
    "jp": "ご、ご存知ですか？",
-   "en": "",
+   "en": "Y-You know it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:15",
    "jp": "いえ、ちょっと存じ上げませんわ……",
-   "en": "",
+   "en": "No, I'm afraid I don't...",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:16",
    "jp": "そう……ですか……。",
-   "en": "",
+   "en": "Oh... I see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:17",
    "jp": "参ったな……。\\n他を当たってみるか。",
-   "en": "",
+   "en": "What a nuisance... Maybe I should try somebody else.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:18",
    "jp": "でも、どこかで耳にしたことが……\\nどこだったかしら……",
-   "en": "",
+   "en": "But I've heard that name somewhere... Now where was it?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:19",
    "jp": "ザザ……",
-   "en": "",
+   "en": "Kssshh...",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:22",
    "jp": "ザー……ザー……\\n尋ね人の時間です。",
-   "en": "",
+   "en": "Kssshh... Kssshh... It is time for Missing Persons.",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:23",
    "jp": "寺田虎造（てらだとらぞう）さんの\\nご長男、",
-   "en": "",
+   "en": "To anyone who knows the whereabouts of the eldest son of Torazo Terada-san,",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:24",
    "jp": "寺田辰弥（てらだたつや）さんの\\n居所をご存知の方",
-   "en": "",
+   "en": "Tatsuya Terada-san:",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:25",
    "jp": "お身内の方が探していらっしゃいます。\\n次の場所にご一報ください。",
-   "en": "",
+   "en": "his family is looking for him. Please send word to the following address.",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:26",
    "jp": "またご本人がこのラヂオを\\nお聞きでしたら、お出向きください。",
-   "en": "",
+   "en": "And if the gentleman himself is listening to this broadcast, please come in person.",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:27",
    "jp": "北長狭通三丁目、日東ビル四階。\\n諏訪法律事務所。",
-   "en": "",
+   "en": "Suwa Law Office, fourth floor, Nitto Building, 3-chome, Kitanagasa-dori.",
    "speaker": "ラジオ",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:28",
    "jp": "ああ、そうそう、この放送だわ。\\n最近たまに流れてるのよ。",
-   "en": "",
+   "en": "Oh, that's it! It was this program. They've been running it now and then lately.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:31",
    "jp": "なるほど。諏訪法律事務所は\\n北長狭通三丁目の[x9]日東ビル[/x]か。",
-   "en": "",
+   "en": "I see. So the Suwa Law Office is in the [x9]Nitto Building[/x], 3-chome, Kitanagasa-dori.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:32",
    "jp": "これは重要な言葉だから\\n覚えておこう。",
-   "en": "",
+   "en": "That's a key phrase. I'd better remember it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:34",
    "jp": "下画面にある「重要語」をタッチすれば\\nいつでも見ることができるぞ。",
-   "en": "",
+   "en": "Touch \"Key Phrases\" on the lower screen to look at them at any time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:35",
    "jp": "そうそう。重要語の使い方で\\nもうひとつ大事なことがあるな。",
-   "en": "",
+   "en": "Ah, yes. There's one more important thing about using key phrases.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:36",
    "jp": "重要語をスライドして上画面に投げると\\nその内容を相手に聞くことができる。",
-   "en": "",
+   "en": "Slide a key phrase to throw it to the upper screen, and you can ask the other person about it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:37",
    "jp": "ただし、投げた重要語は\\nそこで消えてしまうので、",
-   "en": "",
+   "en": "But once it's thrown, a key phrase is gone,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:38",
    "jp": "相手とタイミングを見計らって、\\n聞くようにしないとな。",
-   "en": "",
+   "en": "so I'd better choose the right person and the right moment to ask.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:39",
    "jp": "この尋ね人、しばらくやってますけど\\nまだ見つからないのかしら？",
-   "en": "",
+   "en": "They've been looking for that man for a while now. I wonder if they still haven't found him.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:40",
    "jp": "しばらくって長いんですか？",
-   "en": "",
+   "en": "A while? Has it been long?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:41",
    "jp": "そうですね……\\nもう二週間はやっていると思います。",
-   "en": "",
+   "en": "Let me see... It must be a good two weeks by now.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:42",
    "jp": "そうだ！",
-   "en": "",
+   "en": "That's it!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:43",
    "jp": "さっき聞いた重要語、\\n「日東ビル」について……。",
-   "en": "",
+   "en": "The key phrase I just heard, \"Nitto Building\"...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:44",
    "jp": "さっそくこの人に聞いてみるのも\\nいいかもしれないな。",
-   "en": "",
+   "en": "It might be a good idea to ask this lady about it right away.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:46",
    "jp": "お客さん、何かお買いになられます？\\n煙草ならピースが三十円です。",
-   "en": "",
+   "en": "Will you be buying anything, sir? If it's cigarettes, a pack of Peace is 30 yen.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:47",
    "jp": "それから、今朝の新聞もありますわ。",
-   "en": "",
+   "en": "And we have this morning's paper, too.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:48",
    "jp": "大事なことは聞けるときに\\n聞いておいた方がいい。",
-   "en": "",
+   "en": "If something matters, it's best to ask about it while you can.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:49",
    "jp": "ぼくは考え出すと、ついのめりこみ\\n周りが見えなくなるそうだ。",
-   "en": "",
+   "en": "They tell me that once I start thinking, I get so wrapped up that I don't see what's around me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:50",
    "jp": "とはいえ、いくらぼくでも\\n夢遊病ほどではない。",
-   "en": "",
+   "en": "Still, even I'm not as bad as a sleepwalker.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:51",
    "jp": "どうしたんですか？\\nさっきから上の空ですよ。",
-   "en": "",
+   "en": "Is something wrong? You've been miles away for a while now.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:52",
    "jp": "いや、最近は妙にドス黒い凄惨な事件に\\n関わる事が多かった……",
-   "en": "",
+   "en": "No, it's just... I've had so many strangely dark and gruesome cases lately...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:53",
    "jp": "自分でも気づかないうちに心を病んで…",
-   "en": "",
+   "en": "Perhaps I'm losing my mind without even knowing it...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:54",
    "jp": "気をつけなくては……",
-   "en": "",
+   "en": "I'd better be careful...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:55",
    "jp": "お客さん？\\n何も買わないんですか？",
-   "en": "",
+   "en": "Sir? Aren't you going to buy anything?",
    "speaker": "店員",
    "box": "dialog"
   },
@@ -305,7 +305,7 @@
   {
    "id": "s01_01_01:57",
    "jp": "またどうぞ。",
-   "en": "",
+   "en": "Please come again.",
    "speaker": "店員",
    "box": "dialog"
   },
@@ -319,238 +319,238 @@
   {
    "id": "s01_01_01:61",
    "jp": "なんともむごい事件だったな、あれは。",
-   "en": "",
+   "en": "What a dreadful business that was...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:62",
    "jp": "あんな事件に巻き込まれることも\\nそうそうなかろう。",
-   "en": "",
+   "en": "I don't suppose I'll be dragged into another like it any time soon.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:63",
    "jp": "早く諏訪法律事務所へ行き\\n用件を片付けねば……",
-   "en": "",
+   "en": "Now to get to the Suwa Law Office and settle this business...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:64",
    "jp": "うむ……。",
-   "en": "",
+   "en": "Hmm...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:65",
    "jp": "あっ！",
-   "en": "",
+   "en": "Ah!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:66",
    "jp": "しまった……。",
-   "en": "",
+   "en": "Oh, no...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:67",
    "jp": "聞きそびれた……。",
-   "en": "",
+   "en": "I forgot to ask...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:68",
    "jp": "下画面の重要語をタッチして、\\n上画面にスライドすれば、",
-   "en": "",
+   "en": "All I had to do was touch a key phrase on the lower screen and slide it to the upper screen,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:69",
    "jp": "あのひとから道を\\n聞くことができたのに……。",
-   "en": "",
+   "en": "and I could have asked her the way...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:70",
    "jp": "何で聞かなかったんだ……。",
-   "en": "",
+   "en": "Why on earth didn't I ask...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:71",
    "jp": "参ったな……しかたない。\\n新聞でも買うか。",
-   "en": "",
+   "en": "What a mess... Oh, well. Maybe I'll buy a newspaper.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:72",
    "jp": "おーい、店員さん。\\nこの新聞、一部くれないか。",
-   "en": "",
+   "en": "Hello, miss! Could I have one of these newspapers?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:74",
    "jp": "はい、一部一円五十銭いただきます。",
-   "en": "",
+   "en": "Certainly. That'll be 1 yen 50 sen.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:75",
    "jp": "その前に道を聞きたいんだ。",
-   "en": "",
+   "en": "Before that, I'd like to ask you the way.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:76",
    "jp": "北長狭通三丁目の日東ビルって\\nどこだい？",
-   "en": "",
+   "en": "Where would I find the Nitto Building, in 3-chome, Kitanagasa-dori?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:77",
    "jp": "日東ビル？　\\nああさっきのラヂオの……",
-   "en": "",
+   "en": "The Nitto Building? Oh, from the radio just now...",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:78",
    "jp": "北長狭通三丁目なら元町の方ですね。\\nこの道をまっすぐです。",
-   "en": "",
+   "en": "If it's 3-chome, Kitanagasa-dori, that's over toward Motomachi. Just go straight along this street.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:79",
    "jp": "ビルといえば大きな建物ですから\\nきっとすぐわかりますよ。",
-   "en": "",
+   "en": "An office building ought to be quite large. I'm sure you'll spot it right away.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:80",
    "jp": "なんとも大ざっぱな説明だが、\\n情報が無いよりはマシか…",
-   "en": "",
+   "en": "Not the most exact directions, but I suppose they're better than nothing...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:81",
    "jp": "じゃ、新聞頂くよ。\\nはい、一円五十銭。",
-   "en": "",
+   "en": "Well then, I'll take the paper. Here you are, 1 yen 50 sen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:82",
    "jp": "はい、どうも。",
-   "en": "",
+   "en": "Thank you, sir.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:84",
    "jp": "新聞を入手した。\\n「　六月六日　報日新聞\\n　　　繊維業界に明暗　」",
-   "en": "",
+   "en": "Obtained a newspaper: \"June 6, Honichi Shimbun - Mixed Fortunes in Textiles\"",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:89",
    "jp": "なんとも大ざっぱな説明だが、\\n礼代わりに新聞でも買っておこう。",
-   "en": "",
+   "en": "Not the most exact directions, but I'll buy a newspaper by way of thanks.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:90",
    "jp": "それと店員さん。\\nそこの新聞、一部ね。",
-   "en": "",
+   "en": "Oh, and miss? One of those newspapers, please.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:91",
    "jp": "はい、一円五十銭。",
-   "en": "",
+   "en": "Here you are, 1 yen 50 sen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:94",
    "jp": "日東ビルはですね、",
-   "en": "",
+   "en": "Now, the Nitto Building is...",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:97",
    "jp": "なんとも大ざっぱな説明だが、\\nそれだけ目立つ建物ということか。",
-   "en": "",
+   "en": "Not the most exact directions, but I suppose that means the building stands out.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:98",
    "jp": "おわかりになりました？",
-   "en": "",
+   "en": "Did you get all that?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:99",
    "jp": "ああ。ありがとう。\\nそれと、はい、新聞代の一円五十銭。",
-   "en": "",
+   "en": "Yes, thank you. Oh, and here's 1 yen 50 sen for the paper.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:102",
    "jp": "日東ビルはこの道の先ですってば。",
-   "en": "",
+   "en": "I told you, the Nitto Building is just up this street.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:103",
    "jp": "大きな看板がありますから、\\nわかると思いますよ。",
-   "en": "",
+   "en": "There's a big sign, so I think you'll find it.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:104",
    "jp": "大丈夫かしら？",
-   "en": "",
+   "en": "I wonder if he'll be all right...",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:105",
    "jp": "ああ。ありがとう。\\nあと、新聞代。",
-   "en": "",
+   "en": "Yes, thank you. Oh, and here's the money for the paper.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_01:106",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "speaker": "店員",
    "box": "dialog"
   }

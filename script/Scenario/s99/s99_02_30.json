@@ -4,35 +4,35 @@
   {
    "id": "s99_02_30:3",
    "jp": "まぁ、そういった訳なんだが、\\n金田一さん",
-   "en": "",
+   "en": "Well, that's how matters stand, Kindaichi-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_02_30:4",
    "jp": "わしゃあ、捜査の参考に\\nアンタの考えを聞かせてもらいたい。",
-   "en": "",
+   "en": "Now I'd like to hear what you think, eh? It'd be a help to our investigation.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_02_30:5",
    "jp": "まず第一の殺人、井川丑松殺しに\\nついては、どうです？",
-   "en": "",
+   "en": "Take the first murder to begin with, the killing of Ushimatsu Ikawa. What about it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_02_30:6",
    "jp": "まずは、磯川警部に状況を\\n説明すべきだろう。",
-   "en": "",
+   "en": "First of all, I should explain the situation to Inspector Isokawa.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_30:7",
    "jp": "状況説明に必要なのは\\n事件の起きた[x9]現場[/x]",
-   "en": "",
+   "en": "What I need for that is the [x9]scene[/x] where it all happened,",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

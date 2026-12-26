@@ -4,98 +4,98 @@
   {
    "id": "s09_03_00:2",
    "jp": "英泉さん……いいえ、お父さん。",
-   "en": "",
+   "en": "Eisen-san... No. Father.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:3",
    "jp": "私は典子と村を出て、\\n神戸に新居を構えるつもりです。",
-   "en": "",
+   "en": "I'm going to leave the village with Noriko and set up a new home in Kobe.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:4",
    "jp": "そこでいっしょに\\n暮らしてくれませんか？",
-   "en": "",
+   "en": "Won't you come and live with us there?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:5",
    "jp": "辰弥……",
-   "en": "",
+   "en": "Tatsuya...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:6",
    "jp": "こんな父親に……ありがとう。",
-   "en": "",
+   "en": "To think you would ask a father like me... Thank you.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:7",
    "jp": "だが、私には老師をみとらねばならぬ\\n義務がある。",
-   "en": "",
+   "en": "But I have a duty. I must stay by the old master's side until the end.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:8",
    "jp": "それに……若夫婦の中へこの老人が\\nわりこんではどうであろうか。",
-   "en": "",
+   "en": "Besides... would it do for an old man like me to push in between a young husband and wife?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:9",
    "jp": "いずれ足腰が立たなくなったら、\\nやっかいになることもあるだろうが、",
-   "en": "",
+   "en": "The day may come when my legs fail me, and then I may be a burden to you,",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:10",
    "jp": "それまでは……非業に死んだ人々の\\n冥福を祈って暮らしたい。",
-   "en": "",
+   "en": "but until then... I wish to live praying for the souls of those who died so cruelly.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:11",
    "jp": "お父さん……わかりました。",
-   "en": "",
+   "en": "Father... I understand.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:14",
    "jp": "お兄さま……お兄さまだけ、\\nみんなをおどろかせて、ずるいわ。",
-   "en": "",
+   "en": "Oniisama... You're the only one who gets to surprise everybody, and it isn't fair.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:15",
    "jp": "あたしも、お兄さまをびっくりさせても\\nよろしくって？",
-   "en": "",
+   "en": "May I give you a surprise too, Oniisama?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:16",
    "jp": "典ちゃ……典子、\\nお兄さまはもうやめろと言ったろう。",
-   "en": "",
+   "en": "Nori-ch-- Noriko, didn't I tell you to stop calling me \"Oniisama\"?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:17",
    "jp": "では、辰弥さん、実は……",
-   "en": "",
+   "en": "All right then, Tatsuya-san. You know what...?",
    "speaker": "里村典子",
    "box": "dialog"
   },
@@ -109,14 +109,14 @@
   {
    "id": "s09_03_00:20",
    "jp": "な、なんだって！\\nもう一度、言ってくれ。",
-   "en": "",
+   "en": "Wh-What did you say!? Tell me that again.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:21",
    "jp": "辰弥さんの子供を授かったの。\\n洞窟で……結ばれたときに。",
-   "en": "",
+   "en": "I'm going to have your baby, Tatsuya-san. It was in the cave... when we became one.",
    "speaker": "里村典子",
    "box": "dialog"
   },
@@ -130,70 +130,70 @@
   {
    "id": "s09_03_00:23",
    "jp": "おどろいた。",
-   "en": "",
+   "en": "I'm astonished.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:24",
    "jp": "ほんとうよ。",
-   "en": "",
+   "en": "It's true!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:25",
    "jp": "そうか……そうか……",
-   "en": "",
+   "en": "I see... So that's how it is...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:26",
    "jp": "きっと私も、あの洞窟で父と母が\\n結ばれて……",
-   "en": "",
+   "en": "I suppose I was conceived in that cave too, when my father and mother became one...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:27",
    "jp": "また、こうして繰り返して……",
-   "en": "",
+   "en": "And now it comes around again, like this...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:28",
    "jp": "どうしたの、うれしくないの？",
-   "en": "",
+   "en": "What's the matter? Aren't you happy?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:29",
    "jp": "ちがう、うれしいんだ。\\nきっと幸せにしよう。",
-   "en": "",
+   "en": "No, I am happy. Let's make sure our child has a happy life.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:30",
    "jp": "決して、私が味わってきたような\\nみじめな半生を与えない。",
-   "en": "",
+   "en": "I'll never let our child know the kind of wretched youth that I went through.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:31",
    "jp": "誓うよ。",
-   "en": "",
+   "en": "I swear it.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_03_00:32",
    "jp": "はい、幸せな子にしてあげましょう。",
-   "en": "",
+   "en": "Yes, let's give our baby a happy life.",
    "speaker": "里村典子",
    "box": "dialog"
   }

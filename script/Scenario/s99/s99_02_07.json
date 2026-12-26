@@ -4,7 +4,7 @@
   {
    "id": "s99_02_07:3",
    "jp": "母に傷のことを聞くと泣き出したわけが\\nいまようやく……わかりました。",
-   "en": "",
+   "en": "When I asked my mother about the scars, she burst into tears. Now, at last... I understand why.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -18,28 +18,28 @@
   {
    "id": "s99_02_07:5",
    "jp": "それで、たまりかねた鶴子さんは\\nついに辰弥さんを連れて出奔した。",
-   "en": "",
+   "en": "And so Tsuruko-san could stand it no longer, and finally ran away with Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_07:6",
    "jp": "恐ろしくなって姫路にある親戚のもとに\\n身を隠したそうですわ。",
-   "en": "",
+   "en": "Yes. She was terrified, and went into hiding with relatives in Himeji, I'm told.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_02_07:7",
    "jp": "幼い辰弥さんを連れて、\\n無事逃げおおせたわけですね。",
-   "en": "",
+   "en": "So she got safely away, with little Tatsuya-san in tow.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_07:8",
    "jp": "でも、それが……八つ墓村最大の\\n[x9]事件の始まり[/x]でした。",
-   "en": "",
+   "en": "She did. But that was the [x9]start of the tragedy[/x]... the worst that Eight Graves has ever known.",
    "speaker": "森美也子",
    "box": "dialog"
   }

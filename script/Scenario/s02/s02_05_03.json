@@ -4,588 +4,588 @@
   {
    "id": "s02_05_03:3",
    "jp": "新聞ですか。",
-   "en": "",
+   "en": "A newspaper?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:4",
    "jp": "ここいらの地方紙なんですけどね。",
-   "en": "",
+   "en": "It's only the local paper for these parts, you see.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:5",
    "jp": "人の話だろうと秘密だろうと\\n載っけちゃうのよ。",
-   "en": "",
+   "en": "Gossip, people's private affairs... Why, they will print anything!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:6",
    "jp": "まったく、品がないわ。",
-   "en": "",
+   "en": "Really, it is so very vulgar.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:7",
    "jp": "これで合点がいきました。\\nどうりでみんな知ってるわけですね。",
-   "en": "",
+   "en": "Ah, that explains it. No wonder everyone knows.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:8",
    "jp": "あ、そうそう金田一さん。",
-   "en": "",
+   "en": "Oh, that reminds me, Kindaichi-san.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:9",
    "jp": "お客さんが来ると思っていなかったので\\nお部屋がないのですが……",
-   "en": "",
+   "en": "I'm so sorry, but we weren't expecting a guest, so there is no room ready for you...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:10",
    "jp": "ぼ、ぼくはどこでもいいです。\\n布団部屋でも、納戸でも。",
-   "en": "",
+   "en": "A-Anywhere will do for me. The bedding room, the storeroom...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:11",
    "jp": "お気遣いなく。",
-   "en": "",
+   "en": "Please don't go to any trouble.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:12",
    "jp": "まあ、いけません。だいじなお客様を\\nそんなところにお泊めできませんわ。",
-   "en": "",
+   "en": "Oh, I couldn't possibly! We can't have an honored guest sleep in a place like that.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:13",
    "jp": "困ったわ……どこがいいかしらね。",
-   "en": "",
+   "en": "Oh dear... Where would be best, I wonder?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:14",
    "jp": "金田一さん、\\nこの部屋でいいじゃないですか。",
-   "en": "",
+   "en": "Kindaichi-san, why not stay in this room?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:15",
    "jp": "こんな広い十二畳の座敷に一人きりじゃ\\n慣れなくて眠れません。",
-   "en": "",
+   "en": "I'm not used to such a big twelve-mat parlor. I'd never get to sleep in here by myself.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:16",
    "jp": "つい昨日まで友人の家の四畳半に\\n荷物といっしょに寝てたんですから。",
-   "en": "",
+   "en": "Until yesterday I slept among the luggage in a friend's little four-and-a-half-mat room.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:17",
    "jp": "まあたしかに……",
-   "en": "",
+   "en": "Well, that's true enough...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:18",
    "jp": "じゃ、よろしいですわね。\\nすぐに夕食と布団を準備させますわ。",
-   "en": "",
+   "en": "That's settled, then. I shall have supper and the bedding made ready at once.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:19",
    "jp": "その前にいくつか\\nおたずねしてもいいですか？",
-   "en": "",
+   "en": "Before that, may I ask you a few things?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:20",
    "jp": "わたしにですか？\\nなんでしょう？",
-   "en": "",
+   "en": "Ask me? Why, what would that be?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:21",
    "jp": "さきほど廊下で\\n聞いてしまったんですが、",
-   "en": "",
+   "en": "I couldn't help overhearing, out in the corridor just now...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:22",
    "jp": "この座敷は辰弥さんが\\n産まれた部屋だとか。",
-   "en": "",
+   "en": "This parlor is the room where Tatsuya-san was born, I gather.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:23",
    "jp": "ええ、そうですよ。",
-   "en": "",
+   "en": "Yes, that's right.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:24",
    "jp": "この部屋は、その当時のままなんです。\\nそうそう、そちらの屏風も。",
-   "en": "",
+   "en": "This room is just as it was in those days. Oh yes, and so is that screen there.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:25",
    "jp": "この[x9]六曲の屏風[/x]ですね。",
-   "en": "",
+   "en": "This [x9]six-panel screen[/x], you mean?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:26",
    "jp": "という事は、この[x9]掛け軸[/x]も当時から……",
-   "en": "",
+   "en": "Then I suppose this [x9]hanging scroll[/x] has been here since then, too...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:27",
    "jp": "そう、屏風も掛け軸も全て当時のまま。\\n昔から全く手をつけてないの。",
-   "en": "",
+   "en": "Yes, the screen and the scroll are all just as they were. Nothing has ever been touched.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:28",
    "jp": "警告状、濃茶の尼の言葉、\\n井川老人の殺害……",
-   "en": "",
+   "en": "The warning letter, the words of the Koicha nun, the murder of old Ikawa-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:29",
    "jp": "この座敷はそのすべてが始まった\\n部屋でもある。",
-   "en": "",
+   "en": "This parlor is also the room where all of that began.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:30",
    "jp": "それが二十六年間、手つかずで\\nぼくの目の前に残されているのだ。",
-   "en": "",
+   "en": "And here it is before my eyes, left untouched for twenty-six years.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:31",
    "jp": "もしかしたら、ここに事件の謎を解く\\n鍵が隠されているかも知れない。",
-   "en": "",
+   "en": "The key to the mystery of this case may just be hidden in here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:32",
    "jp": "無駄かも知れないが、春代さんに\\nいろいろ聞いてみよう。",
-   "en": "",
+   "en": "It may come to nothing, but let's ask Haruyo-san about a few things.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:34",
    "jp": "春代さん、ぼくのこの\\n服装について、どう思われます？",
-   "en": "",
+   "en": "Haruyo-san, what do you think of these clothes of mine?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:35",
    "jp": "あら、まあたいへん。\\n行き届かなくてすみません。",
-   "en": "",
+   "en": "Oh, oh dear! I'm so sorry, how thoughtless of me.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:36",
    "jp": "すぐにお風呂と着替えの\\n用意をさせますから。",
-   "en": "",
+   "en": "I shall have a bath and a change of clothes made ready for you at once.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:37",
    "jp": "いえ、これはこのままで。",
-   "en": "",
+   "en": "No, no, I'm fine just as I am.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:38",
    "jp": "でも、服はしわだらけですし、\\n肩のところにはフケも……",
-   "en": "",
+   "en": "But your clothes are all creased, and there is, um, dandruff on your shoulders...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:39",
    "jp": "これはいわば、ぼくの\\nトレードマークみたいなものですから。",
-   "en": "",
+   "en": "You see, this is what you might call my trademark.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:40",
    "jp": "このスタイルを崩したくない。\\nこのまま放っておいてください。",
-   "en": "",
+   "en": "I don't want to spoil the style. Please, just leave me the way I am.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:41",
    "jp": "はあ、わかりました。",
-   "en": "",
+   "en": "Oh... Very well, then.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:42",
    "jp": "[x9]八つ墓村[/x]に、最近なにか\\n変わったことはありませんか？",
-   "en": "",
+   "en": "Has anything out of the ordinary happened in [x9]Eight Graves[/x] lately?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:43",
    "jp": "特になにもありませんよ。\\n小さな狭い村ですもの。",
-   "en": "",
+   "en": "Nothing in particular, I'm afraid. It is such a small, narrow village.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:44",
    "jp": "ここは日本のどこにでもあるような\\n静かで、のどかな田舎の村ですよ。",
-   "en": "",
+   "en": "It's a quiet, peaceful country village, like any you might find in Japan.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:45",
    "jp": "もっとも、わたしは嫁いだときしか\\n村の外へ出てないので……",
-   "en": "",
+   "en": "Of course, the only time I ever left the village was when I was married...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:46",
    "jp": "むつかしいことは言えませんけど。",
-   "en": "",
+   "en": "so I cannot speak of anything very difficult.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:47",
    "jp": "そういえば亡くなった丑松さんは\\n博労だったそうですね。",
-   "en": "",
+   "en": "Come to think of it, I hear the late Ushimatsu-san was a cattle trader.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:48",
    "jp": "はあ、まあ生前は田治見の牛も\\n世話してもらってました。",
-   "en": "",
+   "en": "Oh, yes, well... When he was alive, he looked after the Tajimi cattle for us, too.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:49",
    "jp": "丑松さん、ほんとうに\\nお気の毒でしたわ。",
-   "en": "",
+   "en": "Poor Ushimatsu-san. I really do feel so sorry for him.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:50",
    "jp": "せっかく孫の辰弥さんに会えたのに\\nこんなことになってしまうなんて。",
-   "en": "",
+   "en": "To think this should happen, just when he'd finally met his grandson Tatsuya-san.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:51",
    "jp": "八つ墓村には吉蔵さんという\\n博労もおられるようですが。",
-   "en": "",
+   "en": "I believe there's another cattle trader in Eight Graves, a Kichizo-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:52",
    "jp": "吉蔵さんは西屋さんの牛が多いから\\nうちにはあまり顔を見せません。",
-   "en": "",
+   "en": "Kichizo-san deals mostly with cattle from the House of the West, so we don't see much of him here.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:53",
    "jp": "あの……こみいった事情が\\nいろいろありますから。",
-   "en": "",
+   "en": "You see... there are all sorts of complicated circumstances.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:54",
    "jp": "そうですか。",
-   "en": "",
+   "en": "I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:55",
    "jp": "濃茶の尼はご存知ですか？",
-   "en": "",
+   "en": "Do you know the Koicha nun?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:56",
    "jp": "濃茶の……妙蓮さんですわね。\\nあの方がなにか？",
-   "en": "",
+   "en": "The Koicha... Oh, you mean Myoren-san. Is something the matter with her?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:57",
    "jp": "ここへ来る途中で会ったんですよ。\\nひどいことを言われました……",
-   "en": "",
+   "en": "We ran into her on our way here. She said some terrible things to me...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:58",
    "jp": "……そう。",
-   "en": "",
+   "en": "...Did she.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:59",
    "jp": "いつか折りがあったら\\nわたしから言っておきますね。",
-   "en": "",
+   "en": "If I ever have the chance, I'll speak to her about it.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:60",
    "jp": "でも、けして悪く思わないでね。\\nあの方もかわいそうな人なの。",
-   "en": "",
+   "en": "But please, don't think badly of her. She's a poor, unhappy soul, too.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:61",
    "jp": "昔、旦那さんと子どもを一度に\\nなくしたから、ああなってしまったの。",
-   "en": "",
+   "en": "Long ago she lost her husband and her child, both at once, and it made her the way she is.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:62",
    "jp": "わたしたちが恨まれたからって\\nあの方を憎むようにはならないで。",
-   "en": "",
+   "en": "Even if she bears a grudge against us, please don't ever come to hate her for it.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:63",
    "jp": "ええ、わかっています。",
-   "en": "",
+   "en": "Yes, I understand.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:64",
    "jp": "別の人物ではないかと思いませんか？",
-   "en": "",
+   "en": "Don't you think it might be someone else?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:65",
    "jp": "はあ、あの……金田一さん。\\nなにをおっしゃってるんでしょう。",
-   "en": "",
+   "en": "Oh, um... Kindaichi-san? I'm afraid I don't know what you mean.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:66",
    "jp": "別の人物って……まさか……",
-   "en": "",
+   "en": "Someone else... You can't mean...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:67",
    "jp": "辰弥さん！？",
-   "en": "",
+   "en": "Tatsuya-san!?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:68",
    "jp": "ち、ちがいます。金田一さん、\\n突然、なにを言い出すのですか。",
-   "en": "",
+   "en": "N-No, that's not true! Kindaichi-san, what are you saying, all of a sudden?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:69",
    "jp": "いかん、うっかり思いついたことを\\n適当に質問してしまった……",
-   "en": "",
+   "en": "Oh no. I went and asked the first thing that popped into my head...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:71",
    "jp": "い、いや、決して、辰弥さんが\\nニセ物なんてことはありません。",
-   "en": "",
+   "en": "N-No, no, Tatsuya-san is certainly not an impostor or anything of the kind.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:72",
    "jp": "ぼくがちゃんと確認しましたから\\nご心配しないでください。",
-   "en": "",
+   "en": "I made quite sure of it myself, so please don't worry.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:73",
    "jp": "そう言いたかったんです。",
-   "en": "",
+   "en": "That's what I was trying to say.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:74",
    "jp": "びっくりさせないでくださいまし。\\n心臓に悪いじゃないですか。",
-   "en": "",
+   "en": "Oh, please don't startle me like that. It's bad for my heart.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:76",
    "jp": "この襖は古そうですね。\\n年代を経てくすんでいるが……",
-   "en": "",
+   "en": "These sliding doors look old. They've grown dull with the years, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:78",
    "jp": "漢画と大和絵の手法をとり合わせた\\n山水のようですが……",
-   "en": "",
+   "en": "it seems to be a landscape that blends the Chinese manner with the Yamato-e style...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:79",
    "jp": "はあ、あの……\\nわたし、そういった方面にはうとくて。",
-   "en": "",
+   "en": "Oh, um... I'm afraid I know very little about such things.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:80",
    "jp": "ただただ、きれいだなと思うばかりで\\nうまくお答え申し上げられません。",
-   "en": "",
+   "en": "I only ever think how pretty it is. I'm so sorry I can't give you a proper answer.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:82",
    "jp": "この屏風には大きな瓶と\\n三人のひとが描かれてますね。",
-   "en": "",
+   "en": "This screen has a big jar painted on it, and three men.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:88",
    "jp": "どういう意味なんでしょう。\\nなにか故事来歴があるのでしょうか？",
-   "en": "",
+   "en": "What does it mean, I wonder? Is there some old story behind it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:89",
    "jp": "わたしもくわしくは知りませんが、\\n[x9]三酸図屏風[/x]というんだそうです。",
-   "en": "",
+   "en": "I don't know much about it myself, but it is called the [x9]Three Vinegar Tasters[/x] screen.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:90",
    "jp": "そうそう、この屏風については\\nちかごろ[x9]妙なこと[/x]があったんですよ。",
-   "en": "",
+   "en": "Oh yes, and [x9]something odd[/x] happened with this screen just lately.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:97",
    "jp": "この掛け軸は白衣観音ですか？",
-   "en": "",
+   "en": "Is this hanging scroll a White-Robed Kannon?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:99",
    "jp": "ええ。おだやかなお顔の観音様です。\\n見ていると心が落ち着きます。",
-   "en": "",
+   "en": "Yes. The Kannon has such a gentle face. It calms my heart to look at her.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:100",
    "jp": "そういえば私の知っている母は\\n観音様の大の信者でした。",
-   "en": "",
+   "en": "Come to think of it, the mother I knew was a great believer in Kannon.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:101",
    "jp": "床の間へ小さな像をおまつりして、\\n朝夕信仰をおこたりませんでした。",
-   "en": "",
+   "en": "She kept a small statue in the alcove and prayed to it morning and evening without fail.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:102",
    "jp": "きっと、この部屋でつらい思いを\\nしていたときも……",
-   "en": "",
+   "en": "I'm sure that even when she was suffering in this room...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:103",
    "jp": "この掛け軸の観音様に、熱心に\\nおすがりしていたことでしょう。",
-   "en": "",
+   "en": "she must have clung with all her heart to the Kannon on this scroll.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -599,406 +599,406 @@
   {
    "id": "s02_05_03:105",
    "jp": "辰弥さん……",
-   "en": "",
+   "en": "Tatsuya-san...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:106",
    "jp": "おや？　床脇の違い棚には\\n能面がありますね？",
-   "en": "",
+   "en": "Oh? Are those Noh masks there, on the staggered shelves beside the alcove?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:110",
    "jp": "般若と猩々……ものすごい形相だ。\\nまるで鬼のようですな。",
-   "en": "",
+   "en": "A hannya and a shojo... What ferocious faces. They could be demons, the pair of them.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:111",
    "jp": "それは古くから、\\nこの座敷にあるものです。",
-   "en": "",
+   "en": "Those masks have been in this parlor for a very long time.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:112",
    "jp": "わたしは怖くていやなのですけど……\\n代々受け継がれたものだから、と。",
-   "en": "",
+   "en": "They frighten me, and I don't like them... But I'm told they are family heirlooms.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:116",
    "jp": "ははあ。相当古いものなんでしょうな。",
-   "en": "",
+   "en": "I see. They must be very old indeed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:117",
    "jp": "欄間の額も、りっぱなものですね。\\n書は「鬼手仏心」の四文字。",
-   "en": "",
+   "en": "That's a fine framed text over the door, too. It reads \"Demon's Hand, Buddha's Heart.\"",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:119",
    "jp": "どなたの書なのか、\\nわたしではわかりかねますけど……",
-   "en": "",
+   "en": "Whose calligraphy it is, I'm afraid I couldn't say...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:120",
    "jp": "鬼手仏心……\\nどんな意味なんでしょうね。",
-   "en": "",
+   "en": "Demon's hand, Buddha's heart... I wonder what it means.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:121",
    "jp": "鬼手というからには\\n囲碁の言葉でしょうか？",
-   "en": "",
+   "en": "They call a daring move a \"demon's hand.\" Could it be an expression from go?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:122",
    "jp": "さあ、うちは代々あまり碁打ちは\\nいなかったように思いますけど。",
-   "en": "",
+   "en": "Well, I don't believe there have been many go players in our family.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:123",
    "jp": "鬼のように残酷な所行に見えても、\\n心は仏のように慈愛にあふれている。",
-   "en": "",
+   "en": "The deed may look as cruel as a demon's, but the heart is full of a Buddha's mercy.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:124",
    "jp": "言ってみれば、外科医の手術を\\n現した言葉ですね。",
-   "en": "",
+   "en": "You might say it describes a surgeon at the operating table.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:127",
    "jp": "三酸図屏風とは？",
-   "en": "",
+   "en": "What is the Three Vinegar Tasters screen?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:132",
    "jp": "そこに描いてある三人は蘇東坡と\\n黄魯直と、仏印和尚だとか……",
-   "en": "",
+   "en": "I'm told the three men painted there are Su Dongpo, Huang Luzhi and the priest Foyin...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:133",
    "jp": "蘇東坡がある日、友だちの黄魯直を誘い\\n金山寺住持の仏印和尚を訪ねたところ、",
-   "en": "",
+   "en": "One day Su Dongpo asked his friend Huang Luzhi along to call on Foyin, head of Jinshan Temple.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:134",
    "jp": "和尚さんが喜んで\\n桃花酸というのをごちそうした。",
-   "en": "",
+   "en": "The priest was delighted, and treated them to something called peach-blossom vinegar.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:135",
    "jp": "それをなめて三人が眉をしかめたが、",
-   "en": "",
+   "en": "All three of them tasted it and frowned.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:136",
    "jp": "東坡は儒、黄魯直は道、\\n仏印はむろん仏門ですわね。",
-   "en": "",
+   "en": "Now, Dongpo was a Confucian, Huang Luzhi a Taoist, and Foyin, of course, a Buddhist.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:137",
    "jp": "その三人が三様に眉をしかめたが、\\nもとは同じ桃花酸のためである。",
-   "en": "",
+   "en": "Each of the three frowned in his own way, yet it was all from the same vinegar.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:138",
    "jp": "儒、道、仏、三教のとくところは\\nそれぞれがちがっておりますけれど、",
-   "en": "",
+   "en": "So the teachings of Confucius, the Tao and the Buddha may each be different,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:139",
    "jp": "帰するところはひとつである……\\nそんな意味だと聞いております。",
-   "en": "",
+   "en": "yet in the end they all come to one... That is what I was told it means.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:152",
    "jp": "妙なこと、とは？",
-   "en": "",
+   "en": "Something odd? What was that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:153",
    "jp": "それがねえ……こんなことをいうと、\\n笑われるかもしれませんけど、",
-   "en": "",
+   "en": "Well, you see... You may laugh at me for saying this,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:154",
    "jp": "その屏風の中の人間が\\n抜け出したというんですよ。",
-   "en": "",
+   "en": "but they say that one of the people in that screen slipped out of it.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:155",
    "jp": "えっ！",
-   "en": "",
+   "en": "What!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:156",
    "jp": "この離れはたいてい締めきっているの\\nですが、蒸れるといけませんから、",
-   "en": "",
+   "en": "This annex is usually kept shut up, but it mustn't get damp and stuffy,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:157",
    "jp": "三日に一度くらい雨戸を\\n開けることにしていますの。",
-   "en": "",
+   "en": "so I have the rain shutters opened about once every three days.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:158",
    "jp": "ところがまれに屏風の位置が\\n違っていたりすることがあるのです。",
-   "en": "",
+   "en": "And once in a while, I would find that the screen was not where it had been.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:159",
    "jp": "雨戸を外した形跡もないですし、\\n兄や伯母が入るとも思えません。",
-   "en": "",
+   "en": "The shutters looked untouched, and I can hardly imagine my brother or my aunts coming in.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:160",
    "jp": "わたしも気味が悪くなって、奉公人の\\n山方の平吉に頼みましたの。",
-   "en": "",
+   "en": "It made me uneasy, so I asked Heikichi, one of the men who work our woods.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:161",
    "jp": "酒を振る舞うという条件で、平吉に\\nこの部屋に寝泊まりしてもらいました。",
-   "en": "",
+   "en": "I promised him some sake in return for sleeping here in this room.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:162",
    "jp": "それで四日目の朝、様子を見に来ると\\n平吉がいないのです。",
-   "en": "",
+   "en": "Then, on the fourth morning, I came to see how he was, and Heikichi was gone.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:163",
    "jp": "びっくりして平吉を探すと自分の部屋で\\n頭から布団をかぶって寝ていました。",
-   "en": "",
+   "en": "I was so startled. I found him in his own room, asleep with the covers over his head.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:164",
    "jp": "それを起こして\\nいろいろ聞いてみると……",
-   "en": "",
+   "en": "I woke him up and asked him all about it, and...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:165",
    "jp": "つまり、その……真夜中ごろに\\n屏風の絵が抜け出したというんです。",
-   "en": "",
+   "en": "Well, um... he said that around midnight the figures stepped out of the screen.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:166",
    "jp": "この絵が……三人とも……？",
-   "en": "",
+   "en": "This picture...? All three of them...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:167",
    "jp": "[x9]抜け出したのは一人[/x]だったそうです。",
-   "en": "",
+   "en": "He said that [x9]only one slipped out[/x].",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:168",
    "jp": "この屏風の絵から抜け出したのは\\n一人だけなんですか？",
-   "en": "",
+   "en": "Just one of them slipped out of the picture on this screen?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:173",
    "jp": "なんでもお坊さんらしかったとか。",
-   "en": "",
+   "en": "It seemed to be the priest, or so he said.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:174",
    "jp": "平吉はたいへんな酒飲みで\\nズブズブに酔うまで寝られないのです。",
-   "en": "",
+   "en": "Heikichi is a terrible drinker, and can't get to sleep until he is dead drunk.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:175",
    "jp": "真夜中ごろにふと目を覚ますと、\\n屏風の前にだれやら立っている。",
-   "en": "",
+   "en": "Around midnight he happened to wake, and there was somebody standing before the screen.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:176",
    "jp": "おどろいて声をかけると、相手も\\nびっくりして消え去ってしまった。",
-   "en": "",
+   "en": "He called out in surprise. The other was just as startled, and vanished.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:177",
    "jp": "それがたしかにその絵の\\nお坊さんだった、というんです。",
-   "en": "",
+   "en": "And it was the priest from that picture, he said, beyond a doubt.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:181",
    "jp": "でも、その人は\\n酒に酔っていたんでしょう？",
-   "en": "",
+   "en": "But the man was drunk, wasn't he?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:182",
    "jp": "屏風の絵が抜け出してというのは\\n平吉の思いちがいでしょうけれど、",
-   "en": "",
+   "en": "I'm sure Heikichi was mistaken about the picture slipping out of the screen,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:183",
    "jp": "この座敷にだれかが出入りしたのは\\nたしからしいんです。",
-   "en": "",
+   "en": "but it does seem certain that somebody has been in and out of this parlor.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:184",
    "jp": "わたしはその証拠をつかんだんです。",
-   "en": "",
+   "en": "You see, I found proof of it.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:185",
    "jp": "証拠、ですか？",
-   "en": "",
+   "en": "Proof, you say?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:186",
    "jp": "ええ。平吉の話を聞いたあと、\\nわたしは一人でこの座敷を調べました。",
-   "en": "",
+   "en": "Yes. After I heard Heikichi's story, I searched this parlor all by myself.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:187",
    "jp": "そして、屏風のうしろで\\n[x9]変な紙片[/x]を発見したんです。",
-   "en": "",
+   "en": "And behind the screen I came upon a [x9]strange bit of paper[/x].",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:188",
    "jp": "ところで春代さん、ここへ来る間に\\n美也子さんから聞いたのですが",
-   "en": "",
+   "en": "By the way, Haruyo-san, on our way here Miyako-san was telling us",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:190",
    "jp": "要蔵さんが生きていた証拠があると\\nいう話ですね。",
-   "en": "",
+   "en": "I hear there's evidence that Yozo-san was alive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:191",
    "jp": "いったい、どの様な証拠なのですか？",
-   "en": "",
+   "en": "What kind of evidence is it, exactly?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:192",
    "jp": "そ、そんな話を……",
-   "en": "",
+   "en": "Oh, th-that story...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:193",
    "jp": "き、金田一さん！\\n何をいきなり……",
-   "en": "",
+   "en": "K-Kindaichi-san! What are you saying, out of the blue...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:194",
    "jp": "こ、これは失敬！\\n不躾なもので……",
-   "en": "",
+   "en": "I-I beg your pardon! I have no manners at all...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:195",
    "jp": "いえ、いいんですよ……",
-   "en": "",
+   "en": "No, please, it's quite all right...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -1012,217 +1012,217 @@
   {
    "id": "s02_05_03:199",
    "jp": "例の事件の際、異様な風体の\\n要蔵さんが暴れ回ったと。",
-   "en": "",
+   "en": "that at the time of that tragedy, Yozo-san went on a rampage in a weird outfit.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:200",
    "jp": "いったい、どの様な格好だったのです？",
-   "en": "",
+   "en": "What on earth was he wearing?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:208",
    "jp": "八つ墓明神の祟りの事は\\nご存知ですか？",
-   "en": "",
+   "en": "Do you know about the curse of the gods of the Eight Graves?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:209",
    "jp": "そ、そんな話……",
-   "en": "",
+   "en": "Oh, s-such talk...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:216",
    "jp": "要蔵さんは無関係な人を殺した\\nということですが……",
-   "en": "",
+   "en": "I've heard that Yozo-san killed people who had nothing to do with it...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:217",
    "jp": "具体的には、どの様な事件だったの\\nですか？",
-   "en": "",
+   "en": "What happened, exactly, in that tragedy?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:223",
    "jp": "変な紙片ですって？",
-   "en": "",
+   "en": "A strange bit of paper?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:225",
    "jp": "古い日本紙です。そこに筆で\\n地図みたいなものが描いてあって、",
-   "en": "",
+   "en": "It's old Japanese paper, with what looks like a map drawn on it with a brush,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:226",
    "jp": "猿の腰掛だの、天狗の鼻だのと、\\n変な地名みたいなものが……",
-   "en": "",
+   "en": "and odd things like place names... Monkey's Seat, Tengu's Nose...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:227",
    "jp": "地名のそばには歌みたいな文句も\\n書いてあったんです。",
-   "en": "",
+   "en": "And beside the names there were some lines written, rather like verses.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:228",
    "jp": "……それはっ！",
-   "en": "",
+   "en": "...But that's...!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:229",
    "jp": "まあ、どうしたんですの。何か\\nその紙片に心当たりでもございますの？",
-   "en": "",
+   "en": "Oh my, what's the matter? Do you know something about that piece of paper?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:230",
    "jp": "実は……私も同じような紙片を\\n持っているんです。",
-   "en": "",
+   "en": "To tell the truth... I have a piece of paper just like it.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:231",
    "jp": "どんなまじないか知りませんが、\\n守り袋の中に入っていて。",
-   "en": "",
+   "en": "I don't know what sort of charm it is, but it was inside my amulet pouch.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:232",
    "jp": "私のには、猿の腰掛や天狗の鼻といった\\n地名はありませんでした。",
-   "en": "",
+   "en": "There weren't any names like Monkey's Seat or Tengu's Nose on mine, though.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:233",
    "jp": "まあ、変ねえ。わたしその紙片は\\n大事にとってありますから。",
-   "en": "",
+   "en": "My, how strange. I have put that piece of paper away somewhere safe.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:234",
    "jp": "いつかあなたのと比べてみましょう。",
-   "en": "",
+   "en": "We must compare it with yours one of these days.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:235",
    "jp": "あら、たいへん。\\nもうこんな時間なのね。",
-   "en": "",
+   "en": "Oh, goodness. Is it as late as this already?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:236",
    "jp": "辰弥さんも金田一さんも\\n長旅で疲れているでしょうから",
-   "en": "",
+   "en": "You must both be tired after your long journey, Tatsuya-san, Kindaichi-san,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:237",
    "jp": "すぐにお島に言って、\\n夕食と布団の準備をさせますね。",
-   "en": "",
+   "en": "so I shall tell Oshima to see to your supper and bedding at once.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:238",
    "jp": "その間にお風呂へどうぞ。\\nわたしは、これでおいとましますわ。",
-   "en": "",
+   "en": "Do have your baths in the meantime. And now I must leave you.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:239",
    "jp": "あの……いっしょに\\n夕食をとらないのですか？",
-   "en": "",
+   "en": "Um... Won't you be having supper with us?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:240",
    "jp": "ごめんなさい。\\nまた次の機会にしましょう。",
-   "en": "",
+   "en": "I'm so sorry. Let us do that another time.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:241",
    "jp": "わたしはあまり体が丈夫じゃないので、\\n少し休まないと……。",
-   "en": "",
+   "en": "I'm not very strong, you see, and I must rest a little...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:243",
    "jp": "すいません、ついつい質問して\\n長話をしてしまって。",
-   "en": "",
+   "en": "I'm sorry. I went on asking questions and kept you talking all this time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:244",
    "jp": "せっかくの肉親の再会を\\nジャマしてしまいました。",
-   "en": "",
+   "en": "And here you'd only just found each other again. I've gone and spoiled it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:246",
    "jp": "あの……気にしないでください。\\n明日から、いくらでも話せますから。",
-   "en": "",
+   "en": "Um... Please don't let it worry you. From tomorrow we can talk as much as we like.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:247",
    "jp": "ね、辰弥さん。",
-   "en": "",
+   "en": "Can't we, Tatsuya-san?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:248",
    "jp": "はい。そうですね。",
-   "en": "",
+   "en": "Yes. Yes, I suppose we can.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:249",
    "jp": "それじゃ、おやすみなさい。",
-   "en": "",
+   "en": "Well then, good night.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_03:251",
    "jp": "おやすみなさい。",
-   "en": "",
+   "en": "Good night.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

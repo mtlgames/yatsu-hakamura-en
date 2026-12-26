@@ -4,266 +4,266 @@
   {
    "id": "s91_00_94:1",
    "jp": "虫食ひ算か……\\n新聞に解き方が書いてあるな。",
-   "en": "",
+   "en": "Worm-eaten arithmetic, eh? The newspaper explains how to solve it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:2",
    "jp": "「虫食ひ算とは\\n一部の数字が隠された計算式を」",
-   "en": "",
+   "en": "\"Worm-eaten arithmetic takes a sum in which some of the digits are hidden.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:3",
    "jp": "「明らかになっている部分から推理し\\n正しい計算式を導き出すパヅルです」",
-   "en": "",
+   "en": "It is a puzzle in which you reason from the digits you can see to find the correct sum.\"",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:4",
    "jp": "なるほど、計算式を完成させる\\nパヅルなわけだ。",
-   "en": "",
+   "en": "I see, so it's a puzzle where you complete the sum.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:6",
    "jp": "下画面の白いマスが、\\n数字が隠されている場所だな。",
-   "en": "",
+   "en": "The white squares on the lower screen are where the digits are hidden.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:7",
    "jp": "ここに０～９の数字を\\n当てはめて計算式を完成させるんだな。",
-   "en": "",
+   "en": "I fit the digits 0 to 9 into them to complete the sum.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:8",
    "jp": "ん、注意書きが……なになに",
-   "en": "",
+   "en": "Hm, there's a note here... Let's see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:10",
    "jp": "「最上位に０は入りません」",
-   "en": "",
+   "en": "\"0 never goes in the leftmost place.\"",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:11",
    "jp": "最上位のマスってことは、\\nここに０を入れちゃいけないのか。",
-   "en": "",
+   "en": "The leftmost square, so... that means I mustn't put a 0 here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:13",
    "jp": "このＡのマスについても書いてあるな\\nなになに……",
-   "en": "",
+   "en": "There's something about these \"A\" squares, too. Let's see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:14",
    "jp": "「同じアルファベットのマスには\\n同じ数字が入ります」",
-   "en": "",
+   "en": "\"Squares with the same letter of the alphabet hold the same digit.\"",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:15",
    "jp": "なるほど、\\nＡのマスは全部同じ数字が入るわけか。",
-   "en": "",
+   "en": "I see, so all the \"A\" squares have the same digit in them.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:16",
    "jp": "よし、ルールも分かったし\\n少し解いてみるかな。",
-   "en": "",
+   "en": "Right, I know the rules now. Let's try solving a bit of it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:18",
    "jp": "まずここに入る数字だな。",
-   "en": "",
+   "en": "First, the digit that goes here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:20",
    "jp": "タッチでマスを選んでと……",
-   "en": "",
+   "en": "I touch a square to choose it...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:23",
    "jp": "次に、下画面右側の枠に数字を\\n一文字ずつ書き込めば……",
-   "en": "",
+   "en": "Next, I write in the box on the right of the lower screen, one digit at a time...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:27",
    "jp": "選択したマスに\\n書き込んだ数字が入るぞ。",
-   "en": "",
+   "en": "and the digit I wrote goes into the chosen square.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:28",
    "jp": "……ああ、そういえば\\n最上位に０は駄目なんだった。",
-   "en": "",
+   "en": "...Oh, that's right. A 0 is no good in the leftmost place.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:29",
    "jp": "書き直す場合は…\\n間違えたマスを選んだ状態で、",
-   "en": "",
+   "en": "To write it again... with the wrong square still chosen,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:31",
    "jp": "書き込み枠の下にある\\n「文字を消す」をタッチすれば、",
-   "en": "",
+   "en": "I touch \"Erase Letter\", below the box where I write,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:36",
    "jp": "これで、選んでいる\\nマスの数字を消せるぞ。",
-   "en": "",
+   "en": "and that erases the digit in the chosen square.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:37",
    "jp": "う～ん、二桁と一桁の足し算なら\\n最大でも９９+９で１０８だな。",
-   "en": "",
+   "en": "Hmm, the most a two-digit number plus a single-digit number can make is 99 + 9, or 108.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:38",
    "jp": "０が入らないのであれば\\nここに入るのは……",
-   "en": "",
+   "en": "If a 0 can't go in, then what goes here is...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:40",
    "jp": "１だな。",
-   "en": "",
+   "en": "A 1.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:42",
    "jp": "次はここに入れてみよう。",
-   "en": "",
+   "en": "Next, let's fill in this one.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:43",
    "jp": "このマスは同じアルファベットだから\\n同じ数字が入るんだったな。",
-   "en": "",
+   "en": "These squares have the same letter of the alphabet, so the same digit goes in them.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:44",
    "jp": "９以外の数字だと\\n三桁の解にならないから……",
-   "en": "",
+   "en": "With any digit but 9, the answer wouldn't have three digits...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:46",
    "jp": "ここには９が入るわけだ。",
-   "en": "",
+   "en": "so a 9 goes in here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:48",
    "jp": "残りはここだけだな。\\n１０１と９９の差だから……",
-   "en": "",
+   "en": "That leaves only this one. It's the difference between 101 and 99, so...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:50",
    "jp": "これで、\\nすべてのマスが埋まったぞ。",
-   "en": "",
+   "en": "There, that's all the squares filled in.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:52",
    "jp": "解き終わったら、\\n下画面の「解答照合」をタッチで、",
-   "en": "",
+   "en": "When I've finished solving it, I touch \"Check Answers\" on the lower screen",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:57",
    "jp": "正誤を判定しよう。",
-   "en": "",
+   "en": "to see whether it's right or wrong.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:58",
    "jp": "あら、間違えてるかな？\\n１０１-９９だから……",
-   "en": "",
+   "en": "Oh? Have I got it wrong? 101 - 99, so...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:59",
    "jp": "しまった！ここは、２だったな。",
-   "en": "",
+   "en": "Oh no! This should be a 2.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:60",
    "jp": "この部分を２に書き換えて……",
-   "en": "",
+   "en": "Change this part to a 2...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:62",
    "jp": "よし、もう一度解答照合するかな。",
-   "en": "",
+   "en": "Good. Let's touch \"Check Answers\" once more.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:68",
    "jp": "お、今度こそ、全部正解だ。",
-   "en": "",
+   "en": "Oh, this time it's all correct.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_94:69",
    "jp": "さてと、コツも掴んだし、\\nもう一問やってみよう。",
-   "en": "",
+   "en": "Well now, I've got the knack of it. Let's do one more.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

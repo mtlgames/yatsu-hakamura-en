@@ -4,42 +4,42 @@
   {
    "id": "s99_08_00:2",
    "jp": "以上のことをふまえると、\\n真犯人の目的はあきらかです。",
-   "en": "",
+   "en": "Put all of that together, and the real killer's purpose is clear.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_00:3",
    "jp": "なんなんです、それは？",
-   "en": "",
+   "en": "Well, what is it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_08_00:4",
    "jp": "……東屋でしょう。",
-   "en": "",
+   "en": "...The House of the East, I should think.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_00:5",
    "jp": "東屋？",
-   "en": "",
+   "en": "The House of the East?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_08_00:6",
    "jp": "すると、この一連の事件の目的は\\n東屋の皆殺しにあると？",
-   "en": "",
+   "en": "You mean the purpose of all these murders is to wipe out the whole House of the East?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_08_00:7",
    "jp": "そうだとすると、[x9]犯人は慎太郎[/x]以外、\\n考えられないじゃないですか。",
-   "en": "",
+   "en": "If that's so, then the [x9]killer is Shintaro[/x]. Who else could it possibly be?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

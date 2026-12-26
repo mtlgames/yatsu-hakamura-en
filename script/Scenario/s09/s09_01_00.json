@@ -4,301 +4,301 @@
   {
    "id": "s09_01_00:0",
    "jp": "そして、事件解決から\\n一ヶ月が過ぎた。",
-   "en": "",
+   "en": "And so, one month passed after the case was solved.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:1",
    "jp": "春代さんの五七日法要が\\n執り行われるこの日、",
-   "en": "",
+   "en": "It was the day of the thirty-fifth-day memorial service for Haruyo-san,",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:2",
    "jp": "一同は田治見家に集合していた。",
-   "en": "",
+   "en": "and everyone had gathered at the Tajimi house.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:5",
    "jp": "やあ、すっかり元気になりましたね。\\nけっこう、けっこう。",
-   "en": "",
+   "en": "Well, well, you're quite your old self again. Splendid, splendid.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:6",
    "jp": "おかげさまで、ようやく\\n体も元に戻った感じです。",
-   "en": "",
+   "en": "Yes, thanks to you. I finally feel like myself again.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:7",
    "jp": "そうですかそうですか。",
-   "en": "",
+   "en": "Is that so? I'm glad, I'm glad.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:8",
    "jp": "それでしたら典子さんに\\n感謝するんですな。",
-   "en": "",
+   "en": "In that case, you ought to thank Noriko-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:9",
    "jp": "ずっとつきっきりで\\n看病してましたから。",
-   "en": "",
+   "en": "She never left your side the whole time she was nursing you, you know.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:10",
    "jp": "ええ、本当に典ちゃんには\\n感謝してもしきれないほどですよ。",
-   "en": "",
+   "en": "Yes, I really can't thank Nori-chan enough.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:11",
    "jp": "ところで辰弥さん、\\nいまお時間はあります？",
-   "en": "",
+   "en": "By the way, Tatsuya-san, do you have a moment?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:12",
    "jp": "はぁ、大丈夫ですけど。\\nなんでしょう？",
-   "en": "",
+   "en": "Oh, yes, I'm free. What is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:13",
    "jp": "実は辰弥さんにお客さんが\\nみえてるんですよ。",
-   "en": "",
+   "en": "The fact is, you have a visitor, Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:14",
    "jp": "ぼくに？　誰でしょう。",
-   "en": "",
+   "en": "For me? Who could it be?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:15",
    "jp": "麻呂尾寺の長英さんです。",
-   "en": "",
+   "en": "It's Choei-san of Maroo-ji.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:16",
    "jp": "長英様が？",
-   "en": "",
+   "en": "Choei-sama?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:17",
    "jp": "ええ。どうしても話しておきたいことが\\nあるそうですよ。",
-   "en": "",
+   "en": "Yes. He says there's something he absolutely must talk to you about.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:18",
    "jp": "別に、かまいませんが……",
-   "en": "",
+   "en": "Well, I don't mind, but...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:19",
    "jp": "それでは、呼んできますね。",
-   "en": "",
+   "en": "Then I'll go and call him in.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:21",
    "jp": "長英様がぼくに話？",
-   "en": "",
+   "en": "Choei-sama wants to talk to me?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:22",
    "jp": "いったい……",
-   "en": "",
+   "en": "What on earth...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:23",
    "jp": "あっ……",
-   "en": "",
+   "en": "Oh...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:24",
    "jp": "そういえば以前、梅幸尼が\\n言っていたな。",
-   "en": "",
+   "en": "Come to think of it, Sister Baiko once told me something.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:25",
    "jp": "梅幸尼と長英様だけが、",
-   "en": "",
+   "en": "That only she and Choei-sama",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:26",
    "jp": "私の身の上に関したことで、\\n大事な事実を知っている…と",
-   "en": "",
+   "en": "knew an important fact concerning my origins...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:27",
    "jp": "もしかして、そのことか？",
-   "en": "",
+   "en": "Could it be about that?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:28",
    "jp": "辰弥さん、よろしいでしょうか。\\n長英です。",
-   "en": "",
+   "en": "Tatsuya-san, may I come in? It is Choei.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:29",
    "jp": "あ、はい。どうぞ。",
-   "en": "",
+   "en": "Oh, yes. Please do.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:31",
    "jp": "これはこれはお住持様、\\n本来なら私からお寺に出向いて、",
-   "en": "",
+   "en": "Oh, Your Reverence. By rights I should have gone to the temple myself,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:32",
    "jp": "お礼かたがたごあいさつすべきところ\\nわざわざ、すみません。",
-   "en": "",
+   "en": "to thank you and pay my respects. I'm so sorry you had to come all this way.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:33",
    "jp": "いや、よかった、よかった。\\n何にしても無事でよかった。",
-   "en": "",
+   "en": "No, no. It is good, it is good. The main thing is that you are safe.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:34",
    "jp": "ちっとも知らなんだもんじゃけん、\\n打つ手が遅れてすまんことじゃった。",
-   "en": "",
+   "en": "I knew nothing at all of what was happening, you see. Forgive me for being so slow to act.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:35",
    "jp": "いえ、村人を説得して\\nいただいたようで、",
-   "en": "",
+   "en": "Not at all. I hear you talked the villagers round for me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:36",
    "jp": "本当に助かりました。\\nありがとうございます。",
-   "en": "",
+   "en": "You really saved me. Thank you very much.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:37",
    "jp": "いやいや、大したことじゃぁない。\\n気にせんでくれ。",
-   "en": "",
+   "en": "No, no, it was no great thing. Think nothing of it.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:38",
    "jp": "……それで、お話とはなんでしょう？",
-   "en": "",
+   "en": "...So, um, what was it you wanted to talk about?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:39",
    "jp": "ふむ、そのことなんじゃがな……",
-   "en": "",
+   "en": "Hmm. Yes, about that...",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:40",
    "jp": "おい、これ英泉。\\nなにしとるんじゃ。",
-   "en": "",
+   "en": "Come now, Eisen. What are you doing out there?",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:41",
    "jp": "みっともない。早う入ってこぬか。",
-   "en": "",
+   "en": "This is unseemly. Come in, and be quick about it.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:43",
    "jp": "辰弥や、わしの話というのは、\\nこの英泉のことじゃが、",
-   "en": "",
+   "en": "Tatsuya, lad, what I have to say concerns Eisen here, and...",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:44",
    "jp": "お師匠様！　やはり……",
-   "en": "",
+   "en": "Master! I fear I cannot go through with it...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:45",
    "jp": "ええがな、ええがな。",
-   "en": "",
+   "en": "It is all right. It is all right.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:46",
    "jp": "何もかも打ち明けてしまうと\\nおまえも覚悟を決めたはずじゃ。",
-   "en": "",
+   "en": "You made up your mind to it, did you not? To tell him everything.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:47",
    "jp": "打ち明ける？　なにをだろう？",
-   "en": "",
+   "en": "Tell me? Tell me what, I wonder?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -312,175 +312,175 @@
   {
    "id": "s09_01_00:49",
    "jp": "辰弥や、この英泉は、満州で\\nひどい苦行をしてきたために、",
-   "en": "",
+   "en": "Tatsuya, lad, Eisen here went through terrible austerities in Manchuria,",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:50",
    "jp": "すっかり人相が変わってしまって、",
-   "en": "",
+   "en": "and they changed his face entirely.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:51",
    "jp": "梅幸のほかは誰一人\\n気づくものはなかったのじゃが、",
-   "en": "",
+   "en": "Not a soul but Baiko recognized him.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:52",
    "jp": "実は昔、この村の学校で\\n教師をしとってな……",
-   "en": "",
+   "en": "But the truth is that long ago, he was a teacher at the school in this village...",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:53",
    "jp": "名を、亀井陽一というんじゃ。",
-   "en": "",
+   "en": "and his name is Yoichi Kamei.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:54",
    "jp": "亀井……あっ！",
-   "en": "",
+   "en": "Kamei... Oh!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:55",
    "jp": "辰弥や、おまえも亀井陽一の名は\\n知っているとみえるな。",
-   "en": "",
+   "en": "So you too know the name of Yoichi Kamei, Tatsuya, lad.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:56",
    "jp": "え、ええ……。",
-   "en": "",
+   "en": "Y-Yes...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:57",
    "jp": "おまえのおっ母さまとも、\\nひとかたならぬ縁のあった男じゃ。",
-   "en": "",
+   "en": "He is a man who was bound to your mother by no ordinary tie.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:58",
    "jp": "はい……知って、おります……。",
-   "en": "",
+   "en": "Yes... I... I know...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:60",
    "jp": "何週間か前のことです。",
-   "en": "",
+   "en": "It was a few weeks ago.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:61",
    "jp": "この部屋の屏風に、手紙が\\n埋め込まれているのを発見しました。",
-   "en": "",
+   "en": "I discovered that there were letters hidden inside the screen in this room.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:62",
    "jp": "手紙は母の恋文でした。",
-   "en": "",
+   "en": "They were my mother's love letters.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:63",
    "jp": "そしていくつか取り出していくうちに、\\nついには写真を見つけたんです。",
-   "en": "",
+   "en": "And as I was taking them out, one after another, I finally came upon a photograph.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:64",
    "jp": "その写真に書かれていた名前が、\\n「亀井陽一」でした。",
-   "en": "",
+   "en": "The name written on that photograph was \"Yoichi Kamei\".",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:65",
    "jp": "その写真は亀井という人の\\n二十六、七のころの写真でしたが、",
-   "en": "",
+   "en": "It was a picture of this man Kamei when he was 26 or 27 years old, but...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:66",
    "jp": "その顔は……その面影は\\nいまの私に生き写しです。",
-   "en": "",
+   "en": "his face... Why, he looked exactly as I do now.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:67",
    "jp": "だから私は、自分がその人の\\n何に当たるか知っているつもりです。",
-   "en": "",
+   "en": "So I believe I know what I am to him.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:71",
    "jp": "そうか……。",
-   "en": "",
+   "en": "I see...",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:72",
    "jp": "ううっ……うううっ……",
-   "en": "",
+   "en": "Ohh... Ohhh...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:73",
    "jp": "これこれどうしたんじゃ英泉。",
-   "en": "",
+   "en": "Come, come, Eisen. What is this?",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:74",
    "jp": "みっともない。ええ加減にせんかい。",
-   "en": "",
+   "en": "It is unseemly. That is quite enough, now.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:75",
    "jp": "すいません……すいません……",
-   "en": "",
+   "en": "Forgive me... Forgive me...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:76",
    "jp": "……まあ、そんなわけで東屋が\\n辰弥を引き取るという話になったとき",
-   "en": "",
+   "en": "...Well, that is how it was. So when he heard that the House of the East was to take you in, Tatsuya,",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:77",
    "jp": "神戸に行く用事があったついでに\\nおまえのことも調べたそうだ。",
-   "en": "",
+   "en": "he had business in Kobe, and while he was there, he made inquiries about you, he says.",
    "speaker": "長英",
    "box": "dialog"
   },
@@ -494,420 +494,420 @@
   {
    "id": "s09_01_00:79",
    "jp": "では、私の職場や寄宿先へ現れた\\n黒トンビの謎の人物とは……",
-   "en": "",
+   "en": "Then the mysterious man in the black Inverness cape, who turned up at my work and my lodgings, was...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:80",
    "jp": "うむ。英泉じゃ。",
-   "en": "",
+   "en": "Hmm. It was Eisen.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:81",
    "jp": "自分の子かどうか、\\nどうしても確かめたくなったそうじゃ。",
-   "en": "",
+   "en": "He wanted to know, whatever it took, whether you were his own child or not, he says.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:82",
    "jp": "なぁ、そうなんじゃろ？",
-   "en": "",
+   "en": "Well? That is how it was, is it not?",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:83",
    "jp": "はい……どうしても我慢できず……",
-   "en": "",
+   "en": "Yes... I could not restrain myself, however I tried...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:84",
    "jp": "蓮光寺の洪禅和尚が\\n殺されたときは……",
-   "en": "",
+   "en": "And when Abbot Kozen of Renko-ji was killed...?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:85",
    "jp": "そのころには自分の子だと\\nハッキリわかっておったそうだ。",
-   "en": "",
+   "en": "By that time he knew for certain that you were his own child, he says.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:86",
    "jp": "そう……ですか……",
-   "en": "",
+   "en": "Is that... so...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:87",
    "jp": "ただ、わからないのは、\\nおまえの気持ちだったそうじゃ。",
-   "en": "",
+   "en": "The one thing he could not tell, though, was what was in your heart.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:88",
    "jp": "私の気持ち？　と言いますと？",
-   "en": "",
+   "en": "In my heart? What do you mean?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:89",
    "jp": "簡単に言うと、",
-   "en": "",
+   "en": "To put it simply,",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:90",
    "jp": "自分で出生の秘密を知っていて、\\n田治見の財産を得ようとしているのか、",
-   "en": "",
+   "en": "did you know the secret of your birth, and were you after the Tajimi fortune all the same?",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:91",
    "jp": "そういうことを思いつくような男なのか\\nというところじゃな。",
-   "en": "",
+   "en": "Were you the kind of man who would think of such a thing? That was the question.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:93",
    "jp": "田治見家を横領するのに手段を選ばず\\n祖父も殺せば兄も殺す、",
-   "en": "",
+   "en": "A man who would stop at nothing to seize the Tajimi estate, who would kill his grandfather and his brother too...",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:94",
    "jp": "そんな恐ろしい怪物が自分の子だという\\n恐怖にかられてたんじゃよ、英泉は。",
-   "en": "",
+   "en": "Eisen was gripped by the fear that such a dreadful monster was his own child.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:95",
    "jp": "ええ……そうです。\\n怖かったんです私は。",
-   "en": "",
+   "en": "Yes... It is so. I was afraid.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:96",
    "jp": "そんな矢先に目の前で\\n蓮光寺の洪禅和尚が殺された。",
-   "en": "",
+   "en": "And just at that time, Abbot Kozen of Renko-ji was killed before his very eyes.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:97",
    "jp": "それを英泉は自分を父と知っていて\\n殺そうとしたと思いこんだのじゃ。",
-   "en": "",
+   "en": "Eisen was convinced that you knew he was your father and had tried to kill him.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:98",
    "jp": "ここでうっかり父だと名乗り出れば、\\n殺される……",
-   "en": "",
+   "en": "If he were careless enough to come forward now as your father, he would be killed...",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:99",
    "jp": "田治見家横領の邪魔になるから\\n殺されると、思いこんだのだそうだ。",
-   "en": "",
+   "en": "Killed because he stood in the way of your seizing the Tajimi estate. So he believed.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:101",
    "jp": "それであんな剣幕で怒鳴ったのですね。",
-   "en": "",
+   "en": "So that's why you shouted at me so furiously.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:102",
    "jp": "そうです……いま思えば、\\n感情が先走ってしまったと思います。",
-   "en": "",
+   "en": "Yes... Looking back on it now, I believe I let my feelings run away with me.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:103",
    "jp": "私も要蔵の子でないと知っていたら、\\nこの家へ来るべきではなかった。",
-   "en": "",
+   "en": "For my part, if I'd known I wasn't Yozo's son, I should never have come to this house.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:104",
    "jp": "そう思っております。",
-   "en": "",
+   "en": "That's how I feel about it.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:105",
    "jp": "……そうか。",
-   "en": "",
+   "en": "...I see.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:106",
    "jp": "お前がそういう人間で……\\n本当によかった……",
-   "en": "",
+   "en": "I am so glad... so very glad you are the man you are...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:108",
    "jp": "もう一つ、質問があります。",
-   "en": "",
+   "en": "There's one more thing I'd like to ask.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:109",
    "jp": "ん？　なんだね？",
-   "en": "",
+   "en": "Hm? What is it?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:110",
    "jp": "ここにあった屏風から、坊主が\\n抜け出すという話があるのですが、",
-   "en": "",
+   "en": "There's a story that a monk slips out of the screen that used to be here.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:111",
    "jp": "それはもしかして、離れに忍び込む\\n英泉さんでしょうか？",
-   "en": "",
+   "en": "Could that have been you, Eisen-san, stealing into the annex?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:113",
    "jp": "それに、姉はあなたの落とした地図を\\n拾っていましたよ。",
-   "en": "",
+   "en": "And my sister picked up a map that you had dropped, you know.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:114",
    "jp": "あれはいったいどういうわけですか？",
-   "en": "",
+   "en": "What was that all about?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:115",
    "jp": "……辰弥や、人間というものは\\nよほど善行を積んだつもりでいても、",
-   "en": "",
+   "en": "...Tatsuya, lad, however many good deeds a man may think he has done,",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:116",
    "jp": "なかなか煩悩を\\n払い落とすことはできぬものじゃ。",
-   "en": "",
+   "en": "it is no easy thing for him to cast off his earthly passions.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:117",
    "jp": "英泉も昔のことは忘れたつもりで\\nこの村に帰ってきたのじゃが……",
-   "en": "",
+   "en": "Eisen, too, came back to this village believing he had forgotten the past...",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:118",
    "jp": "実際はおまえのおっ母さまのことを\\n思い出してしまうのじゃ。",
-   "en": "",
+   "en": "But in truth, he could not help remembering your mother.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:119",
    "jp": "ええ、そのとおりです。",
-   "en": "",
+   "en": "Yes, it is just as you say.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:120",
    "jp": "鶴子のことがどうしても\\n思い出されてしまい、",
-   "en": "",
+   "en": "Try as I might, I could not keep from remembering Tsuruko,",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:121",
    "jp": "ついここに来ては、\\n過去に思いを馳せていたのです。",
-   "en": "",
+   "en": "and before I knew it I would come here and let my thoughts go back to the past.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:122",
    "jp": "と、いうわけじゃ。",
-   "en": "",
+   "en": "And there you have it.",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:123",
    "jp": "本人も悪気はなかろうし、\\n許してやってくれ。",
-   "en": "",
+   "en": "He meant no harm by it, I am sure. Forgive him, will you not?",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:124",
    "jp": "いえいえ、これで合点がいきました。",
-   "en": "",
+   "en": "Oh, no, please. It all makes sense to me now.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:125",
    "jp": "それで小梅様がさらわれたときも……\\n地下にいたんですね。",
-   "en": "",
+   "en": "So you were underground then, too... when Koume-sama was carried off.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:126",
    "jp": "そういうことじゃ。",
-   "en": "",
+   "en": "That is so.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:127",
    "jp": "鍾乳洞を歩いていると\\n悲鳴が聞こえてきたので、",
-   "en": "",
+   "en": "I was walking in the limestone cave when I heard a scream,",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:128",
    "jp": "なにごとかと。",
-   "en": "",
+   "en": "and I wondered what had happened.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:129",
    "jp": "私はてっきり宝探しでも\\nしているのかと思っていました。",
-   "en": "",
+   "en": "I was quite sure that you were hunting for treasure, or something like that.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:130",
    "jp": "ああ、いや、私も若い頃には\\n宝探しに熱中したこともある。",
-   "en": "",
+   "en": "Ah, well, when I was young, I too was once wild about treasure hunting.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:131",
    "jp": "麻呂尾寺に奇妙な地図と御詠歌みたいな\\n歌を書いた紙が伝わっているのを、",
-   "en": "",
+   "en": "At Maroo-ji we have an old sheet of paper bearing a strange map and verses like a pilgrim's hymn.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:132",
    "jp": "お師匠様から写させていただいて\\n夢中で洞窟の中を探したりな。",
-   "en": "",
+   "en": "My master let me make a copy, and I searched the cave like a man possessed.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:133",
    "jp": "それが私の守り袋の地図と、\\n姉さんが拾った地図なのですね。",
-   "en": "",
+   "en": "So that's where both maps came from, the one in my amulet pouch and the one my sister found.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:134",
    "jp": "しかし、それも昔の夢じゃ。",
-   "en": "",
+   "en": "But that, too, is a dream of long ago.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:135",
    "jp": "夢……ですか。",
-   "en": "",
+   "en": "A dream... you say.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:136",
    "jp": "ああ。",
-   "en": "",
+   "en": "Yes.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:137",
    "jp": "すいません、皆様方。",
-   "en": "",
+   "en": "Excuse me, everyone.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:138",
    "jp": "あ、お島さん。\\nどうしました？",
-   "en": "",
+   "en": "Oh, Oshima-san. What is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:139",
    "jp": "用意ができましたので、\\nお座敷までお集まりください。",
-   "en": "",
+   "en": "Everything's ready, so please come along to the parlor, all of you.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:140",
    "jp": "はい、わかりました。",
-   "en": "",
+   "en": "Yes, all right.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:142",
    "jp": "それでは、行きますかの。",
-   "en": "",
+   "en": "Well then, shall we go?",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s09_01_00:143",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "speaker": "英泉",
    "box": "dialog"
   }

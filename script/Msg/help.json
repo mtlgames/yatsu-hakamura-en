@@ -4,441 +4,441 @@
   {
    "id": "help:1",
    "jp": "      ！！！警告！！！\\n「データを消す」をタッチすると\\n セーブした内容が失われます。\\n      元の画面に戻るには\\n「やめる」をタッチして下さい。",
-   "en": "",
+   "en": "         !!! WARNING !!!\\nIf you touch \"Erase Data\", everything you have saved will be lost.\\nTo return to the previous screen, touch \"Cancel\".",
    "speaker": "",
    "box": "notice"
   },
   {
    "id": "help:10",
    "jp": "下画面をスライドすると\\n新聞一覧がスクロールします。",
-   "en": "",
+   "en": "Slide on the lower screen to scroll through Newspapers.",
    "speaker": "",
    "box": "list_help"
   },
   {
    "id": "help:11",
    "jp": "新聞一覧の中から、\\n読みたい新聞を選びます。",
-   "en": "",
+   "en": "From Newspapers, choose the newspaper you want to read.",
    "speaker": "",
    "box": "list_help"
   },
   {
    "id": "help:12",
    "jp": "新聞をタッチすれば、\\nその新聞を読むことができます。",
-   "en": "",
+   "en": "Touch a newspaper to read it.",
    "speaker": "",
    "box": "list_help"
   },
   {
    "id": "help:20",
    "jp": "下画面をスライドすると、",
-   "en": "",
+   "en": "Slide on the lower screen",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:21",
    "jp": "新聞をスクロールすることができます。",
-   "en": "",
+   "en": "to scroll the newspaper.",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:22",
    "jp": "「パヅルを解く」をタッチすると、",
-   "en": "",
+   "en": "Touch \"Solve Puzzle\"",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:23",
    "jp": "パヅルで遊ぶことができます。　　　　",
-   "en": "",
+   "en": "to play the puzzle.    ",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:30",
    "jp": "下画面をスライドすると",
-   "en": "",
+   "en": "Slide on the lower screen",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:31",
    "jp": "見たい場所へ移動できます。",
-   "en": "",
+   "en": "to move to the part you want to see.",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:32",
    "jp": "人物をタッチすると、",
-   "en": "",
+   "en": "Touch a person",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:33",
    "jp": "その人物の説明を表示します。　　",
-   "en": "",
+   "en": "to read about him or her.    ",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:40",
    "jp": "「すすむ」をタッチすると、",
-   "en": "",
+   "en": "Touch \"Next\"",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:41",
    "jp": "物語が進行します。",
-   "en": "",
+   "en": "to go on with the story.",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:42",
    "jp": "重要語録に戻るには、",
-   "en": "",
+   "en": "To return to Key Quotes,",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:43",
    "jp": "「戻る」をタッチして下さい。",
-   "en": "",
+   "en": "touch \"Back\".",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:100",
    "jp": "下画面をスライドすると\\n重要語録がスクロールします。",
-   "en": "",
+   "en": "Slide on the lower screen to scroll through Key Quotes.",
    "speaker": "",
    "box": "list_help"
   },
   {
    "id": "help:101",
    "jp": "重要語録の中から、\\n見たいものを選びます。",
-   "en": "",
+   "en": "From Key Quotes, choose the one you want to see.",
    "speaker": "",
    "box": "list_help"
   },
   {
    "id": "help:102",
    "jp": "重要語をタッチすれば、\\nその場面を見ることができます。",
-   "en": "",
+   "en": "Touch a key phrase to see the scene it comes from.",
    "speaker": "",
    "box": "list_help"
   },
   {
    "id": "help:103",
    "jp": "下画面をスライドすると\\n重要語録がスクロールします。",
-   "en": "",
+   "en": "Slide on the lower screen to scroll through Key Quotes.",
    "speaker": "",
    "box": "list_help"
   },
   {
    "id": "help:110",
    "jp": "章を選んでタッチして下さい。",
-   "en": "",
+   "en": "Choose a chapter and touch it.",
    "speaker": "",
    "box": "list_help"
   },
   {
    "id": "help:111",
    "jp": "章を選んでタッチして下さい。",
-   "en": "",
+   "en": "Choose a chapter and touch it.",
    "speaker": "",
    "box": "list_help"
   },
   {
    "id": "help:112",
    "jp": "章を選んでタッチして下さい。",
-   "en": "",
+   "en": "Choose a chapter and touch it.",
    "speaker": "",
    "box": "list_help"
   },
   {
    "id": "help:120",
    "jp": "下画面をスライドすると\\n捜査記録がスクロールします。",
-   "en": "",
+   "en": "Slide on the lower screen to scroll through the Case Record.",
    "speaker": "",
    "box": "list_help"
   },
   {
    "id": "help:121",
    "jp": "手帳に書かれた出来事をタッチすると、",
-   "en": "",
+   "en": "Touch an event written in the casebook",
    "speaker": "",
    "box": "list_help"
   },
   {
    "id": "help:122",
    "jp": "その場面から、\\n物語を開始することができます。",
-   "en": "",
+   "en": "to start the story from that scene.",
    "speaker": "",
    "box": "list_help"
   },
   {
    "id": "help:200",
    "jp": "前回の中断データは上書きされます。\\nこのパヅルを開始してよろしいですか？",
-   "en": "",
+   "en": "Your last unfinished puzzle will be overwritten. Start this puzzle?",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:201",
    "jp": "正解していないマスがあります\\nパヅルを続けますか？",
-   "en": "",
+   "en": "Some squares are not correct. Keep working on the puzzle?",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:210",
    "jp": "下画面のマスをタッチで選び、",
-   "en": "",
+   "en": "Touch a square on the lower screen to pick it.",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:211",
    "jp": "下画面右側にある大きなワクに",
-   "en": "",
+   "en": "In the lower screen's big frame on the right,",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:212",
    "jp": "カタカナで文字を書き込めば、",
-   "en": "",
+   "en": "write a letter in capitals,",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:213",
    "jp": "選んでいるマスの中に書いた文字を",
-   "en": "",
+   "en": "and the letter you wrote will go into",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:214",
    "jp": "入力できます。パヅルを解き終えたら、",
-   "en": "",
+   "en": "the chosen square. When the puzzle is solved,",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:215",
    "jp": "下画面の右上にある「解答照合」を",
-   "en": "",
+   "en": "touch \"Check Answers\" on the lower screen,",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:216",
    "jp": "タッチして下さい。　　　　　",
-   "en": "",
+   "en": "at the upper right.    ",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:220",
    "jp": "下画面のマスをタッチで選び、",
-   "en": "",
+   "en": "Touch a square on the lower screen to pick it.",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:221",
    "jp": "下画面右側にある大きなワクに",
-   "en": "",
+   "en": "In the lower screen's big frame on the right,",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:222",
    "jp": "数字を書き込めば、",
-   "en": "",
+   "en": "write a number,",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:223",
    "jp": "選んでいるマスの中に書いた数字を",
-   "en": "",
+   "en": "and the number you wrote will go into",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:224",
    "jp": "入力できます。パヅルを解き終えたら、",
-   "en": "",
+   "en": "the chosen square. When the puzzle is solved,",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:225",
    "jp": "下画面の右上にある「解答照合」を",
-   "en": "",
+   "en": "touch \"Check Answers\" on the lower screen,",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:226",
    "jp": "タッチして下さい。　　　　　",
-   "en": "",
+   "en": "at the upper right.    ",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:300",
    "jp": " この物語はフィクションです。\\n実在する場所、人物、団体名など\\n  とは一切関係ありません。",
-   "en": "",
+   "en": " This story is a work of fiction.\\n It has no connection whatsoever with any real place, person or organization.",
    "speaker": "",
    "box": "notice"
   },
   {
    "id": "help:301",
    "jp": "このゲームはタッチペンを使用します。\\n用意ができたらタッチして下さい。",
-   "en": "",
+   "en": "This game is played with the stylus.\\nTouch when you are ready.",
    "speaker": "",
    "box": "notice"
   },
   {
    "id": "help:310",
    "jp": "タッチペンで名前を入力して下さい。\\nＢボタンを押すか\\n｢戻る｣をタッチすると前の画面に戻ります。",
-   "en": "",
+   "en": "Write your name with the stylus.\\nPress the B Button or touch \"Back\" to return to the previous screen.",
    "speaker": "",
    "box": "notice"
   },
   {
    "id": "help:311",
    "jp": "本作ではゲームの進行を\\n場面毎に自動で記録します。\\n再開する際には最後に\\n記録を行った場面から開始します。",
-   "en": "",
+   "en": "The game records your progress automatically, scene by scene. When you resume, you will start from the last scene recorded.",
    "speaker": "",
    "box": "name_help"
   },
   {
    "id": "help:320",
    "jp": "時間",
-   "en": "",
+   "en": "hours",
    "speaker": "",
    "box": "notice"
   },
   {
    "id": "help:321",
    "jp": "分",
-   "en": "",
+   "en": "minutes",
    "speaker": "",
    "box": "notice"
   },
   {
    "id": "help:322",
    "jp": "      ！！！警告！！！\\n「データを消す」をタッチすると\\n セーブした内容が失われます。\\n      元の画面に戻るには\\n「やめる」をタッチして下さい。",
-   "en": "",
+   "en": "         !!! WARNING !!!\\nIf you touch \"Erase Data\", everything you have saved will be lost.\\nTo return to the previous screen, touch \"Cancel\".",
    "speaker": "",
    "box": "notice"
   },
   {
    "id": "help:323",
    "jp": "使用する手帳を選んで下さい。",
-   "en": "",
+   "en": "Choose the casebook to use.",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:324",
    "jp": "見たい項目を選んで下さい。",
-   "en": "",
+   "en": "Choose the item you want to see.",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:325",
    "jp": "はじめたい章を選んで下さい。",
-   "en": "",
+   "en": "Choose the chapter to start from.",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "help:330",
    "jp": "発端",
-   "en": "",
+   "en": "The Beginning",
    "speaker": "",
    "box": "chapter"
   },
   {
    "id": "help:331",
    "jp": "尋ね人",
-   "en": "",
+   "en": "Missing Person",
    "speaker": "",
    "box": "chapter"
   },
   {
    "id": "help:332",
    "jp": "疑惑の人",
-   "en": "",
+   "en": "Under Suspicion",
    "speaker": "",
    "box": "chapter"
   },
   {
    "id": "help:333",
    "jp": "八つ墓明神",
-   "en": "",
+   "en": "Eight Graves Shrine",
    "speaker": "",
    "box": "chapter"
   },
   {
    "id": "help:334",
    "jp": "四番目の犠牲者",
-   "en": "",
+   "en": "The Fourth Victim",
    "speaker": "",
    "box": "chapter"
   },
   {
    "id": "help:335",
    "jp": "鎧の中",
-   "en": "",
+   "en": "Inside the Armor",
    "speaker": "",
    "box": "chapter"
   },
   {
    "id": "help:336",
    "jp": "春代の激情",
-   "en": "",
+   "en": "Haruyo's Passion",
    "speaker": "",
    "box": "chapter"
   },
   {
    "id": "help:337",
    "jp": "木霊の辻の恐怖",
-   "en": "",
+   "en": "Echo Crossroads",
    "speaker": "",
    "box": "chapter"
   },
   {
    "id": "help:338",
    "jp": "絶体絶命",
-   "en": "",
+   "en": "No Way Out",
    "speaker": "",
    "box": "chapter"
   },
   {
    "id": "help:339",
    "jp": "大団円",
-   "en": "",
+   "en": "Grand Finale",
    "speaker": "",
    "box": "chapter"
   },
   {
    "id": "help:351",
    "jp": "八つ墓村",
-   "en": "",
+   "en": "Village of Eight Graves",
    "speaker": "",
    "box": "place"
   },
@@ -494,14 +494,14 @@
   {
    "id": "help:359",
    "jp": "八つ墓村",
-   "en": "",
+   "en": "Village of Eight Graves",
    "speaker": "",
    "box": "place"
   },
   {
    "id": "help:360",
    "jp": "八つ墓村",
-   "en": "",
+   "en": "Village of Eight Graves",
    "speaker": "",
    "box": "place"
   },
@@ -564,7 +564,7 @@
   {
    "id": "help:370",
    "jp": "八つ墓村",
-   "en": "",
+   "en": "Village of Eight Graves",
    "speaker": "",
    "box": "place"
   },
@@ -592,7 +592,7 @@
   {
    "id": "help:374",
    "jp": "野村家_母屋",
-   "en": "",
+   "en": "Nomura Main House",
    "speaker": "",
    "box": "place"
   },
@@ -620,7 +620,7 @@
   {
    "id": "help:380",
    "jp": "双児杉",
-   "en": "",
+   "en": "Twin Cedars",
    "speaker": "",
    "box": "place"
   },
@@ -781,7 +781,7 @@
   {
    "id": "help:406",
    "jp": "猿の腰掛",
-   "en": "",
+   "en": "Monkey's Seat",
    "speaker": "",
    "box": "place"
   },
@@ -795,14 +795,14 @@
   {
    "id": "help:408",
    "jp": "天狗の鼻",
-   "en": "",
+   "en": "Tengu's Nose",
    "speaker": "",
    "box": "place"
   },
   {
    "id": "help:409",
    "jp": "木霊の辻",
-   "en": "",
+   "en": "Crossroads of Echoes",
    "speaker": "",
    "box": "place"
   },
@@ -851,7 +851,7 @@
   {
    "id": "help:416",
    "jp": "竜の顎",
-   "en": "",
+   "en": "Dragon's Jaws",
    "speaker": "",
    "box": "place"
   },
@@ -886,7 +886,7 @@
   {
    "id": "help:423",
    "jp": "久野家・診療室",
-   "en": "",
+   "en": "Kuno House, Clinic",
    "speaker": "",
    "box": "place"
   },
@@ -907,14 +907,14 @@
   {
    "id": "help:426",
    "jp": "久野家・外観",
-   "en": "",
+   "en": "Kuno House, Exterior",
    "speaker": "",
    "box": "place"
   },
   {
    "id": "help:427",
    "jp": "久野家・外観",
-   "en": "",
+   "en": "Kuno House, Exterior",
    "speaker": "",
    "box": "place"
   },
@@ -970,14 +970,14 @@
   {
    "id": "help:440",
    "jp": "諏訪法律事務所",
-   "en": "",
+   "en": "Suwa Law Office",
    "speaker": "",
    "box": "place"
   },
   {
    "id": "help:441",
    "jp": "諏訪法律事務所",
-   "en": "",
+   "en": "Suwa Law Office",
    "speaker": "",
    "box": "place"
   },
@@ -1019,119 +1019,119 @@
   {
    "id": "help:500",
    "jp": "ここまでの記録を\\n上書き保存します。\\nよろしいですか？",
-   "en": "",
+   "en": "Your progress so far will be saved over the old record. Is that all right?",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:501",
    "jp": "ゲームを続けますか？",
-   "en": "",
+   "en": "Continue the game?",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:502",
    "jp": "パヅルの中断データを\\n保存しますか？",
-   "en": "",
+   "en": "Save the unfinished puzzle?",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:503",
    "jp": "クリアしたパヅルを\\n保存しますか？",
-   "en": "",
+   "en": "Save the solved puzzle?",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:504",
    "jp": "相関図に入れたチェックを\\n保存しますか？",
-   "en": "",
+   "en": "Save the checks you made on the relation chart?",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:505",
    "jp": "設定が変更されました。\\n保存しますか？",
-   "en": "",
+   "en": "The settings have been changed. Save them?",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:506",
    "jp": "データを読めません。\\n電源を切って、カードを\\n差し込み直して下さい。",
-   "en": "",
+   "en": "The data cannot be read. Turn off the power and reinsert the card.",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:507",
    "jp": "データを保存できません。\\n電源を切って、カードを\\n差し込み直して下さい。",
-   "en": "",
+   "en": "The data cannot be saved. Turn off the power and reinsert the card.",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:508",
    "jp": "バックアップデータが\\n破壊されています。\\n対象データを初期化します。",
-   "en": "",
+   "en": "The backup data is corrupted. The affected data will be reset.",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:509",
    "jp": "ゲームを続けますか？",
-   "en": "",
+   "en": "Continue the game?",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:510",
    "jp": "この場面から\\n捜査を再開しますか？",
-   "en": "",
+   "en": "Resume the investigation from this scene?",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:511",
    "jp": "操作説明を終了しますか？",
-   "en": "",
+   "en": "End the instructions?",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:512",
    "jp": "メニューに捜査記録が\\n追加されました。",
-   "en": "",
+   "en": "The Case Record has been added to the menu.",
    "speaker": "",
    "box": "confirm"
   },
   {
    "id": "help:5000",
    "jp": "ああ……。\\nややこしいことに\\nなってきたな……。",
-   "en": "",
+   "en": "Oh, dear... This is getting complicated...",
    "speaker": "",
    "box": "thought"
   },
   {
    "id": "help:5001",
    "jp": "やれやれ……\\nどうしたものか。",
-   "en": "",
+   "en": "Good grief... What am I to do?",
    "speaker": "",
    "box": "thought"
   },
   {
    "id": "help:5002",
    "jp": "まいったな……。",
-   "en": "",
+   "en": "What a mess...",
    "speaker": "",
    "box": "thought"
   },
   {
    "id": "help:5100",
    "jp": "未入手",
-   "en": "",
+   "en": "Not Yet Obtained",
    "speaker": "",
    "box": "headline"
   }

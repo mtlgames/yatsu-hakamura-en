@@ -4,336 +4,336 @@
   {
    "id": "s07_06_00:0",
    "jp": "――翌朝",
-   "en": "",
+   "en": "-- The next morning.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:3",
    "jp": "ああ、なんてことだ！\\n姉さんが殺されてしまうなんて！",
-   "en": "",
+   "en": "Oh, how could this happen! My sister, murdered!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:5",
    "jp": "姉さんを……あのまま見捨てて\\nこんな場所に隠れてるなんて！",
-   "en": "",
+   "en": "And I just... left her there, and here I am hiding in a place like this!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:6",
    "jp": "できるかぎり手厚く\\n姉さんを弔ってあげたいのに……",
-   "en": "",
+   "en": "I want to give my sister the very best funeral I can...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:7",
    "jp": "犯人が左の小指を噛まれていることを\\n金田一さんに伝えられるのに。",
-   "en": "",
+   "en": "And I could tell Kindaichi-san that the killer was bitten on the left little finger.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:8",
    "jp": "吉蔵たちさえいなければ……",
-   "en": "",
+   "en": "If only it weren't for Kichizo and his men...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:16",
    "jp": "お兄さま……。",
-   "en": "",
+   "en": "Oniisama...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:17",
    "jp": "典ちゃん、どうしてここへ。",
-   "en": "",
+   "en": "Nori-chan, what are you doing here?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:18",
    "jp": "ようやく、ここを探し当てたのよ。",
-   "en": "",
+   "en": "I've found you at last!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:19",
    "jp": "鬼火の淵にいないものだから、\\n典子、どんなに心配したか……",
-   "en": "",
+   "en": "You weren't at the Will-o'-the-Wisp Pool, and Noriko was so, so worried...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:20",
    "jp": "ああ、こっちは大丈夫だよ。\\nでも、姉さんが……",
-   "en": "",
+   "en": "Oh, I'm all right. But my sister...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:21",
    "jp": "お兄さま！　昨日、お姉さまに\\nお会いになって？",
-   "en": "",
+   "en": "Oniisama! Did you see your sister yesterday?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:22",
    "jp": "ああ、会ったよ。姉さんは私の腕に\\n抱かれて息を引き取ったのだ。",
-   "en": "",
+   "en": "Yes, I saw her. My sister breathed her last in my arms.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:23",
    "jp": "ええっ！！",
-   "en": "",
+   "en": "What!?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:24",
    "jp": "でも……でも……\\nお兄さまじゃないのでしょう？",
-   "en": "",
+   "en": "But... but... it wasn't you, was it, Oniisama?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:25",
    "jp": "お兄さまがあんなこと、\\nなすったのじゃないのでしょう？",
-   "en": "",
+   "en": "You didn't do that awful thing, did you, Oniisama?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:26",
    "jp": "何をいうのだ、典子ちゃん！",
-   "en": "",
+   "en": "What are you saying, Noriko-chan!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:27",
    "jp": "なんで姉さんを殺すものか。\\n私は姉さんが好きだったんだ。",
-   "en": "",
+   "en": "Why would I kill my sister? I was so fond of her.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:28",
    "jp": "姉さんを愛していたんだ。\\n姉さんも私をかわいがってくれた。",
-   "en": "",
+   "en": "I loved my sister. And she was so good to me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:29",
    "jp": "その姉さんをなんで私が殺すのだ。",
-   "en": "",
+   "en": "Why would I ever kill her?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:30",
    "jp": "……う、ううっ。",
-   "en": "",
+   "en": "...Ngh, uhh...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:31",
    "jp": "ああ、お兄さま、\\n堪忍して、堪忍してね。",
-   "en": "",
+   "en": "Oh, Oniisama, forgive me. Please, forgive me.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:32",
    "jp": "たとえいっときでもお兄さまを\\n疑うなんて、典子が悪かったわ。",
-   "en": "",
+   "en": "It was bad of Noriko to doubt you, Oniisama, even for a moment.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:33",
    "jp": "典子はお兄さまを\\n信じていたはずなのに。",
-   "en": "",
+   "en": "And Noriko thought she trusted you, Oniisama...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:34",
    "jp": "でも……",
-   "en": "",
+   "en": "But...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:35",
    "jp": "お兄さまがお姉さまを殺すところを\\n見たという人があるもんですから。",
-   "en": "",
+   "en": "It's only that someone says he saw you kill your sister, Oniisama.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:36",
    "jp": "吉蔵だろう。あいつがそんなふうに\\n言い触らすのも無理はない。",
-   "en": "",
+   "en": "Kichizo, I suppose. I can't blame him for spreading that story.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:37",
    "jp": "あいつは、私が姉さんの死体を\\n抱いているのを見たのだから……。",
-   "en": "",
+   "en": "After all, he saw me holding my sister's body...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:38",
    "jp": "しかし、典ちゃん！",
-   "en": "",
+   "en": "But, Nori-chan!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:39",
    "jp": "警察は何をしているのだ。\\nどうして救いに来てくれないんだ。",
-   "en": "",
+   "en": "What are the police doing? Why don't they come and rescue me?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:40",
    "jp": "それがいけないのよ、お兄さま。\\n春代姉さまのことがあったので、",
-   "en": "",
+   "en": "That's just the trouble, Oniisama. What happened to Cousin Haruyo",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:41",
    "jp": "火に油を注いだように村の人たち、\\nいよいよ手がつけられなくなって、",
-   "en": "",
+   "en": "only added fuel to the fire, and now there's no stopping the villagers,",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:42",
    "jp": "お兄さまのことは自分たちで\\n始末するって、人垣を作って、",
-   "en": "",
+   "en": "and they say they'll deal with you themselves, Oniisama, and they've made a human wall,",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:43",
    "jp": "木霊の辻からこっち、\\nお巡りさんを通さないんです。",
-   "en": "",
+   "en": "and they won't let the policemen past the Crossroads of Echoes.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:44",
    "jp": "なんだって、それじゃ\\n絶望的じゃないか！",
-   "en": "",
+   "en": "What? But then... then it's hopeless!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:45",
    "jp": "でもね、お兄さま、こんなこと\\nいつまでも続きゃしないわ。",
-   "en": "",
+   "en": "But you know, Oniisama, this can't go on forever.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:46",
    "jp": "警察だって放っておくはずもなし、\\n金田一さんだっているじゃない。",
-   "en": "",
+   "en": "The police won't just leave it alone, and there's Kindaichi-san too, isn't there?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:47",
    "jp": "そうだ。金田一さんがいる……",
-   "en": "",
+   "en": "That's right. There's Kindaichi-san...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:48",
    "jp": "だから、もう少しの辛抱よ。\\nお兄さま、しっかりして。",
-   "en": "",
+   "en": "So it's only a little longer. Be strong, Oniisama.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:50",
    "jp": "ありがとう、典ちゃん。\\nきみがそういうなら、がんばるよ。",
-   "en": "",
+   "en": "Thank you, Nori-chan. If you say so, I'll do my best.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:51",
    "jp": "ええ。お兄さま、大丈夫よ。\\nお兄さまには典子がついてるわ。",
-   "en": "",
+   "en": "Yes. It'll be all right, Oniisama. You've got Noriko with you.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:52",
    "jp": "本当にありがとう。\\nきみがいてくれてよかった。",
-   "en": "",
+   "en": "Thank you, truly. I'm so glad you're here.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:53",
    "jp": "ひとりでここに隠れて、おびえていたら\\n耐えられなかったかも知れない。",
-   "en": "",
+   "en": "If I'd been hiding here all alone and frightened, I might not have been able to bear it.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:54",
    "jp": "きみが来てくれるおかげで\\nどうにか、がんばれそうだ。",
-   "en": "",
+   "en": "Because you come to see me, I think I can hold on somehow.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:55",
    "jp": "うれしいわ、お兄さま。",
-   "en": "",
+   "en": "I'm so happy, Oniisama!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:56",
    "jp": "典ちゃん……\\n私の味方はきみだけだ。",
-   "en": "",
+   "en": "Nori-chan... You're the only one on my side.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:60",
    "jp": "ええ、ええ。いつまでもあたしは\\nお兄さまの味方よ。",
-   "en": "",
+   "en": "Yes, yes! I'll be on your side forever and ever, Oniisama.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:62",
    "jp": "典ちゃん……。",
-   "en": "",
+   "en": "Nori-chan...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -347,35 +347,35 @@
   {
    "id": "s07_06_00:64",
    "jp": "ありがとう……。",
-   "en": "",
+   "en": "Thank you...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:65",
    "jp": "典子がしたくてしてるのに、\\nありがとうなんておかしいわ。",
-   "en": "",
+   "en": "Noriko's doing it because she wants to, so it's funny to thank her!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:66",
    "jp": "そうかな……。",
-   "en": "",
+   "en": "Is it...?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:67",
    "jp": "そうよ。",
-   "en": "",
+   "en": "It is!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s07_06_00:69",
    "jp": "昭和二十×年七月三十日\\n八つ墓村・田治見家",
-   "en": "",
+   "en": "July 30, 194X. Eight Graves, the Tajimi house.",
    "speaker": "",
    "box": "dialog"
   }

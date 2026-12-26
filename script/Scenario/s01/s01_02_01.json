@@ -4,21 +4,21 @@
   {
    "id": "s01_02_01:2",
    "jp": "文章だけでなく、封筒も便箋も\\nどすぐろい不気味な色で。",
-   "en": "",
+   "en": "It isn't only the words. The envelope and the paper are a sinister, blackish color, too.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:3",
    "jp": "しかも便所の落とし紙のような\\n粗悪な紙ですね。",
-   "en": "",
+   "en": "And it's coarse paper, the sort you'd find in a privy.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:4",
    "jp": "今のぼくにわかるのは\\nそれだけです。",
-   "en": "",
+   "en": "That's all I can tell you for now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -32,140 +32,140 @@
   {
    "id": "s01_02_01:6",
    "jp": "お待たせしました。",
-   "en": "",
+   "en": "Thank you for waiting.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:9",
    "jp": "井川さん、こちらがお話しした\\n鶴子さんの息子さんの辰弥くんです。",
-   "en": "",
+   "en": "Ikawa-san, this is Tatsuya-kun, Tsuruko-san's son. The one I told you about.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:15",
    "jp": "辰弥さんの実の祖父…",
-   "en": "",
+   "en": "Tatsuya-san's own grandfather...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:16",
    "jp": "この場に[x9]同席[/x]できれば、辰弥さんの\\n真贋を見極める手がかりを",
-   "en": "",
+   "en": "Perhaps by [x9]sitting in[/x] on Tatsuya-san's meeting I could find some clue",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:17",
    "jp": "見つけられるかも知れない…",
-   "en": "",
+   "en": "as to whether he really is who he says he is...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:18",
    "jp": "「同席」を申し出るべきか否か。",
-   "en": "",
+   "en": "Should I ask about \"Sitting in\" or shouldn't I?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:19",
    "jp": "判断に困ったら、\\n「推理」してみるもいいかもしれん。",
-   "en": "",
+   "en": "When I can't decide, it might be a good idea to try \"Deduction\".",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:20",
    "jp": "僕の勘では、今の内に申し出た方が\\n良い気もするが……",
-   "en": "",
+   "en": "My hunch is that I'd do better to ask now, while I can...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:21",
    "jp": "そうそう。下画面にある、\\n心電図のような線が",
-   "en": "",
+   "en": "Ah, yes. That line on the lower screen, the one like an electrocardiogram,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:22",
    "jp": "僕の勘を示している。",
-   "en": "",
+   "en": "shows what my hunches are telling me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:23",
    "jp": "普段は白い線が流れているが、\\n重要語を投げた方が良さそうな場合は",
-   "en": "",
+   "en": "Normally it's a white line, but when it seems a good time to throw a key phrase,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:24",
    "jp": "色が変化するぞ。\\nそう今のようにね。",
-   "en": "",
+   "en": "it changes color. Yes, just like now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:25",
    "jp": "ゴホッ、ゴホッ……",
-   "en": "",
+   "en": "Cough... cough...",
    "speaker": "井川丑松",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:26",
    "jp": "痰が絡んだような嫌な音の咳だ。\\n[x9]喘息[/x]でも患ってるんだろうか。",
-   "en": "",
+   "en": "That's a nasty cough, thick with phlegm. I wonder if he suffers from [x9]asthma[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:27",
    "jp": "金田一先生、金田一先生！",
-   "en": "",
+   "en": "Kindaichi-sensei! Kindaichi-sensei!",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:28",
    "jp": "小声で諏訪弁護士が呼んでいる。\\nなにごとだろう？",
-   "en": "",
+   "en": "Suwa-san, the lawyer, is calling me in a whisper. What could it be?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:29",
    "jp": "先生も席を外してください。",
-   "en": "",
+   "en": "Please leave the room too, Sensei.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:30",
    "jp": "おっと、イカンイカン。\\nこれは初めての肉親の対面だったな。",
-   "en": "",
+   "en": "Whoops, how careless of me. This is their very first meeting, grandfather and grandson.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:31",
    "jp": "では、ぼくもちょっと中座します。",
-   "en": "",
+   "en": "Well then, I'll step out for a moment, too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:36",
    "jp": "あ、あの……",
-   "en": "",
+   "en": "U-Um...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -179,105 +179,105 @@
   {
    "id": "s01_02_01:39",
    "jp": "お祖父さん。",
-   "en": "",
+   "en": "Grandfather.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:40",
    "jp": "……辰弥……辰弥なのか。",
-   "en": "",
+   "en": "...Tatsuya... Is it you, Tatsuya?",
    "speaker": "井川丑松",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:41",
    "jp": "私の生まれた村は\\n八つ墓村というのですか？",
-   "en": "",
+   "en": "Is the village where I was born called Eight Graves?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:42",
    "jp": "う……む……",
-   "en": "",
+   "en": "Y... Yes...",
    "speaker": "井川丑松",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:43",
    "jp": "では、お祖父さんに見てもらいたい\\n手紙があるのです。",
-   "en": "",
+   "en": "Then there's a letter I'd like you to look at, Grandfather.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:46",
    "jp": "む……なんじゃ、これは……",
-   "en": "",
+   "en": "Hm... What's this, now...?",
    "speaker": "井川丑松",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:47",
    "jp": "この手紙に八つ墓村と……",
-   "en": "",
+   "en": "In this letter, it says Eight Graves...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:48",
    "jp": "ぐっ……！",
-   "en": "",
+   "en": "Ngh...!",
    "speaker": "井川丑松",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:49",
    "jp": "あっ！　お祖父さん。\\nどうしたのですか？",
-   "en": "",
+   "en": "Ah! Grandfather, what's the matter?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:50",
    "jp": "辰弥……水を……水を……",
-   "en": "",
+   "en": "Tatsuya... Water... Water...",
    "speaker": "井川丑松",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:51",
    "jp": "お祖父さん、どうしたのです。\\n気分でも悪いのですか！？",
-   "en": "",
+   "en": "Grandfather, what's wrong? Are you feeling ill!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:52",
    "jp": "うっ……ぐっ！",
-   "en": "",
+   "en": "Urk... Ngh!",
    "speaker": "井川丑松",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:55",
    "jp": "この二人……\\n似ているような似ていないような……",
-   "en": "",
+   "en": "These two... They look alike, and then again they don't...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:63",
    "jp": "相当、具合が悪いらしい。\\n会話になっていない。",
-   "en": "",
+   "en": "He seems to be in a very bad way. He can't hold a conversation.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:70",
    "jp": "ぐっ……！　ぐぁあああぁ……！",
-   "en": "",
+   "en": "Ngh...! Gyaaaaah...!",
    "speaker": "井川丑松",
    "box": "dialog"
   },
@@ -291,504 +291,504 @@
   {
    "id": "s01_02_01:72",
    "jp": "あっ！　お祖父さん！\\nどうしたのですか！？",
-   "en": "",
+   "en": "Ah! Grandfather! What's the matter!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:76",
    "jp": "あっ！　そう言えば……辰弥さん、\\n日東ビルへはどうやって来ましたか？",
-   "en": "",
+   "en": "Ah! That reminds me... Tatsuya-san, how did you get here to the Nitto Building?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:77",
    "jp": "はい。職場が近くなので上司に頼んで\\nひまをもらってきました。",
-   "en": "",
+   "en": "Well, I work nearby, so I asked my boss to let me have some time off.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:78",
    "jp": "……それが、何か？",
-   "en": "",
+   "en": "...Does it matter?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:79",
    "jp": "いや……\\nあまり関係なかったようです。",
-   "en": "",
+   "en": "No... It doesn't seem to have much to do with it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:80",
    "jp": "話を続けてください。",
-   "en": "",
+   "en": "Please, do go on.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:96",
    "jp": "金田一先生！\\n遠慮してください。",
-   "en": "",
+   "en": "Kindaichi-sensei! Please, show some restraint.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:97",
    "jp": "あ、いや、どうもすみません……",
-   "en": "",
+   "en": "Oh, um, I'm terribly sorry...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:99",
    "jp": "実はね、辰弥さん。",
-   "en": "",
+   "en": "The truth is, Tatsuya-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:101",
    "jp": "そもそもぼくは野村荘吉さんから\\n別の事件を依頼され、それを断ったら、",
-   "en": "",
+   "en": "To begin with, Sokichi Nomura-san wanted to hire me for a different case. When I turned it down,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:102",
    "jp": "こちらの仕事を是非にと頼まれた。",
-   "en": "",
+   "en": "he begged me to take on this job instead.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:103",
    "jp": "最初はまったく興味がなかったんだが\\nあなたに出会ってから、",
-   "en": "",
+   "en": "At first, it didn't interest me in the least. But since I met you,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:104",
    "jp": "あなたの運命と言うものに\\n興味がわいてきた。",
-   "en": "",
+   "en": "I've begun to wonder what fate has in store for you.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:105",
    "jp": "何かあなたの力になれないものかと\\nそう、考えているのですよ。",
-   "en": "",
+   "en": "I've been wondering whether there isn't some way I could help you, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:106",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:140",
    "jp": "辰弥さん、さきほど聞き忘れましたが、\\n一ついいですか？",
-   "en": "",
+   "en": "Tatsuya-san, there's something I forgot to ask you earlier. May I?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:141",
    "jp": "はい。何でしょう？",
-   "en": "",
+   "en": "Yes. What is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:142",
    "jp": "あなたの養父に当たる\\n寺田虎造さんはどんな方でした？",
-   "en": "",
+   "en": "What sort of man was your stepfather, Torazo Terada-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:143",
    "jp": "血のつながりはありませんが、\\n私にはよくしてくれました。",
-   "en": "",
+   "en": "We weren't related by blood, but he was good to me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:144",
    "jp": "小さいときは\\n本当に父だと思ってました。",
-   "en": "",
+   "en": "When I was small, I truly believed he was my father.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:145",
    "jp": "学校を卒業した後、父と衝突して\\n家を出たのが悔やまれます。",
-   "en": "",
+   "en": "After I left school, we quarreled and I moved out. I regret that now.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:175",
    "jp": "あ、あの……蒸し返すようで\\n悪いのですが、",
-   "en": "",
+   "en": "U-Um... I'm sorry to bring this up again, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:176",
    "jp": "辰弥さんのお母さんの\\n発作というのは？",
-   "en": "",
+   "en": "Tatsuya-san, what were these attacks your mother had?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:177",
    "jp": "母は、夜中などに突然、\\n激しい[x9]発作[/x]を起こしていたのですが……",
-   "en": "",
+   "en": "My mother would have violent [x9]attacks[/x], all of a sudden, often in the middle of the night...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:178",
    "jp": "恐怖に引きつった顔で早口に\\nわけのわからぬことをしゃべったり、",
-   "en": "",
+   "en": "Her face would be stiff with terror, and she'd babble things that made no sense...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:179",
    "jp": "枕に突っ伏して泣き続けたり……",
-   "en": "",
+   "en": "...or bury her face in her pillow and cry on and on...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:180",
    "jp": "そんなときは母の名を呼んでも\\n体をゆさぶってもダメでした。",
-   "en": "",
+   "en": "At times like that, it was no use calling her name or shaking her.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:181",
    "jp": "や、これは失敬。今あなたが\\n震えているのとは関係なさそうですな。",
-   "en": "",
+   "en": "Oh, I beg your pardon. That doesn't seem to be why you're trembling now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:182",
    "jp": "……恐ろしいのです。",
-   "en": "",
+   "en": "...I'm frightened.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:183",
    "jp": "実は……私の会社や、寄宿先へ\\n謎の人物が現れるようになったのです。",
-   "en": "",
+   "en": "To tell the truth... a mysterious man began turning up at my company, and at the place where I'm staying.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:184",
    "jp": "合トンビの襟を立て、黒眼鏡をかけ\\n帽子を目深にかぶった気味悪い男です。",
-   "en": "",
+   "en": "A sinister man in an Inverness cape with the collar up, dark glasses, and a hat pulled down low.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:185",
    "jp": "そしてついに、こんな手紙が……",
-   "en": "",
+   "en": "And then, in the end, this letter came...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:192",
    "jp": "なるほど……そうですか。",
-   "en": "",
+   "en": "I see... So that's how it was.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:194",
    "jp": "や、これは失敬。\\nどうしても気になったもので。",
-   "en": "",
+   "en": "Oh, I do beg your pardon. It was bothering me, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:195",
    "jp": "話を続けましょう。",
-   "en": "",
+   "en": "Let's go on.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:216",
    "jp": "ぼくには、お構いなく……",
-   "en": "",
+   "en": "Please, don't mind me...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:239",
    "jp": "ところで辰弥さん。\\nタジミとはどの様な字を書くんです？",
-   "en": "",
+   "en": "By the way, Tatsuya-san, how is \"Tajimi\" written?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:240",
    "jp": "「田んぼの田」に「治めるの治」\\n「見るの見」で[x9]田治見[/x]です。",
-   "en": "",
+   "en": "The first character is \"rice field\", the second is \"govern\" and the third is \"see\": [x9]Tajimi[/x].",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:241",
    "jp": "しかし、それが何か？",
-   "en": "",
+   "en": "But why do you ask?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:242",
    "jp": "あ、いや、特には……\\n気にしないでください。",
-   "en": "",
+   "en": "Oh, um, no particular reason... Please don't mind me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:247",
    "jp": "要蔵さん……",
-   "en": "",
+   "en": "Yozo-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:248",
    "jp": "あなたのほんとうのお父さんは\\nもう亡くなっているようだが……",
-   "en": "",
+   "en": "I understand your real father has passed away, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:249",
    "jp": "父が死に、母が出ていった家に\\n私がいまさら帰ったところで……",
-   "en": "",
+   "en": "My father is dead, and my mother walked out of that house. If I go back there now...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:250",
    "jp": "歓迎されないのは、よくわかってます。",
-   "en": "",
+   "en": "I know very well that I won't be welcome.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:251",
    "jp": "そんなことはないでしょう。",
-   "en": "",
+   "en": "Oh, I don't think that's so.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:252",
    "jp": "現にあなたの大伯母さんたちは\\nこうやって探しているわけだから。",
-   "en": "",
+   "en": "After all, your great-aunts have gone to all this trouble to look for you.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:270",
    "jp": "要蔵さんの事について、\\n丑松さんに聞かなくて良いのですか？",
-   "en": "",
+   "en": "Shouldn't you ask Ushimatsu-san about Yozo-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:273",
    "jp": "お祖父さん、私の父、要蔵の事を\\n教えていただけませんか？",
-   "en": "",
+   "en": "Grandfather, could you tell me about my father, Yozo?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:274",
    "jp": "ゴホッ、ゴホッ……ウグッ！",
-   "en": "",
+   "en": "Cough... cough... Urgh!",
    "speaker": "井川丑松",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:275",
    "jp": "だ、大丈夫ですかっ！",
-   "en": "",
+   "en": "A-Are you all right!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:276",
    "jp": "会話することが難しいそうだ。",
-   "en": "",
+   "en": "It seems hard for him to talk.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:278",
    "jp": "辰弥さん。丑松さんは喘息が\\nひどいようですし、",
-   "en": "",
+   "en": "Tatsuya-san, Ushimatsu-san's asthma seems to be very bad,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:279",
    "jp": "せっかくの対面ですが、\\n休ませた方がよろしいのでは？",
-   "en": "",
+   "en": "I know you've only just met, but wouldn't it be better to let him rest?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:280",
    "jp": "そうですね……。",
-   "en": "",
+   "en": "I suppose so...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:281",
    "jp": "お祖父さん。とりあえず、\\nソファで横になってはいかがです？",
-   "en": "",
+   "en": "Grandfather, why don't you lie down on the sofa for now?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:282",
    "jp": "わたしの……ゴホッ……ことなら、\\nおかまいなく……ガハッゴホッ。",
-   "en": "",
+   "en": "Please... cough... don't trouble yourselves... over me... Hack... cough...",
    "speaker": "井川丑松",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:283",
    "jp": "無理はしない方がいいですよ。",
-   "en": "",
+   "en": "You really shouldn't push yourself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:284",
    "jp": "大丈夫です、本当に。\\nゴホッゴホッ！",
-   "en": "",
+   "en": "I'm all right, truly I am. Cough... cough...!",
    "speaker": "井川丑松",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:285",
    "jp": "相当悪いらしい……\\nやはり[x9]喘息[/x]のようだが。",
-   "en": "",
+   "en": "He seems to be in a very bad way... It does look like [x9]asthma[/x], though.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:288",
    "jp": "たしかに[x9]喘息[/x]がひどいですね。",
-   "en": "",
+   "en": "Yes, his [x9]asthma[/x] is terrible, isn't it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:289",
    "jp": "お祖父さん。とりあえず、\\nソファで横になって下さい。",
-   "en": "",
+   "en": "Grandfather, please, lie down on the sofa for now.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:290",
    "jp": "ゴホッゴホッゲガッ！",
-   "en": "",
+   "en": "Cough... cough... Hack!",
    "speaker": "井川丑松",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:291",
    "jp": "しかし、この症状、\\n喘息にしてはひどい気もするが……",
-   "en": "",
+   "en": "Still, these symptoms seem awfully severe for asthma...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:292",
    "jp": "申し訳ありませんが、この場に同席して\\nよろしいでしょうか？",
-   "en": "",
+   "en": "I'm very sorry to ask, but would you mind my sitting in on this?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:293",
    "jp": "金田一先生！\\n何をおっしゃっているんです。",
-   "en": "",
+   "en": "Kindaichi-sensei! What are you saying?",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:294",
    "jp": "あ、いえ、私は構いませんが……",
-   "en": "",
+   "en": "Oh, no, I don't mind, but...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:297",
    "jp": "ありがとうございます。\\n気配は消しておきますので。",
-   "en": "",
+   "en": "Thank you very much. You won't even know I'm here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:303",
    "jp": "こんな非常時に何を言っているんです！",
-   "en": "",
+   "en": "How can you talk about that in an emergency like this!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:304",
    "jp": "こ、これは失礼……",
-   "en": "",
+   "en": "I-I beg your pardon...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:307",
    "jp": "最初はまったく興味がなかったんだ……",
-   "en": "",
+   "en": "At first, it didn't interest me in the least...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:310",
    "jp": "寺田虎造さんはどんな方ですか？",
-   "en": "",
+   "en": "What sort of man is Torazo Terada-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:317",
    "jp": "[x9]発作[/x]については、また後で\\n聞くとしよう。",
-   "en": "",
+   "en": "I'll ask about the [x9]attacks[/x] again later.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

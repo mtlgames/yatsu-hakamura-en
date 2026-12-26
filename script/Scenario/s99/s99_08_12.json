@@ -4,49 +4,49 @@
   {
    "id": "s99_08_12:2",
    "jp": "犯人は実に巧妙でした。",
-   "en": "",
+   "en": "The killer was extremely clever.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_12:3",
    "jp": "井川丑松、田治見久弥、洪禅、梅幸尼。\\nこの四人が順に毒殺され、",
-   "en": "",
+   "en": "Ushimatsu Ikawa, Hisaya Tajimi, Kozen, Sister Baiko. All four were poisoned, one after another.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_12:4",
    "jp": "しかも毒を混入する機会は\\n多くの人間に存在しました。",
-   "en": "",
+   "en": "What's more, a great many people had the chance to slip in the poison.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_12:5",
    "jp": "多くの人間がいるのに、\\nなぜ私を犯人と思ったのかしら？",
-   "en": "",
+   "en": "If there were so many people, I wonder why you decided the killer was me?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_08_12:6",
    "jp": "巧妙な犯人が犯した過ちが、\\nぼくにヒントを与えてくれましてね。",
-   "en": "",
+   "en": "Clever as the killer was, there was one mistake, and that gave me a hint.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_12:7",
    "jp": "過ち？　なにかしら？",
-   "en": "",
+   "en": "A mistake? Whatever could that be?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_08_12:8",
    "jp": "四人目の犠牲者、梅幸尼の現場に\\n[x9]久野先生のメモ[/x]がありましたね。",
-   "en": "",
+   "en": "Where the fourth victim, Sister Baiko, was found, there was [x9]Dr. Kuno's memo[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

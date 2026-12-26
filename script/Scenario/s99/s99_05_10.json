@@ -4,56 +4,56 @@
   {
    "id": "s99_05_10:6",
    "jp": "姉さん、どうしました？",
-   "en": "",
+   "en": "Sister, what's wrong?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_05_10:7",
    "jp": "お兄さま、さっきからお姉さまの\\n様子がへんなの。",
-   "en": "",
+   "en": "Oniisama, your sister's been acting strange for a while now.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s99_05_10:8",
    "jp": "お体がすごく熱くて、\\nうわごとみたいなこと言うの。",
-   "en": "",
+   "en": "She's burning hot, and she keeps talking as if she's delirious.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s99_05_10:15",
    "jp": "姉さん、大丈夫ですか？\\nしっかりしてください。",
-   "en": "",
+   "en": "Sister, are you all right? Please, stay with me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_05_10:16",
    "jp": "辰弥さん……怖い……\\nわたし、怖いわ。",
-   "en": "",
+   "en": "Tatsuya-san... I'm scared... I'm so scared.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s99_05_10:18",
    "jp": "やっぱり、そうだわ。\\nきっとそれにちがいないんだわ。",
-   "en": "",
+   "en": "I knew it. That's what it was. I'm sure that's what it must have been.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s99_05_10:19",
    "jp": "姉さん、どうしたんです。\\n何がそうなんです？",
-   "en": "",
+   "en": "Sister, what's the matter? What are you so sure of?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_05_10:20",
    "jp": "恐ろしい毒で……\\n[x9]伯母さまがお父さまを[/x]……",
-   "en": "",
+   "en": "With a terrible poison... [x9]My aunts... Father...[/x]",
    "speaker": "田治見春代",
    "box": "dialog"
   }

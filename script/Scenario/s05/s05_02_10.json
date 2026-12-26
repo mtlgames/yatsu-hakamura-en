@@ -4,847 +4,847 @@
   {
    "id": "s05_02_10:4",
    "jp": "久野医師の診療所はここです。",
-   "en": "",
+   "en": "This is Dr. Kuno's clinic, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:5",
    "jp": "や、どうも。",
-   "en": "",
+   "en": "Ah, thank you.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:9",
    "jp": "あの、どちらさまですか？",
-   "en": "",
+   "en": "Um, may I ask who you are?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:10",
    "jp": "ああ、奥さん、警察の者だが\\n久野先生はいますか？",
-   "en": "",
+   "en": "Ah, ma'am, I'm with the police. Is Dr. Kuno in?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:11",
    "jp": "主人なら、昨夜から気分が悪いと\\n離れで寝ていますが……",
-   "en": "",
+   "en": "My husband said he felt unwell last night. He's been in bed in the annex ever since...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:12",
    "jp": "起こして参りましょうか？",
-   "en": "",
+   "en": "Shall I go and wake him?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:13",
    "jp": "おねがいします。",
-   "en": "",
+   "en": "If you would, please.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:15",
    "jp": "金田一先生、やっぱり久野先生が\\n今回の事件の犯人なんですか？",
-   "en": "",
+   "en": "Kindaichi-sensei, is Dr. Kuno the killer in this case after all?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:16",
    "jp": "さあ、まだわかりません。",
-   "en": "",
+   "en": "Well, I can't say yet.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:17",
    "jp": "久野先生はかんたんに毒も手に入るし、\\n殺された東屋の久弥さんの主治医だ。",
-   "en": "",
+   "en": "Dr. Kuno can get poison easily. He was Hisaya-san's own doctor at the House of the East.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:18",
    "jp": "おまけに梅幸尼殺しの現場に残された\\n殺害計画も書いてたんですよ。",
-   "en": "",
+   "en": "On top of that, he wrote the murder plan that was left where Sister Baiko was killed.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:19",
    "jp": "もう久野で決まりじゃないですかね？",
-   "en": "",
+   "en": "Doesn't that settle it, sir? It's got to be Kuno.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:21",
    "jp": "あ、あの……",
-   "en": "",
+   "en": "Um, excuse me...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:22",
    "jp": "なにやってるんですか。\\n早く連れてきなさい。",
-   "en": "",
+   "en": "What are you doing? Bring him here, and be quick about it.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:23",
    "jp": "あの……それが……離れに\\n主人がいないんです。",
-   "en": "",
+   "en": "Um... The thing is... my husband isn't in the annex.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:24",
    "jp": "なんだって！？",
-   "en": "",
+   "en": "What!?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:25",
    "jp": "他の部屋には？",
-   "en": "",
+   "en": "What about the other rooms?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:26",
    "jp": "おりません。\\n家中、どこにもいないんです。",
-   "en": "",
+   "en": "No. He isn't anywhere in the house.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:27",
    "jp": "往診の予定は？",
-   "en": "",
+   "en": "Did he have any house calls to make?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:28",
    "jp": "聞いておりません。",
-   "en": "",
+   "en": "None that he told me of.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:29",
    "jp": "それどころか、うちにある\\n現金がぜんぶ無くなっているんです。",
-   "en": "",
+   "en": "And that's not all. Every bit of cash we had in the house is gone.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:30",
    "jp": "金田一先生、これはもしや……",
-   "en": "",
+   "en": "Kindaichi-sensei, you don't suppose...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:31",
    "jp": "われわれの動きに気づいて\\nどこかへ逃げたんじゃ？",
-   "en": "",
+   "en": "he got wind of what we were doing and ran off somewhere?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:32",
    "jp": "奥さん、離れへ案内してください。",
-   "en": "",
+   "en": "Ma'am, please show us to the annex.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:33",
    "jp": "は、はいっ！",
-   "en": "",
+   "en": "Y-Yes, of course!",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:39",
    "jp": "主人の寝ていた離れは、ここです。",
-   "en": "",
+   "en": "This is the annex where my husband was sleeping.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:42",
    "jp": "本棚には大量の[x9]蔵書[/x]が並んでいる。\\nかなりの読書家のようだ。",
-   "en": "",
+   "en": "Shelves lined with a huge [x9]book collection[/x]. He must be quite a reader.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:43",
    "jp": "部屋の中央には[x9]布団[/x]が\\nきれいに敷かれたままだ。",
-   "en": "",
+   "en": "In the middle of the room, the [x9]bedding[/x] is still neatly laid out.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:44",
    "jp": "あとは小さな[x9]文机[/x]が一つあるきりだな。\\nここで書き物をするのだろう。",
-   "en": "",
+   "en": "Other than that, there's just one small [x9]writing desk[/x]. I suppose this is where he does his writing.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:45",
    "jp": "なにか残された手がかりはないか？",
-   "en": "",
+   "en": "Did he leave any clues behind?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:49",
    "jp": "金田一先生、お待ちしてました。",
-   "en": "",
+   "en": "Kindaichi-sensei, I've been waiting for you.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:50",
    "jp": "現場はさきほどまでの状態で\\n保持してあります。",
-   "en": "",
+   "en": "We've kept the scene just as it was, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:54",
    "jp": "金田一先生、もうそろそろ\\n日が暮れますね。",
-   "en": "",
+   "en": "Kindaichi-sensei, it'll be getting dark before long.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:55",
    "jp": "現場は保持してありますが\\n今日の捜査は、これが最後ですよ。",
-   "en": "",
+   "en": "We've kept the scene as it was, but this is your last chance to look around today, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:56",
    "jp": "意外ともたついてしまった様だ。\\nここは、急いで調べないと。",
-   "en": "",
+   "en": "I seem to have dawdled more than I thought. I'd better hurry and look around.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:57",
    "jp": "磯川警部の方も気になるな……\\nいまから[x9]濃茶の尼寺へ[/x]行ってきます。",
-   "en": "",
+   "en": "I'm wondering about Inspector Isokawa, too... I'm going [x9]to the hermitage[/x] of the Koicha nun now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:58",
    "jp": "こちらはもうよろしいのでしょうか？",
-   "en": "",
+   "en": "Then you have finished here, have you?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:59",
    "jp": "あちらを調べたら、また戻ってきます。\\nそれまで現場を保持してください。",
-   "en": "",
+   "en": "I'll be back once I've looked around over there. Please keep the scene as it is until then.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:60",
    "jp": "わかりました。",
-   "en": "",
+   "en": "Yes, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:61",
    "jp": "それでは。",
-   "en": "",
+   "en": "I'll be off, then.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:63",
    "jp": "ぼくはちょっと[x9]久野医師宅へ[/x]\\n行ってみます。",
-   "en": "",
+   "en": "I'm just going [x9]to Dr. Kuno's house[/x] for a bit.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:64",
    "jp": "なにをおっしゃってるのですか。\\nここがそうなのですが……",
-   "en": "",
+   "en": "Whatever do you mean? This is Dr. Kuno's house...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:65",
    "jp": "しっかりしてください、\\n金田一先生……。",
-   "en": "",
+   "en": "Please pull yourself together, Kindaichi-sensei...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:66",
    "jp": "かなりの量の蔵書ですね。\\nりっぱなコレクションだ。",
-   "en": "",
+   "en": "That's quite a number of books. A splendid collection.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:67",
    "jp": "ご主人はよほど探偵小説が\\nお好きなようですね。",
-   "en": "",
+   "en": "Your husband must be very fond of detective novels.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:68",
    "jp": "……お恥ずかしい。\\nいい歳をして探偵小説に夢中だなんて。",
-   "en": "",
+   "en": "...It's mortifying. A man of his age, so wild about detective novels.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:69",
    "jp": "いくら言ってもきかないので\\nほとほと困っております。",
-   "en": "",
+   "en": "No matter how often I tell him, he won't listen. I really am at my wits' end.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:70",
    "jp": "探偵小説ですって？",
-   "en": "",
+   "en": "Detective novels, did you say?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:71",
    "jp": "そりゃあ、人がたくさん\\n殺されたりする話でしょう？",
-   "en": "",
+   "en": "Those are the stories where people get killed by the dozen, aren't they?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:72",
    "jp": "先生、これはますます\\nあやしくないですか？",
-   "en": "",
+   "en": "Sensei, doesn't this look more and more suspicious?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:73",
    "jp": "そうとばかりは限らないでしょう。",
-   "en": "",
+   "en": "That doesn't necessarily follow.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:74",
    "jp": "しかし、今回の一連の事件、なにやら\\n探偵小説めいて思えるんですがね。",
-   "en": "",
+   "en": "But this whole string of murders does feel a bit like a detective novel to me, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:75",
    "jp": "空想で済んでいるうちは\\n案外と実行にうつさないものです。",
-   "en": "",
+   "en": "As long as people can make do with imagining it, they seldom put it into practice.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:76",
    "jp": "そういうものですかね？",
-   "en": "",
+   "en": "Is that how it works, sir?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:77",
    "jp": "若い頃、たくさん読んだこのぼくが\\n言うのだから、まちがいありませんよ。",
-   "en": "",
+   "en": "I read plenty of them myself when I was young, so you can take my word for it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:78",
    "jp": "布団はきちんとしていますね。\\nこれは昨夜と同じですか？",
-   "en": "",
+   "en": "The bedding is very neat. Is this how it was last night?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:79",
    "jp": "ええ、敷いたときのままです。",
-   "en": "",
+   "en": "Yes, it's just as it was when I laid it out.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:80",
    "jp": "寝床に入った様子すら無い……か。\\n離れにひっこんだ時刻は？",
-   "en": "",
+   "en": "No sign that he even got into bed... What time did he retire to the annex?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:81",
    "jp": "九時半ごろだったと思います。",
-   "en": "",
+   "en": "Around 9:30, I believe.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:82",
    "jp": "おや、これは……",
-   "en": "",
+   "en": "Hello, what's this...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:84",
    "jp": "金田一先生、どうしました？",
-   "en": "",
+   "en": "Kindaichi-sensei, what is it?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:85",
    "jp": "いや、ちょっと気になるモノが……\\nなんだ、この紙切れは？",
-   "en": "",
+   "en": "Well, something caught my eye... What's this scrap of paper?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:86",
    "jp": "ややっ、これは！",
-   "en": "",
+   "en": "Oh my, this is...!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:87",
    "jp": "金田一先生？",
-   "en": "",
+   "en": "Kindaichi-sensei?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:89",
    "jp": "どうやら久野先生の\\n書き置きのようです。",
-   "en": "",
+   "en": "It seems to be a note that Dr. Kuno left behind.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:90",
    "jp": "ええっ！",
-   "en": "",
+   "en": "What!",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:91",
    "jp": "それで、なんと\\n書いてあったのですか？",
-   "en": "",
+   "en": "And what does it say, sir?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:94",
    "jp": "当分、姿を隠すが、自分は絶対に\\n潔白であるから心配しないように……",
-   "en": "",
+   "en": "That he's going into hiding for a while, but he's absolutely innocent, so don't worry...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:95",
    "jp": "…と、まあ、そのようなことが\\nつらつらと書かれていますね。",
-   "en": "",
+   "en": "...Well, that's the sort of thing. It goes on and on.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:96",
    "jp": "どうやら久野先生は失踪したと見て\\nよさそうですね。",
-   "en": "",
+   "en": "I think we can take it that Dr. Kuno has disappeared.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:97",
    "jp": "文机にはなにか入ってませんかね？",
-   "en": "",
+   "en": "Is there anything in the writing desk, I wonder?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:98",
    "jp": "特別なものは入っておりませんわ。",
-   "en": "",
+   "en": "There is nothing special in it.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:99",
    "jp": "例の[x9]ポケット日記[/x]や、メモを書いた\\n万年筆でも入ってりゃいいんですが……",
-   "en": "",
+   "en": "If only it held that [x9]pocket diary[/x], or the fountain pen he wrote the memo with...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:100",
    "jp": "奥さんは、昨年、銀行からもらった\\nポケット日記についてご存知ですか？",
-   "en": "",
+   "en": "Ma'am, do you know about the pocket diary he was given by the bank last year?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:101",
    "jp": "ええ、主人が気に入って使っていて、\\nつねにカバンの中に入れていました。",
-   "en": "",
+   "en": "Yes, my husband was fond of it and used it. He always kept it in his bag.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:102",
    "jp": "いつも持ち歩いているカバンですか？",
-   "en": "",
+   "en": "The bag he always carries around with him?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:103",
    "jp": "はい。ですが……\\n盗まれてしまいました。",
-   "en": "",
+   "en": "Yes. But... it was stolen.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:104",
    "jp": "盗まれたってポケット日記をですか？",
-   "en": "",
+   "en": "Stolen? You mean the pocket diary?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:105",
    "jp": "いえ、カバンごと盗まれたんです。",
-   "en": "",
+   "en": "No, the whole bag was stolen.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:106",
    "jp": "自転車にカバンをつけたまま\\n患者の家に寄っていたら、",
-   "en": "",
+   "en": "He'd left the bag on his bicycle while he called at a patient's house,",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:107",
    "jp": "そのスキに盗まれたと、\\n肩を落として帰ってきました。",
-   "en": "",
+   "en": "and he came home quite crestfallen, saying it had been stolen while he was inside.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:111",
    "jp": "やけに大げさに心配するので\\nよく覚えています。",
-   "en": "",
+   "en": "He was so terribly worried about it that I remember it well.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:112",
    "jp": "ポケット日記ごと[x9]盗まれたカバン[/x]、か。",
-   "en": "",
+   "en": "A [x9]stolen bag[/x], with the pocket diary inside...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:113",
    "jp": "カバンが盗まれたのは\\nいつごろのことですか？",
-   "en": "",
+   "en": "When was it that the bag was stolen?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:114",
    "jp": "春でした。四月の終わりか、\\n五月の初めか、そのあたりです。",
-   "en": "",
+   "en": "In the spring. The end of April or the beginning of May, somewhere around then.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:115",
    "jp": "正確な日付はわかりませんか？",
-   "en": "",
+   "en": "You don't know the exact date?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:116",
    "jp": "そこまでは、ちょっと……",
-   "en": "",
+   "en": "I'm afraid I couldn't tell you that...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:117",
    "jp": "では、[x9]盗まれたカバン[/x]のほかに\\n無くなっているものなどは？",
-   "en": "",
+   "en": "Then apart from the [x9]stolen bag[/x], is anything else missing?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:118",
    "jp": "家中のお金と、あとはいつも着ている\\n上着と、鳥打帽ぐらいです。",
-   "en": "",
+   "en": "All the money in the house, and just the jacket he always wears, and his flat cap.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:119",
    "jp": "鳥打帽？",
-   "en": "",
+   "en": "A flat cap?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:120",
    "jp": "はい。\\n格子縞の。",
-   "en": "",
+   "en": "Yes. A checked one.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:121",
    "jp": "気に入って外出のときは\\nいつもかぶってました。",
-   "en": "",
+   "en": "He was fond of it. He always wore it when he went out.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:122",
    "jp": "普段着のまま、あわてて金を集めて\\n逃げ出したってわけか。",
-   "en": "",
+   "en": "So he scraped the money together in a hurry and ran off in his everyday clothes, eh?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:123",
    "jp": "濃茶の尼の首を絞めた\\n手ぬぐいが見つかってません。",
-   "en": "",
+   "en": "We haven't found the hand towel that the Koicha nun was strangled with.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:124",
    "jp": "手ぬぐいですか……",
-   "en": "",
+   "en": "A hand towel...?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:125",
    "jp": "うちにあるものがなくなったりは\\nしていないみたいです。",
-   "en": "",
+   "en": "None of ours seem to be missing.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:126",
    "jp": "その[x9]手ぬぐい[/x]が出てくれば、\\n動かぬ証拠になりますね。",
-   "en": "",
+   "en": "If that [x9]hand towel[/x] turns up, it'll be hard proof.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:127",
    "jp": "濃茶の尼の寺の庵室には\\n盗品が山のようにあったそうです。",
-   "en": "",
+   "en": "I hear the Koicha nun's hermitage had a mountain of stolen goods in it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:128",
    "jp": "あの方の盗癖は\\n有名でしたから。",
-   "en": "",
+   "en": "Well, that woman's thieving was notorious.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:129",
    "jp": "やっぱり、ありましたか。[x9]盗品[/x]が。",
-   "en": "",
+   "en": "So they were there after all. The [x9]stolen goods[/x].",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:130",
    "jp": "昨日いったとおりでしょう？\\nあいつはひどいやつなんです。",
-   "en": "",
+   "en": "It's just as I told you yesterday, isn't it? She's a bad lot, that one.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:131",
    "jp": "死んだ人をあまり悪くいいたく\\nないんですが……",
-   "en": "",
+   "en": "Not that I like to speak too ill of the dead, but...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:132",
    "jp": "奥さん、盗まれたカバンというのは\\nもしや、この中折れカバンでは？",
-   "en": "",
+   "en": "Ma'am, could this folding bag be the one that was stolen, by any chance?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:135",
    "jp": "はい、これです。\\nいったい、どこでこれを？",
-   "en": "",
+   "en": "Yes, this is it. Where on earth did you find it?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:136",
    "jp": "濃茶の尼の庵室にありました。",
-   "en": "",
+   "en": "It was in the Koicha nun's hermitage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:137",
    "jp": "じゃあ、あの濃茶のやつが\\n盗んだってわけですかい。",
-   "en": "",
+   "en": "So it was that Koicha woman who stole it, was it?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:138",
    "jp": "まあ、そう考えていいだろうね。",
-   "en": "",
+   "en": "Well, I think we can assume so.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:139",
    "jp": "しかし、あの殺人計画のメモは\\n久野先生の筆跡だという。",
-   "en": "",
+   "en": "But they say the memo with the murder plan is in Dr. Kuno's handwriting.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:140",
    "jp": "かんじんの久野先生は\\n行方をくらましてしまった。",
-   "en": "",
+   "en": "And Dr. Kuno, the very man we need, has vanished without a trace.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:141",
    "jp": "日記を手に入れた濃茶の尼が\\n殺されてしまった以上、",
-   "en": "",
+   "en": "Now that the Koicha nun, who got hold of the diary, has been murdered,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:142",
    "jp": "すべての真実を知るのは\\n久野先生しかいない。",
-   "en": "",
+   "en": "the only one who knows the whole truth is Dr. Kuno.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:143",
    "jp": "おおい、金田一さーん！",
-   "en": "",
+   "en": "Hey there! Kindaichi-san!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:145",
    "jp": "警部の声です。\\n行きましょう、先生。",
-   "en": "",
+   "en": "That's the Inspector's voice. Let's go, Sensei.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:146",
    "jp": "磯川警部の方も気になるな……\\nいまから濃茶の尼寺へ行ってきます。",
-   "en": "",
+   "en": "I'm wondering about Inspector Isokawa, too... I'm going to the Koicha nun's hermitage now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:147",
    "jp": "あら。もう日も暮れますけど？",
-   "en": "",
+   "en": "Oh? But it will soon be dark, you know.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:148",
    "jp": "金田一先生、残念ですが\\n時間も時間ですし……",
-   "en": "",
+   "en": "I'm sorry, Kindaichi-sensei, but at this hour...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:150",
    "jp": "警部の声です。\\n向こうの捜査も切り上げたのでしょう。",
-   "en": "",
+   "en": "That's the Inspector's voice. They must have finished up over there too.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:152",
    "jp": "行きましょう、先生。",
-   "en": "",
+   "en": "Let's go, Sensei.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:154",
    "jp": "ここまで来て、そんなこと\\n言わんでください。",
-   "en": "",
+   "en": "Please don't say that, sir, not when we've come this far.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:156",
    "jp": "なにを言ってるんですか。\\nここがそうですよ、先生。",
-   "en": "",
+   "en": "What are you talking about? This is it, Sensei.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s05_02_10:159",
    "jp": "濃茶の尼の寺の庵室には\\n盗品が山のようにあったそうだよ。",
-   "en": "",
+   "en": "I hear there was a mountain of stolen goods in the Koicha nun's hermitage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

@@ -4,28 +4,28 @@
   {
    "id": "s08_04_20:6",
    "jp": "ここまで来ればだいじょうぶよ。",
-   "en": "",
+   "en": "We'll be all right now that we've come this far.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:7",
    "jp": "どうやら、逃げ切れたみたいですね。",
-   "en": "",
+   "en": "It looks as if we got away from them.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:8",
    "jp": "いえ、まだ安心はできません。\\n早く脱出しないと、いずれ……",
-   "en": "",
+   "en": "No, we can't relax yet. If we don't get out of here soon, sooner or later...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:9",
    "jp": "ガハハハハハハハ",
-   "en": "",
+   "en": "Gahahahahaha!",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
@@ -39,63 +39,63 @@
   {
    "id": "s08_04_20:14",
    "jp": "こ、この声は……！",
-   "en": "",
+   "en": "Th-That voice...!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:15",
    "jp": "この先は行き止まりだぜ。\\n文字通り、袋の鼠だな。",
-   "en": "",
+   "en": "Dead end up ahead. You're caught like rats in a trap, every last one of you!",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:16",
    "jp": "連れは里村の典子に……",
-   "en": "",
+   "en": "And with him, there's Noriko Satomura...",
    "speaker": "周",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:17",
    "jp": "辰弥に金で雇われた探偵か……\\nどっちもたいしたことねえや。",
-   "en": "",
+   "en": "...and the detective Tatsuya paid for, eh? Neither of 'em's worth a damn.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:18",
    "jp": "冥土の連れができてよかったな、\\n若僧。",
-   "en": "",
+   "en": "Ain't that nice, whelp? You got company for the next world.",
    "speaker": "周",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:19",
    "jp": "おめえみたいな殺人鬼、\\nひとりで死ぬのがお似合いだがな。",
-   "en": "",
+   "en": "Though a murdering fiend like you oughta die all alone.",
    "speaker": "周",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:20",
    "jp": "ガハハハハ",
-   "en": "",
+   "en": "Gahahahaha!",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:22",
    "jp": "お、お兄さま……。",
-   "en": "",
+   "en": "O-Oniisama...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:23",
    "jp": "大丈夫……大丈夫……。",
-   "en": "",
+   "en": "It's all right... It's all right...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -109,231 +109,231 @@
   {
    "id": "s08_04_20:25",
    "jp": "ぼくらを見逃す気は\\nカケラも無いようだ……",
-   "en": "",
+   "en": "They don't seem to have the slightest intention of letting us go...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:26",
    "jp": "辰弥さんを殺人鬼という彼らの目こそ\\n殺人鬼の狂気の色を帯びている……",
-   "en": "",
+   "en": "They call Tatsuya-san a murdering fiend, but it's their eyes that have a fiend's madness in them...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:27",
    "jp": "狂気に満ちた吉蔵たちが\\nじりじりと迫ってくる。",
-   "en": "",
+   "en": "Kichizo and Shu, full of that madness, are closing in on us, inch by inch.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:28",
    "jp": "さぁてと、誰からいこうか。",
-   "en": "",
+   "en": "Well now, who's gonna be first?",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:29",
    "jp": "……辰弥さん。",
-   "en": "",
+   "en": "...Tatsuya-san.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:30",
    "jp": "……典ちゃん。",
-   "en": "",
+   "en": "...Nori-chan.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:31",
    "jp": "……もうお終いだ。",
-   "en": "",
+   "en": "...It was all over.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:32",
    "jp": "春代さんを含め、これまで\\n七人の犠牲者が出たが……",
-   "en": "",
+   "en": "Counting Haruyo-san, there had been seven victims so far...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:33",
    "jp": "八つ墓明神の祟りは、\\n八人では鎮まりそうにない。",
-   "en": "",
+   "en": "...but it did not seem that eight would be enough to calm the curse of the gods of the Eight Graves.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:34",
    "jp": "少なくとも、いまここで三人の命が\\n新たに失われようとしている。",
-   "en": "",
+   "en": "At the very least, three more lives were about to be lost, here and now.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:35",
    "jp": "あと何人の命が失われるのか、\\nぼくが知ることはないだろう。",
-   "en": "",
+   "en": "How many more would be lost after that, I would never know.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:36",
    "jp": "ぼくは八つ墓村の祟りの前に\\n屈したのだ。",
-   "en": "",
+   "en": "The curse of Eight Graves had defeated me.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:37",
    "jp": "いや、祟りという恐怖におびえる\\n人の心に屈したのかも知れない。",
-   "en": "",
+   "en": "Or perhaps what defeated me was the terror that curse struck into people's hearts.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:38",
    "jp": "もしも、あのとき、こうしていれば……\\nなどという、どうにもならない後悔が、",
-   "en": "",
+   "en": "If only, at that moment, I had done this or that... Such useless regrets...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:39",
    "jp": "ぼくの脳裏に去来していた……",
-   "en": "",
+   "en": "...came and went in my mind.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:40",
    "jp": "それがぼくの最後の記憶だった。",
-   "en": "",
+   "en": "That was the last thing I remember.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:44",
    "jp": "聞いてください。[x9]犯人は慎太郎[/x]さんかも\\n知れないのです！",
-   "en": "",
+   "en": "Please listen. It may be that the [x9]killer is Shintaro[/x]-san!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:45",
    "jp": "金田一さん、いまはそんなことを\\nいっている場合ではありません。",
-   "en": "",
+   "en": "Kindaichi-san, this is no time to be saying such things!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:46",
    "jp": "[x9]他に容疑者はいない[/x]か\\nよく考えてみましょう。",
-   "en": "",
+   "en": "Let's think it over. Are we quite sure there are [x9]no other suspects[/x]?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:47",
    "jp": "それどころじゃありません。\\n逃げることだけ考えてください。",
-   "en": "",
+   "en": "We can't worry about that now. Please think only of getting away!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:48",
    "jp": "犯人の左の小指を噛んだと、\\n春代さんが言ったんですね？",
-   "en": "",
+   "en": "Haruyo-san said she'd bitten the killer's left little finger, is that right?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:49",
    "jp": "たしかにそう言いました。\\n犯人は[x9]左の小指を噛まれ[/x]ています。",
-   "en": "",
+   "en": "Yes, that's what I said. The killer has a [x9]bitten left pinky[/x].",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:50",
    "jp": "しかし、ここを逃げ延びなければ\\n意味がありません……",
-   "en": "",
+   "en": "But it means nothing unless we get out of here alive...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:51",
    "jp": "博労の吉蔵は辰弥さんを\\n逆恨みしているのです。",
-   "en": "",
+   "en": "Kichizo, the cattle trader, blames you for something you never did, Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:52",
    "jp": "誤解を解くには真犯人を\\n探し出すしかありません。",
-   "en": "",
+   "en": "The only way to clear up the misunderstanding is to find the real killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:53",
    "jp": "逃げて生き延びなければ、\\nそれもできません。",
-   "en": "",
+   "en": "We can't do that either, unless we escape and stay alive.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:54",
    "jp": "……その通りです。",
-   "en": "",
+   "en": "...You're quite right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:55",
    "jp": "西屋の野村荘吉さんについて\\n知っていることはありませんか？",
-   "en": "",
+   "en": "Is there anything you know about Sokichi Nomura-san of the House of the West?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:57",
    "jp": "長英さんに英泉さんですが……",
-   "en": "",
+   "en": "Now, Choei-san and Eisen-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:59",
    "jp": "新居医師について\\n何か気づいたことはありますか？",
-   "en": "",
+   "en": "Have you noticed anything about Dr. Arai?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:61",
    "jp": "美也子さんについてどう思いますか？",
-   "en": "",
+   "en": "What do you think of Miyako-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:63",
    "jp": "[x9]犯人は美也子[/x]さんだと\\nようやくわかったのに……",
-   "en": "",
+   "en": "Just when we've finally learned that the [x9]killer is Miyako[/x]-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_20:64",
    "jp": "ええ。だからこそ、\\n逃げ延びましょう。",
-   "en": "",
+   "en": "Yes. That's exactly why we have to get away.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

@@ -4,280 +4,280 @@
   {
    "id": "s03_03_00:0",
    "jp": "同日・午後五時\\n法要終了",
-   "en": "",
+   "en": "The same day, 5:00 p.m. The service comes to an end.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:2",
    "jp": "さすがに三時間も座っていると\\nそれだけで疲れるな。",
-   "en": "",
+   "en": "Phew. Three whole hours of sitting, and that alone is enough to wear you out.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:9",
    "jp": "金田一さん、お島を見ませんでした？",
-   "en": "",
+   "en": "Kindaichi-san, have you seen Oshima, by any chance?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:10",
    "jp": "ここには来ていないですねぇ。",
-   "en": "",
+   "en": "She hasn't been here, I'm afraid.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:11",
    "jp": "そうですか……。\\n台所にいるのかしらね。",
-   "en": "",
+   "en": "I see... Perhaps she is in the kitchen.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:14",
    "jp": "姉さん、大丈夫ですか。",
-   "en": "",
+   "en": "Sister, are you all right?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:16",
    "jp": "あまり働きすぎて\\nあとで体にさわると悪いですよ。",
-   "en": "",
+   "en": "Please don't work so hard. I'm afraid you'll wear yourself out.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:17",
    "jp": "ええ、ありがとう。",
-   "en": "",
+   "en": "Yes. Thank you.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:18",
    "jp": "でも、大丈夫ですよ。\\n気が張っているから……",
-   "en": "",
+   "en": "But I'm all right, really. There's too much to do to feel tired...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:19",
    "jp": "でも、顔色が悪いですよ。",
-   "en": "",
+   "en": "But you look so pale.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:20",
    "jp": "あとはお島さんや手伝いの人にまかせて\\n離れへ行って横になったら……",
-   "en": "",
+   "en": "Why not leave the rest to Oshima-san and the helpers, and go and lie down in the annex...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:21",
    "jp": "そういうわけにもいきませんわ。\\nもう少しの辛抱だから……",
-   "en": "",
+   "en": "Oh, I couldn't possibly do that. It is only a little while longer...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:22",
    "jp": "辰弥さん、お客さまにそろそろ、\\nお席におつきくださるように、と",
-   "en": "",
+   "en": "Tatsuya-san, would you go and tell the guests that it is time...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:23",
    "jp": "いって来てくださいな。",
-   "en": "",
+   "en": "to please take their seats?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:24",
    "jp": "わかりました……。\\n無理はしないでくださいね。",
-   "en": "",
+   "en": "All right... But please don't push yourself.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:26",
    "jp": "すいませんね、金田一さん。\\nおかまいできなくて。",
-   "en": "",
+   "en": "I'm so sorry, Kindaichi-san. I haven't been able to look after you at all.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:27",
    "jp": "あ、いえいえ。大丈夫ですよ。",
-   "en": "",
+   "en": "Oh, no, no. I'm quite all right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:28",
    "jp": "では失礼しますね。",
-   "en": "",
+   "en": "Well then, if you will excuse me.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:31",
    "jp": "春代さんは体が丈夫でないそうだが、\\nなんとも甲斐甲斐しいものだ。",
-   "en": "",
+   "en": "They say Haruyo-san isn't strong, and yet just look how hard she works for everybody.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:36",
    "jp": "あらっ、お兄さまはどちらかしら？",
-   "en": "",
+   "en": "Oh! Where could Oniisama be?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:38",
    "jp": "やれやれ。やっと終わったのに\\nなんだか慌ただしいな……",
-   "en": "",
+   "en": "Good grief. It's finally over, and now everybody's rushing about...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:39",
    "jp": "今のは、たしか典子といったかな。\\n兄は里村慎太郎だ。",
-   "en": "",
+   "en": "That girl just now... Noriko, I think her name was. Her brother is Shintaro Satomura.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:40",
    "jp": "慎太郎は席を外しているのか……\\nどこへ行ったのだろう？",
-   "en": "",
+   "en": "So Shintaro's left his seat... Where could he have gone?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:43",
    "jp": "あっ、お島さん、お島さん。",
-   "en": "",
+   "en": "Ah, Oshima-san! Oshima-san!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:46",
    "jp": "つい今しがた\\n春代さんが探していましたよ。",
-   "en": "",
+   "en": "Haruyo-san was looking for you just a moment ago.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:47",
    "jp": "あ、それでしたら先ほど\\n春代様とお会いしたので大丈夫ですよ。",
-   "en": "",
+   "en": "Oh, that's all right. I ran into Haruyo-sama just now.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:48",
    "jp": "ああ、そうですか。",
-   "en": "",
+   "en": "Ah, I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:49",
    "jp": "今、お斎で会席膳を振る舞いますから\\n金田一さんもお席でお待ち下さい。",
-   "en": "",
+   "en": "We're about to serve the banquet trays for the memorial meal, so please wait at your seat, Kindaichi-san.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:50",
    "jp": "い、いや、ぼ、ぼくもなにか\\n手伝うことがあれば……",
-   "en": "",
+   "en": "W-Well, if there's anything I-I could help with...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:51",
    "jp": "今日の新聞です。これでも\\nお読みになっていてください。",
-   "en": "",
+   "en": "Here's today's newspaper. Now you just read this.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:52",
    "jp": "先生は、じっと座っててくださるのが\\n一番です。",
-   "en": "",
+   "en": "The best thing you can do for us, Sensei, is to sit still.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:54",
    "jp": "新聞を入手した。\\n「　七月二日　報日新聞\\n　運賃値上げ、二・五五倍」",
-   "en": "",
+   "en": "Obtained a newspaper: \"July 2, Honichi Shimbun - Rail Fares Go Up 2.55 Times\"",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:55",
    "jp": "あ、あの……\\nは、は、春代さん。",
-   "en": "",
+   "en": "U-Um... H-H-Haruyo-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:56",
    "jp": "金田一さん。あの、いま、\\nちょっと忙しいので、また後ほど。",
-   "en": "",
+   "en": "Kindaichi-san. Um, I am so sorry, but I'm rather busy just now. Another time, perhaps.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:58",
    "jp": "あ、あ、あの辰弥さん……\\n少し聞きたいことが……",
-   "en": "",
+   "en": "U-U-Um, Tatsuya-san... There's something I'd like to ask you...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:59",
    "jp": "金田一さん、このあとお膳を運びます。\\nお部屋でお待ち下さい。",
-   "en": "",
+   "en": "Kindaichi-san, we're about to bring in the trays. Would you please wait in the room?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:60",
    "jp": "あ、あ、あの……\\n少し聞きたいことが……",
-   "en": "",
+   "en": "U-U-Um... There's something I'd like to ask you...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:61",
    "jp": "あら、あなたは……\\nすみません、今忙しいもので……",
-   "en": "",
+   "en": "Oh, you're the... I'm sorry, I'm busy just now, and...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:62",
    "jp": "お島さん、ちょっといいですか？",
-   "en": "",
+   "en": "Oshima-san, do you have a moment?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_00:63",
    "jp": "申し訳ありません。\\n配膳で忙しくて……。",
-   "en": "",
+   "en": "I'm so sorry, Sensei. I've got my hands full serving the trays...",
    "speaker": "お島",
    "box": "dialog"
   }

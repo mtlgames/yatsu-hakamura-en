@@ -4,35 +4,35 @@
   {
    "id": "s08_04_10:6",
    "jp": "お兄さま、うまく抜け出せましたわ。",
-   "en": "",
+   "en": "Oniisama, we got out! We did it!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:9",
    "jp": "吉蔵たちがいない隙に、\\n鬼火の淵から逃げましょう。",
-   "en": "",
+   "en": "Let's get away by the Will-o'-the-Wisp Pool, while Kichizo and the others aren't there.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:10",
    "jp": "典子さんの言う通りです。\\nいまのうちです。さあ早く。",
-   "en": "",
+   "en": "Noriko-san is right. Now's our chance. Come on, quickly!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:14",
    "jp": "典子さんの前では言いにくいのですが、\\n辰弥さん以外の犯人を考えると、",
-   "en": "",
+   "en": "It's hard to say in front of Noriko-san, but if the killer isn't Tatsuya-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:15",
    "jp": "[x9]犯人は慎太郎[/x]さんとしか\\n思えないのです。",
-   "en": "",
+   "en": "I can only think that the [x9]killer is Shintaro[/x]-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -46,140 +46,140 @@
   {
    "id": "s08_04_10:17",
    "jp": "うちの兄さんが？",
-   "en": "",
+   "en": "My brother?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:18",
    "jp": "兄さんがそんなおそろしいこと、\\nするとは思えないわ。",
-   "en": "",
+   "en": "I can't believe my brother would do anything so horrible.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:19",
    "jp": "犯人は慎太郎さんだと\\n思っていたのですが……",
-   "en": "",
+   "en": "I did think the killer was Shintaro-san, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:20",
    "jp": "……まさか美也子さんとは。",
-   "en": "",
+   "en": "...I never dreamed it was Miyako-san.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:21",
    "jp": "……いったい、なんのために\\nこんなことを……",
-   "en": "",
+   "en": "...What in the world did she do all this for...?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:22",
    "jp": "それを聞きだすのは\\nぼくの役目です。",
-   "en": "",
+   "en": "Getting that out of her is my job.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:23",
    "jp": "ここを出たら、すべてを\\n明らかにしましょう。",
-   "en": "",
+   "en": "Once we're out of here, let's bring everything to light.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:24",
    "jp": "金田一さん。\\nどうか、お願いします。",
-   "en": "",
+   "en": "Please, Kindaichi-san. I'm counting on you.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:25",
    "jp": "ええ、もちろんです。",
-   "en": "",
+   "en": "Yes, of course.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:26",
    "jp": "慎太郎さんの[x9]他に容疑者はいない[/x]と\\n思うんです。",
-   "en": "",
+   "en": "I believe there are [x9]no other suspects[/x] besides Shintaro-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:28",
    "jp": "……そうだ！",
-   "en": "",
+   "en": "...That's right!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:29",
    "jp": "金田一さんに、伝えたいことが\\nあったんです。",
-   "en": "",
+   "en": "There's something I wanted to tell you, Kindaichi-san.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:30",
    "jp": "ぼくに？　なんでしょう？",
-   "en": "",
+   "en": "Tell me? What would that be?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:31",
    "jp": "典ちゃん、ちょっと離れてて\\nもらえるかな。",
-   "en": "",
+   "en": "Nori-chan, could you leave us for a moment?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:32",
    "jp": "え……",
-   "en": "",
+   "en": "Oh...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:33",
    "jp": "金田一さんに大事な話があるんだ。",
-   "en": "",
+   "en": "I have something important to tell Kindaichi-san.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:34",
    "jp": "……わかったわ。",
-   "en": "",
+   "en": "...All right.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:37",
    "jp": "典子さんに聞かれては\\nまずいことなんですか？",
-   "en": "",
+   "en": "Is it something Noriko-san shouldn't hear?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:39",
    "jp": "わかりませんが……念のためです。",
-   "en": "",
+   "en": "I'm not sure, but... just in case.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:40",
    "jp": "犯人の情報ですから。",
-   "en": "",
+   "en": "It's information about the killer, you see.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -193,644 +193,644 @@
   {
    "id": "s08_04_10:42",
    "jp": "ど、ど、どういうことですか？",
-   "en": "",
+   "en": "W-W-What do you mean?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:43",
    "jp": "これは、姉さんの……遺言です。",
-   "en": "",
+   "en": "These are my sister's... last words.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:44",
    "jp": "春代さんの……遺言。",
-   "en": "",
+   "en": "Haruyo-san's... last words.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:45",
    "jp": "ええ。姉さんが死ぬ間際に\\n私に言ったことがあるんです。",
-   "en": "",
+   "en": "Yes. There's something my sister told me just before she died.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:46",
    "jp": "それは……いったい……？",
-   "en": "",
+   "en": "And... what was it...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:47",
    "jp": "襲われながらも、\\n犯人の左手の小指を噛んだ……と。",
-   "en": "",
+   "en": "That while she was being attacked, she bit the little finger of the killer's left hand.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:48",
    "jp": "なんと……。",
-   "en": "",
+   "en": "Good heavens...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:49",
    "jp": "お、お願いです、金田一さん。",
-   "en": "",
+   "en": "P-Please, Kindaichi-san.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:50",
    "jp": "姉さんを弔うためにも、\\n犯人を捕まえてください！",
-   "en": "",
+   "en": "For my sister, so that she can rest in peace, please catch the killer!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:51",
    "jp": "[x9]左の小指を噛まれ[/x]た犯人を！",
-   "en": "",
+   "en": "The killer with the [x9]bitten left pinky[/x]!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:52",
    "jp": "……ええ。もちろんですとも。",
-   "en": "",
+   "en": "...Yes. Of course I will.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:53",
    "jp": "これは大きな証拠です。\\nありがとうございます。",
-   "en": "",
+   "en": "This is an important piece of evidence. Thank you very much.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:54",
    "jp": "お兄さまー。\\n大きな声が聞こえたけど……",
-   "en": "",
+   "en": "Oniisama! I heard somebody shouting, and...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:55",
    "jp": "あ、ああ。典ちゃん。\\nもう戻ってきても大丈夫だよ。",
-   "en": "",
+   "en": "Oh, y-yes, Nori-chan. You can come back now.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:59",
    "jp": "なんのお話をしてらしたの？",
-   "en": "",
+   "en": "What were you talking about?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:60",
    "jp": "いや……うん、なんでもないよ。",
-   "en": "",
+   "en": "Well... Um, it was nothing, really.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:61",
    "jp": "[x9]他に容疑者はいない[/x]のでしょうか……",
-   "en": "",
+   "en": "I wonder if there really are [x9]no other suspects[/x]...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:62",
    "jp": "と、言いますと？",
-   "en": "",
+   "en": "What do you mean by that?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:63",
    "jp": "可能性の話です。",
-   "en": "",
+   "en": "I'm only speaking of possibilities.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:64",
    "jp": "怪我だけでは証拠として不十分なので\\n結局、犯人を自白させねばなりません。",
-   "en": "",
+   "en": "An injury alone isn't enough as evidence, so in the end we have to make the killer confess.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:65",
    "jp": "それゆえ、あらゆる可能性を\\n考えていたのです。",
-   "en": "",
+   "en": "That's why I was considering every possibility.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:66",
    "jp": "なるほど。そうですか。",
-   "en": "",
+   "en": "I see. So that's it.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:67",
    "jp": "……わたしは、金田一さんを\\n信じています。",
-   "en": "",
+   "en": "...I have faith in you, Kindaichi-san.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:68",
    "jp": "どうか……姉さんのためにも。",
-   "en": "",
+   "en": "Please... for my sister's sake too.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:69",
    "jp": "もちろんですとも。\\nここを出たら、犯人を捕まえましょう。",
-   "en": "",
+   "en": "Of course. Once we're out of here, let's catch the killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:70",
    "jp": "犯人の左の小指を噛んだと、\\n春代さんが言ったんですね？",
-   "en": "",
+   "en": "Haruyo-san said she'd bitten the killer's left little finger, is that right?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:71",
    "jp": "ぼくは死ぬ間際の姉さんから\\nたしかに聞きました。",
-   "en": "",
+   "en": "I'm quite certain. I heard my sister say it as she lay dying.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:72",
    "jp": "左の小指を怪我した人を\\n探してください。",
-   "en": "",
+   "en": "Please look for someone with an injured left little finger.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:73",
    "jp": "あの……お兄さま、\\nそれほんとうのことですの？",
-   "en": "",
+   "en": "Um... Oniisama, is that really true?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:74",
    "jp": "指を怪我した人が、\\nこの事件の犯人だというのは……",
-   "en": "",
+   "en": "That somebody with an injured finger is the killer in this case...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:75",
    "jp": "典ちゃん、まさか……",
-   "en": "",
+   "en": "Nori-chan, don't tell me...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:76",
    "jp": "心当たりがあるのですか？",
-   "en": "",
+   "en": "Do you have someone in mind?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:77",
    "jp": "まさか、きみの\\nお兄さんじゃないだろうね。",
-   "en": "",
+   "en": "It isn't your brother, is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:78",
    "jp": "それでだまっていたのかい？",
-   "en": "",
+   "en": "Is that why you kept quiet?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:79",
    "jp": "うちの兄はそんな人ではありません。",
-   "en": "",
+   "en": "My brother isn't that kind of person.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:80",
    "jp": "兄は正しい人です。\\n気位の高い人です。",
-   "en": "",
+   "en": "My brother is an upright man, and a proud one.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:81",
    "jp": "どんなに飢えても、他人の財産に\\n手をつけるようなことはしません。",
-   "en": "",
+   "en": "However hungry he was, he would never lay a hand on other people's property.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:82",
    "jp": "それに、兄さんは左の小指など\\n怪我していません。",
-   "en": "",
+   "en": "And besides, my brother hasn't hurt his left little finger or anything.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:83",
    "jp": "……すまない、典ちゃん。\\n早合点してしまって……",
-   "en": "",
+   "en": "...I'm sorry, Nori-chan. I jumped to conclusions...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:84",
    "jp": "いいのよ。お兄さま。",
-   "en": "",
+   "en": "It's all right, Oniisama.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:85",
    "jp": "お兄さまがうちの兄をよくご存知なら、\\n決してそんな疑いは",
-   "en": "",
+   "en": "If you knew my brother well, Oniisama,",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:86",
    "jp": "お持ちにならなかったはずよ。",
-   "en": "",
+   "en": "I'm sure you would never have suspected him like that.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:87",
    "jp": "それで……いったい誰なんです。\\n左手の小指に怪我をした人は？",
-   "en": "",
+   "en": "Then... who on earth is it? Who hurt their left little finger?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:88",
    "jp": "それは……",
-   "en": "",
+   "en": "It's...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:89",
    "jp": "森……美也子さまよ……　\\n左手の小指に怪我をしているのは。",
-   "en": "",
+   "en": "Miyako... Miyako Mori-sama... She's the one who hurt her left little finger.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:90",
    "jp": "なんだって！？",
-   "en": "",
+   "en": "What did you say!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:91",
    "jp": "なにか指を怪我して、傷口から\\nばい菌が入って寝込んでいると、",
-   "en": "",
+   "en": "She hurt her finger somehow, and germs got in through the wound, and now she's ill in bed.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:92",
    "jp": "今朝がた、うわさ話で聞いたの。",
-   "en": "",
+   "en": "That's the gossip I heard this morning.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:94",
    "jp": "で、では、春代さんに\\n左の小指を噛まれた……",
-   "en": "",
+   "en": "Th-Then the one whose left little finger Haruyo-san bit was...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:95",
    "jp": "[x9]犯人は美也子[/x]さんだったのか……",
-   "en": "",
+   "en": "So the [x9]killer is Miyako[/x]-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:97",
    "jp": "博労の吉蔵は辰弥さんを\\n逆恨みしています。",
-   "en": "",
+   "en": "Kichizo, the cattle trader, holds a grudge against you for something you never did, Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:99",
    "jp": "そんな……。",
-   "en": "",
+   "en": "Oh, no...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:100",
    "jp": "他の村人は説得を聞き入れ、\\n大人しくしていますが、",
-   "en": "",
+   "en": "The other villagers listened to reason and are keeping quiet, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:101",
    "jp": "……吉蔵は別です。",
-   "en": "",
+   "en": "...Kichizo is another matter.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:102",
    "jp": "これを機会にと、大胆な行動に\\n出ても不思議ではありません。",
-   "en": "",
+   "en": "It wouldn't surprise me if he took this chance to do something reckless.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:103",
    "jp": "お兄さま……",
-   "en": "",
+   "en": "Oniisama...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:104",
    "jp": "捕まらないよう、\\n慎重に行動しましょう。",
-   "en": "",
+   "en": "Let's move carefully, so that we don't get caught.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:105",
    "jp": "そうですか……わかりました。",
-   "en": "",
+   "en": "I see... All right.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:106",
    "jp": "西屋の野村荘吉さんについて\\n知っていることはありませんか？",
-   "en": "",
+   "en": "Is there anything you know about Sokichi Nomura-san of the House of the West?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:107",
    "jp": "兄の葬儀で挨拶したぐらいで……\\n他にはなにも……",
-   "en": "",
+   "en": "I only greeted him at my brother's funeral... Other than that, nothing, I'm afraid...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:108",
    "jp": "あたしもよく知らないけれど、\\n村の人が言うには、",
-   "en": "",
+   "en": "I don't know him very well either, but the people in the village say",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:109",
    "jp": "弟の達雄さん、美也子さんの旦那様が\\nお亡くなりになってから、",
-   "en": "",
+   "en": "that ever since his younger brother Tatsuo-san, Miyako-san's husband, passed away,",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:110",
    "jp": "ずいぶんとがっかりされて、\\n出歩くこともへったそうだけれど。",
-   "en": "",
+   "en": "he's been terribly downhearted, and he doesn't go out nearly as much.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:111",
    "jp": "そうですか。",
-   "en": "",
+   "en": "I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:112",
    "jp": "長英さんに英泉さんですが……",
-   "en": "",
+   "en": "Now, Choei-san and Eisen-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:113",
    "jp": "長英さんと村人を説得して\\nくださったそうですね。",
-   "en": "",
+   "en": "I hear that you and Choei-san talked the villagers round for me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:114",
    "jp": "典ちゃんに聞きました。\\nありがとうございます。",
-   "en": "",
+   "en": "Nori-chan told me. Thank you very much.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:115",
    "jp": "お礼はまだ早いですよ。\\nここを抜け出して、犯人を捕らえ、",
-   "en": "",
+   "en": "It's too soon for thanks. Save them until we've got out of here, caught the killer,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:116",
    "jp": "辰弥さんが完全に\\n安全になってからです。",
-   "en": "",
+   "en": "and you're completely safe, Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:117",
    "jp": "新居医師について\\n何か気づいたことはありますか？",
-   "en": "",
+   "en": "Have you noticed anything about Dr. Arai?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:118",
    "jp": "新居先生ですか？\\nうーん……",
-   "en": "",
+   "en": "Dr. Arai? Hmm...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:119",
    "jp": "兄の葬儀や、検死のときぐらいしか\\nお会いしていないので。",
-   "en": "",
+   "en": "I've only met him at my brother's funeral, and at the postmortems and so on,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:120",
    "jp": "私にはなんとも言いかねます。",
-   "en": "",
+   "en": "so I don't think I'm in a position to say.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:121",
    "jp": "美也子さんについてどう思いますか？",
-   "en": "",
+   "en": "What do you think of Miyako-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:122",
    "jp": "美也子さんですか？",
-   "en": "",
+   "en": "Miyako-san?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:123",
    "jp": "そういえば、最近\\nお見かけしてませんね。",
-   "en": "",
+   "en": "Now that you mention it, I haven't seen her lately.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:124",
    "jp": "村に来た頃はずいぶんと\\nお世話になって……",
-   "en": "",
+   "en": "When I first came to the village, she was so very kind to me...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:125",
    "jp": "なんだか……\\nずいぶん昔のことのようです。",
-   "en": "",
+   "en": "Somehow... it feels like a very long time ago.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:126",
    "jp": "西屋でも最初の頃は辰弥さんをずっと\\nかばっていたのですが、",
-   "en": "",
+   "en": "At first, Miyako-san was always defending you at the House of the West, Tatsuya-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:127",
    "jp": "最近ではそれをしなくなったとかで\\n吉蔵たちが疑惑を深めたようなのです。",
-   "en": "",
+   "en": "but I hear she's stopped lately, and that seems to have made Kichizo's lot more suspicious.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:128",
    "jp": "美也子さんまでもが……\\n私を疑っているのですか？",
-   "en": "",
+   "en": "Even Miyako-san... suspects me?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:129",
    "jp": "もっとも本人は\\n否定していましたが……",
-   "en": "",
+   "en": "Well, she herself denied it, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:130",
    "jp": "そうですか。\\nそれが本心だといいのですが……",
-   "en": "",
+   "en": "Did she? I only hope that's how she really feels...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:131",
    "jp": "私自身、疑われても仕方のない\\n立場だとは理解していますが、",
-   "en": "",
+   "en": "I do understand that, in my position, I can't complain if people suspect me,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:132",
    "jp": "神戸からの知り合いに\\n見放されたかと思うと、",
-   "en": "",
+   "en": "but to think that someone I've known since Kobe has given up on me...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:133",
    "jp": "少しさびしいですね。",
-   "en": "",
+   "en": "It makes me a little sad.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:134",
    "jp": "お兄さま、気を落とさないで。\\nあたしがついていますわ。",
-   "en": "",
+   "en": "Oniisama, don't be downhearted. You've got me!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:135",
    "jp": "ああ、ありがとう、典ちゃん。\\nきみにはいつも感謝しているよ。",
-   "en": "",
+   "en": "Yes. Thank you, Nori-chan. I'm always grateful to you.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:136",
    "jp": "まさか美也子さんだとは……",
-   "en": "",
+   "en": "To think it was Miyako-san, of all people...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:142",
    "jp": "辰弥さん。\\nさぞつらいでしょう……",
-   "en": "",
+   "en": "Tatsuya-san. This must be very painful for you...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:144",
    "jp": "……いえ。大丈夫です。",
-   "en": "",
+   "en": "...No. I'm all right.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_10:145",
    "jp": "[x9]犯人は美也子[/x]さんだと聞いて\\n驚きましたが、",
-   "en": "",
+   "en": "I was shocked to hear that the [x9]killer is Miyako[/x]-san, but...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

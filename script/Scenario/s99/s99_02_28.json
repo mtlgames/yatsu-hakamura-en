@@ -4,35 +4,35 @@
   {
    "id": "s99_02_28:3",
    "jp": "ひ、久弥さんを殺した毒は、\\nどこに入れられていたのです？",
-   "en": "",
+   "en": "Wh-What was it in, the poison that killed Hisaya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_28:4",
    "jp": "状況からみて、やはり直前に飲んだ\\n薬に入れられていたとみて良いかと。",
-   "en": "",
+   "en": "In the circumstances, I think we may take it that it was in the medicine he took just before.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s99_02_28:5",
    "jp": "久野先生が処方した薬という事ですね。",
-   "en": "",
+   "en": "The medicine that Dr. Kuno prescribed, you mean.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_28:6",
    "jp": "ええ、その通りです。",
-   "en": "",
+   "en": "Yes, that's correct.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s99_02_28:7",
    "jp": "通常の手段であれば、久野の処方した\\n[x9]全ての薬に毒[/x]が入れられていたはず……",
-   "en": "",
+   "en": "By ordinary means, there would have been [x9]poison in every dose[/x] that Kuno prescribed...",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

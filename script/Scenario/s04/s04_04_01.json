@@ -4,126 +4,126 @@
   {
    "id": "s04_04_01:0",
    "jp": "こ、これは……",
-   "en": "",
+   "en": "Th-This is...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:1",
    "jp": "金田一さん……これは、もしかして……",
-   "en": "",
+   "en": "Kindaichi-san... Could this be...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:2",
    "jp": "まちがいないでしょう。\\nいままでと同じ死因です。",
-   "en": "",
+   "en": "There's no doubt about it. She died the same way as the others.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:3",
    "jp": "畳にこぼれた血のあとに、\\n梅幸尼のくちびるの黒く乾いた血……",
-   "en": "",
+   "en": "There's blood spilled on the tatami, and black, dried blood on Sister Baiko's lips...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:4",
    "jp": "おそらく……",
-   "en": "",
+   "en": "Most likely...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:5",
    "jp": "丑松さんや久弥さん、昨日の洪禅さんと\\n同じ毒でやられたものです。",
-   "en": "",
+   "en": "she died of the same poison as Ushimatsu-san, Hisaya-san and, just yesterday, Kozen-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:6",
    "jp": "……金田一さん、ひっくり返った\\nお膳のそばにこんな紙切れが。",
-   "en": "",
+   "en": "...Kindaichi-san, this piece of paper was lying next to the overturned meal tray.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:7",
    "jp": "紙切れ？",
-   "en": "",
+   "en": "A piece of paper?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:8",
    "jp": "……こ、これは！？",
-   "en": "",
+   "en": "...W-What's this!?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:9",
    "jp": "双児杉\\n　お梅様の杉\\n　お竹様の杉",
-   "en": "",
+   "en": "Twin Cedars: Oume-sama's cedar, Otake-sama's cedar.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:10",
    "jp": "博労\\n　井川丑松\\n　片岡吉蔵",
-   "en": "",
+   "en": "Cattle traders: Ushimatsu Ikawa, Kichizo Kataoka.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:11",
    "jp": "分限者\\n　東屋、田治見久弥\\n　西屋、野村荘吉",
-   "en": "",
+   "en": "Rich men: Hisaya Tajimi, House of the East. Sokichi Nomura, House of the West.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:12",
    "jp": "坊主\\n　麻呂尾寺の長英\\n　蓮光寺の洪禅",
-   "en": "",
+   "en": "Abbots: Choei of Maroo-ji, Kozen of Renko-ji.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:13",
    "jp": "尼\\n　濃茶の尼、妙蓮\\n　姥ヶ市の尼、梅幸",
-   "en": "",
+   "en": "Nuns: Myoren, the Koicha nun. Baiko, the Ubagaichi nun.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:14",
    "jp": "お竹様の杉、井川丑松、田治見久弥、\\n蓮光寺の洪禅……",
-   "en": "",
+   "en": "Otake-sama's cedar, Ushimatsu Ikawa, Hisaya Tajimi, Kozen of Renko-ji...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:15",
    "jp": "そして、姥ヶ市の尼、梅幸に\\n赤インクで線が引いてありますね。",
-   "en": "",
+   "en": "and Baiko, the Ubagaichi nun. Those are the ones crossed out in red ink.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:16",
    "jp": "金田一さん、これ……\\nな、なんなんですか？",
-   "en": "",
+   "en": "Kindaichi-san, this... W-What is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_04_01:17",
    "jp": "辰弥さん、美也子さん、\\n磯川警部を呼んでください！",
-   "en": "",
+   "en": "Tatsuya-san, Miyako-san, please call Inspector Isokawa!",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

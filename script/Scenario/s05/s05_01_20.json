@@ -4,56 +4,56 @@
   {
    "id": "s05_01_20:0",
    "jp": "昭和二十×年七月四日\\n八つ墓村・田治見家",
-   "en": "",
+   "en": "July 4, 194X. Eight Graves, the Tajimi house",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s05_01_20:1",
    "jp": "どこかで声が聞こえる。\\nぼくの名を呼ぶ声が……",
-   "en": "",
+   "en": "I could hear a voice somewhere. A voice calling my name...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s05_01_20:2",
    "jp": "先生！　金田一先生！",
-   "en": "",
+   "en": "Sensei! Kindaichi-sensei!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_01_20:3",
    "jp": "先生、起きてください。\\n金田一先生！",
-   "en": "",
+   "en": "Sensei, please wake up. Kindaichi-sensei!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_01_20:4",
    "jp": "う、うーん……いったいなんだい、\\nこんな朝っぱらから。",
-   "en": "",
+   "en": "Mm, mmm... What on earth is it, at this hour of the morning?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_20:5",
    "jp": "先生、たいへんなんですよ。\\n早く起きてください。",
-   "en": "",
+   "en": "Sensei, something terrible's happened! Please, get up, quickly!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_01_20:8",
    "jp": "お島さんか、たいへんってのは\\n手にした、その新聞のこと？",
-   "en": "",
+   "en": "Oh, Oshima-san. Something terrible? You mean in that newspaper you're holding?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_20:10",
    "jp": "新聞を入手した。\\n「　七月四日　山陽日報\\n　八つ墓村、四人目の被害者」",
-   "en": "",
+   "en": "Obtained a newspaper: \"July 4, Sanyo Nippo - Eight Graves: Fourth Victim\"",
    "speaker": "",
    "box": "dialog"
   }

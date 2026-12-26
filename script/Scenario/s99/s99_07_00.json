@@ -4,63 +4,63 @@
   {
    "id": "s99_07_00:2",
    "jp": "や、どうも、お待たせしました。\\nどうですか、村人の様子は？",
-   "en": "",
+   "en": "Ah, sorry to keep you waiting. How are things with the villagers?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_00:3",
    "jp": "それがですね……村全体が大騒ぎで\\n手のつけようがありません。",
-   "en": "",
+   "en": "Well, you see... the whole village is in an uproar, and there's nothing to be done with them.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_00:4",
    "jp": "警察でもダメなのですか？",
-   "en": "",
+   "en": "Can't even the police do anything?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_00:5",
    "jp": "こんな山奥の村では\\n多勢に無勢ですよ。",
-   "en": "",
+   "en": "In a village this deep in the mountains, we're hopelessly outnumbered.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_00:6",
    "jp": "水争いと同じで、下手に手を出したら\\nこちらが叩きのめされます。",
-   "en": "",
+   "en": "It's like a feud over water. One wrong move and we're the ones who'll take a beating.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_00:7",
    "jp": "なんせ、こちらに味方してくれる\\n村人がほとんどおらんのです。",
-   "en": "",
+   "en": "You see, there are hardly any villagers on our side.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_00:8",
    "jp": "二十六年前の事件が\\n尾を引いてるんでしょうな。",
-   "en": "",
+   "en": "I suppose what happened 26 years ago still casts its shadow, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_00:9",
    "jp": "こうなると、ほとぼりが冷めて、\\n村人たちが落ち着くのを待つか、",
-   "en": "",
+   "en": "So it's either wait for things to cool off and the villagers to settle down,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_00:10",
    "jp": "村で尊敬されている\\n[x9]有力者の調停[/x]を頼むしかないが……",
-   "en": "",
+   "en": "or ask for [x9]a respected mediator[/x], someone the village looks up to...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

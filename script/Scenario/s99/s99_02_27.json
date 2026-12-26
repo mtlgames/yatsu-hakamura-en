@@ -4,77 +4,77 @@
   {
    "id": "s99_02_27:3",
    "jp": "で、解剖の結果は？",
-   "en": "",
+   "en": "And the result of the autopsy?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_27:4",
    "jp": "ああ、そうそう、その事ですが\\nある毒物が検出されたんですわ。",
-   "en": "",
+   "en": "Ah, quite so, about that. A certain poison was found.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_02_27:5",
    "jp": "それを兵庫県警に照会したところ……",
-   "en": "",
+   "en": "We made inquiries about it with the Hyogo Prefectural Police, and...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_02_27:6",
    "jp": "井川丑松さんを殺したものと\\n同一の毒物だという事なんですわ。",
-   "en": "",
+   "en": "it turns out to be the very same poison that killed Ushimatsu Ikawa-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_02_27:7",
    "jp": "くわしくは警察の嘱託医と現地解剖した\\n新居修平医師にお聞き下さい。",
-   "en": "",
+   "en": "For details, ask Dr. Shuhei Arai, who performed the autopsy here with the police surgeon.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_02_27:8",
    "jp": "まさか久弥さんの主治医の久野先生に\\nたのむわけにはいきませんからなぁ。",
-   "en": "",
+   "en": "We could hardly ask Hisaya-san's own physician, Dr. Kuno, now could we?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_02_27:10",
    "jp": "それでは新居先生、こちらへ。",
-   "en": "",
+   "en": "Now then, Dr. Arai, if you'd come this way.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_02_27:13",
    "jp": "どうも、新居です。",
-   "en": "",
+   "en": "How do you do. My name is Arai.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s99_02_27:16",
    "jp": "新居といえば、井川老人の\\nかかりつけだったな……。",
-   "en": "",
+   "en": "Arai... He was old Ikawa-san's regular doctor, wasn't he...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_27:17",
    "jp": "その井川老人の殺害の際、\\n毒はカプセルに仕込まれていた。",
-   "en": "",
+   "en": "When old Ikawa-san was murdered, the poison had been planted in a capsule.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_27:18",
    "jp": "久弥さんを殺した[x9]毒はどこに[/x]\\nあったのだろう？",
-   "en": "",
+   "en": "So [x9]where was the poison[/x] that killed Hisaya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

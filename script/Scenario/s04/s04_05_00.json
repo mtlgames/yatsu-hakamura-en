@@ -4,896 +4,896 @@
   {
    "id": "s04_05_00:2",
    "jp": "検死の結果も出たことですし、",
-   "en": "",
+   "en": "Now that we have the results of the examination,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:3",
    "jp": "メモはいったん置いといて、\\n状況を整理しましょう。",
-   "en": "",
+   "en": "let's put the note aside for a while and go over the situation.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:4",
    "jp": "被害者、梅幸尼の死亡推定時刻は\\n昨夜、午後七時から九時。",
-   "en": "",
+   "en": "The victim, Sister Baiko. Estimated time of death, between 7 and 9 last night.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:5",
    "jp": "死因は毒物。",
-   "en": "",
+   "en": "Cause of death, poison.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:6",
    "jp": "状況を見る限り、会席膳に毒物が\\n仕込まれていたのでしょう。",
-   "en": "",
+   "en": "From the look of things, the poison must have been put into the banquet tray.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:9",
    "jp": "辰弥さん。このお膳は、\\n昨日の田治見家の法要のものですね？",
-   "en": "",
+   "en": "Tatsuya-san, this tray is from yesterday's service at the Tajimi house, is it not?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:12",
    "jp": "はい、そうです……",
-   "en": "",
+   "en": "Yes, it is...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:13",
    "jp": "梅幸さんがお斎の前に\\nお帰りになると言いましたので、",
-   "en": "",
+   "en": "Baiko-san said that she would be going home before the memorial meal, so...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:14",
    "jp": "私から姉さんにたのんで\\n届けるようにしてもらったのです。",
-   "en": "",
+   "en": "I asked my sister to have a tray delivered to her.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:15",
    "jp": "ほう……\\nよくそこまで気が回りましたね。",
-   "en": "",
+   "en": "Oho... You did well to think of that.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:16",
    "jp": "男の場合、たいていそこまで\\n気づかないものだが……",
-   "en": "",
+   "en": "Most men wouldn't notice such a thing...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:17",
    "jp": "いえ、あの、それは……私だって\\nそんなの不得手だから気づきません。",
-   "en": "",
+   "en": "No, um, that is... I'm no good at that sort of thing either. I wouldn't have noticed.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:18",
    "jp": "典子さんがそばから\\n注意してくれたのです。",
-   "en": "",
+   "en": "Noriko-san was beside me, and she reminded me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:19",
    "jp": "典子さんというと……",
-   "en": "",
+   "en": "And Noriko-san would be...?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:20",
    "jp": "田治見家の新家の、\\n里村慎太郎さんの妹さんですよ。",
-   "en": "",
+   "en": "She's Shintaro Satomura-san's younger sister. They're from the Tajimi branch family.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:21",
    "jp": "なるほど……\\nそれで君が姉さんにそのことを伝えた。",
-   "en": "",
+   "en": "I see... And so you passed that on to your sister.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:22",
    "jp": "で、それは、どこでだね？",
-   "en": "",
+   "en": "And where was that, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:23",
    "jp": "台所です。\\n姉さんやお島さんに聞いてください。",
-   "en": "",
+   "en": "In the kitchen. Please ask my sister, or Oshima-san.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:24",
    "jp": "あとで確認を取ろう。\\nで、今日はなぜここへ？",
-   "en": "",
+   "en": "We'll confirm it later. Now, what brought you here today?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:25",
    "jp": "昨日の法要のあと、私だけに\\n重要な話があるから来るようにと……",
-   "en": "",
+   "en": "After yesterday's service, she asked me to come. She had something important to tell me alone...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:26",
    "jp": "重要な話とはなんですか？\\n心当たりは？",
-   "en": "",
+   "en": "What was this important matter? Have you any idea?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:27",
    "jp": "ありません。",
-   "en": "",
+   "en": "No, none.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:28",
    "jp": "どうも妙ですな……",
-   "en": "",
+   "en": "This is a queer business...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:29",
    "jp": "みんな大事の瀬戸際の\\nいまひと息というところで殺される。",
-   "en": "",
+   "en": "They're all killed at the crucial moment, just on the verge of something important.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:30",
    "jp": "梅幸尼はいったい君に\\n何を話したかったのか。",
-   "en": "",
+   "en": "What in the world did Sister Baiko want to tell you?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:34",
    "jp": "君はどうもこんどの事件の場合、\\n殺人に縁がありすぎる。",
-   "en": "",
+   "en": "In this case, you know, you have rather too much to do with murder.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:35",
    "jp": "きみの行くさきざきで人殺しが\\n行われるじゃないか。",
-   "en": "",
+   "en": "Wherever you go, somebody gets killed, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:36",
    "jp": "ほんとに不幸な偶然です。",
-   "en": "",
+   "en": "It really is an unhappy coincidence.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:37",
    "jp": "さっきも濃茶の尼に\\nそれを言われたとこでした。",
-   "en": "",
+   "en": "The Koicha nun was saying the very same thing to me just a while ago.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:38",
    "jp": "警部！",
-   "en": "",
+   "en": "Inspector!",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:41",
    "jp": "おいおい、川瀬君、\\nどうかしたのかね？",
-   "en": "",
+   "en": "Now, now, Kawase-kun, what's the matter?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:42",
    "jp": "台所の板の間から、\\nほら、その濡れ縁へかけて……",
-   "en": "",
+   "en": "From the wooden floor in the kitchen, look, all the way to the open veranda there...",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:45",
    "jp": "べたべたと埃まみれの足跡が\\nいっぱいついているんですよ。",
-   "en": "",
+   "en": "there are dusty footprints, sir, tracked all over the place.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:46",
    "jp": "梅幸尼はきれい好きだったから、\\n気がつけばすぐふいてしまうはずです。",
-   "en": "",
+   "en": "Sister Baiko liked things clean. She'd have wiped them up as soon as she noticed them.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:47",
    "jp": "畳の上じゃ目立たないが、床の上に\\nハッキリと白い足跡がついてますね。",
-   "en": "",
+   "en": "You can't make them out on the tatami, but there are clear white footprints on the floorboards.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:48",
    "jp": "まさか、梅幸尼殺しの犯人の足跡か？",
-   "en": "",
+   "en": "Don't tell me they're the footprints of Sister Baiko's killer?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:53",
    "jp": "いや、ちょっと待ってください……。",
-   "en": "",
+   "en": "No, wait just a moment...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:54",
    "jp": "どうしました？",
-   "en": "",
+   "en": "What's the matter?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:55",
    "jp": "子どもみたいに小さな足跡だ。\\n埃まみれの草履を履いてますね。",
-   "en": "",
+   "en": "The footprints are small, like a child's. And whoever it was wore sandals covered in dust.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:56",
    "jp": "……これ、濃茶の尼の\\n草履じゃないですか？",
-   "en": "",
+   "en": "...Aren't these from the Koicha nun's sandals?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:57",
    "jp": "え？　そうなんですか？",
-   "en": "",
+   "en": "Eh? Are they?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:58",
    "jp": "ああ、確かにそうかもしれません。",
-   "en": "",
+   "en": "Ah, yes, they may well be.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:59",
    "jp": "濃茶の尼はぼろぼろになった\\n草履を履いていましたからね。",
-   "en": "",
+   "en": "The Koicha nun was wearing sandals that were falling to pieces, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:60",
    "jp": "となると……\\n濃茶の尼が犯人ということか？",
-   "en": "",
+   "en": "Which would mean... the Koicha nun is the killer?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:61",
    "jp": "いや、それはどうでしょう。",
-   "en": "",
+   "en": "Well, I'm not so sure about that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:62",
    "jp": "殺害現場に足跡が\\n残されているんですよ？",
-   "en": "",
+   "en": "But there are footprints left at the scene of the murder!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:63",
    "jp": "これ以上の証拠がありますか？",
-   "en": "",
+   "en": "What better evidence could you ask for?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:64",
    "jp": "だったら尚更おかしいですよ、\\nこの状況は。",
-   "en": "",
+   "en": "If so, that makes all this even stranger.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:65",
    "jp": "どういうことですか、金田一先生。",
-   "en": "",
+   "en": "How do you mean, Kindaichi-sensei?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:66",
    "jp": "検死の結果によると、\\n梅幸尼は毒殺されているんです。",
-   "en": "",
+   "en": "According to the examination, Sister Baiko was poisoned.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:67",
    "jp": "今まで徹底的に自分の姿を見せずに\\n毒を仕込んでいた犯人が、",
-   "en": "",
+   "en": "Up to now, the killer has planted the poison without ever once being seen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:68",
    "jp": "この場で足跡なんて初歩的な\\n証拠を残すとは考えにくいですね。",
-   "en": "",
+   "en": "I can hardly imagine such a careful killer leaving so obvious a clue as footprints.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:69",
    "jp": "うむ……それもそうだが……",
-   "en": "",
+   "en": "Hmm... There is that, but...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:70",
    "jp": "仮に濃茶の尼が犯人でないとして、\\nなぜ足跡があるんです？",
-   "en": "",
+   "en": "Supposing the Koicha nun isn't the killer, why are her footprints here?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:71",
    "jp": "警部、それはやっぱり\\n盗みじゃないでしょうか？",
-   "en": "",
+   "en": "Inspector, don't you suppose she came here to steal something?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:72",
    "jp": "盗みだと？",
-   "en": "",
+   "en": "Stealing, you say?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:73",
    "jp": "ええ。村の者ならだれでも\\nそう思うでしょう。",
-   "en": "",
+   "en": "Yes, sir. Anyone from the village would think so.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:74",
    "jp": "と、言いますと？",
-   "en": "",
+   "en": "Meaning what, exactly?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:78",
    "jp": "あいつは妙な盗癖を\\n持ってるやつでしてね。",
-   "en": "",
+   "en": "She's got a peculiar habit of stealing, that one.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:79",
    "jp": "なに、大それた盗みを\\nやるわけじゃないんですが、",
-   "en": "",
+   "en": "Oh, she never steals anything of much value,",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:80",
    "jp": "人が見てなきゃ、そこらのものを\\n手当たり次第に持っていくのです。",
-   "en": "",
+   "en": "but if nobody's looking, she carries off whatever she can lay her hands on.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:81",
    "jp": "賽銭箱からお賽銭をくすねたり、\\nお墓の供米を盗んだり、",
-   "en": "",
+   "en": "She filches coins from the offertory box or steals the rice left on graves.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:82",
    "jp": "まあ、その程度の盗みだから、\\n村の連中も見逃してるんですが、",
-   "en": "",
+   "en": "Well, it's only petty theft of that sort, so the villagers turn a blind eye,",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:83",
    "jp": "梅幸尼はそれを不憫がって、いつも\\nとりなしてやってたもんですがね。",
-   "en": "",
+   "en": "and Sister Baiko took pity on her, and always used to put in a good word for her.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:84",
    "jp": "なるほど……",
-   "en": "",
+   "en": "I see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:85",
    "jp": "濃茶の尼は頻繁にこの家に\\n出入りしていたわけですね。",
-   "en": "",
+   "en": "So the Koicha nun was often in and out of this house.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:86",
    "jp": "ええ。",
-   "en": "",
+   "en": "Yes, sir.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:90",
    "jp": "それで、今日、濃茶の尼がこの庵室から\\n何か持っていった形跡がありますか？",
-   "en": "",
+   "en": "Now, is there any sign that the Koicha nun carried something off from this hermitage today?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:91",
    "jp": "台所なんてめちゃくちゃですね。\\nぬかみその中までかき回してやがる。",
-   "en": "",
+   "en": "The kitchen's a shambles, sir. She even had her hands down in the pickle tub, damn her.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:92",
    "jp": "濃茶の尼め、梅幸尼が死んでるのを見て\\nもうこんなものいらんだろうと、",
-   "en": "",
+   "en": "The Koicha nun saw Sister Baiko lying dead, and told herself: she won't be needing this any more.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:93",
    "jp": "勝手に理屈をつけやがったに\\nちがいありません。",
-   "en": "",
+   "en": "I'm certain that's the excuse she cooked up for herself.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:94",
    "jp": "ふうむ、すると濃茶の尼が辰弥さんより\\n一足先に、この尼寺に入り込んだ。",
-   "en": "",
+   "en": "Hmm. So the Koicha nun got into this convent one step ahead of Tatsuya-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:95",
    "jp": "そういうことになるのかね？",
-   "en": "",
+   "en": "Is that what it comes to, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:96",
    "jp": "恐らく、ですがね。",
-   "en": "",
+   "en": "Most likely, yes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:97",
    "jp": "まったく、人騒がせな……",
-   "en": "",
+   "en": "Good grief, what a lot of trouble she causes...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:98",
    "jp": "そして、濃茶の尼が\\n梅幸尼殺害後に侵入していた場合、",
-   "en": "",
+   "en": "And if the Koicha nun got in here after Sister Baiko was murdered,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:99",
    "jp": "もしかしたら犯人が残したと思われる\\nさきほどのメモ……",
-   "en": "",
+   "en": "then that note we saw, which the killer may have left behind...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:100",
    "jp": "あの紙片に関して、なにか知っている\\n可能性があります。",
-   "en": "",
+   "en": "She might know something about that scrap of paper.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:101",
    "jp": "よし、濃茶の尼はこちらで探そう。\\nあとはポケット日記の持ち主だな。",
-   "en": "",
+   "en": "Right, we'll look for the Koicha nun. That leaves the owner of the pocket diary, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:102",
    "jp": "ぼくは田治見家の人々を\\nもっと調べてみます。",
-   "en": "",
+   "en": "I'll look into the members of the Tajimi family a little more closely.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:103",
    "jp": "そちらは任せました。",
-   "en": "",
+   "en": "I'll leave that side of it to you.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:104",
    "jp": "ところで、濃茶の尼の履いている\\n尻切れ草履ですが……",
-   "en": "",
+   "en": "By the way, about those worn-out sandals the Koicha nun wears...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:105",
    "jp": "ちょっとそれは後にしましょう。",
-   "en": "",
+   "en": "Let's leave that for later, shall we?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:109",
    "jp": "金田一さん、さすがにそれは\\nいまは関係ないでしょう。",
-   "en": "",
+   "en": "Kindaichi-san, really, that has nothing to do with this now.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:110",
    "jp": "で、辰弥くん。\\n続きを聞きたいのだが……",
-   "en": "",
+   "en": "Now then, Tatsuya-kun. I'd like to hear the rest of it...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:111",
    "jp": "尻切れ草履……",
-   "en": "",
+   "en": "Worn-out sandals...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:112",
    "jp": "どうしました金田一さん？",
-   "en": "",
+   "en": "What is it, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:113",
    "jp": "ぼく、この足跡に\\n心当たりがありますね。",
-   "en": "",
+   "en": "I think I know whose footprints these are.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:114",
    "jp": "なんですって？",
-   "en": "",
+   "en": "What's that you say?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:115",
    "jp": "濃茶の尼の履いていた尻切れ草履。\\n足跡にその特徴がうかがえますね。",
-   "en": "",
+   "en": "The Koicha nun's worn-out sandals had the heels worn away. You can see that in these prints.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:116",
    "jp": "ふむ、なるほど。\\n言われてみれば……",
-   "en": "",
+   "en": "Hmm, I see. Now that you mention it...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:118",
    "jp": "ちょっと待ってください。\\n川瀬君の報告を聞きましょう。",
-   "en": "",
+   "en": "Just a moment, please. Let's hear Kawase-kun's report.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:119",
    "jp": "この近くで出会った濃茶の尼が、\\n大きな風呂敷包みを手にしてました。",
-   "en": "",
+   "en": "The Koicha nun, whom we met near here, was carrying a big cloth bundle.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:124",
    "jp": "いまは会席膳の話をしてるんですが……\\nまさか、金田一さん、",
-   "en": "",
+   "en": "We're talking about the banquet tray just now... Kindaichi-san, you surely don't mean",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:125",
    "jp": "濃茶の尼の持っていた風呂敷の中に\\n毒物が入ってたというのですか？",
-   "en": "",
+   "en": "that the poison was in the cloth bundle the Koicha nun was carrying?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:126",
    "jp": "いえ、そういうわけでは……",
-   "en": "",
+   "en": "No, that's not what I meant...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:127",
    "jp": "……辰弥くん、続きを。",
-   "en": "",
+   "en": "...Tatsuya-kun, do go on.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:129",
    "jp": "濃茶の尼だって、風呂敷ぐらい\\n持っていても……",
-   "en": "",
+   "en": "Well, even the Koicha nun may carry a cloth bundle, surely...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:131",
    "jp": "大きな風呂敷包みですって？",
-   "en": "",
+   "en": "A big cloth bundle, did you say?",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:132",
    "jp": "どうかしたのかね？",
-   "en": "",
+   "en": "Is something the matter?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:133",
    "jp": "あ、いや、続けてください。",
-   "en": "",
+   "en": "Oh, no, sir. Please go on.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:135",
    "jp": "なるほど……\\nそういうことか……",
-   "en": "",
+   "en": "I see... So that's what it was...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:138",
    "jp": "濃茶の尼の言う通りなんです！",
-   "en": "",
+   "en": "The Koicha nun is right!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:139",
    "jp": "濃茶の尼の話はしてません。\\nその話は別の機会に……",
-   "en": "",
+   "en": "We're not talking about the Koicha nun. Let's save that for another time...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:144",
    "jp": "で、梅幸尼の件ですが……",
-   "en": "",
+   "en": "Now, about Sister Baiko...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:146",
    "jp": "濃茶の尼の言う通り、辰弥さんの\\n行く先で殺人が起こりましたが……",
-   "en": "",
+   "en": "Just as the Koicha nun said, there was a murder in the place where Tatsuya-san was going...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:147",
    "jp": "もしかすると、あれは予言ではなく\\nこの足跡と関係が……",
-   "en": "",
+   "en": "But maybe that wasn't a prophecy. Maybe it has something to do with these footprints...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:148",
    "jp": "金田一さんまで濃茶の尼の\\n言うことを信じるというのですか？",
-   "en": "",
+   "en": "Not you too, Kindaichi-san? Do you believe what the Koicha nun says?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:149",
    "jp": "いや、そういうわけでは……あっ。",
-   "en": "",
+   "en": "No, that's not what I... Oh!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:150",
    "jp": "ん？　どうしました？",
-   "en": "",
+   "en": "Hm? What is it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:151",
    "jp": "今日、濃茶の尼に会ったのですが、",
-   "en": "",
+   "en": "We met the Koicha nun today, and now that I think of it,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:152",
    "jp": "たしか、この尼寺の方角から\\n歩いて来ましたね。",
-   "en": "",
+   "en": "she came walking from the direction of this convent.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:156",
    "jp": "いえ、そういうわけでは\\nありませんが……",
-   "en": "",
+   "en": "No, that's not what I mean, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:157",
    "jp": "すいません、\\n話を続けましょう。",
-   "en": "",
+   "en": "I'm sorry. Let's go on.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:158",
    "jp": "辰弥さんは関係ありません。",
-   "en": "",
+   "en": "Tatsuya-san has nothing to do with it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:159",
    "jp": "いや、まずは状況を整理してから\\n考えましょう。",
-   "en": "",
+   "en": "Now, let's go over the situation first, and do our thinking after that.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:162",
    "jp": "辰弥さんの話は本当です。",
-   "en": "",
+   "en": "What Tatsuya-san says is true.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:163",
    "jp": "わかりました。\\n後ほど田治見家で確認してみます。",
-   "en": "",
+   "en": "Very well. We'll check it at the Tajimi house later on.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:164",
    "jp": "この足の小ささなら、\\n辰弥さんじゃありませんね。",
-   "en": "",
+   "en": "With feet as small as these, it can't have been Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:165",
    "jp": "だれも辰弥くんのしわざとは\\n言ってませんよ。",
-   "en": "",
+   "en": "Nobody's saying that Tatsuya-kun did it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:168",
    "jp": "すべての発端は何でしょう？",
-   "en": "",
+   "en": "What is the start of it all, I wonder?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:169",
    "jp": "そのためにも状況を整理して\\n最初から考え直しましょう。",
-   "en": "",
+   "en": "To find that out, let's go over the situation and think it through again from the beginning.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:172",
    "jp": "この場合、すべての発端は\\nだれでしょう？",
-   "en": "",
+   "en": "Who do you suppose started it all in this case?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:173",
    "jp": "お膳を届けるように最初に言ったのは\\n典子さんですよね。",
-   "en": "",
+   "en": "It was Noriko-san who first said that a tray should be delivered, wasn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:174",
    "jp": "そうですが……まさか金田一さんは\\n彼女があやしいとお考えですか？",
-   "en": "",
+   "en": "It was, but... Kindaichi-san, surely you don't suspect that girl?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:175",
    "jp": "いえ、ちょっと気になったもので。",
-   "en": "",
+   "en": "No, it just caught my attention.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:176",
    "jp": "ただ、あらゆる可能性を考えておく\\n必要があると思っただけです。",
-   "en": "",
+   "en": "I only thought that we ought to consider every possibility.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:177",
    "jp": "彼女の言動が幼いからといって\\n容疑から外すのは感心しませんね。",
-   "en": "",
+   "en": "I can't approve of ruling her out just because she talks and acts like a child.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -907,70 +907,70 @@
   {
    "id": "s04_05_00:179",
    "jp": "うむ、金田一さんの言う通りだ。\\n典子の方も裏付け捜査をしよう。",
-   "en": "",
+   "en": "Hmm, you're quite right, Kindaichi-san. We'll check up on Noriko as well.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:180",
    "jp": "そのほうがいいですね。\\n辰弥さん、警部、続けてください。",
-   "en": "",
+   "en": "I think that would be best. Tatsuya-san, Inspector, please go on.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:181",
    "jp": "この足跡がすべての発端かも\\n知れません。",
-   "en": "",
+   "en": "These footprints may be the start of it all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:182",
    "jp": "それはどうだろう？",
-   "en": "",
+   "en": "I wonder about that.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:183",
    "jp": "川瀬君の話じゃ、梅幸尼はきれい好きで\\n足跡は拭いてしまうんだろう？",
-   "en": "",
+   "en": "Kawase-kun tells us that Sister Baiko liked things clean and would wipe up any footprints, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:184",
    "jp": "だとすると、足跡の主は梅幸尼の死後、\\n入り込んだと見るべきじゃないか？",
-   "en": "",
+   "en": "In that case, shouldn't we take it that whoever left them got in after Sister Baiko was dead?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:185",
    "jp": "うーん……そうでした。",
-   "en": "",
+   "en": "Hmm... Yes, of course.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:187",
    "jp": "濃茶の尼がすべての発端\\nということですか？",
-   "en": "",
+   "en": "Do you mean the Koicha nun started it all?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:188",
    "jp": "まさか金田一さんまで\\n祟りを信じてるんですか？",
-   "en": "",
+   "en": "Don't tell me you believe in the curse too, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:189",
    "jp": "名探偵の名がすたりますよ。",
-   "en": "",
+   "en": "You'll ruin your name as a great detective.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -984,238 +984,238 @@
   {
    "id": "s04_05_00:191",
    "jp": "すべての発端は何でしょうね？",
-   "en": "",
+   "en": "What do you suppose is the start of it all?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:193",
    "jp": "さっきのメモは、項目ごとに並んでいる\\n二人のうち一人を殺すという……",
-   "en": "",
+   "en": "In that note, there were two people side by side under each heading, and one of the two is to be killed...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:194",
    "jp": "奇妙な殺害計画の\\n一端だと思うのですが……",
-   "en": "",
+   "en": "I think it's one part of some strange murder plan like that, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:195",
    "jp": "一度メモから離れて、梅幸尼殺害の\\n状況を整理しましょう。",
-   "en": "",
+   "en": "Let's put the note aside for now and go over the circumstances of Sister Baiko's murder.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:199",
    "jp": "本膳に入れた毒は二人のうち一人、\\n洪禅さんか英泉さんを狙ったものです。",
-   "en": "",
+   "en": "The poison in the formal tray was meant for one of two people, Kozen-san or Eisen-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:200",
    "jp": "こちらは完全に梅幸尼だけを\\n狙った犯行になりますねえ。",
-   "en": "",
+   "en": "But this crime was aimed at Sister Baiko and nobody else.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:201",
    "jp": "しかし、これは会席膳だから、\\nほかの客のものと区別がつかんぞ。",
-   "en": "",
+   "en": "But this is a banquet tray. You couldn't tell it from the other guests' trays.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:202",
    "jp": "となると、少なくともこの膳に\\n毒を入れたのは配膳後になりますね。",
-   "en": "",
+   "en": "Then the poison must have been put in this one, at least, after the trays had been served.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:203",
    "jp": "座敷でお斎をしていた者には\\n不可能なんですね。",
-   "en": "",
+   "en": "Then no one having the memorial meal in the parlor could have done it, could they?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:204",
    "jp": "ちょっと待ってくれたまえ。\\n昨日の状況では、洪禅の死後、",
-   "en": "",
+   "en": "Wait just a moment. The way things were yesterday, after Kozen died,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:205",
    "jp": "ほとんどの人間が座敷から\\n逃げ出したと供述している。",
-   "en": "",
+   "en": "nearly everyone ran out of the parlor, according to their statements.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:206",
    "jp": "台所も座敷も人が入り乱れていて\\nだれが犯行を行えたか、わからんぞ。",
-   "en": "",
+   "en": "In the kitchen and the parlor, people were all over the place. There's no telling who could have done it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:210",
    "jp": "ああ、昨夜はたしかにそうでした。\\n犯人はなかなか抜け目がない。",
-   "en": "",
+   "en": "Ah, yes, that's just how it was last night. This killer doesn't miss a trick.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:211",
    "jp": "絶対に自分が特定されない機会を\\nうかがって犯行に及んでいる。",
-   "en": "",
+   "en": "The killer waits for a chance to strike when there's no risk of being identified.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:212",
    "jp": "一筋縄ではいきませんな。",
-   "en": "",
+   "en": "This is going to be a tough nut to crack.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:213",
    "jp": "あ、お話の続きをどうぞ。",
-   "en": "",
+   "en": "Oh, please, go on with what you were saying.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:214",
    "jp": "この足跡は二人のうちの一人ですね。",
-   "en": "",
+   "en": "These footprints belong to one of the pair.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:215",
    "jp": "どういうことだね？\\n二人組の賊が忍び込んだとでも？",
-   "en": "",
+   "en": "A pair? How do you mean? That two thieves crept in here together?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:216",
    "jp": "いや、足跡は一種類だけです。",
-   "en": "",
+   "en": "No, sir, there's only one kind of footprint.",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:217",
    "jp": "……てっきり、八つ墓村には\\n泥棒も一対いるのかと思いましてね。",
-   "en": "",
+   "en": "...I just assumed that in Eight Graves the thieves would come in pairs too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:218",
    "jp": "金田一さん、少々さっきのメモに\\n毒されすぎているよ。",
-   "en": "",
+   "en": "I say, Kindaichi-san, I think that note's poisoned your thinking a little!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:219",
    "jp": "そのようですな。",
-   "en": "",
+   "en": "So it seems.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:220",
    "jp": "この足跡は二人のうちの一人ですね。\\n濃茶の尼だけではないでしょう。",
-   "en": "",
+   "en": "These footprints belong to one of the pair. I don't suppose it was only the Koicha nun.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:221",
    "jp": "どういうことだね？　濃茶の尼以外に\\n誰かが忍び込んだとでも？",
-   "en": "",
+   "en": "How do you mean? That someone else crept in here besides the Koicha nun?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:227",
    "jp": "すみません、金田一さん、\\n推理はちょっと待ってください。",
-   "en": "",
+   "en": "Sorry, Kindaichi-san. Could you hold off on your deductions for a moment?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:228",
    "jp": "川瀬君が何か見つけたようです。\\nまずは彼の報告を聞きましょう。",
-   "en": "",
+   "en": "It seems Kawase-kun has found something. Let's hear his report first.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:229",
    "jp": "警部、ようやく解りましたよ。\\nこの事件、久野が犯人です。",
-   "en": "",
+   "en": "Inspector, I've finally got it. In this case, Kuno is the killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:230",
    "jp": "どういうことだね？\\n一体何を証拠に……",
-   "en": "",
+   "en": "What do you mean? What proof have you got...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:231",
    "jp": "久弥さんの薬の件、いや、それ以前に\\n薬品の知識に長けている",
-   "en": "",
+   "en": "There's Hisaya-san's medicine. No, more to the point, Kuno knows a great deal about drugs.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:232",
    "jp": "そして、先ほどメモを見たときの態度。\\n明らかに動揺していました。",
-   "en": "",
+   "en": "And then, the way he acted when he saw the note just now. He was clearly shaken.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:233",
    "jp": "金田一さんが言うのなら、\\n信用できなくもないが……",
-   "en": "",
+   "en": "If you say so, Kindaichi-san, I'm half inclined to believe it, but...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:234",
    "jp": "事は一刻を争います。",
-   "en": "",
+   "en": "There isn't a moment to lose.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:235",
    "jp": "これ以上、死人を出さないためにも\\n久野の身柄を。",
-   "en": "",
+   "en": "Please take Kuno into custody, before anyone else dies.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_05_00:236",
    "jp": "わかりました。",
-   "en": "",
+   "en": "Very well.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

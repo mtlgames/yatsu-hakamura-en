@@ -4,112 +4,112 @@
   {
    "id": "s02_02_11:3",
    "jp": "これから長い汽車の旅か。\\nさっき買った新聞でも読むか。",
-   "en": "",
+   "en": "Now for a long train ride. Shall I read that newspaper I just bought?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:4",
    "jp": "それとも[x9]八つ墓村[/x]について\\n美也子さんに聞いてみるか？",
-   "en": "",
+   "en": "Or shall I ask Miyako-san about the village of [x9]Eight Graves[/x]?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:5",
    "jp": "[x9]辰弥さんの父親[/x]、\\n田治見要蔵さんのことも、",
-   "en": "",
+   "en": "Then there's [x9]Tatsuya-san's father[/x], Yozo Tajimi-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:6",
    "jp": "諏訪弁護士は言葉をにごし、\\n井川老人は語る前に殺された。",
-   "en": "",
+   "en": "Suwa-san the lawyer was evasive, and old Ikawa-san was murdered before he could tell us.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:7",
    "jp": "口下手な辰弥さんに代わって、\\nぼくが聞いておいた方がよさそうだ。",
-   "en": "",
+   "en": "Tatsuya-san isn't much of a talker, so I'd better do the asking for him.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:8",
    "jp": "それにしても、辰弥さんも美也子さんも\\n素敵な洋装ですな。",
-   "en": "",
+   "en": "I must say, you both look splendid in Western clothes, Tatsuya-san and Miyako-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:9",
    "jp": "みんな美也子さんが整えてくれて。\\nなんてお礼したらいいか。",
-   "en": "",
+   "en": "Miyako-san arranged it all for me. I don't know how to thank her.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:10",
    "jp": "何も心配することないのよ。",
-   "en": "",
+   "en": "You needn't worry about a thing, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:11",
    "jp": "あなたの大伯母さまがたから\\nあずかってきたお金ですもの。",
-   "en": "",
+   "en": "The money was entrusted to me by your great-aunts, after all.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:12",
    "jp": "いい、辰弥さん。田舎では\\n第一印象が何より大切なのよ。",
-   "en": "",
+   "en": "Now listen, Tatsuya-san. In the country, first impressions matter more than anything.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:13",
    "jp": "こちらがへりくだっていたら、\\n図に乗って馬鹿にするわ。",
-   "en": "",
+   "en": "If you act humble, they'll take advantage of it and make a fool of you.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:14",
    "jp": "服装にしろ態度にしろ、\\nハッタリをきかさなきゃだめなのよ。",
-   "en": "",
+   "en": "In your clothes and in your manner, you simply must put up a bold front.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:15",
    "jp": "あなた、おどおどしてちゃだめよ。",
-   "en": "",
+   "en": "You mustn't be so timid, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:16",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:17",
    "jp": "や、これは……参りましたな。\\nぼくはどれも自信がない。",
-   "en": "",
+   "en": "Oh dear... That puts me in a fix. I'm afraid I fail on every count.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:18",
    "jp": "金田一さんは……",
-   "en": "",
+   "en": "As for you, Kindaichi-san...",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -123,189 +123,189 @@
   {
    "id": "s02_02_11:20",
    "jp": "こ、こ、こんな服装や態度で\\nおどおどしてはだめですかね？",
-   "en": "",
+   "en": "D-D-Do you think I'll pass, dressed like this, with my manners and my nerves?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:21",
    "jp": "金田一さんなら……\\nなんとかなるわよ……たぶん。",
-   "en": "",
+   "en": "In your case, Kindaichi-san... you'll manage somehow... perhaps.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:22",
    "jp": "村の東屋と西屋、田治見家と野村家の\\n共通のお客様だから。",
-   "en": "",
+   "en": "You're a guest of both families, Tajimi and Nomura, the House of the East and the House of the West.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:23",
    "jp": "……よかった。",
-   "en": "",
+   "en": "...What a relief.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:24",
    "jp": "……で、われわれが向かう\\n八つ墓村はどんなところですか？",
-   "en": "",
+   "en": "...So, what sort of place is this Village of Eight Graves we're going to?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:25",
    "jp": "鳥取県と岡山県の県境にある\\n山中の村よ。",
-   "en": "",
+   "en": "It's a village up in the mountains, on the border of Tottori and Okayama.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:29",
    "jp": "山の中だから、耕地は少なくて\\n小さな水田がポツポツあるぐらい。",
-   "en": "",
+   "en": "Being in the mountains, it has little farmland, just a few small rice paddies here and there.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:30",
    "jp": "炭焼きと、千屋牛と呼ばれる\\n牛を飼って暮らしているわ。",
-   "en": "",
+   "en": "The villagers make their living by making charcoal and raising what they call Chiya cattle.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:31",
    "jp": "千屋牛……？",
-   "en": "",
+   "en": "Chiya cattle...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:32",
    "jp": "あたしもよくは知らないけれど、\\n役牛としても肉牛としても良いみたい。",
-   "en": "",
+   "en": "I don't know much about them myself, but they seem to be good both for work and for beef.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:33",
    "jp": "近所の新見で牛市が立つときは\\n全国から[x9]博労[/x]が集まるそうよ。",
-   "en": "",
+   "en": "When there's a cattle market in Niimi, nearby, [x9]cattle traders[/x] come from all over the country, I hear.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:37",
    "jp": "美也子さん、さきほどの話に出てきた\\n博労と言うのは？",
-   "en": "",
+   "en": "Miyako-san, what exactly do those cattle traders you mentioned do?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:38",
    "jp": "牛や馬の売買や周旋をする\\n仕事のことよ。",
-   "en": "",
+   "en": "It's their business to buy and sell cattle and horses, or to act as go-betweens.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:39",
    "jp": "辰弥さんのお祖父さん、丑松さんも\\n博労だったのよ。",
-   "en": "",
+   "en": "Tatsuya-san's grandfather, Ushimatsu-san, was a cattle trader too, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:40",
    "jp": "私のお祖父さんは\\n博労だったんですか。",
-   "en": "",
+   "en": "So my grandfather was a cattle trader...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:41",
    "jp": "村中どの家も牛を飼っているから、\\nみんな[x9]博労[/x]のお世話になってるわ。",
-   "en": "",
+   "en": "Every house in the village keeps cattle, so they all depend on the [x9]cattle traders[/x].",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:42",
    "jp": "丑松さんか、村にもう一人いる\\n吉蔵さんのどちらかね。",
-   "en": "",
+   "en": "That means either Ushimatsu-san or the only other one in the village, Kichizo-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:43",
    "jp": "といってもたいていの牛は飼い主の\\n所有じゃなくて、",
-   "en": "",
+   "en": "Though most of the cattle don't belong to the people who keep them.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:44",
    "jp": "あなたの田治見家か、\\nあたしのいる野村家の……",
-   "en": "",
+   "en": "Either your own Tajimi family or the Nomura family I live with...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:45",
    "jp": "どちらかが出資している牛なのよ。",
-   "en": "",
+   "en": "One or the other has put up the money for them, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:46",
    "jp": "それがいわゆる分限者、\\n東屋と西屋というわけですな。",
-   "en": "",
+   "en": "And those are the so-called rich men, the House of the East and the House of the West.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:47",
    "jp": "ええ。どちらも[x9]八つ墓村[/x]の\\n有力な一族なのよ。",
-   "en": "",
+   "en": "Yes. They're both powerful families in the village of [x9]Eight Graves[/x].",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:48",
    "jp": "私はたいへんな家の跡を\\n継がなきゃいけないのですね。",
-   "en": "",
+   "en": "So I'm to become head of such an important family... What a responsibility.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:49",
    "jp": "それにしても……",
-   "en": "",
+   "en": "Still, I must say...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:50",
    "jp": "なぜ[x9]八つ墓村[/x]なんて\\n不気味な名前なんですかね？",
-   "en": "",
+   "en": "Why would a village have such a creepy name as [x9]Eight Graves[/x]?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:51",
    "jp": "美也子さんはご存じですか？",
-   "en": "",
+   "en": "Do you know, Miyako-san?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:52",
    "jp": "いまから遠く３８０年ほど昔、\\n戦国時代にその由来があるそうよ。",
-   "en": "",
+   "en": "They say the name goes back some 380 years, to the age of the warring states.",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -319,2275 +319,2275 @@
   {
    "id": "s02_02_11:57",
    "jp": "時に戦国時代、\\n永禄九年七月六日――",
-   "en": "",
+   "en": "It was the age of warring states: the sixth day of the seventh month, 1566--",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:58",
    "jp": "雲州冨田城主尼子義久、\\n毛利元就に降り月山城を明け渡す。",
-   "en": "",
+   "en": "Yoshihisa Amago, lord of Toda in Izumo, surrendered to Motonari Mori and gave up Gassan Castle.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:59",
    "jp": "この降伏を肯んじなかった若武者一騎が\\n七人の近習を従えて城を落ち延びた。",
-   "en": "",
+   "en": "One young warrior would not accept the surrender. With seven retainers, he fled the castle.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:60",
    "jp": "伝説によると、その時一行は\\n他日の再挙を期して馬三頭に\\n三千両の黄金を積んでいたという。",
-   "en": "",
+   "en": "Legend says that they took with them three horses laden with 3,000 ryo in gold, meaning to rise again one day.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:61",
    "jp": "川を渡り山を越え、千辛万苦の末、\\n彼らはある村にたどり着いた。",
-   "en": "",
+   "en": "Over rivers and mountains, through countless hardships, they came at last to a certain village.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:62",
    "jp": "村人は快く八人の落武者を迎えた。\\nしかし……",
-   "en": "",
+   "en": "The villagers welcomed the eight fugitive warriors. And yet...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:63",
    "jp": "もう半年になるが、どうするんじゃ？\\n炭焼き小屋の落人たちは……",
-   "en": "",
+   "en": "Half a year it's been, now. What're we to do about them fugitives in the charcoal burner's hut?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:64",
    "jp": "毛利方の詮議も\\n日に日に厳しくなっとる。",
-   "en": "",
+   "en": "The Mori men are searchin' harder every day, I tell you.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:65",
    "jp": "首にほうびの金もかけられとるな。",
-   "en": "",
+   "en": "There's a price on their heads, too.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:66",
    "jp": "それよりも落人が持ってきた\\n軍資金の三千両じゃ！",
-   "en": "",
+   "en": "Never mind that! What about the war chest them fugitives brought, the 3,000 ryo?",
    "speaker": "庄左衛門",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:67",
    "jp": "奴らの首をはねれば\\n黄金はわしらのもんじゃ！",
-   "en": "",
+   "en": "We take their heads, and the gold is ours, I tell you!",
    "speaker": "庄左衛門",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:68",
    "jp": "村人たちにすっかり心をゆるしていた\\n落人たちはふいをつかれた。",
-   "en": "",
+   "en": "The fugitives, who had come to trust the villagers completely, were taken by surprise.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:69",
    "jp": "おのれ……ゆるさぬ。",
-   "en": "",
+   "en": "Curse you... I shall never forgive this.",
    "speaker": "落人",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:70",
    "jp": "祟ってやる……",
-   "en": "",
+   "en": "I shall haunt you... I shall curse you...",
    "speaker": "落人",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:71",
    "jp": "七生までこの村を祟ってやる！",
-   "en": "",
+   "en": "For seven generations, I shall curse this village!",
    "speaker": "落人",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:72",
    "jp": "村人たちはこの首級によって、\\n毛利からほうびの金をせしめたが……",
-   "en": "",
+   "en": "With the severed heads, the villagers won their reward from the Mori. But...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:73",
    "jp": "肝心の三千両の黄金は\\nどうしてもありかがわからなかった。",
-   "en": "",
+   "en": "...the 3,000 ryo in gold, the real prize, was nowhere to be found.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:74",
    "jp": "村人は血眼になって、\\n草の根を分け、岩をうがち、\\n渓谷を掘って、黄金を求めた。",
-   "en": "",
+   "en": "In a frenzy, the villagers combed the grass, bored into the rocks and dug up the ravines in search of the gold.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:75",
    "jp": "だが、成功する者はなかった。\\nそれどころかさまざまな\\n不詳の怪異に出会った。",
-   "en": "",
+   "en": "But no one succeeded. Instead, they met with one strange and unexplained event after another.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:76",
    "jp": "鍾乳洞の奥を探った者が\\n落盤であえない最期をとげた。",
-   "en": "",
+   "en": "A man who searched deep in the limestone cave met a sad end when the roof fell in.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:77",
    "jp": "岩角を掘っていた者が崖崩れに遭い、\\n谷底に落ちて大けがをした。",
-   "en": "",
+   "en": "A man digging at a crag was caught in a landslide, fell to the valley floor and was badly hurt.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:78",
    "jp": "木の根を掘っていた者が\\n突然倒れてきた木の下敷きとなり\\n圧死した。",
-   "en": "",
+   "en": "A man digging among the roots of a tree was crushed to death when it suddenly toppled onto him.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:79",
    "jp": "半年後、落人襲撃の発頭人、\\n田治見庄左衛門宅の杉の木が\\n落雷で真っ二つに裂けた。",
-   "en": "",
+   "en": "Half a year later, lightning split a cedar in two at the house of Shozaemon Tajimi, who had led the attack.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:80",
    "jp": "わ、わしは死なん！\\n落武者なんぞに祟り殺されて\\nたまるものか！",
-   "en": "",
+   "en": "I-I won't die! As if I'd let some fugitive warriors curse me to death!",
    "speaker": "庄左衛門",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:81",
    "jp": "田治見庄左衛門は刀を抜き放ち、\\n家人の二、三人を切り倒し\\n家を走り出ると……",
-   "en": "",
+   "en": "Shozaemon Tajimi drew his sword, cut down two or three of his household and ran out of the house...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:82",
    "jp": "いきあう村人を片っ端からなぎ倒し\\nおのれは山へ入って\\n自ら首をはねて死んだ。",
-   "en": "",
+   "en": "He struck down every villager who crossed his path, then went into the mountains and cut off his own head.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:83",
    "jp": "この時のけが人十数人。",
-   "en": "",
+   "en": "The wounded numbered more than ten.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:84",
    "jp": "庄左衛門の一撃で死んだ者、七人。",
-   "en": "",
+   "en": "Those who died by Shozaemon's blade: seven.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:85",
    "jp": "これに自ら首をはねて死んだ\\n庄左衛門を加えると、八人。",
-   "en": "",
+   "en": "Add Shozaemon, who took his own head, and the dead came to eight.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:86",
    "jp": "これも無残に殺された八人の落武者の、\\n怨念のなすわざであろうと\\n人々は恐れた。",
-   "en": "",
+   "en": "The villagers feared that the eight cruelly murdered warriors had taken vengeance once again.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:87",
    "jp": "そこで人々は八人の霊を鎮めるため、\\n犬猫同然に埋めた死骸を丁重に埋葬し、\\n八つの墓を建て、明神と崇め奉った。",
-   "en": "",
+   "en": "They reburied the eight with honor, raised eight graves and worshiped them as gods to appease them.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:88",
    "jp": "――八つ墓村。\\nそれがこの村の名前である。",
-   "en": "",
+   "en": "--Eight Graves. Such is the name of this village.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:92",
    "jp": "いや、これはなんとも……\\n血なまぐさい話です。",
-   "en": "",
+   "en": "Well, I hardly know what to say... That's a gory tale.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:93",
    "jp": "もしかして、今の話に出てきた\\n名主の田治見庄左衛門というのは……",
-   "en": "",
+   "en": "Could it be that the headman in that story, Shozaemon Tajimi, was...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:94",
    "jp": "田治見家の……\\nあなたの先祖に当たるわ。",
-   "en": "",
+   "en": "Of the Tajimi family, yes... He was your ancestor.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:96",
    "jp": "辰弥さんのほんとうのお父さん、\\n要蔵さんについてなんですが……",
-   "en": "",
+   "en": "About Tatsuya-san's real father, Yozo-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:97",
    "jp": "本来ならば、この話は辰弥さんの\\nお祖父さんである……",
-   "en": "",
+   "en": "By rights, it was Tatsuya-san's grandfather...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:98",
    "jp": "丑松さんに話していただくつもり\\nだったのですけれど……",
-   "en": "",
+   "en": "Ushimatsu-san, who was to tell you all this, but...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:99",
    "jp": "亡くなられてしまいましたからね。",
-   "en": "",
+   "en": "But he has passed away, I'm afraid.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:100",
    "jp": "諏訪さんと相談した結果、\\nあたしの口から伝えた方がよいと……",
-   "en": "",
+   "en": "I talked it over with Suwa-san, and we agreed it would be better if you heard it from me...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:101",
    "jp": "でも……",
-   "en": "",
+   "en": "But...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:102",
    "jp": "美也子さん、教えてください。",
-   "en": "",
+   "en": "Please tell me, Miyako-san.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:104",
    "jp": "ほんとうにこれはいやな役目ですわ。",
-   "en": "",
+   "en": "Oh, how I wish I didn't have to be the one to tell you.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:109",
    "jp": "辰弥さんのお父さん、要蔵さんは\\n若い頃から粗暴な方だったみたい。",
-   "en": "",
+   "en": "Your father, Tatsuya-san... Yozo-san seems to have been a violent man from his youth.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:112",
    "jp": "二十歳の年におさきという人と結婚して\\n久弥さんと春代さんが生まれたそうよ。",
-   "en": "",
+   "en": "They say that when he was 20 he married a woman named Okisa, and Hisaya-san and Haruyo-san were born.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:113",
    "jp": "でも、要蔵さんは妻子がありながら、\\n突然はげしい恋をしたの。",
-   "en": "",
+   "en": "But though he had a wife and children, Yozo-san suddenly fell madly in love.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:115",
    "jp": "もしかして、それが……",
-   "en": "",
+   "en": "You don't mean that was...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:116",
    "jp": "丑松さんの娘、[x9]井川鶴子[/x]。\\nあなたのお母さんよ。",
-   "en": "",
+   "en": "Ushimatsu-san's daughter, [x9]Tsuruko Ikawa[/x]. Your mother.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:119",
    "jp": "そんな……",
-   "en": "",
+   "en": "Oh, no...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:123",
    "jp": "辰弥さんのお母さん、鶴子さんは\\nその後どうなったのですか？",
-   "en": "",
+   "en": "And what happened to Tsuruko-san, Tatsuya-san's mother, after that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:124",
    "jp": "女のあたしの口からは言いにくいし、\\nそれに辰弥さんもいるから……",
-   "en": "",
+   "en": "It's hard for me to say, being a woman, and with Tatsuya-san here too...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:125",
    "jp": "かまいません。父は母にいったい\\nどんな仕打ちを……",
-   "en": "",
+   "en": "I don't mind. What on earth did my father do to my mother...?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:126",
    "jp": "あたしが聞いた話では……",
-   "en": "",
+   "en": "From what I've heard...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:131",
    "jp": "鶴子さんは当時高等小学校を出て、\\n村の郵便局の女事務員をしてたの。",
-   "en": "",
+   "en": "Tsuruko-san had finished higher elementary school, and was working as a clerk at the village post office.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:132",
    "jp": "ちょうど１９歳のころ、仕事の帰り道に\\n要蔵さんにむりやり連れ去られ、",
-   "en": "",
+   "en": "When she was just 19 or so, Yozo-san carried her off by force on her way home from work,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:133",
    "jp": "土蔵に閉じ込められて、そこで……\\n暴力的に……",
-   "en": "",
+   "en": "and locked her in a storehouse. And there... he forced himself on her...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:134",
    "jp": "鶴子さんはもちろん泣いて叫んで\\n助けを求めたみたいだけれど、",
-   "en": "",
+   "en": "Tsuruko-san wept and screamed for help, of course, or so it seems,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:135",
    "jp": "事情を知った伯母様や要蔵さんの妻の\\nおさきさんが要蔵さんをいさめても、",
-   "en": "",
+   "en": "but though his aunts and his wife Okisa-san learned of it and pleaded with Yozo-san,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:136",
    "jp": "要蔵さんは頑として聞き入れなかった。",
-   "en": "",
+   "en": "Yozo-san flatly refused to listen.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:137",
    "jp": "鶴子さんのご両親、丑松さんたちが\\nびっくりして駆けつけても、",
-   "en": "",
+   "en": "Tsuruko-san's parents, Ushimatsu-san and his wife, came running in alarm, but even then",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:138",
    "jp": "要蔵さんはギラギラした目つきで\\nどんな乱暴なこともしかねない様子。",
-   "en": "",
+   "en": "Yozo-san had a wild glare in his eyes, and looked capable of any violence.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:139",
    "jp": "恐れをなした人々は、あきらめて\\n鶴子さんを説得したの。",
-   "en": "",
+   "en": "They were so afraid of him that they gave up trying to stop him and pleaded with Tsuruko-san instead.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:140",
    "jp": "要蔵さんの妾になれ、と。",
-   "en": "",
+   "en": "They told her to become Yozo-san's mistress.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:141",
    "jp": "鶴子さんが泣く泣く承諾すると、\\n土蔵から出され離れに移されました。",
-   "en": "",
+   "en": "Tsuruko-san consented in tears, so she was let out of the storehouse and moved to the annex.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:142",
    "jp": "鶴子さんは離れから、たびたび\\n逃亡を試みたけれど、",
-   "en": "",
+   "en": "Tsuruko-san tried again and again to escape from the annex,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:143",
    "jp": "そのたびに要蔵さんが暴れ回るので",
-   "en": "",
+   "en": "but each time she did, Yozo-san would go on a rampage,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:144",
    "jp": "村の人々も恐れをなし、鶴子さんの\\nもとへ泣きついてくる。",
-   "en": "",
+   "en": "and the terrified villagers would come to Tsuruko-san, begging her in tears.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:145",
    "jp": "彼女はいやいやながら要蔵のもとへ\\n帰らねばならなかった……",
-   "en": "",
+   "en": "And so, much against her will, she had to go back to Yozo...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:146",
    "jp": "そうしているうちに鶴子さんは妊娠し、\\n男の子を産んだの。",
-   "en": "",
+   "en": "In the meantime, Tsuruko-san became pregnant, and gave birth to a boy.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:147",
    "jp": "要蔵さんは大喜びで、その男の子に\\n名前をつけた。",
-   "en": "",
+   "en": "Yozo-san was overjoyed, and gave the boy a name.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:151",
    "jp": "まさか……その子が……",
-   "en": "",
+   "en": "It can't be... That child was...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:152",
    "jp": "[x9]辰弥[/x]さん……あなたよ。",
-   "en": "",
+   "en": "[x9]Tatsuya[/x]-san... It was you.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:154",
    "jp": "それで辰弥さんが生まれた後、\\nどうなったのですか？",
-   "en": "",
+   "en": "And what happened after Tatsuya-san was born?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:155",
    "jp": "村の人たちは子どもができたことで、\\n落ち着くだろうと思ったらしいわ。",
-   "en": "",
+   "en": "The villagers seem to have thought that things would settle down, now that there was a child.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:157",
    "jp": "その後も鶴子さんは子どもを抱いて\\nたびたび家を抜け出した。",
-   "en": "",
+   "en": "But even after that, Tsuruko-san often slipped out of the house with the child in her arms.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:158",
    "jp": "理由の一つは、\\n鶴子さんが子どもが産んだことで",
-   "en": "",
+   "en": "One reason was that once Tsuruko-san had given birth,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:159",
    "jp": "彼女が完全に自分のものになったと\\n要蔵さんが思いこんだこと。",
-   "en": "",
+   "en": "Yozo-san had convinced himself that she now belonged to him completely.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:160",
    "jp": "それと、もう一つ大きな理由が……",
-   "en": "",
+   "en": "And there was another important reason...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:161",
    "jp": "大きな理由？",
-   "en": "",
+   "en": "Another important reason?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:162",
    "jp": "鶴子さんにはずっと以前から\\n深く言いかわした男の人がいたのよ。",
-   "en": "",
+   "en": "Long before that, Tsuruko-san and another man had pledged their love to each other.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:163",
    "jp": "村の小学校の訓導で\\n[x9]亀井陽一[/x]さんという青年。",
-   "en": "",
+   "en": "A young man named [x9]Yoichi Kamei[/x]-san, a schoolteacher at the village elementary school.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:164",
    "jp": "戦争が終わった今じゃ訓導じゃなくて、\\nみんな先生と呼ぶらしいですがね。",
-   "en": "",
+   "en": "Since the war, I hear everyone calls a schoolteacher \"sensei\" instead of \"kundo\".",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:165",
    "jp": "あら、そうですの？\\n呼び名はともかく訓導という職業柄、",
-   "en": "",
+   "en": "Oh, is that so? Well, whatever one calls it, with his position as a schoolteacher,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:166",
    "jp": "亀井さんと鶴子さんは、\\nこの恋を隠してらしたようですわね。",
-   "en": "",
+   "en": "Kamei-san and Tsuruko-san seem to have kept their love a secret.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:167",
    "jp": "鶴子さんがひそかに恋をしていた\\n亀井という人はどんな人ですか？",
-   "en": "",
+   "en": "What sort of man was this Kamei, whom Tsuruko-san secretly loved?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:168",
    "jp": "よく知りませんが、村の出身ではなく\\n他から転勤してきたそうよ。",
-   "en": "",
+   "en": "I don't know much about him, but he wasn't from the village. He'd been transferred there, I hear.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:169",
    "jp": "あの地方の地質に興味を持ってるらしく\\nよく鍾乳洞の探検に行っていたとか。",
-   "en": "",
+   "en": "They say he was interested in the local geology and often went exploring the limestone caves.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:170",
    "jp": "人の知らない鍾乳洞の奥で、鶴子さんと\\nひそかに逢曳きを続けていた……",
-   "en": "",
+   "en": "Deep in a limestone cave nobody knew of, he and Tsuruko-san went on meeting in secret...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:171",
    "jp": "村の人々はうわさしたらしいわ。\\nすると口さがないものだから、",
-   "en": "",
+   "en": "So the villagers whispered, it seems. And people being the gossips they are,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:172",
    "jp": "辰弥さんの出生について、とやかく\\n言い出す人が出てきたの。",
-   "en": "",
+   "en": "some of them began to say things about Tatsuya-san's birth.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:173",
    "jp": "辰弥さんの出生？",
-   "en": "",
+   "en": "About Tatsuya-san's birth?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:174",
    "jp": "あれは田治見の旦那の子どもではない。\\n亀井先生の子どもなのだ、と。",
-   "en": "",
+   "en": "That he wasn't the Tajimi master's child at all. That he was Kamei-sensei's.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:175",
    "jp": "せまい村でのこういううわさは、\\nいつか本人の耳に入るわ。",
-   "en": "",
+   "en": "In a small village, that kind of rumor always reaches the man himself in the end.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:176",
    "jp": "要蔵さんは愛着もはげしい代わりに\\n嫉妬も度を超えていた。",
-   "en": "",
+   "en": "Yozo-san loved fiercely, but his jealousy went beyond all bounds as well.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:181",
    "jp": "烈火のごとくいきどおり、鶴子さんの\\n髪の毛を取って、打つ、蹴る、殴る。",
-   "en": "",
+   "en": "He flew into a blazing rage, seized Tsuruko-san by the hair, and hit her, kicked her, beat her.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:182",
    "jp": "さらには素っ裸にして\\n冷水を浴びせたりもしたようね。",
-   "en": "",
+   "en": "I gather he even stripped her naked and threw cold water over her.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:183",
    "jp": "それまで目の中に入れても痛くないほど\\n可愛がっていた鶴子さんの子も……",
-   "en": "",
+   "en": "And Tsuruko-san's child, who had been the apple of his eye until then...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:184",
    "jp": "……背中や太股に焼け火箸を。",
-   "en": "",
+   "en": "...He took red-hot fire tongs to his back and thighs.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:189",
    "jp": "ぼくは諏訪法律事務所で見た\\n辰弥さんの背中の傷を思い出した。",
-   "en": "",
+   "en": "I remembered the scars I had seen on Tatsuya-san's back at the Suwa Law Office.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:190",
    "jp": "体中、縦横無尽に\\n古い痛ましい傷痕が残っていた。",
-   "en": "",
+   "en": "His whole body was crisscrossed with old scars, a pitiful sight.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:191",
    "jp": "あれは、おそらくこの時に……",
-   "en": "",
+   "en": "So that must have been when he got them...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:196",
    "jp": "母に傷のことを聞くと泣き出したわけが\\nいまようやく……わかりました。",
-   "en": "",
+   "en": "When I asked my mother about the scars, she burst into tears. Now, at last... I understand why.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:198",
    "jp": "それで、たまりかねた鶴子さんは\\nついに辰弥さんを連れて出奔した。",
-   "en": "",
+   "en": "And so Tsuruko-san could stand it no longer, and finally ran away with Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:199",
    "jp": "恐ろしくなって姫路にある親戚のもとに\\n身を隠したそうですわ。",
-   "en": "",
+   "en": "Yes. She was terrified, and went into hiding with relatives in Himeji, I'm told.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:200",
    "jp": "幼い辰弥さんを連れて、\\n無事逃げおおせたわけですね。",
-   "en": "",
+   "en": "So she got safely away, with little Tatsuya-san in tow.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:201",
    "jp": "でも、それが……八つ墓村最大の\\n[x9]事件の始まり[/x]でした。",
-   "en": "",
+   "en": "She did. But that was the [x9]start of the tragedy[/x]... the worst that Eight Graves has ever known.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:202",
    "jp": "事件の始まり？",
-   "en": "",
+   "en": "The start of the tragedy?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:204",
    "jp": "美也子さん、八つ墓村最大の事件とは\\nなんですか？",
-   "en": "",
+   "en": "Miyako-san, what was this tragedy, the worst that Eight Graves has ever known?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:205",
    "jp": "それは……",
-   "en": "",
+   "en": "Well, it was...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:207",
    "jp": "辰弥さん。あたしがこれから\\nお話しすることはあなたにとって、",
-   "en": "",
+   "en": "Tatsuya-san. What I'm about to tell you will be very hard",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:208",
    "jp": "とてもつらく苦しいことですから\\n聞くのがいやになったら、いつでも",
-   "en": "",
+   "en": "and very painful for you. If at any point you'd rather I stopped...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:209",
    "jp": "いいえ。美也子さん、包み隠さず\\n本当のことをぜんぶ話してください。",
-   "en": "",
+   "en": "No, Miyako-san. Please tell me the whole truth, and don't hide anything.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:210",
    "jp": "八つ墓村へ行く以上、どうせ一度は\\n聞かなくてはいけない話です。",
-   "en": "",
+   "en": "If I'm going to Eight Graves, it's a story I'll have to hear sooner or later.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:211",
    "jp": "いずれ聞かされるなら、あなたのような\\n親切なかたから聞かされる方が……",
-   "en": "",
+   "en": "And if I must hear it, I'd rather it came from someone as kind as you...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:212",
    "jp": "わかりました。\\n辰弥さん、気をしっかり持ってね。",
-   "en": "",
+   "en": "Very well. Be brave now, Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:217",
    "jp": "鶴子さんが辰弥さんを連れて逃げた後、",
-   "en": "",
+   "en": "After Tsuruko-san ran away with Tatsuya-san,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:218",
    "jp": "要蔵さんはお酒ばかり呑みながら、\\n二人の帰りを待っていたそうです。",
-   "en": "",
+   "en": "Yozo-san did nothing but drink, they say, while he waited for the two of them to come home.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:219",
    "jp": "それまでは数日すると、村の総代か\\n鶴子さんの両親が詫びを入れて、",
-   "en": "",
+   "en": "Until then, after a few days, a representative of the village or Tsuruko-san's parents",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:220",
    "jp": "二人を連れて帰ってきていたから。\\nでも、いくら待っても帰りはない。",
-   "en": "",
+   "en": "would apologize and bring them back, you see. But this time he waited and waited, and nobody came.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:221",
    "jp": "次第に要蔵さんはいら立ちはじめ、\\n家族も村人も恐れて近寄らなかった。",
-   "en": "",
+   "en": "Little by little Yozo-san grew irritable. His family and the villagers were too afraid to go near him.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:222",
    "jp": "そして、ついに要蔵さんの怒りは\\n爆発したんです。",
-   "en": "",
+   "en": "And then, at last, Yozo-san's anger exploded.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:224",
    "jp": "大正×年。四月下旬、深夜。",
-   "en": "",
+   "en": "192X. Late April, the dead of night.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:225",
    "jp": "鶴子！　鶴子はどこだ！？\\nどこに隠した！",
-   "en": "",
+   "en": "Tsuruko! Where's Tsuruko!? Where have you hidden her!?",
    "speaker": "田治見要蔵",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:226",
    "jp": "亀井か！\\nあの訓導が鶴子をかどわかしたか！",
-   "en": "",
+   "en": "Kamei! Was it him? Did that schoolteacher steal my Tsuruko away!?",
    "speaker": "田治見要蔵",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:227",
    "jp": "鶴子を出せ！",
-   "en": "",
+   "en": "Give me Tsuruko!",
    "speaker": "田治見要蔵",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:228",
    "jp": "庄左衛門の子孫に当たる田治見要蔵、\\n妾・鶴子が虐待に耐えかね\\n息子辰弥を連れ失踪したことに激高。",
-   "en": "",
+   "en": "Yozo Tajimi, descendant of Shozaemon, raged that his ill-used mistress Tsuruko had fled with her son Tatsuya.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:229",
    "jp": "一刀のもとに妻・おさきを斬って捨て\\n罪もない村の人たちを、当たるを幸いと\\n斬り捨て、猟銃で狙撃して回った。",
-   "en": "",
+   "en": "He cut down his wife Okisa in one stroke, then slashed villagers and shot them with his hunting rifle.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:230",
    "jp": "要蔵は一晩村中を暴れ回ったあげく\\n夜明けとともに山へ逃げこみ\\nようやく恐怖の一夜は明けた。",
-   "en": "",
+   "en": "Yozo rampaged through the village all night and fled into the mountains at dawn. The night of terror was over at last.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:231",
    "jp": "翌日、急報によって近くの町々村々から\\nおびただしい警官や新聞記者が\\n押し寄せてきたときには……",
-   "en": "",
+   "en": "The next day, when the alarm brought a flood of policemen and reporters from the towns and villages nearby...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:232",
    "jp": "八つ墓村を血みどろになっていた。",
-   "en": "",
+   "en": "The village of Eight Graves was drenched in blood.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:233",
    "jp": "重軽傷者は数知れず、\\n即死した者は三十二人。",
-   "en": "",
+   "en": "The wounded were beyond counting. Those killed on the spot numbered 32.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:234",
    "jp": "犯人要蔵の行方は\\nその後ついにわからずじまいだった。",
-   "en": "",
+   "en": "What became of the killer, Yozo, was never discovered.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:238",
    "jp": "要蔵さんは結局、見つからなかった？\\n死体さえも？",
-   "en": "",
+   "en": "And Yozo-san was never found? Not even his body?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:239",
    "jp": "警官や消防隊、村の若者たちの自警団も\\n山や鍾乳洞を探し回ったんですけど、",
-   "en": "",
+   "en": "The police, the fire brigade and a patrol of young villagers searched the mountains and caves,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:240",
    "jp": "結局、見つからなかったそうです。",
-   "en": "",
+   "en": "but in the end they never found him, I'm told.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:241",
    "jp": "それどころか牛が殺されて、その肉を\\n食べた跡が後から見つかったり、",
-   "en": "",
+   "en": "What's more, they later found a dead cow and signs that someone had eaten some of its meat,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:242",
    "jp": "今でも頑固に要蔵さんは生きていると\\n脅え続けている村人もいます。",
-   "en": "",
+   "en": "and even now there are villagers who live in fear, stubbornly insisting that Yozo-san is alive.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:243",
    "jp": "しかし事件から二十数年。人目を避けて\\nそんなに長く生きてられるものですか？",
-   "en": "",
+   "en": "But it's been more than twenty years. Could anyone stay alive so long without being seen?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:244",
    "jp": "わからないわ。そういう人は決まって\\n迷信深くて、少しこっけいなのよ。",
-   "en": "",
+   "en": "I don't know. People like that are always superstitious. It's a little comical, really.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:245",
    "jp": "迷信深い？",
-   "en": "",
+   "en": "Superstitious?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:246",
    "jp": "八つ墓明神の祟りだとか言うのよ。",
-   "en": "",
+   "en": "They say it's the curse of the gods of the Eight Graves, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:247",
    "jp": "祟り……八つ墓明神ですって！？",
-   "en": "",
+   "en": "A curse... The gods of the Eight Graves!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:248",
    "jp": "そうよ。おかしいでしょ。",
-   "en": "",
+   "en": "That's right. Isn't it absurd?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:249",
    "jp": "あの事件は八つ墓明神の八つの墓が\\n四つずつの生け贄を求めたんですって。",
-   "en": "",
+   "en": "They say each of the eight graves at Eight Graves Shrine demanded four sacrifices that night.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:250",
    "jp": "八かける四で三十二人。\\nちょうど犠牲者の数というわけですか。",
-   "en": "",
+   "en": "Eight times four is thirty-two. Exactly the number of victims, you mean.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:251",
    "jp": "だから犯人の要蔵さんが死んでると\\n数が合わない。生け贄が一つ余る。",
-   "en": "",
+   "en": "So if Yozo-san, the killer, were dead, the numbers wouldn't match. There'd be one sacrifice too many.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:252",
    "jp": "よって死んでいない。\\n生きている、と。",
-   "en": "",
+   "en": "Therefore he isn't dead. He's alive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:254",
    "jp": "どうしたの、辰弥さん。顔が真っ青よ。\\n",
-   "en": "",
+   "en": "What's the matter, Tatsuya-san? You're white as a sheet.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:255",
    "jp": "ご両親のことでショックなのはわかる。\\nでも、迷信なんかに脅えちゃだめよ。",
-   "en": "",
+   "en": "I know it's a shock, hearing this about your parents. But you mustn't let superstition frighten you.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:257",
    "jp": "ちがうのです、美也子さん。\\n辰弥さんは脅えるには理由が……",
-   "en": "",
+   "en": "It isn't that, Miyako-san. Tatsuya-san has a reason to be frightened...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:260",
    "jp": "あたしが読んでもよろしいの？",
-   "en": "",
+   "en": "Are you sure I may read this?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:261",
    "jp": "ええ。どうぞ。",
-   "en": "",
+   "en": "Yes. Please, go ahead.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:262",
    "jp": "八つ墓村にかえってきてはならぬ。",
-   "en": "",
+   "en": "You must not come back to Eight Graves.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:263",
    "jp": "おまえがかえってきても、\\nろくなことは起こらぬぞ。",
-   "en": "",
+   "en": "If you come back, no good will come of it.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:264",
    "jp": "八つ墓明神はお怒りじゃ。\\nおまえがかえってきたら、",
-   "en": "",
+   "en": "The gods of the Eight Graves are angry. If you come back,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:265",
    "jp": "おお、血！　血！　血だ！",
-   "en": "",
+   "en": "oh, blood! Blood! Blood!",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:266",
    "jp": "二十六年前の大惨事が\\nふたたび繰りかえされ、",
-   "en": "",
+   "en": "The great horror of 26 years ago will be repeated once more,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:267",
    "jp": "八つ墓村は血の海と化すであろう。",
-   "en": "",
+   "en": "and Eight Graves will become a sea of blood.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:269",
    "jp": "金田一さん、これは？",
-   "en": "",
+   "en": "Kindaichi-san, what is this?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:270",
    "jp": "辰弥さんのもとに届いた警告状です。",
-   "en": "",
+   "en": "It's a warning letter that was sent to Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:271",
    "jp": "これはもしかしたら八つ墓村の人の\\nしわざなんですか？",
-   "en": "",
+   "en": "Could this be the work of someone from Eight Graves, I wonder?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:272",
    "jp": "村の人は私のことを\\nどう思っているのでしょう？",
-   "en": "",
+   "en": "What do the people in the village think of me?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:274",
    "jp": "率直にいって村の人たちはあなたに\\nよい感じを持っていないようですわ。",
-   "en": "",
+   "en": "To be frank, I'm afraid the villagers don't seem to have very kind feelings toward you.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:275",
    "jp": "考えてみればそれは理不尽なことです。\\n辰弥さんには決して罪はないのだから。",
-   "en": "",
+   "en": "It's quite unreasonable, when you think about it. You've done nothing wrong at all, Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:276",
    "jp": "しかし、親を殺され、子を殺された\\n人たちにとってみれば、",
-   "en": "",
+   "en": "But for those whose parents or children were murdered,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:277",
    "jp": "無理もないことかも知れません。",
-   "en": "",
+   "en": "perhaps it's only natural.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:278",
    "jp": "あの事件で要蔵さんに殺されたのは、\\n無関係な人ばかりでしたから。",
-   "en": "",
+   "en": "The people Yozo-san killed in that tragedy had nothing to do with it, you see. Not one of them.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:279",
    "jp": "鶴子さんと辰弥さんは姫路にいて、\\n丑松さん夫婦はわら小屋に隠れ命拾い。",
-   "en": "",
+   "en": "Tsuruko-san and Tatsuya-san were in Himeji. Ushimatsu-san and his wife hid in a straw shed and lived.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:280",
    "jp": "訓導の亀井陽一さんは隣村の寺で\\n和尚と碁を打っていて不在。",
-   "en": "",
+   "en": "The schoolteacher, Yoichi Kamei-san, was away playing go with the abbot of a temple in the next village.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:281",
    "jp": "亀井陽一さんは、要蔵さんから真っ先に\\n襲われても良さそうな人物ですからね。",
-   "en": "",
+   "en": "One would expect Yoichi Kamei-san to be the very first person Yozo-san attacked, after all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:282",
    "jp": "ところでその亀井陽一さんは今？",
-   "en": "",
+   "en": "By the way, where is Yoichi Kamei-san now?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:283",
    "jp": "その後、どこか遠いところの学校へ\\n転勤していったそうですわ。",
-   "en": "",
+   "en": "I hear he was transferred afterwards, to a school somewhere far away.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:284",
    "jp": "……そうすると、やはり村の人全体が\\n私を憎んでいるんですね。",
-   "en": "",
+   "en": "...Then the whole village really does hate me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:285",
    "jp": "憎んでいるだなんて、そんな\\n大げさにお考えにならないで。",
-   "en": "",
+   "en": "Hate you? Oh, please, you mustn't make so much of it.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:286",
    "jp": "もし、あたしの話がそう聞こえたなら\\n訂正しておかなければなりませんわ。",
-   "en": "",
+   "en": "If that's how I made it sound, then I really must take it back.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:289",
    "jp": "しかし辰弥さんに来たこの警告状と、\\n井川老人が殺されたことの間には、",
-   "en": "",
+   "en": "Still, between this warning letter to Tatsuya-san and the murder of old Ikawa-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:290",
    "jp": "なにか関係があるかも知れません。\\nたとえば……",
-   "en": "",
+   "en": "there may well be some connection. For example...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:291",
    "jp": "辰弥さんを八つ墓村から遠ざけたい。\\n村に近づけたくない。",
-   "en": "",
+   "en": "Someone wants to keep Tatsuya-san away from Eight Graves. Wants him nowhere near the village.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:292",
    "jp": "そういった深い根底があるのでは\\nないでしょうか？",
-   "en": "",
+   "en": "Couldn't that be the motive behind both incidents?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:293",
    "jp": "そういった人物に\\nどなたか[x9]心当たり[/x]はございませんか？",
-   "en": "",
+   "en": "Do you have [x9]anyone in mind[/x] who might feel that way?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:294",
    "jp": "心当たりだなんて、そんな……\\nそんなの、ありませんわ。",
-   "en": "",
+   "en": "Anyone in mind? Goodness, what a thing to ask... No, nobody at all.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:295",
    "jp": "ところで辰弥さんも美也子さんも\\n素敵な洋装ですね。",
-   "en": "",
+   "en": "By the way, you both look splendid in Western clothes, Tatsuya-san, Miyako-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:296",
    "jp": "それはどちらで？",
-   "en": "",
+   "en": "Where did you get them?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:297",
    "jp": "美也子さんが神戸で\\n買い整えてくれました。",
-   "en": "",
+   "en": "Miyako-san picked them out and bought them for me in Kobe.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:298",
    "jp": "辰弥さんの大伯母さまがたから\\nあずかってきたお金がありましたから。",
-   "en": "",
+   "en": "Tatsuya-san's great-aunts had entrusted me with some money, you see.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:299",
    "jp": "田舎では第一印象が大切ですもの。\\nりっぱな身なりでないと……",
-   "en": "",
+   "en": "First impressions matter so much in the country. If one isn't properly dressed...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:300",
    "jp": "田治見家は村の有力者だそうですね。\\n辰弥さんはその跡継ぎとなる。",
-   "en": "",
+   "en": "I hear the Tajimi family is a power in the village. And Tatsuya-san is to be its heir.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:301",
    "jp": "帰ってこられると困るかたも\\nいらっしゃるんじゃありませんか？",
-   "en": "",
+   "en": "Mightn't there be some people who'd find it awkward to have him back?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:302",
    "jp": "……金田一先生、\\nなにがおっしゃりたいの？",
-   "en": "",
+   "en": "...Kindaichi-sensei, just what are you trying to say?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:303",
    "jp": "東屋では……田治見の家では\\n大伯母さまたちが決めたことが絶対よ。",
-   "en": "",
+   "en": "In the House of the East... in the Tajimi house, what the great-aunts decide is law.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:304",
    "jp": "長男の久弥さんはご病気の上、\\n独身でお子さんもいないわ。",
-   "en": "",
+   "en": "Hisaya-san, the eldest son, is ill, and he's a bachelor with no children besides.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:305",
    "jp": "その下の春代さんも体が弱くて\\n嫁ぎ先から戻ってきているのよ。",
-   "en": "",
+   "en": "Haruyo-san, who comes after him, is frail too. She was married, but she's come back home.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:306",
    "jp": "八つ墓村で井川老人をうらんでいたり\\n辰弥さんを憎んでいる人はいますかね？",
-   "en": "",
+   "en": "In Eight Graves, is there anyone who bore old Ikawa-san a grudge, or who hates Tatsuya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:307",
    "jp": "さあ……あたしは焼け出されて\\n終戦の年に村に行ったから、",
-   "en": "",
+   "en": "I wonder... I only went to the village in the year the war ended, after I was bombed out,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:308",
    "jp": "まだあの村には四年ほどしか\\n暮らしていないの。よくわからないわ。",
-   "en": "",
+   "en": "so I've lived there no more than four years or so. I really couldn't say.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:309",
    "jp": "なるほど、そりゃあ\\nその通りですね。",
-   "en": "",
+   "en": "I see. Yes, that's true enough.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:310",
    "jp": "さきほど八つ墓村の話をしてくれたとき\\n博労というのがありましたね。",
-   "en": "",
+   "en": "When you were telling us about Eight Graves earlier, you mentioned a cattle trader.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:313",
    "jp": "村中どの家も牛を飼っているから、\\nみんな博労のお世話になってるわ。",
-   "en": "",
+   "en": "Every house in the village keeps cattle, so we all depend on the cattle traders.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:315",
    "jp": "その吉蔵さんというかたは\\n殺された井川老人となにか関係は？",
-   "en": "",
+   "en": "Did this Kichizo-san have any connection with old Ikawa-san, the man who was murdered?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:316",
    "jp": "そりゃ、村に二人しかいない\\n商売敵ですからね。",
-   "en": "",
+   "en": "Well, naturally. There are only two of them in the village, so they're business rivals.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:317",
    "jp": "マヤ先をついたとか、つつかれたとか\\n大げんかしたり……",
-   "en": "",
+   "en": "One would poach the other's \"mayasaki,\" or have his own poached, and they'd have a terrible row...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:318",
    "jp": "マヤ先？",
-   "en": "",
+   "en": "\"Mayasaki\"?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:319",
    "jp": "厩先のことだったかしら。\\n要するにお得意様のことね。",
-   "en": "",
+   "en": "From the word for a stable, I think it was. It means their regular customers, in short.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:320",
    "jp": "昔は義理堅くて[x9]博労[/x]もマヤ先も絶対に\\n相手を替えなかったそうですけど、",
-   "en": "",
+   "en": "In the old days, they say, [x9]cattle traders[/x] and customers were loyal, and never switched partners.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:321",
    "jp": "最近はこのご時世でしょう？",
-   "en": "",
+   "en": "But you know what times are like these days.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:322",
    "jp": "そのことで吉蔵さんと井川老人は\\nもめていた、と。",
-   "en": "",
+   "en": "And Kichizo-san and old Ikawa-san were at odds over that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:323",
    "jp": "ええ。でも商売のもめごとだけで\\n丑松さんを殺すだなんて、そんな……",
-   "en": "",
+   "en": "Yes. But to kill Ushimatsu-san over a mere business quarrel? Surely not...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:324",
    "jp": "どなたも心当たりがない？",
-   "en": "",
+   "en": "So nobody comes to mind?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:325",
    "jp": "ええ。あたしには見当もつきませんわ。",
-   "en": "",
+   "en": "No. I haven't the faintest idea.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:326",
    "jp": "ううむ……だとすると困りましたね。\\nぼくにはひとりしか思いつきません。",
-   "en": "",
+   "en": "Hmm... That's a problem, then. I can only think of one person myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:327",
    "jp": "えっ！　どなたです？",
-   "en": "",
+   "en": "What!? Who is it?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:328",
    "jp": "まさか金田一先生はお祖父さんを\\n殺した犯人がもうわかったのですか？",
-   "en": "",
+   "en": "Kindaichi-sensei, you don't mean you already know who killed my grandfather?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:329",
    "jp": "や、や、や、早まらないでください。",
-   "en": "",
+   "en": "N-N-No, no, please don't jump to conclusions.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:330",
    "jp": "ぼくはあくまでも現時点で、辰弥さんに\\n八つ墓村に来てもらいたくない人物、",
-   "en": "",
+   "en": "All I'm saying is that, as things stand, when I ask who wouldn't want Tatsuya-san to come to Eight Graves,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:331",
    "jp": "その心当たりがある人が\\nひとりしか思いつかないだけです。",
-   "en": "",
+   "en": "there's only one person who comes to my mind.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:332",
    "jp": "誰です、その人は？",
-   "en": "",
+   "en": "Who? Who is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:333",
    "jp": "辰弥さんの従兄弟の……\\n里見慎太郎さん、でしたっけ？",
-   "en": "",
+   "en": "Tatsuya-san's cousin... Shintaro Satomura-san, wasn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:334",
    "jp": "ああ、諏訪さんが言ってましたね。\\n元軍人で少佐だったとかいう……",
-   "en": "",
+   "en": "Oh, yes, Suwa-san mentioned him. The former soldier, a major or something...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:335",
    "jp": "諏訪弁護士の話では、辰弥さんが\\n田治見家へ帰り、跡を継がなければ、",
-   "en": "",
+   "en": "Suwa-san the lawyer says that if Tatsuya-san doesn't come home to take his place as the Tajimi heir,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:336",
    "jp": "いずれ久弥さん、春代さんが亡くなれば\\n田治見家は慎太郎さんのものになる。",
-   "en": "",
+   "en": "then once Hisaya-san and Haruyo-san pass away, the Tajimi estate will go to Shintaro-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:337",
    "jp": "それをきらった人々が辰弥さんを探して\\n跡継ぎにしようとしている。",
-   "en": "",
+   "en": "Some people disliked that idea, so they searched for Tatsuya-san, to make him the heir.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:338",
    "jp": "辰弥さんに帰られて一番困るのは\\n慎太郎さんなのです。",
-   "en": "",
+   "en": "The person most inconvenienced by Tatsuya-san's return is Shintaro-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:339",
    "jp": "……今のところは。",
-   "en": "",
+   "en": "...For now, at least.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:340",
    "jp": "でも[x9]慎太郎[/x]さんが？　まさか！",
-   "en": "",
+   "en": "But, [x9]Shintaro[/x]-san? Never!",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:341",
    "jp": "美也子さん、慎太郎さんのことで\\nなにか思い当たることでも？",
-   "en": "",
+   "en": "Miyako-san, does something come to mind about Shintaro-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:342",
    "jp": "そんなこと……そんなこと……\\n思い当たることなんて……",
-   "en": "",
+   "en": "Why, no... No, of course not... Nothing comes to mind...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:343",
    "jp": "絶対にありませんわ。",
-   "en": "",
+   "en": "Absolutely nothing.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:345",
    "jp": "あたしにはわからないわ。\\nあの人すっかり変わってしまって……",
-   "en": "",
+   "en": "I just don't know. He's changed so completely...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:346",
    "jp": "昔はあんなに威勢のいい人だったのに\\n近頃ではすっかり人間嫌いに……",
-   "en": "",
+   "en": "He used to be such a spirited man, and lately he can't stand the sight of people...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:347",
    "jp": "村へ帰ってから、あたしだけじゃなく\\n村中の人とも親しく話さなくなって。",
-   "en": "",
+   "en": "Since he came back to the village, he's stopped talking freely to anyone there, not only to me.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:348",
    "jp": "あの人がなにを考えているのか\\nあたしには見当もつきません。",
-   "en": "",
+   "en": "I haven't the faintest idea what goes on in his mind.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:349",
    "jp": "でも……まさか、そんな恐ろしい\\nたくらみのある人とは思えませんわ。",
-   "en": "",
+   "en": "But... no, I can't believe he's a man who would plot something so dreadful.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:350",
    "jp": "昔のあの人の気性からしても……",
-   "en": "",
+   "en": "Not with the kind of temperament he had in the old days...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:351",
    "jp": "慎太郎さんとはよほど長い\\nおつきあいのようですね。",
-   "en": "",
+   "en": "You and Shintaro-san seem to go back a very long way.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:352",
    "jp": "それほど長いつきあいでもないわ。",
-   "en": "",
+   "en": "Oh, not as long as all that.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:353",
    "jp": "そりゃ、同郷だから名前は知ってたし、\\n軍人になっていたことも聞いてたわ。",
-   "en": "",
+   "en": "We come from the same place, so of course I knew his name, and I'd heard he'd become a soldier.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:354",
    "jp": "でも親しくなったのは[x9]亡くなった主人[/x]が\\n引っ張ってきたからよ。",
-   "en": "",
+   "en": "But we only became friends because [x9]my late husband[/x] brought him over.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:355",
    "jp": "亡くなった御主人というと\\n野村荘吉さんの弟の達雄さんですね。",
-   "en": "",
+   "en": "Your late husband... That would be Tatsuo-san, Sokichi Nomura-san's younger brother.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:356",
    "jp": "よくご存じね。\\nああ、義兄さんから聞いたのね。",
-   "en": "",
+   "en": "You are well informed. Oh, of course, you heard it from my brother-in-law.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:357",
    "jp": "手紙で名前だけは。\\n何をしていらした方ですか？",
-   "en": "",
+   "en": "Only his name, from a letter. What sort of work did he do?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:358",
    "jp": "電気器具の製造工場をしていたの。\\n戦争中はたいへんな景気でしたわ。",
-   "en": "",
+   "en": "He had a factory that made electrical appliances. Business was simply booming during the war.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:359",
    "jp": "ああ、それで軍人の慎太郎さんと\\n交際するようになったのですね。",
-   "en": "",
+   "en": "Ah, so that's how your husband came to know Shintaro-san, an army officer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:360",
    "jp": "戦争中はなんといっても\\nサーベルの天下でしたからね。",
-   "en": "",
+   "en": "During the war, when all's said and done, it was the saber that ruled the land, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:361",
    "jp": "軍人の羽振りのいいのをつれてるのと\\nいないのじゃ、ちがったんでしょうね。",
-   "en": "",
+   "en": "I suppose it made a difference whether or not you had an influential officer in tow.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:362",
    "jp": "で、うちへ招待したり、\\n外でいっしょに飲んだり……",
-   "en": "",
+   "en": "So he'd invite him to our house, or they'd go out drinking together...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:363",
    "jp": "それで御主人はいつごろ\\n亡くなられたのですか？",
-   "en": "",
+   "en": "And when was it that your husband passed away?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:364",
    "jp": "太平洋戦争の三年目、つまりそろそろ\\n日本の運命が傾きかけてきたころね。",
-   "en": "",
+   "en": "The third year of the Pacific War. Just about when Japan's fortunes were beginning to turn.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:365",
    "jp": "病気は脳出血。\\nお酒を飲み過ぎたのよ。",
-   "en": "",
+   "en": "It was a cerebral hemorrhage. He drank too much.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:366",
    "jp": "御主人がお亡くなりになってからも\\n慎太郎さんとは交際をお続けに？",
-   "en": "",
+   "en": "And after your husband passed away, did you go on seeing Shintaro-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:367",
    "jp": "そりゃ続いていたわ。だってこちらも\\n主人を亡くして心細い状態だったし、",
-   "en": "",
+   "en": "Why, yes, we stayed in touch. I'd lost my husband, after all, and I felt so forlorn,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:368",
    "jp": "それに同郷といえばねえ、\\nやはり懐かしいのよ。",
-   "en": "",
+   "en": "and when someone comes from the same place, well, one does feel a fondness for him.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:369",
    "jp": "だけど、ほんとうのことをいうと、\\nあたし軍人はきらいだったの。",
-   "en": "",
+   "en": "But to tell you the truth, I never liked soldiers.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:370",
    "jp": "ただ、参謀本部の人と接触していると\\nいろいろ情報がわかるでしょう。",
-   "en": "",
+   "en": "It's only that when you're in contact with someone from the General Staff, you hear all sorts of things.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:371",
    "jp": "その意味で、まぁいってみれば\\nあたしはあの人を利用していたのよ。",
-   "en": "",
+   "en": "In that sense, well, you might say I was making use of him.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:372",
    "jp": "慎太郎さんはたしか独身だとか。\\n田治見の家に同居しているのですか？",
-   "en": "",
+   "en": "I believe Shintaro-san is unmarried. Does he live in the Tajimi house with the family?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:373",
    "jp": "いいえ。\\nあの人、独身だけど一人じゃないの。",
-   "en": "",
+   "en": "No. He's unmarried, but he isn't alone.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:374",
    "jp": "[x9]典子[/x]さんという妹さんが一人いるの。",
-   "en": "",
+   "en": "He has one younger sister, [x9]Noriko[/x]-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:375",
    "jp": "慎太郎さんの妹の典子さんは\\nどういう方ですか？",
-   "en": "",
+   "en": "What is she like, Shintaro-san's sister Noriko-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:376",
    "jp": "あたしが村で聞いた話じゃ、\\n典子さんが生まれたのは……",
-   "en": "",
+   "en": "From what I've heard in the village, when Noriko-san was born...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:378",
    "jp": "どうしたのだろう？　美也子さんは急に\\n口をつぐんでしまった。",
-   "en": "",
+   "en": "What was the matter? Miyako-san had suddenly fallen silent.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:379",
    "jp": "気まずそうに\\n辰弥さんをちらちらと見ている。",
-   "en": "",
+   "en": "She kept stealing awkward glances at Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:380",
    "jp": "私がどうかしましたか？",
-   "en": "",
+   "en": "Is it something about me?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:381",
    "jp": "ごめんなさい。\\nこんな話するんじゃなかったわ。",
-   "en": "",
+   "en": "I'm sorry. I should never have brought this up.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:382",
    "jp": "でも、途中でやめちゃ\\n気持ちが悪いわよね。",
-   "en": "",
+   "en": "But it would only bother you if I stopped halfway, wouldn't it?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:383",
    "jp": "大丈夫です。言ってください。",
-   "en": "",
+   "en": "I'm all right. Please, go on.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:384",
    "jp": "じゃ、言いますけど、\\n典子さんが生まれたのはあの騒ぎ……",
-   "en": "",
+   "en": "Then I'll tell you. Noriko-san was born during that uproar...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:389",
    "jp": "辰弥さんのお父様の\\nあの騒ぎがあったときですの。",
-   "en": "",
+   "en": "That uproar with your father, Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:390",
    "jp": "つまり典子さんのお母さんがショックで\\n早産なされたのですわ。",
-   "en": "",
+   "en": "You see, the shock made Noriko-san's mother give birth too soon.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:391",
    "jp": "たしか八ヶ月でお生まれになったと\\n聞いています。",
-   "en": "",
+   "en": "She was born at eight months, if I remember what I was told.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:392",
    "jp": "とても育つまいと言われながら\\n典子さんは不思議に無事でしたが、",
-   "en": "",
+   "en": "They all said she could never live, yet by some miracle Noriko-san came through safely,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:393",
    "jp": "お母さんは産後間もなくお亡くなりに。",
-   "en": "",
+   "en": "but her mother passed away soon after the birth.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:397",
    "jp": "そのせいかわかりませんけど\\n典子さん、いまでも……",
-   "en": "",
+   "en": "I can't say if that's the reason, but even now, Noriko-san...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:398",
    "jp": "あの騒ぎのときに生まれたのだから、\\n辰弥さんと一つちがいなのですけど、",
-   "en": "",
+   "en": "She was born during that uproar, so she's only one year apart from you, Tatsuya-san,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:399",
    "jp": "見たところ、十九か二十くらいにしか\\n見えないのですよ……",
-   "en": "",
+   "en": "but to look at her, you wouldn't take her for more than 19 or 20...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:400",
    "jp": "戦争が終わった後、慎太郎さんは\\n親戚にあずけていた家に帰って、",
-   "en": "",
+   "en": "After the war, Shintaro-san came back to the house he'd left in his relatives' care,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:401",
    "jp": "今は、その典子さんと\\nいっしょに暮らしてます。",
-   "en": "",
+   "en": "and now he lives there with Noriko-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:403",
    "jp": "そうだったのですか。",
-   "en": "",
+   "en": "So that's how it was...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:404",
    "jp": "私だけが被害者のつもりでいたら\\n大きなまちがいのようですね。",
-   "en": "",
+   "en": "It seems I was quite wrong to think that I was the only victim.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:405",
    "jp": "その八つ墓村の事件での\\n要蔵さんの服装をご存じですか？",
-   "en": "",
+   "en": "Do you know what Yozo-san was wearing in that tragedy at Eight Graves?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:406",
    "jp": "えっ？　たしか詰襟の洋服を着て\\n足には脚絆を巻いてわらじ履き。",
-   "en": "",
+   "en": "What? I believe it was a suit with a stand-up collar, gaiters round his legs, and straw sandals,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:407",
    "jp": "白鉢巻きに点けっぱなしの懐中電灯を\\n二本、角のように結びつけ、",
-   "en": "",
+   "en": "and a white headband, with two lit flashlights tied to it like a pair of horns,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:408",
    "jp": "胸にも点けっぱなしにした懐中電灯を\\n丑の刻参りの鏡のようにぶらさげて、",
-   "en": "",
+   "en": "and on his chest hung another lit flashlight, like the mirror worn for a midnight cursing rite.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:409",
    "jp": "洋服の上から兵児帯を締めて、\\n日本刀をそこに差し、",
-   "en": "",
+   "en": "He had a sash bound over his suit, with a Japanese sword thrust into it,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:410",
    "jp": "片手に猟銃をぶらさげていた、と。",
-   "en": "",
+   "en": "and from one hand hung a hunting rifle. So they say.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:411",
    "jp": "まるで幽鬼のような姿に見た人は\\n腰を抜かすか、逃げ出して……",
-   "en": "",
+   "en": "He looked like a specter. At the sight of him, people either collapsed in terror or ran...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:412",
    "jp": "殺されていったと聞きます。",
-   "en": "",
+   "en": "and one after another they were killed, I've heard.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:413",
    "jp": "や、これは参考になります。\\nそれにしてもずいぶんとお詳しい。",
-   "en": "",
+   "en": "Ah, this is very helpful. But you certainly do know it in detail.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:414",
    "jp": "あの村の人たちにとっては、ずっと\\n記憶に残る悪夢だったのでしょう。",
-   "en": "",
+   "en": "I suppose it was a nightmare the people of that village could never forget.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:415",
    "jp": "いろいろな人から、\\n事細かに聞かされました。",
-   "en": "",
+   "en": "All sorts of people told me about it, down to the last detail.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:416",
    "jp": "今でもあの村では、子どもがむずがると\\nしかる代わりにこう言うのです。",
-   "en": "",
+   "en": "Even now, when a child is fretful in that village, they don't scold it. They say this instead:",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:417",
    "jp": "懐中電灯の角を生やした\\n鬼が来るぞ、と。",
-   "en": "",
+   "en": "\"The demon with the flashlight horns will come and get you.\"",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:418",
    "jp": "いまだに事件の記憶は\\n強く残っているのですね。",
-   "en": "",
+   "en": "So the memory of it is still that strong, even today.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:419",
    "jp": "だからって辰弥さんが気に病んで\\n縮こまる必要はないのよ。",
-   "en": "",
+   "en": "But you needn't let it weigh on you and go about with your head down, Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:420",
    "jp": "せいぜい堂々としてらっしゃい。\\nあなたが悪いわけじゃないんだもの。",
-   "en": "",
+   "en": "Now, hold your head high. You haven't done anything wrong.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:421",
    "jp": "それにしても、金田一さん。\\nなぜこんなことを聞くの？",
-   "en": "",
+   "en": "But really, Kindaichi-san. Why do you ask about such things?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:422",
    "jp": "いえ、少々気になる事がありまして\\n念のため、確認してみたのですが",
-   "en": "",
+   "en": "Oh, there was just something that bothered me a little. I only wanted to make sure of it,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:423",
    "jp": "どうやらちがっていたようですな。\\nどうぞ、話を続けてください。",
-   "en": "",
+   "en": "but it seems I was mistaken. Please, go on with your story.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:443",
    "jp": "辰弥さんにこの警告状が届いたころ、",
-   "en": "",
+   "en": "Around the time this warning letter reached Tatsuya-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:444",
    "jp": "彼の会社や、寄宿先へ\\n謎の人物が現れるようになったのです。",
-   "en": "",
+   "en": "a mysterious figure began to turn up at his company and at his lodgings.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:445",
    "jp": "謎の人物？",
-   "en": "",
+   "en": "A mysterious figure?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:446",
    "jp": "合トンビの襟を立て、黒眼鏡をかけ\\n帽子を目深にかぶった気味悪い男です。",
-   "en": "",
+   "en": "A sinister man in an Inverness cape with the collar up, dark glasses, and a hat pulled down low.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:447",
    "jp": "念のため、確認してみたのですが\\nどうやらちがっていたようですな。",
-   "en": "",
+   "en": "I only wanted to make sure of it, but it seems I was mistaken.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:448",
    "jp": "少なくとも、服装だけは。",
-   "en": "",
+   "en": "About the clothes, at least.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:449",
    "jp": "八つ墓村で事件が起きたのは\\n二十年以上前のことですよね？",
-   "en": "",
+   "en": "The tragedy at Eight Graves happened more than twenty years ago, didn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:450",
    "jp": "村の人たちはまだその件を\\nおぼえているのですか？",
-   "en": "",
+   "en": "Do the villagers still remember it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:451",
    "jp": "田舎の十年は都会の一年にも\\n当たらないのよ。",
-   "en": "",
+   "en": "Less changes in ten years in the country than in a single year in the city, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:452",
    "jp": "都会では人の離合集散がはげしいから\\nたいていのことは一年もすれば、",
-   "en": "",
+   "en": "In the city, people are forever coming together and drifting apart, so within a year or so",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:453",
    "jp": "忘れ去られてしまいますわね。\\n田舎では人が定着してますから。",
-   "en": "",
+   "en": "most things are forgotten, aren't they? But in the country, people stay put.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:454",
    "jp": "つまらないことでも何年も何年も\\nおぼえているものなのよ。",
-   "en": "",
+   "en": "So even the most trivial things are remembered for years and years.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:455",
    "jp": "今度あなたが帰ってくることも、村では\\nとやかくいう人もいるのだから。",
-   "en": "",
+   "en": "Some villagers are already finding fault with your coming home, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:456",
    "jp": "では、辰弥さんが帰ることは\\nもう村中の人が知っているのですね？",
-   "en": "",
+   "en": "Then the whole village already knows that Tatsuya-san is coming back?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:457",
    "jp": "そりゃ……都会とちがって田舎では\\n秘密にことを運ぶなんて、",
-   "en": "",
+   "en": "Well, of course... It isn't like the city. In the country,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:458",
    "jp": "なかなかできないものなのよ。\\nいつしかどこかから漏れて……",
-   "en": "",
+   "en": "it's next to impossible to do anything in secret. Sooner or later it leaks out from somewhere...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:459",
    "jp": "いったん漏れるとすぐ村中に\\n知れわたってしまいます。",
-   "en": "",
+   "en": "And once it does, the whole village knows in no time.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:460",
    "jp": "でもね、辰弥さん。あんまり\\n気になさらない方がいいわ。",
-   "en": "",
+   "en": "But really, Tatsuya-san, you'd do better not to let it worry you too much.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:461",
    "jp": "どうせ都会のものが田舎に来れば\\nいろんなことを言われるものです。",
-   "en": "",
+   "en": "When someone from the city comes to the country, people are bound to say all sorts of things.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:462",
    "jp": "あたしだってこの歳になっても\\n再婚せずに独身でしょう。",
-   "en": "",
+   "en": "Just look at me. Here I am, at my age, and I still haven't remarried.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:463",
    "jp": "だからかげではずいぶんひどいこと\\nいわれているようだけど……",
-   "en": "",
+   "en": "So it seems they say some quite dreadful things about me behind my back...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:464",
    "jp": "そんなこといちいち気にしてちゃ\\nきりがないわ。",
-   "en": "",
+   "en": "But if I let every little thing like that bother me, there'd be no end to it.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:465",
    "jp": "あなたも村人になにをいわれても\\n柳に風と受け流すのよ。",
-   "en": "",
+   "en": "Whatever the villagers say to you, just bend like a willow in the wind and let it pass.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:466",
    "jp": "ところで美也子さん、さきほどの\\n話に出てきた博労と言うのは？",
-   "en": "",
+   "en": "By the way, Miyako-san, what is this cattle trader you mentioned earlier?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:469",
    "jp": "井川老人が[x9]博労[/x]ですか、なるほど。",
-   "en": "",
+   "en": "So old Ikawa-san was one of the [x9]cattle traders[/x]. I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:470",
    "jp": "これがなにか今の話に関係が？",
-   "en": "",
+   "en": "Does that have something to do with what we're talking about?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:471",
    "jp": "や、ちょっと気になっただけです。\\nどうぞお話しを続けてください。",
-   "en": "",
+   "en": "Oh, no, I was only a little curious. Please, go on with your story.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:472",
    "jp": "ええっと、どこまでお話ししたかしら？",
-   "en": "",
+   "en": "Let me see, how far had I got?",
    "speaker": "森美也子",
    "box": "dialog"
   }

@@ -4,49 +4,49 @@
   {
    "id": "s99_08_11:2",
    "jp": "他に容疑者はいないのでしょうか？\\n何か見落としていることが……",
-   "en": "",
+   "en": "Are there really no other suspects? Is there something I've overlooked...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_11:3",
    "jp": "そういえば……新居先生が\\n気になることを言っていたな。",
-   "en": "",
+   "en": "Come to think of it... Dr. Arai said something that bothered me.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_08_11:4",
    "jp": "辰弥くんがうわごとを\\n繰り返しているんだそうだ。",
-   "en": "",
+   "en": "Tatsuya-kun keeps saying the same thing over and over in his delirium, it seems.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_08_11:5",
    "jp": "なんと言っているのです？",
-   "en": "",
+   "en": "What does he say?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_11:6",
    "jp": "なんでも……\\n姉さんは噛んで抵抗した、とか。",
-   "en": "",
+   "en": "Something like... \"Sister fought back. She bit the killer...\"",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_08_11:7",
    "jp": "それはもしや、犯人の手がかりでは\\nないでしょうか？",
-   "en": "",
+   "en": "Couldn't that be a clue to the killer?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_11:8",
    "jp": "[x9]左の小指を怪我[/x]している、\\nと繰り返しているそうだ。",
-   "en": "",
+   "en": "He keeps on repeating it, they say. \"A [x9]hurt left pinky[/x]...\"",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

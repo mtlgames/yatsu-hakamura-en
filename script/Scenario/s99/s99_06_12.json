@@ -4,35 +4,35 @@
   {
    "id": "s99_06_12:3",
    "jp": "どうしてあの洞窟にいたのですか？",
-   "en": "",
+   "en": "Why were you in that cave?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_12:5",
    "jp": "ご存知の通り、私のいる麻呂尾寺は\\n西隣の村にあります。",
-   "en": "",
+   "en": "As you are aware, Maroo-ji, where I reside, is in the next village to the west.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s99_06_12:6",
    "jp": "そこから八つ墓村の東の外れ、\\n濃茶のあたりまで行くには、",
-   "en": "",
+   "en": "To go from there to Koicha, on the eastern edge of Eight Graves,",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s99_06_12:7",
    "jp": "起伏の多い山道を\\n抜けなければなりません。",
-   "en": "",
+   "en": "one must follow a mountain path that climbs and descends repeatedly.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s99_06_12:8",
    "jp": "あの洞窟を[x9]地下道として使えば[/x]\\n半分の時間で済むのです。",
-   "en": "",
+   "en": "If one uses that cave [x9]as an underground passage[/x], it can be done in half the time.",
    "speaker": "英泉",
    "box": "dialog"
   }

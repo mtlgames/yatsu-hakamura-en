@@ -4,14 +4,14 @@
   {
    "id": "s99_05_02:2",
    "jp": "主人の寝ていた離れは、ここです。",
-   "en": "",
+   "en": "This is the annex where my husband was sleeping.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_05_02:5",
    "jp": "本棚には大量の[x9]蔵書[/x]が並んでいる。\\nかなりの読書家のようだ。",
-   "en": "",
+   "en": "Shelves lined with a huge [x9]book collection[/x]. He must be quite a reader.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

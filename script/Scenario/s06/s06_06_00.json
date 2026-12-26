@@ -4,595 +4,595 @@
   {
    "id": "s06_06_00:2",
    "jp": "――数日後",
-   "en": "",
+   "en": "-- Several days later --",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:5",
    "jp": "警部、あれから何かわかりましたか？",
-   "en": "",
+   "en": "Inspector, have you found out anything since then?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:6",
    "jp": "ああ、金田一さん、\\nそれなんですが……",
-   "en": "",
+   "en": "Ah, Kindaichi-san. Well, about that...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:7",
    "jp": "どうかしましたか？",
-   "en": "",
+   "en": "Is something the matter?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:8",
    "jp": "何から説明したものですかね……",
-   "en": "",
+   "en": "Now, where do I even begin...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:9",
    "jp": "警部が何やら考えあぐねている……\\n言いにくい事でもあるのか？",
-   "en": "",
+   "en": "The Inspector seems to be at a loss for words... Is it something hard to tell me?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:10",
    "jp": "とにかく、ぼくが聞きたいのは…",
-   "en": "",
+   "en": "Anyway, what I want to ask about is...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:11",
    "jp": "[x9]久野先生の死因[/x]……",
-   "en": "",
+   "en": "[x9]Kuno's cause of death[/x]...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:12",
    "jp": "先ずは、それだ。",
-   "en": "",
+   "en": "That comes first.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:13",
    "jp": "鎧武者の中で屍蝋になっていた\\n要蔵のことなんですが……",
-   "en": "",
+   "en": "About that armored warrior... Yozo's body had turned to grave wax inside the armor.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:14",
    "jp": "うん？",
-   "en": "",
+   "en": "Hm?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:15",
    "jp": "かくまっていた小梅様、小竹様に\\n毒殺されたと思うんですよ。",
-   "en": "",
+   "en": "I believe he was poisoned by Koume-sama and Kotake-sama, who had been hiding him.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:16",
    "jp": "どうやらそのようだな。",
-   "en": "",
+   "en": "So it would seem.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:17",
    "jp": "今回もそれと同じじゃないでしょうか？",
-   "en": "",
+   "en": "Couldn't it be the same this time?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:18",
    "jp": "と、いうと？",
-   "en": "",
+   "en": "Meaning what?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:19",
    "jp": "久野夫人が夫をかくまったが、\\n捜査が進んで隠し切れぬと……",
-   "en": "",
+   "en": "Dr. Kuno's wife hid her husband, but as the investigation went on, she couldn't keep him hidden any longer...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:22",
    "jp": "握り飯に毒を仕込んだ？",
-   "en": "",
+   "en": "So she put poison in his rice balls?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:23",
    "jp": "どうでしょう？",
-   "en": "",
+   "en": "What do you think?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:24",
    "jp": "おもしろい推理ですが、\\nそりゃ無理ですよ、金田一さん。",
-   "en": "",
+   "en": "It's an interesting theory, but it won't do, Kindaichi-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:25",
    "jp": "久野が自分でこさえたか、\\n家族が作ったかと思い、",
-   "en": "",
+   "en": "I wondered if Kuno had made them himself, or if his family had,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:26",
    "jp": "久野夫人に問いただしたんですがね。",
-   "en": "",
+   "en": "so I put the question to his wife.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:27",
    "jp": "顔を赤らめながら、\\nうちは大家族で、食糧難です。",
-   "en": "",
+   "en": "She went red in the face and said, \"We're a big family, and food is short.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:28",
    "jp": "ここ数年、白飯など炊けてないと。",
-   "en": "",
+   "en": "We haven't been able to cook white rice in years.\"",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:29",
    "jp": "疎開医師の新居さんが来てから\\nそうとうに困っていたようですな。",
-   "en": "",
+   "en": "They've been pretty hard up, it seems, ever since Arai-san was evacuated here from the city.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:30",
    "jp": "そこまで生活に苦しんでましたか。",
-   "en": "",
+   "en": "So life was as hard for them as that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:31",
    "jp": "新居医師のことは、恨んでも\\n恨みきれなかったでしょうな。",
-   "en": "",
+   "en": "He must have borne Dr. Arai a terrible grudge, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:32",
    "jp": "木霊の辻を探してみましょうか？",
-   "en": "",
+   "en": "Shall we try searching the Crossroads of Echoes?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:33",
    "jp": "どうしたんですか、金田一さん。\\nとつぜんそんなことを言い出して。",
-   "en": "",
+   "en": "What's come over you, Kindaichi-san? Where did that come from?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:34",
    "jp": "いや、なんとなく\\n外から木霊が聞こえるような……",
-   "en": "",
+   "en": "Oh, I just have a feeling I can hear echoes from outside...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:35",
    "jp": "はははっ、気のせいですよ。",
-   "en": "",
+   "en": "Ha ha ha! You're imagining things.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:36",
    "jp": "ここは鍾乳洞じゃありません。\\n木霊なんて聞こえるはずが……",
-   "en": "",
+   "en": "We're not in the limestone cave here. There can't be any echoes...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:38",
    "jp": "……ちょっと、騒々しいですな。",
-   "en": "",
+   "en": "...It IS a bit noisy, though.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:39",
    "jp": "まあ、それはともかく……",
-   "en": "",
+   "en": "Well, never mind that...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:41",
    "jp": "警部、なんだか騒々しいですね。",
-   "en": "",
+   "en": "Inspector, it's rather noisy, isn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:42",
    "jp": "うむ。さっきから、外がずいぶん\\n騒がしいようだが……",
-   "en": "",
+   "en": "Hmm. There's been quite a racket outside for a while now...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:43",
    "jp": "とにかく、話を続けましょう。",
-   "en": "",
+   "en": "Anyway, let's go on with what we were saying.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:44",
    "jp": "そういえば、英泉さんが\\n洞窟にいた件ですが……",
-   "en": "",
+   "en": "By the way, about Eisen-san being in the cave...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:45",
    "jp": "がぜん怪しくなってくるんだが\\n洪禅殺しがむずかしい。",
-   "en": "",
+   "en": "It does make him look a good deal more suspicious, but the murder of Kozen doesn't fit.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:46",
    "jp": "台所へはまったく立ち寄れんし、\\n食事中に洪禅に毒を仕込むのも……",
-   "en": "",
+   "en": "He couldn't get anywhere near the kitchen, and as for poisoning Kozen during the meal...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:47",
    "jp": "あの座敷にいた全員が\\n二人に注目してましたからね。",
-   "en": "",
+   "en": "Everybody in that room had their eyes on the two of them.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:48",
    "jp": "その次の梅幸尼殺しも、\\n同様に不可能です。",
-   "en": "",
+   "en": "And the next murder, Sister Baiko's, would have been just as impossible for him.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:49",
    "jp": "だいたい、つい数年前に\\nこの村に来た英泉には動機もとぼしい。",
-   "en": "",
+   "en": "Besides, Eisen only came to this village a few years ago. He's hardly got a motive, either.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:50",
    "jp": "ううむ……",
-   "en": "",
+   "en": "Hrmm...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:51",
    "jp": "そう言えば、辰弥さんが鳥打帽は\\n慎太郎さんのものじゃないかって……",
-   "en": "",
+   "en": "Come to think of it, Tatsuya-san said the flat cap might be Shintaro-san's...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:52",
    "jp": "いまにしてみれば\\nあれが気になるんですよ。",
-   "en": "",
+   "en": "Looking back now, that bothers me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:53",
    "jp": "金田一さん、気になったのなら、\\nそのときに聞いてください。",
-   "en": "",
+   "en": "Kindaichi-san, if it bothered you, you should've asked him then and there.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:54",
    "jp": "格子縞の鳥打帽は、久野先生のもので\\nまちがいありませんね。",
-   "en": "",
+   "en": "And the checked flat cap is Dr. Kuno's, without a doubt?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:55",
    "jp": "久野夫人に何度も確認しました。\\n他にも何人かの村人が証言しています。",
-   "en": "",
+   "en": "I checked with his wife over and over. Several of the villagers swear to it as well.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:56",
    "jp": "ふむ……",
-   "en": "",
+   "en": "Hmm...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:57",
    "jp": "濃茶の尼が殺された晩、\\n慎太郎はなにをやってたんでしょう？",
-   "en": "",
+   "en": "The night the Koicha nun was killed, what was Shintaro doing?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:58",
    "jp": "川瀬刑事が確認したら、\\n眠れず散歩に出ていたそうです。",
-   "en": "",
+   "en": "Detective Kawase checked. Shintaro said he couldn't sleep, so he went out for a walk.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:59",
    "jp": "つるはしを持ってですか？",
-   "en": "",
+   "en": "With a pickaxe in his hand?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:60",
    "jp": "わしも変だと思いますがね、\\n何の証拠もない以上、",
-   "en": "",
+   "en": "I find it odd myself, but without a shred of evidence,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:61",
    "jp": "知らぬ存ぜぬで開き直られたら\\nどうしょうもありませんや。",
-   "en": "",
+   "en": "if he brazens it out and says he knows nothing, there's not a thing I can do.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:63",
    "jp": "久野先生は要蔵さんと同じだと、\\n夫人さえもが言っていました。",
-   "en": "",
+   "en": "Even his own wife said that Dr. Kuno was the same as Yozo-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:64",
    "jp": "だが、結局それは\\nなんの根拠もない思いこみだった。",
-   "en": "",
+   "en": "But in the end, that was nothing but a delusion, with no grounds at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:65",
    "jp": "あんな悲惨な事件が起きた\\nこの村の者にとっては……",
-   "en": "",
+   "en": "For the people of this village, after a tragedy as terrible as that one...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:66",
    "jp": "迷信のような伝説さえ、\\n恐れるに足るものなんですよ。",
-   "en": "",
+   "en": "even a legend that's little more than superstition is something to be afraid of.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:67",
    "jp": "あの鍾乳洞は田治見家の離れへと\\nつながっており、",
-   "en": "",
+   "en": "That limestone cave leads to the annex of the Tajimi house,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:68",
    "jp": "そしてその鍾乳洞は、抜け道などとして\\n昔から村人たちが使用しています。",
-   "en": "",
+   "en": "and the villagers have long used that cave as a shortcut, among other things.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:69",
    "jp": "金田一さん。それがどうかしましたか？",
-   "en": "",
+   "en": "Kindaichi-san, is there something the matter with that?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:70",
    "jp": "いえね、そうだとすれば、\\n相当物騒な事だとおもいまして。",
-   "en": "",
+   "en": "Well, you see, if that's so, it strikes me as a rather dangerous state of affairs.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:71",
    "jp": "言われてみれば確かに……",
-   "en": "",
+   "en": "Now that you mention it, you've got a point...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:72",
    "jp": "久野先生が犯人という事は？",
-   "en": "",
+   "en": "Could Dr. Kuno be the culprit?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:73",
    "jp": "そう、それなんですが…",
-   "en": "",
+   "en": "Yes, well, that's just it...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:74",
    "jp": "ありえんのですよ……\\n少なくとも小梅様の件に関しては……",
-   "en": "",
+   "en": "He can't be... At least, not where Koume-sama is concerned...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:75",
    "jp": "小梅様の件に関して……\\n一体どういう事なのだ？",
-   "en": "",
+   "en": "Where Koume-sama is concerned... What on earth does he mean?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:76",
    "jp": "[x9]久野先生が犯人[/x]という事は？",
-   "en": "",
+   "en": "So could it be that [x9]Dr. Kuno did it[/x]?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:79",
    "jp": "小梅の件に関しては？\\nどういうことだろう。",
-   "en": "",
+   "en": "Where Koume is concerned? What does he mean by that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:80",
    "jp": "そう言い切れる根拠が\\n警部にはあるのだろうか？",
-   "en": "",
+   "en": "Does the Inspector have grounds to be so sure of it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:81",
    "jp": "久野先生について\\nもっと聞いてみなくては……",
-   "en": "",
+   "en": "I'll have to ask him more about Dr. Kuno...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:82",
    "jp": "結局、久野先生の死因は、\\n何だったんです？",
-   "en": "",
+   "en": "So in the end, what did Dr. Kuno die of?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:83",
    "jp": "金田一さん、あなたの言う通り\\n握り飯から毒が検出されましたよ。",
-   "en": "",
+   "en": "It was just as you said, Kindaichi-san. They found poison in the rice ball.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:84",
    "jp": "丑松殺し以来、ずっと使われている\\n同じ毒物でした。",
-   "en": "",
+   "en": "The same poison that's been used all along, ever since Ushimatsu was murdered.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:85",
    "jp": "やはり、そうだったか……\\nならば次は、[x9]死亡推定時刻[/x]か。",
-   "en": "",
+   "en": "So I was right... Then next comes the [x9]time of death[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:86",
    "jp": "久野先生の死亡推定時刻は\\nわかったんですか？",
-   "en": "",
+   "en": "Do you know the estimated time of Dr. Kuno's death?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:87",
    "jp": "それなんですがね……\\n死後二週間も経っていたんですわ。",
-   "en": "",
+   "en": "Well, that's just it, you see... He'd been dead for two whole weeks.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:88",
    "jp": "他の殺人はともかく、わずか数日前に\\n小梅様を殺すのは不可能です。",
-   "en": "",
+   "en": "Never mind the other murders, he can't have killed Koume-sama just a few days ago.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:89",
    "jp": "最初は、逃げ切ることをあきらめて\\n覚悟の自殺かと思ったんですが……",
-   "en": "",
+   "en": "At first I took it for suicide. I thought he'd given up on getting away and chosen to die...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:90",
    "jp": "あてが外れたという訳ですね。",
-   "en": "",
+   "en": "But that turned out to be wrong.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:91",
    "jp": "なるほど……\\nそれで言いにくそうにしていたのか。",
-   "en": "",
+   "en": "I see... So that's why he found it so hard to say.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:92",
    "jp": "磯川警部、それでもぼくは\\n久野先生が犯人だと確信しています。",
-   "en": "",
+   "en": "Even so, Inspector Isokawa, I'm convinced that Dr. Kuno is the culprit.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:93",
    "jp": "なにより証拠がそれを証明しています。",
-   "en": "",
+   "en": "The evidence proves it better than anything.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:94",
    "jp": "き、金田一さん……\\nわかりました。",
-   "en": "",
+   "en": "K-Kindaichi-san... Very well.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:95",
    "jp": "久野と小梅様殺し以外の殺人は\\n久野の犯行として捜査しましょう。",
-   "en": "",
+   "en": "We'll treat all the murders except Kuno's and Koume-sama's as Kuno's doing.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -606,154 +606,154 @@
   {
    "id": "s06_06_00:97",
    "jp": "そうなると、やはりあのメモは\\n久野先生が書いたものを",
-   "en": "",
+   "en": "In that case, those notes must have been written by Dr. Kuno after all,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:98",
    "jp": "犯人が手に入れて、\\n利用したことになりますね。",
-   "en": "",
+   "en": "and the culprit got hold of them and made use of them.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:99",
    "jp": "そして、思い悩む久野先生が\\n逃げるのを手助けし、",
-   "en": "",
+   "en": "Then, when Dr. Kuno was at his wits' end, the culprit helped him run away,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:100",
    "jp": "洞窟にかくまい、食料を与え、\\n油断したところを……",
-   "en": "",
+   "en": "hid him in the cave, gave him food, and once he was off his guard...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:101",
    "jp": "しかし、なぜそんなややこしいことを。",
-   "en": "",
+   "en": "But why go to all that trouble?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:102",
    "jp": "すべての罪を久野先生に\\nなすりつけるためです。",
-   "en": "",
+   "en": "To pin every one of the crimes on Dr. Kuno.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:103",
    "jp": "現にわれわれは彼以上の\\n容疑者を見つけ出せていません。",
-   "en": "",
+   "en": "And in fact, we haven't been able to find a likelier suspect than him.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:104",
    "jp": "証拠も残さず、アリバイも無意味に\\n動機すらわからなくさせています。",
-   "en": "",
+   "en": "No evidence left behind, alibis made meaningless, and even the motive kept from us.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:105",
    "jp": "このままじゃお手上げですなぁ。",
-   "en": "",
+   "en": "At this rate, we may as well throw up our hands, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:106",
    "jp": "まったく……\\n捜査も振り出しですよ……",
-   "en": "",
+   "en": "Good grief... The investigation's back where it started...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:107",
    "jp": "ええ……そうですね。",
-   "en": "",
+   "en": "Yes... I'm afraid it is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:108",
    "jp": "でも、われわれが諦めたら\\nそれこそ犯人の思う壺ですから。",
-   "en": "",
+   "en": "But if we give up, that's just what the culprit wants.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:109",
    "jp": "それはわかっているのですが、\\n村人はどうも苛立っているようですよ。",
-   "en": "",
+   "en": "I know that, but the villagers seem to be getting restless.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:110",
    "jp": "村人？　なにかあったんです？",
-   "en": "",
+   "en": "The villagers? Has something happened?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:111",
    "jp": "これ、見て下さいよ。",
-   "en": "",
+   "en": "Here, take a look at this.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:113",
    "jp": "新聞を入手した。\\n「　七月二十九日　山陽日報\\n　不安高まる八つ墓村」",
-   "en": "",
+   "en": "Obtained a newspaper: \"July 29, Sanyo Nippo - Fear Grows in Eight Graves\"",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:164",
    "jp": "久野医師は要蔵さんと同じだと、\\n夫人さえもが言っていました。",
-   "en": "",
+   "en": "Even his own wife said that Dr. Kuno was the same as Yozo-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:173",
    "jp": "久野先生が犯人という方向性は……",
-   "en": "",
+   "en": "As for the theory that Dr. Kuno is the culprit...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:174",
    "jp": "そう、少なくとも小梅様の件に関しては\\n犯行が不可能ですわ。",
-   "en": "",
+   "en": "Right. In Koume-sama's case, at least, he can't possibly have done it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:175",
    "jp": "仮に他の事件が久野先生の\\n犯行だとしても",
-   "en": "",
+   "en": "Even supposing Dr. Kuno committed the other murders,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:176",
    "jp": "小梅様と久野先生自身を殺害した\\n犯人が他にいる。",
-   "en": "",
+   "en": "somebody else killed Koume-sama, and Dr. Kuno himself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_06_00:177",
    "jp": "そういう事なんですわ……",
-   "en": "",
+   "en": "That's about the size of it...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

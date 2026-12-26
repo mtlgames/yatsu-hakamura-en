@@ -4,21 +4,21 @@
   {
    "id": "s99_03_09:2",
    "jp": "さて、どうしたものか……",
-   "en": "",
+   "en": "Now then, what should I do?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_03_09:3",
    "jp": "やはり、お島さんの言うとおり、\\n自分の席に着く方がいいかな？",
-   "en": "",
+   "en": "Maybe I'd better do as Oshima-san says and take my seat?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_03_09:4",
    "jp": "春代さんの体調も心配だ。\\nここは[x9]春代さんの様子を見る[/x]べきか、",
-   "en": "",
+   "en": "I'm worried about how Haruyo-san is feeling, too. Should I [x9]look in on Haruyo[/x]-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

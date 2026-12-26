@@ -4,28 +4,28 @@
   {
    "id": "MMQ_00_00:200",
    "jp": "マスをタッチで選択",
-   "en": "",
+   "en": "Touch a square to choose it.",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "MMQ_00_00:201",
    "jp": "入力枠に数字を書くと",
-   "en": "",
+   "en": "Write a digit in the box,",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "MMQ_00_00:202",
    "jp": "選択したマスに数字が入ります",
-   "en": "",
+   "en": "and it goes into the chosen square.",
    "speaker": "",
    "box": "ticker"
   },
   {
    "id": "MMQ_00_00:203",
    "jp": "完成したら解答照合をタッチします",
-   "en": "",
+   "en": "When finished, touch \"Check Answers\".",
    "speaker": "",
    "box": "ticker"
   }

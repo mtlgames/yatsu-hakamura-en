@@ -4,161 +4,161 @@
   {
    "id": "ScenarioRecord08:0",
    "jp": "残されたメモより\\n犯人の目的を推理す",
-   "en": "",
+   "en": "Deduced the killer's aim from the note left behind",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:2",
    "jp": "犯人は慎太郎",
-   "en": "",
+   "en": "The killer is Shintaro",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:3",
    "jp": "慎太郎を尋問す",
-   "en": "",
+   "en": "Questioned Shintaro",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:5",
    "jp": "犯行を自供\\nその後の顛末",
-   "en": "",
+   "en": "Shintaro's confession and its aftermath",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:7",
    "jp": "犯人は美也子",
-   "en": "",
+   "en": "The killer is Miyako",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:8",
    "jp": "犯行動機を追及す",
-   "en": "",
+   "en": "Pressed her on the motive",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:11",
    "jp": "口を割らぬまま\\n美也子、病死す",
-   "en": "",
+   "en": "Miyako died of illness, silent to the end",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:13",
    "jp": "美也子、犯行を自白\\n辰弥保護へ向かう",
-   "en": "",
+   "en": "Miyako confessed; went to protect Tatsuya",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:16",
    "jp": "辰弥を救えぬまま\\n事件に幕を閉じる",
-   "en": "",
+   "en": "Case closed without saving Tatsuya",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:18",
    "jp": "竜のあぎとへ",
-   "en": "",
+   "en": "To the Dragon's Jaws",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:19",
    "jp": "辰弥を無事救出す",
-   "en": "",
+   "en": "Rescued Tatsuya safely",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:24",
    "jp": "鍾乳洞へ",
-   "en": "",
+   "en": "To the limestone cave",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:25",
    "jp": "辰弥を発見するも\\n吉蔵らに襲われる",
-   "en": "",
+   "en": "Found Tatsuya, but attacked by Kichizo and his men",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:27",
    "jp": "道に迷う",
-   "en": "",
+   "en": "Lost the way",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:28",
    "jp": "脱出失敗\\n吉蔵らに捕まる",
-   "en": "",
+   "en": "Escape failed; caught by Kichizo's gang",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:30",
    "jp": "鬼火の淵へ",
-   "en": "",
+   "en": "To the Will-o'-the-Wisp Pool",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:31",
    "jp": "脱出に成功\\n辰弥を無事保護す",
-   "en": "",
+   "en": "Escaped, brought Tatsuya to safety",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:36",
    "jp": "尼子の財宝\\n発見す",
-   "en": "",
+   "en": "Found the Amago treasure",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:39",
    "jp": "辰弥救出",
-   "en": "",
+   "en": "Rescue of Tatsuya",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:40",
    "jp": "辰弥の証言より\\n事件の真犯人を推理す",
-   "en": "",
+   "en": "Deduced the real killer from Tatsuya's testimony",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:46",
    "jp": "犯行を自白するも\\n留置所にて自殺す",
-   "en": "",
+   "en": "Shintaro confessed, then killed himself in his cell",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:49",
    "jp": "美也子の動機を追及す",
-   "en": "",
+   "en": "Pressed Miyako on her motive",
    "speaker": "",
    "box": "flow"
   },
   {
    "id": "ScenarioRecord08:51",
    "jp": "自白に追い込めず\\n美也子、病死す",
-   "en": "",
+   "en": "Miyako died of illness without confessing",
    "speaker": "",
    "box": "flow"
   }

@@ -4,42 +4,42 @@
   {
    "id": "s99_08_01:0",
    "jp": "そうだとすると、犯人は慎太郎以外、\\n考えられないじゃないですか。",
-   "en": "",
+   "en": "If that's so, then the killer is Shintaro. Who else could it possibly be?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_08_01:1",
    "jp": "これで辰弥くんが犯人にされるか\\n村人に殺されでもしたら……",
-   "en": "",
+   "en": "If Tatsuya-kun is made out to be the culprit now, or the villagers kill him...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_08_01:2",
    "jp": "田治見家の遺産は、\\nすべて慎太郎のものになる。",
-   "en": "",
+   "en": "then the whole Tajimi estate goes to Shintaro.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_08_01:5",
    "jp": "殺された久弥さんも、\\n小梅様も、",
-   "en": "",
+   "en": "Hisaya-san and Koume-sama, both of them murdered,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_08_01:6",
    "jp": "慎太郎のことを嫌っていた。\\n動機としては充分ではないですか。",
-   "en": "",
+   "en": "couldn't stand Shintaro. Isn't that motive enough?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_08_01:7",
    "jp": "[x9]他に容疑者はいない[/x]でしょう？",
-   "en": "",
+   "en": "There are [x9]no other suspects[/x], are there?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

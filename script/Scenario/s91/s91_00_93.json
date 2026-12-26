@@ -4,301 +4,301 @@
   {
    "id": "s91_00_93:1",
    "jp": "クロスワードパヅルか、\\nたまには遊んでみようかな……",
-   "en": "",
+   "en": "A crossword puzzle, eh? Maybe I'll have a go, just for once...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:2",
    "jp": "たしか、上画面に表示される\\nカギをヒントにして、",
-   "en": "",
+   "en": "If I remember right, I use the clues shown on the upper screen as hints,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:4",
    "jp": "下画面の白いマスに一文字ずつ\\nカタカナを埋めていき、",
-   "en": "",
+   "en": "fill in the white squares on the lower screen with capital letters, one by one,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:5",
    "jp": "横と縦に並んだマスから\\n言葉を作るパヅルで、",
-   "en": "",
+   "en": "and make words out of the squares that run across and down.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:8",
    "jp": "この数字があるマスに入った文字を\\n一から順に並べたのが答えか。",
-   "en": "",
+   "en": "Then the letters in these numbered squares, read in order from 1, give the answer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:11",
    "jp": "あと、この黒いマスは、\\n文字が入らないんだったな。",
-   "en": "",
+   "en": "And no letters go in these black squares, as I recall.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:14",
    "jp": "タテカギは縦に入る言葉のヒントで、",
-   "en": "",
+   "en": "The Down clues are hints for the words that run downwards.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:15",
    "jp": "ここは、縦に五マス連続しているから、\\n五文字の言葉が入ると……",
-   "en": "",
+   "en": "Here there are five squares in a row going down, so a five-letter word goes in...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:16",
    "jp": "カギから推理するに……\\n正真正銘の「ショウメイ」だな。",
-   "en": "",
+   "en": "Ladies' stockings, eh? Well, by my deduction... \"NYLON\".",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:17",
    "jp": "答えも分かったし書き込んでみよう。",
-   "en": "",
+   "en": "I've got the answer, so let's write it in.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:19",
    "jp": "まずは、\\n文字を入れたいマスをタッチで選ぶ。",
-   "en": "",
+   "en": "First, I touch the square where I want to put a letter.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:22",
    "jp": "次に、下画面右側の枠にカタカナで\\n一文字ずつ書き込めば……",
-   "en": "",
+   "en": "Next, I write in the box on the right of the lower screen, one capital letter at a time...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:26",
    "jp": "よし、\\nマスの中に綺麗に書き込めた。",
-   "en": "",
+   "en": "Good, it's gone neatly into the square.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:27",
    "jp": "残りも、「ョウメイ」っと……",
-   "en": "",
+   "en": "Now the rest, \"Y-L-O-N\"...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:29",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:30",
    "jp": "あちゃ～、\\n「シュウメイ」って書いてしまった。",
-   "en": "",
+   "en": "Oh, blast. I've gone and written \"NILON\".",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:31",
    "jp": "書き直す場合は……\\n間違えたマスを選んで、",
-   "en": "",
+   "en": "To write it again... I choose the square that's wrong,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:34",
    "jp": "文字を書き込む枠の下にある\\n「文字を消す」をタッチすれば、",
-   "en": "",
+   "en": "then touch \"Erase Letter\", below the box where I write,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:38",
    "jp": "選んだマスの文字が消えるぞ。",
-   "en": "",
+   "en": "and the letter in the chosen square disappears.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:39",
    "jp": "さて、書き直して……",
-   "en": "",
+   "en": "Now, let's write it again...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:41",
    "jp": "「ヨ」と……これでよし。",
-   "en": "",
+   "en": "A \"Y\"... There, that's it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:42",
    "jp": "そういえば、小文字の「ョ」とかは、\\n大文字の「ヨ」にするんだったな。",
-   "en": "",
+   "en": "Come to think of it, small letters don't count. A small \"y\" has to be written as a capital \"Y\".",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:43",
    "jp": "今度は横のマスを埋めてみるかな。",
-   "en": "",
+   "en": "Now let's try filling in the squares that go across.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:44",
    "jp": "「縦書き・横書き」をタッチか、\\n選択中のマスをもう一度タッチで、",
-   "en": "",
+   "en": "If I touch \"Write Down / Write Across\", or touch the chosen square once more,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:49",
    "jp": "縦書きなら縦に、横書きなら横に\\n文字を書き進んで行こう。",
-   "en": "",
+   "en": "I can switch between writing down the column and writing across the row.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:50",
    "jp": "さて、このヨコに入る言葉は……",
-   "en": "",
+   "en": "Now, the word that goes across here...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:51",
    "jp": "タテとヨコがクロスする部分は、\\n必ず同じ文字が入るから、",
-   "en": "",
+   "en": "Where a Down word and an Across word cross, they always share the same letter,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:52",
    "jp": "一文字目は「ヨ」で、\\n白マスの数から四文字の言葉か。",
-   "en": "",
+   "en": "so the first letter is \"Y\", and by the number of white squares, it's a four-letter word.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:53",
    "jp": "ヨコカギから推理するに……\\nここは「ヨーヨー」かな。",
-   "en": "",
+   "en": "My deduction from the Across clue... I'd say it's \"YOYO\".",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:55",
    "jp": "そういえば「ー」の記号も\\n一文字として扱うんだったな。",
-   "en": "",
+   "en": "Come to think of it, marks like the \"-\" in \"YO-YO\" are left out and don't get a square.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:56",
    "jp": "よし、この調子で一気に解くか。",
-   "en": "",
+   "en": "Right, at this rate I'll solve it in one go.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:59",
    "jp": "これで、\\nすべてのマスが埋まったな。",
-   "en": "",
+   "en": "There, that's all the squares filled in.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:60",
    "jp": "解き終わったら、\\n下画面の「解答照合」をタッチで、",
-   "en": "",
+   "en": "When I've finished solving it, I touch \"Check Answers\" on the lower screen",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:61",
    "jp": "正誤を判定しよう。",
-   "en": "",
+   "en": "to see whether it's right or wrong.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:70",
    "jp": "お、クロスワードの答えは\\nあっていたようだな。",
-   "en": "",
+   "en": "Oh, it looks as if I got the answer to the crossword right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:71",
    "jp": "でも間違えているマスがあるな。",
-   "en": "",
+   "en": "But some of the squares are wrong.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:72",
    "jp": "時間に余裕があるときは\\n全マス正解を目指してみよう。",
-   "en": "",
+   "en": "When I have time to spare, I'll aim to get every square right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:73",
    "jp": "続ける場合は「はい」をタッチして",
-   "en": "",
+   "en": "To keep going, I touch \"Yes\".",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:75",
    "jp": "ここは\\n「ヤリバ」じゃなくて「ヤリテ」だな。",
-   "en": "",
+   "en": "This one should be \"TOY\", not \"TOP\".",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:76",
    "jp": "「バ」を「テ」に書き直して……",
-   "en": "",
+   "en": "Change the \"P\" to a \"Y\"...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:78",
    "jp": "よし、もう一度解答照合するかな。",
-   "en": "",
+   "en": "Good. Let's touch \"Check Answers\" once more.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:84",
    "jp": "よし、今度こそ、全部正解だ。",
-   "en": "",
+   "en": "Good, this time it's all correct.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_93:85",
    "jp": "さてと、コツも掴んだし、\\nもう一問やってみよう。",
-   "en": "",
+   "en": "Well now, I've got the knack of it. Let's do one more.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

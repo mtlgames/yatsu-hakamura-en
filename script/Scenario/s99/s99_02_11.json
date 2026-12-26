@@ -4,7 +4,7 @@
   {
    "id": "s99_02_11:3",
    "jp": "村の人は私のことを\\nどう思っているのでしょう？",
-   "en": "",
+   "en": "What do the people in the village think of me?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -18,35 +18,35 @@
   {
    "id": "s99_02_11:5",
    "jp": "率直にいって村の人たちはあなたに\\nよい感じを持っていないようですわ。",
-   "en": "",
+   "en": "To be frank, I'm afraid the villagers don't seem to have very kind feelings toward you.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_02_11:6",
    "jp": "考えてみればそれは理不尽なことです。\\n辰弥さんには決して罪はないのだから。",
-   "en": "",
+   "en": "It's quite unreasonable, when you think about it. You've done nothing wrong at all, Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_02_11:7",
    "jp": "しかし、親を殺され、子を殺された\\n人たちにとってみれば、",
-   "en": "",
+   "en": "But for those whose parents or children were murdered,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_02_11:8",
    "jp": "無理もないことかも知れません。",
-   "en": "",
+   "en": "perhaps it's only natural.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_02_11:9",
    "jp": "要蔵さんは[x9]無関係な人を殺した[/x]\\nわけですから。",
-   "en": "",
+   "en": "Yozo-san [x9]killed innocents[/x], after all. People who had nothing to do with it.",
    "speaker": "森美也子",
    "box": "dialog"
   }

@@ -4,28 +4,28 @@
   {
    "id": "s99_01_03:1",
    "jp": "失礼します。",
-   "en": "",
+   "en": "Excuse me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_03:3",
    "jp": "あの、金田一というものですが……。",
-   "en": "",
+   "en": "Um, my name is Kindaichi...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_03:4",
    "jp": "おお、あなたが金田一さんですか。",
-   "en": "",
+   "en": "Ah, so you're Kindaichi-san!",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s99_01_03:7",
    "jp": "本家の[x9]野村荘吉[/x]（のむらそうきち）\\nから聞いております。",
-   "en": "",
+   "en": "I've heard about you from [x9]Sokichi Nomura[/x], of the main family.",
    "speaker": "諏訪",
    "box": "dialog"
   }

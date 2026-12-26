@@ -4,315 +4,315 @@
   {
    "id": "s03_06_00:5",
    "jp": "同日・午後八時\\n磯川警部到着・毒物鑑定終了",
-   "en": "",
+   "en": "The same day, 8:00 p.m. Inspector Isokawa arrives. Poison analysis completed.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:8",
    "jp": "鑑定の結果、洪禅さんの死因は\\nこれまでと同じく中毒死と思われます。",
-   "en": "",
+   "en": "Going by the analysis, Kozen-san died of poisoning, same as the ones before.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:9",
    "jp": "やはり、食事の中に\\n入っていたのですか？",
-   "en": "",
+   "en": "Then it was in the food, after all?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:12",
    "jp": "毒物が混入されていたのは、\\n小鉢の酢の物です。",
-   "en": "",
+   "en": "The poison was in the vinegared dish served in the small bowl.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:13",
    "jp": "小鉢の酢の物、ですか。",
-   "en": "",
+   "en": "The vinegared dish in the small bowl, was it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:14",
    "jp": "犯人が毒を仕込んだ時機は？",
-   "en": "",
+   "en": "When did the culprit put the poison in?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:15",
    "jp": "女中のお島さんに聞いたところ\\n座敷でお経が読まれていたころには、",
-   "en": "",
+   "en": "According to the maid, Oshima-san, by the time the sutras were being read in the parlor,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:16",
    "jp": "ふたつの本膳、二十近い会席膳の\\n準備は整っていたそうだ。",
-   "en": "",
+   "en": "the two formal trays and the nearly twenty banquet trays were all ready.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:18",
    "jp": "台所は人の出入りがはげしく、\\n女連中だけでなく、",
-   "en": "",
+   "en": "There was a lot of coming and going in the kitchen. Not only the womenfolk,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:19",
    "jp": "男たちも、お冷やだのコップだのを\\nもらいに顔を出していたそうだ。",
-   "en": "",
+   "en": "but the men too, it seems, came in for cold water, glasses and what have you.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:20",
    "jp": "誰にでも犯行は可能だと？",
-   "en": "",
+   "en": "So anyone at all could have done it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:21",
    "jp": "坊さんは本膳、来客は会席膳だから、\\nまちがえようがない。",
-   "en": "",
+   "en": "The priests had formal trays and the guests banquet trays, so there was no mixing them up.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:22",
    "jp": "ただし……ふたつあるうちの\\nどちらが洪禅に行くかは不明だ。",
-   "en": "",
+   "en": "Only... there's no telling which of the two would go to Kozen.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:23",
    "jp": "春代、辰弥、お島ら複数人が\\n無作為に本膳を選んだと言っている。",
-   "en": "",
+   "en": "Haruyo, Tatsuya, Oshima and others all say the formal trays were picked at random.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:24",
    "jp": "また、配膳時もどちらが洪禅に\\n配るか決めておらず、",
-   "en": "",
+   "en": "Nor had Haruyo and Tatsuya decided which of them would serve Kozen.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:25",
    "jp": "たまたま部屋に入ったときの\\n位置関係で決まったと言っている。",
-   "en": "",
+   "en": "They say it just came down to where people were standing as they entered the room.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:26",
    "jp": "こりゃ、ほんとうに無差別殺人の線が\\n濃くなってきたな。",
-   "en": "",
+   "en": "Good heavens, it's looking more and more as if this really is indiscriminate murder.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:27",
    "jp": "いや、もう、実に\\nやっかい千万な事件ですな。",
-   "en": "",
+   "en": "Well, I'll be. This is a devil of a troublesome case, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:28",
    "jp": "二十六年前の事件も、恐ろしさは\\n前代未聞だったが、単純な事件だ。",
-   "en": "",
+   "en": "The case 26 years ago was horrible beyond anything ever heard of, but it was a simple one.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:29",
    "jp": "今回は規模こそ小さいが、\\nなやませるのは前回以上だ。",
-   "en": "",
+   "en": "This one may be smaller in scale, but it's more of a headache than the last.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:30",
    "jp": "まあまあ、警部さん、この事件はね、\\nだれが犯人であるにしろ、",
-   "en": "",
+   "en": "Now, now, Inspector. You see, whoever the culprit may be, this case",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:31",
    "jp": "一朝一夕には解決しませんよ。",
-   "en": "",
+   "en": "isn't one that will be solved in a day.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:32",
    "jp": "なぜといって動機が皆目\\nわかっていない。",
-   "en": "",
+   "en": "Because, you see, we haven't the faintest idea of the motive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:33",
    "jp": "丑松さんにしろ、久弥さんにしろ、\\n動機があるようでいて、",
-   "en": "",
+   "en": "With Ushimatsu-san, and with Hisaya-san too, there seems to be a motive,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:34",
    "jp": "よくよく考えてみると、\\nまるでないみたいなものです。",
-   "en": "",
+   "en": "but when you think it over carefully, it's as if there's none at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:35",
    "jp": "こんどの洪禅さんにいたっては\\n全然、動機がわからない。",
-   "en": "",
+   "en": "And as for Kozen-san this time, I can't see any motive whatsoever.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:36",
    "jp": "では、無差別殺人では？",
-   "en": "",
+   "en": "Then isn't it indiscriminate murder?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:37",
    "jp": "それがわかるまでは、むやみに\\n短兵急にせめてもだめですよ。",
-   "en": "",
+   "en": "Until we know the motive, there's no sense in rushing headlong into things.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:38",
    "jp": "犯人は決して無作為に\\n殺しているわけではない。",
-   "en": "",
+   "en": "The culprit is certainly not killing at random.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:39",
    "jp": "ぼくはこの事件、犯人の動機を\\n解き明かすことが……",
-   "en": "",
+   "en": "In this case, I believe that working out the culprit's motive...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:40",
    "jp": "唯一にして最短の解決法だと\\n信じています。",
-   "en": "",
+   "en": "is the only way to solve it, and the shortest.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:43",
    "jp": "どうでした？",
-   "en": "",
+   "en": "How did it go?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:44",
    "jp": "金田一さんの推察通り、\\n酢の物に箸をつけてないのがいました。",
-   "en": "",
+   "en": "Just as you guessed, Kindaichi-san. There was someone who hadn't touched the vinegared dish.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:45",
    "jp": "誰です？",
-   "en": "",
+   "en": "Who was it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:46",
    "jp": "辰弥くん、ただひとりです。",
-   "en": "",
+   "en": "Tatsuya-kun. He was the only one.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:49",
    "jp": "待ってください。私じゃありません。",
-   "en": "",
+   "en": "Wait, please. It wasn't me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:50",
    "jp": "私は……私はただ……",
-   "en": "",
+   "en": "I... I just...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:51",
    "jp": "酢の物が大きらいなんです。",
-   "en": "",
+   "en": "I just can't stand vinegared food.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:55",
    "jp": "辰弥さん、安心してください。",
-   "en": "",
+   "en": "Tatsuya-san, don't worry.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:56",
    "jp": "これだけであなたを\\n犯人あつかいはできません。",
-   "en": "",
+   "en": "We can't treat you as the culprit on the strength of this alone.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:57",
    "jp": "できませんが……",
-   "en": "",
+   "en": "No, we can't, but...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:58",
    "jp": "犯行を推認させる間接的事実、\\nいわゆる状況証拠になりえますな。",
-   "en": "",
+   "en": "it could point to your guilt. What we call circumstantial evidence, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:59",
    "jp": "そんな……",
-   "en": "",
+   "en": "Oh, no...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:60",
    "jp": "今後の捜査によっては、任意同行を\\nおねがいするかも知れません。",
-   "en": "",
+   "en": "Depending on how the investigation goes, we may ask you to come along with us voluntarily.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:61",
    "jp": "それでは。",
-   "en": "",
+   "en": "Well, then.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -326,259 +326,259 @@
   {
    "id": "s03_06_00:68",
    "jp": "辰弥さん……",
-   "en": "",
+   "en": "Tatsuya-san...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:69",
    "jp": "刑事さんたちはもう帰りましたよ。\\nお客様もみなお帰りに。",
-   "en": "",
+   "en": "The detectives have gone home now. And all the guests have left, too.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:71",
    "jp": "姉さん……私は……",
-   "en": "",
+   "en": "Sister... I...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:72",
    "jp": "辰弥さん、私はいつでも\\nあなたの味方ですよ。",
-   "en": "",
+   "en": "Tatsuya-san, I am always on your side.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:73",
    "jp": "だれがなんといっても、私だけは\\nいつもあなたの味方ですよ。",
-   "en": "",
+   "en": "Whatever anyone may say, I shall always be on your side, if no one else is.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:74",
    "jp": "そのことだけは忘れないでね。\\n私はあなたを信じています。",
-   "en": "",
+   "en": "Do remember that, if nothing else. I believe in you.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:75",
    "jp": "いいえ、信じているというよりも、\\n私は知っているのです。",
-   "en": "",
+   "en": "No, it is more than believing in you. I know it.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:76",
    "jp": "あなたがそんな恐ろしいかたで\\nないことを……",
-   "en": "",
+   "en": "I know that you are not such a dreadful person...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:77",
    "jp": "姉さん、教えてください。\\nいったいどうすればいいのです。",
-   "en": "",
+   "en": "Sister, please tell me. What on earth should I do?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:78",
    "jp": "ここへ来たのが\\nいけなかったのでしょうか？",
-   "en": "",
+   "en": "Was it a mistake for me to come here?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:79",
    "jp": "もし、そうならば、いつでも\\n神戸へかえります。",
-   "en": "",
+   "en": "If it was, I'll go back to Kobe any time.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:80",
    "jp": "姉さん、教えてください。\\nどうすればいいのです。",
-   "en": "",
+   "en": "Sister, please tell me. What should I do?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:81",
    "jp": "まあ、神戸へ帰るなんて、\\nそんな気の弱いことはいわないで……",
-   "en": "",
+   "en": "Oh, please don't lose heart and talk of going back to Kobe...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:82",
    "jp": "あなたはこのうちのひとなのだから。",
-   "en": "",
+   "en": "You belong to this house, after all.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:83",
    "jp": "いつまでも、ここにいてもらわねば\\nなりません……",
-   "en": "",
+   "en": "You must stay here with us, always...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:84",
    "jp": "しかし、姉さん、私が来たために、",
-   "en": "",
+   "en": "But, Sister, if it's because I came here",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:85",
    "jp": "あのような恐ろしいことが、\\n次々と起こるとしたら……",
-   "en": "",
+   "en": "that such terrible things keep happening, one after another...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:86",
    "jp": "辰弥さん、そんなつまらないことを\\n考えないで……",
-   "en": "",
+   "en": "Tatsuya-san, please don't think such foolish things...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:87",
    "jp": "あなたとあのような恐ろしい事件との\\nあいだに、なんの関係がありましょう。",
-   "en": "",
+   "en": "What connection could there be between you and those dreadful events?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:88",
    "jp": "そのことは、兄の場合で\\nよくわかっているじゃありませんか。",
-   "en": "",
+   "en": "Surely our brother's case has made that quite clear?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:89",
    "jp": "あなたにいつ、薬の包みを\\nすりかえる機会があって？",
-   "en": "",
+   "en": "When did you ever have the chance to switch the packets of medicine?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:90",
    "jp": "ここへ着いたばかりのあなたに……",
-   "en": "",
+   "en": "You had only just arrived here...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:92",
    "jp": "春代さんの言う通りですよ、辰弥さん。",
-   "en": "",
+   "en": "It's just as Haruyo-san says, Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:94",
    "jp": "……金田一さん！",
-   "en": "",
+   "en": "...Kindaichi-san!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:97",
    "jp": "この事件で辰弥さんが疑われるのは\\n他に怪しい人物がいないからです。",
-   "en": "",
+   "en": "You're suspected in this case, Tatsuya-san, only because no one else looks suspicious.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:98",
    "jp": "別にあなただけが\\n疑われているわけじゃない。",
-   "en": "",
+   "en": "It isn't as if you're the only one under suspicion.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:99",
    "jp": "誰にも犯人の見当がつかないから\\n八つ墓明神の祟りのこともあって、",
-   "en": "",
+   "en": "Nobody can guess who the culprit is, and with the curse of the gods of the Eight Graves as well,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:100",
    "jp": "なんとなく辰弥さんがあやしく\\n思えてしまうのです。",
-   "en": "",
+   "en": "people can't help feeling that there's something suspicious about you, Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:101",
    "jp": "でも、それじゃどうやって\\nみんなの疑惑を晴らせばいいのです。",
-   "en": "",
+   "en": "But then, how am I to convince everyone I'm innocent?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:102",
    "jp": "みんな血迷っているのです。\\nいまに冷静になれば誤解も解けます。",
-   "en": "",
+   "en": "They have all lost their heads. Once they calm down, the misunderstanding will clear up.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:103",
    "jp": "辰弥さん、けっして悲観したり、\\n捨て鉢になったりしないで……",
-   "en": "",
+   "en": "Tatsuya-san, please, you must never despair, or stop caring what becomes of you...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:104",
    "jp": "はい……",
-   "en": "",
+   "en": "Yes, it was...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:105",
    "jp": "あの、辰弥様……",
-   "en": "",
+   "en": "Excuse me, Tatsuya-sama...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:106",
    "jp": "あら、お島、なあに？",
-   "en": "",
+   "en": "Oh, Oshima. What is it?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:107",
    "jp": "ご隠居様がたが、ちょっと……",
-   "en": "",
+   "en": "The old mistresses would like a word...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:108",
    "jp": "あら、そう、じゃいますぐに\\nまいりますって……",
-   "en": "",
+   "en": "Oh, I see. Then please tell them that we're coming right away...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:109",
    "jp": "いえ、あの奥様はよろしいそうで……\\n辰弥様と金田一先生だけにちょっと……",
-   "en": "",
+   "en": "No, um, they say there's no need for you, ma'am... Just Tatsuya-sama and Kindaichi-sensei...",
    "speaker": "お島",
    "box": "dialog"
   },
@@ -592,1435 +592,1435 @@
   {
    "id": "s03_06_00:111",
    "jp": "辰弥さん、安心してく……",
-   "en": "",
+   "en": "Tatsuya-san, please don't wor...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:112",
    "jp": "いえ、金田一さんは私を\\n疑ってらっしゃる！",
-   "en": "",
+   "en": "No, Kindaichi-san, you suspect me!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:113",
    "jp": "ま、まさか！",
-   "en": "",
+   "en": "I-I do not!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:114",
    "jp": "きっと私が酢の物を口にしていなかった\\nのを見てらしたのでしょう……",
-   "en": "",
+   "en": "I'm sure you saw that I hadn't eaten any of the vinegared dish...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:115",
    "jp": "だから酢の物に手をつけていない膳を\\n調べろなどと言ったのです。",
-   "en": "",
+   "en": "That's why you told them to look for a tray with the vinegared dish untouched.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:116",
    "jp": "そ、それは、捜査の常道で……",
-   "en": "",
+   "en": "Th-That's just the usual procedure in an investigation...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:118",
    "jp": "警部さんも私をお疑いなのでしょう。",
-   "en": "",
+   "en": "And you suspect me too, don't you, Inspector?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:119",
    "jp": "い、いや、酢の物に手をつけたか\\nどうかだけでは……金田一さん。",
-   "en": "",
+   "en": "N-No, just whether you touched the vinegared dish or not isn't... Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:121",
    "jp": "辰弥さん、お疲れなのではないですか？\\n今日は、お休みになられた方が……",
-   "en": "",
+   "en": "Tatsuya-san, aren't you tired? Perhaps you ought to get some rest for today...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:123",
    "jp": "そうですね。\\n詳しい話は明日という事で。",
-   "en": "",
+   "en": "Quite so. We'll go into the details tomorrow, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:124",
    "jp": "……わかりました。",
-   "en": "",
+   "en": "...All right.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:125",
    "jp": "あ、あの……辰弥さん……",
-   "en": "",
+   "en": "U-Um... Tatsuya-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:127",
    "jp": "……すいません。\\n後にしてください……",
-   "en": "",
+   "en": "...I'm sorry. Not now, please...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:128",
    "jp": "……すいませんでした。",
-   "en": "",
+   "en": "...I'm very sorry.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:129",
    "jp": "八つ墓明神の祟りですかね？",
-   "en": "",
+   "en": "Could it be the curse of the gods of the Eight Graves?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:130",
    "jp": "はははっ、そう言えれば\\n警察も楽なんですがね。",
-   "en": "",
+   "en": "Ha ha ha! If we could say that, we policemen would have an easy time of it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:131",
    "jp": "今はまだ三人ですが、前回並みの\\n無差別大量殺人となると……",
-   "en": "",
+   "en": "It's only three people so far, but if it turns into indiscriminate mass murder like last time...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:132",
    "jp": "祟りを信じたくなりますな……",
-   "en": "",
+   "en": "it makes a man want to believe in the curse, eh...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:134",
    "jp": "この事件がですか？",
-   "en": "",
+   "en": "This case, you mean?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:135",
    "jp": "探偵がそんなことを言って\\nどうするんですか。",
-   "en": "",
+   "en": "What's a detective doing, saying a thing like that?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:136",
    "jp": "いまはそれどころでは\\nないと思いますがね。",
-   "en": "",
+   "en": "I'd say we've got bigger things to worry about just now.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:137",
    "jp": "あのぉ、八つ墓明神の……",
-   "en": "",
+   "en": "Umm, about the gods of the Eight Graves...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:138",
    "jp": "金田一さん、やめてください。\\nこんなときまで祟りの話なんて。",
-   "en": "",
+   "en": "Kindaichi-san, please don't. Must we talk of curses even at a time like this?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:139",
    "jp": "濃茶の尼のせいで、辰弥さんが\\n疑われるようになったと思うと……",
-   "en": "",
+   "en": "When I think that the Koicha nun is to blame for people suspecting Tatsuya-san...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:140",
    "jp": "私、くやしくて……",
-   "en": "",
+   "en": "I can hardly bear the injustice of it...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:142",
    "jp": "金田一さん、もうそれ以上\\n何もおっしゃらなくて結構ですよ……",
-   "en": "",
+   "en": "Kindaichi-san, please. You needn't say any more...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:147",
    "jp": "バンカチの梅幸尼さんは？",
-   "en": "",
+   "en": "What about Sister Baiko of Bankachi?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:148",
    "jp": "法要を終えて、すぐ帰ったようです。\\n台所にも現れてませんし、",
-   "en": "",
+   "en": "Seems she went home right after the service. She never showed up in the kitchen either,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:149",
    "jp": "事件とは無関係と見ています。",
-   "en": "",
+   "en": "so we take it she has nothing to do with the case.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:150",
    "jp": "一応、念のため、明日にでも\\n村の駐在さんに行ってもらいます。",
-   "en": "",
+   "en": "Just to be on the safe side, I'll have the village constable call on her tomorrow or so.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:156",
    "jp": "法要の後、お帰りになりました。",
-   "en": "",
+   "en": "She went home after the service.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:157",
    "jp": "だれか今日の話を伝えたでしょうから\\nびっくりされているでしょうね。",
-   "en": "",
+   "en": "I expect someone has told her about today. She must be so shocked.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:158",
    "jp": "双生児杉は調べましたか？",
-   "en": "",
+   "en": "Did you look into the Twin Cedars?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:159",
    "jp": "双生児杉……ですか？",
-   "en": "",
+   "en": "The Twin Cedars...?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:160",
    "jp": "まさか金田一さんまで濃茶の尼の\\n祟り話を信じてるんじゃ？",
-   "en": "",
+   "en": "Don't tell me you believe the Koicha nun's talk of a curse too, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:161",
    "jp": "し、し、信じてはいませんが、\\n事件に関係することですから……",
-   "en": "",
+   "en": "I-I-I don't believe it, but it does have to do with the case, so...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:162",
    "jp": "……金田一さんが気になるなら\\n調べるのもやぶさかではないですが、",
-   "en": "",
+   "en": "...Well, if it bothers you, Kindaichi-san, I'm not unwilling to look into it,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:163",
    "jp": "正直、捜査人員が\\n余ってるわけではないので……",
-   "en": "",
+   "en": "but frankly, it's not as if we've got men to spare...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:165",
    "jp": "とてもそこまで手が回りません。",
-   "en": "",
+   "en": "We can't possibly stretch that far.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:166",
    "jp": "できれば、その辺は金田一さんに\\nお任せしたいところです。",
-   "en": "",
+   "en": "If I may, I'd like to leave that side of things to you, Kindaichi-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:178",
    "jp": "双生児杉について、なにか\\n知っていることはありませんか？",
-   "en": "",
+   "en": "Is there anything you know about the Twin Cedars?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:179",
    "jp": "あの杉の木がわるいのです。",
-   "en": "",
+   "en": "It's all the fault of that cedar tree.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:180",
    "jp": "あの木が落雷で折れたから、\\nへんな祟り話が広がって……",
-   "en": "",
+   "en": "Because lightning brought it down, all that strange talk of a curse spread...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:181",
    "jp": "そのせいで、せっかくかえってきた\\n辰弥さんがいやな目にあってるのです。",
-   "en": "",
+   "en": "And now Tatsuya-san, who has come home to us at last, must suffer for it.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:182",
    "jp": "この毒殺事件について\\n他になにか気づいたことは？",
-   "en": "",
+   "en": "Have you noticed anything else about these poisonings?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:183",
    "jp": "金田一さんに教えることなんて\\n思いつきませんが……",
-   "en": "",
+   "en": "I can't think of a thing I could teach you, Kindaichi-san...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:184",
    "jp": "そうですね……",
-   "en": "",
+   "en": "Let's see now...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:185",
    "jp": "最初の二つは薬でした。",
-   "en": "",
+   "en": "The first two times, it was medicine.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:186",
    "jp": "喘息と肺病、どちらも持病でしたね。",
-   "en": "",
+   "en": "For asthma and for lung disease. Both of them long-standing illnesses.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:187",
    "jp": "それが今度は料理でしょう？",
-   "en": "",
+   "en": "And now this time it's food, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:188",
    "jp": "このあとどうなるか、私なんかじゃ\\n見当もつきません。",
-   "en": "",
+   "en": "As for what comes next, well, that's beyond me.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:189",
    "jp": "たしかに手口は一致してないですね。",
-   "en": "",
+   "en": "It's true, the methods aren't consistent.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:190",
    "jp": "こっそり薬物を使う、ずるがしこい\\n犯人像なのですが……",
-   "en": "",
+   "en": "Someone who uses poison on the sly. That suggests a cunning sort of culprit, and yet...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:191",
    "jp": "そのわりに適当なところも多い。",
-   "en": "",
+   "en": "for all that, there's a good deal that's slapdash.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:192",
    "jp": "丑松さんのカプセルしかり、\\n久弥さんの薬包紙しかり、",
-   "en": "",
+   "en": "Ushimatsu-san's capsule, for one, and Hisaya-san's paper packet of medicine, for another.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:193",
    "jp": "いつ飲むか、飲まないか、\\nまるで気にしていない。",
-   "en": "",
+   "en": "When they'd take it, or whether they'd take it at all, the culprit didn't seem to care.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:194",
    "jp": "ええ、そう思っていました。",
-   "en": "",
+   "en": "Yes, that's just what I was thinking.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:195",
    "jp": "今回も同じです。",
-   "en": "",
+   "en": "It's the same this time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:196",
    "jp": "洪禅さんと英泉さんのどちらが\\n死んでもかまわないみたいだ。",
-   "en": "",
+   "en": "It's as if it didn't matter which of them died, Kozen-san or Eisen-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:197",
    "jp": "そうそう、その通り。\\nそれが言いたかったのです。",
-   "en": "",
+   "en": "Yes, yes, quite so! That's just what I was trying to say.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:198",
    "jp": "犯人はいったい何を\\n考えているんだろう？",
-   "en": "",
+   "en": "What in the world is the culprit thinking?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:216",
    "jp": "丑松さん、久弥さん、洪禅さんと続く\\n毒殺事件についてどう思われますか？",
-   "en": "",
+   "en": "Ushimatsu-san, Hisaya-san, now Kozen-san... What do you make of these poisonings?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:217",
    "jp": "ほんとうにもう、どうして\\n辰弥さんとうちの周りばっかり……",
-   "en": "",
+   "en": "Oh, really, why must it always be around Tatsuya-san and our house...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:218",
    "jp": "姉さん、この家の周りじゃなく、\\n私が初めて会った人ばかりだよ。",
-   "en": "",
+   "en": "Sister, it isn't around this house. It's always people I've just met for the first time.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:219",
    "jp": "そんなことありません。\\nそうやって悪い方に考えないで。",
-   "en": "",
+   "en": "That's not true at all. Please don't think the worst like that.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:220",
    "jp": "だけど……",
-   "en": "",
+   "en": "But...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:222",
    "jp": "まるでだれかにいやがらせを\\nされているみたいですわ。",
-   "en": "",
+   "en": "It's just as if someone were doing it to spite us.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:223",
    "jp": "いやがらせ……ですか。\\n確かにそう言えなくもありませんね。",
-   "en": "",
+   "en": "To spite you...? Yes, I suppose you could put it that way.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:224",
    "jp": "でも、そんなことで\\nひとを殺したりするなんて……",
-   "en": "",
+   "en": "But to go and kill people for a thing like that...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:225",
    "jp": "まあ、ありえんでしょう。",
-   "en": "",
+   "en": "Well, it's hardly possible.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:226",
    "jp": "やっぱり、私が……",
-   "en": "",
+   "en": "Then it is because of me...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:227",
    "jp": "辰弥さん、その論理でいけば、\\nぼくだって疑わしいことになる。",
-   "en": "",
+   "en": "Tatsuya-san, by that logic, I'm a suspicious character too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:228",
    "jp": "丑松さん、久弥さん、洪禅さん、\\nぼくはずっとあなたといっしょにいた。",
-   "en": "",
+   "en": "Ushimatsu-san, Hisaya-san, Kozen-san... I was with you the whole time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:229",
    "jp": "なんでも悪い方に考えるのは\\nよしなさい。",
-   "en": "",
+   "en": "You must stop thinking the worst of everything.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:230",
    "jp": "あなたのよくないクセだ。",
-   "en": "",
+   "en": "It's a bad habit of yours.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:231",
    "jp": "すみません。私がふがいないばかりに、\\n姉さんや金田一さんに迷惑かけて。",
-   "en": "",
+   "en": "I'm sorry. I'm so useless, and it's you and Kindaichi-san who suffer for it, Sister.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:232",
    "jp": "殺された洪禅さんが和尚をしている\\n蓮光寺についてはどうなってますか？",
-   "en": "",
+   "en": "What about Renko-ji, where the murdered man, Kozen-san, was abbot?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:233",
    "jp": "捜査員に調べさせていますが、\\nこれといってめぼしいものは……",
-   "en": "",
+   "en": "I've got men looking into it, but nothing much to speak of so far...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:234",
    "jp": "寺の関係で殺された可能性は\\nきわめて低そうですなあ。",
-   "en": "",
+   "en": "It looks most unlikely that he was killed over anything to do with the temple, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:238",
    "jp": "洪禅さんが和尚をしている\\n蓮光寺とはどういったご関係で？",
-   "en": "",
+   "en": "What are your ties with Renko-ji, where Kozen-san is the abbot?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:239",
    "jp": "菩提寺ですから先祖代々の\\nおつきあいです。",
-   "en": "",
+   "en": "It is our family temple, so our ties go back for generations.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:240",
    "jp": "麻呂尾寺の方は調べましたか？",
-   "en": "",
+   "en": "Did you look into Maroo-ji?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:241",
    "jp": "洪禅ではなく、英泉が狙われた\\n可能性を考えているのですか？",
-   "en": "",
+   "en": "You're thinking it might've been Eisen they were after, and not Kozen?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:242",
    "jp": "ええ、まあ。",
-   "en": "",
+   "en": "Yes, well, more or less.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:243",
    "jp": "寺のある隣村の駐在を呼びました。\\n特に問題はなさそうです。",
-   "en": "",
+   "en": "I sent for the constable from the next village, where the temple is. Nothing wrong there, it seems.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:244",
    "jp": "今のところ、麻呂尾寺がらみで\\n殺人の動機は見つかりませんな。",
-   "en": "",
+   "en": "So far, we can't find any motive for murder that has to do with Maroo-ji.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:250",
    "jp": "麻呂尾寺は久弥さんだけが\\n関わっていたのですか？",
-   "en": "",
+   "en": "And Maroo-ji? Was Hisaya-san the only one who had anything to do with it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:251",
    "jp": "はい……\\n兄が長英さまを慕っておりましたので。",
-   "en": "",
+   "en": "Yes... You see, my brother was devoted to Choei-sama.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:252",
    "jp": "麻呂尾寺の住持、長英さんは？",
-   "en": "",
+   "en": "What about Choei-san, the head priest of Maroo-ji?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:253",
    "jp": "高齢で、病に伏せっているので\\n犯行は不可能でしょう。",
-   "en": "",
+   "en": "He's very old, and laid up ill in bed. He couldn't have done it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:254",
    "jp": "命を狙われる理由も\\n見当がつきません。",
-   "en": "",
+   "en": "And I can't think of any reason for someone to be after his life.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:255",
    "jp": "しかも、今日は本人が来てませんから\\nまちがって洪禅を殺したなら、",
-   "en": "",
+   "en": "What's more, he wasn't here today. If the killer meant to kill him and got Kozen instead,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:256",
    "jp": "犯人はそうとうの間抜けとしか\\nいいようがない。",
-   "en": "",
+   "en": "all I can say is that our culprit must be a prize fool.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:262",
    "jp": "麻呂尾寺の住持、長英さんについて\\nお聞きしたいのですが……",
-   "en": "",
+   "en": "I'd like to ask you about Choei-san, the head priest of Maroo-ji...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:263",
    "jp": "兄が崇拝しておりましたので、\\n来ていただきたかったのですが……",
-   "en": "",
+   "en": "My brother revered him, so I did so want him to come, but...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:264",
    "jp": "ご高齢で、伏せっておられますので\\n名代の英泉さんが……",
-   "en": "",
+   "en": "He is very old, and ill in bed, so Eisen-san came in his place...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:265",
    "jp": "こんなことになってしまったので、\\nかえって良かったかも知れません。",
-   "en": "",
+   "en": "Now that things have turned out like this, perhaps it was all for the best.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:266",
    "jp": "英泉さんについては？",
-   "en": "",
+   "en": "What about Eisen-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:267",
    "jp": "洪禅さんがまちがって殺された\\n可能性は私も考えました。",
-   "en": "",
+   "en": "That Kozen-san was killed in his place by mistake, eh? I thought of that myself.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:268",
    "jp": "ただし、英泉は終戦後間もなく村へ来た\\nよそ者なので怨恨の線は薄いです。",
-   "en": "",
+   "en": "But Eisen's an outsider who came here soon after the war, so a grudge isn't likely.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:269",
    "jp": "以前は満州の寺にいたそうで、\\n八つ墓村との接点はなさそうです。",
-   "en": "",
+   "en": "They say he used to be at a temple in Manchuria. No sign of any link to Eight Graves.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:270",
    "jp": "しかし、戦時中の満州ですから\\n裏付けが取れんのですわ。",
-   "en": "",
+   "en": "But that was Manchuria in wartime, you see, so there's no way of confirming it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:271",
    "jp": "麻呂尾寺の住持が古い知り合いで\\n身元を保証しているから",
-   "en": "",
+   "en": "The head priest of Maroo-ji is an old acquaintance and vouches for him,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:272",
    "jp": "まるっきりの素性不明では\\nありませんがね。",
-   "en": "",
+   "en": "so it's not as if we know nothing at all about the man.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:273",
    "jp": "ただ、ちょっとばかり\\n引っかかることがありまして……",
-   "en": "",
+   "en": "Only, there's one little thing that bothers me...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:274",
    "jp": "引っかかること？\\nなんですか？",
-   "en": "",
+   "en": "Something that bothers you? What is it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:275",
    "jp": "丑松さんが辰弥くんを\\n迎えに行ったときの話ですがね。",
-   "en": "",
+   "en": "It's about the time when Ushimatsu-san went to fetch Tatsuya-kun.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:276",
    "jp": "あとから美也子さんが追いかけた以外、\\n長期で村を出たものはいないのですが",
-   "en": "",
+   "en": "Apart from Miyako-san, who went after him, nobody left the village for any length of time.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:277",
    "jp": "隣村の英泉だけは、先月の数日間、\\n寺を空け、旅に出ていました。",
-   "en": "",
+   "en": "Only Eisen, in the next village, was away from his temple, traveling, for a few days last month.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:278",
    "jp": "すると、神戸に来ることも？",
-   "en": "",
+   "en": "Then he could have come to Kobe?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:279",
    "jp": "可能でしょうなぁ。",
-   "en": "",
+   "en": "I'd say he could have, yes.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:280",
    "jp": "案外と、あの坊主も\\nあやしいかも知れません。",
-   "en": "",
+   "en": "That priest may turn out to be a suspicious one himself, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:281",
    "jp": "……と、いかん。\\n脱線しました。",
-   "en": "",
+   "en": "...Oh, blast. I've wandered off the subject.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:282",
    "jp": "話を戻します。",
-   "en": "",
+   "en": "Let's get back to the matter in hand.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:300",
    "jp": "英泉さんについて\\nお聞きしたいのですが。",
-   "en": "",
+   "en": "I'd like to ask you about Eisen-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:301",
    "jp": "あっ！　英泉さんといえば\\nたいへんなことを思い出しましたわ。",
-   "en": "",
+   "en": "Oh! Speaking of Eisen-san, I've just remembered something dreadful.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:302",
    "jp": "あの方、丑松さんが神戸に行ったころ\\n寺を空けて、旅に出ていたんです。",
-   "en": "",
+   "en": "Around the time Ushimatsu-san went to Kobe, he left his temple and went traveling.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:303",
    "jp": "旅に？　どちらまで？",
-   "en": "",
+   "en": "Traveling? Where to?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:304",
    "jp": "修行と言っていたみたいですけれど……\\n信用していいものか……",
-   "en": "",
+   "en": "He said it was for his religious training, I believe... but I wonder if we can trust that...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:305",
    "jp": "なぜです？　修行というのが\\nあやしいのですか？",
-   "en": "",
+   "en": "Why? Is there something suspicious about this religious training?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:306",
    "jp": "あの方は、どうにも素性の\\nはっきりしない人なんです。",
-   "en": "",
+   "en": "You see, nobody quite knows who that gentleman is or where he comes from.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:307",
    "jp": "ふむ……\\nいったい、どんな人なんです？",
-   "en": "",
+   "en": "Hmm... And what sort of person is he?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:308",
    "jp": "終戦後間もなく、\\n麻呂尾寺へ来た人で、",
-   "en": "",
+   "en": "He came to Maroo-ji soon after the war ended.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:309",
    "jp": "以前は満州のお寺で、\\n布教にはげんでいたらしいです。",
-   "en": "",
+   "en": "Before that, it seems he was at a temple in Manchuria, busy spreading the faith.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:310",
    "jp": "長英さんとは古いなじみらしく、\\nそのため今は代理をつとめています。",
-   "en": "",
+   "en": "It seems he's an old friend of Choei-san's, and that is why he acts in his place now.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:311",
    "jp": "お仕事の方は、\\n真面目にこなしているのですが、",
-   "en": "",
+   "en": "He does carry out his duties conscientiously, but...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:312",
    "jp": "出自については一切しゃべろうと\\nしないので、",
-   "en": "",
+   "en": "he won't say a single word about where he comes from,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:313",
    "jp": "なんだか少しあやしい気がしますの。",
-   "en": "",
+   "en": "so I can't help finding him a little suspicious.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:314",
    "jp": "なるほど……",
-   "en": "",
+   "en": "I see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:316",
    "jp": "洪禅さんの死体は？",
-   "en": "",
+   "en": "Where is Kozen-san's body?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:317",
    "jp": "岡山県警察本部の嘱託医に\\n解剖を依頼したので別室に。",
-   "en": "",
+   "en": "In another room. I've asked the police surgeon at Okayama headquarters to perform an autopsy.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:318",
    "jp": "残った食べ物から毒物が検出され、\\n症状も同じなので、",
-   "en": "",
+   "en": "Poison was found in the food he left, and the symptoms are the same,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:319",
    "jp": "まず間違いないかと。",
-   "en": "",
+   "en": "so I'd say there's hardly any doubt about it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:324",
    "jp": "そのぉ、洪禅さんのご遺体の方は……",
-   "en": "",
+   "en": "Um, about Kozen-san's body...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:325",
    "jp": "洪禅さんのご遺体は明日、\\n引き取りに来ると警察の方が……",
-   "en": "",
+   "en": "The police said that someone will come for Kozen-san's body tomorrow...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:326",
    "jp": "[x9]自分の席に着く[/x]？　なぜです？",
-   "en": "",
+   "en": "[x9]Take my seat[/x]? Whatever for?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:327",
    "jp": "あ、いや。その方が鑑定結果を\\n話し易いかなと思いまして。",
-   "en": "",
+   "en": "Oh, no, I just thought it might make it easier for you to tell me the results of the analysis.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:328",
    "jp": "わたしはこのままで大丈夫ですよ。\\n楽にして聞いて下さい。",
-   "en": "",
+   "en": "I'm quite all right as I am. Make yourself comfortable and listen.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:330",
    "jp": "自分の席に？\\nどうしたんです、突然。",
-   "en": "",
+   "en": "My own seat? What's this all of a sudden?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:331",
    "jp": "毒は酢の物に入っていた。\\n間違いありませんね？",
-   "en": "",
+   "en": "The poison was in the vinegared dish. There's no mistake about that, is there?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:334",
    "jp": "そ、そうですが……\\nそれと席に着くのと、なんの関係が？",
-   "en": "",
+   "en": "Th-That's right, but... what's that got to do with taking a seat?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:335",
    "jp": "こういう料理は、ふと入れ替えたり\\n中身の量を調節したりするものです。",
-   "en": "",
+   "en": "With this kind of dish, people will swap the bowls around on a whim, or even out the portions.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:336",
    "jp": "犯人にしてみれば、万が一にも\\n自分が入れた毒が自分の前に、",
-   "en": "",
+   "en": "From the culprit's point of view, there was always the chance, however slight,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:337",
    "jp": "来ないとも限りません。",
-   "en": "",
+   "en": "that the poison would end up in front of the one who'd put it in.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:338",
    "jp": "な、なるほど。\\nそれはありえますね。",
-   "en": "",
+   "en": "I-I see. Yes, that could happen.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:339",
    "jp": "ええ。つまり犯人は、酢の物に\\n手をつけていないかもしれません。",
-   "en": "",
+   "en": "Yes. In other words, the culprit may not have touched the vinegared dish.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:340",
    "jp": "もう一度みなさんに、\\n自分の席に着いてもらいましょう。",
-   "en": "",
+   "en": "Let's have everyone take their own seats once more.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:341",
    "jp": "さすがは金田一さん。\\nさっそくそうしましょう。",
-   "en": "",
+   "en": "That's Kindaichi-san for you. Let's do it right away.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:343",
    "jp": "春代さん、ぼくは自分の席について\\n見ていたのですが……",
-   "en": "",
+   "en": "Haruyo-san, I was sitting in my own seat, watching, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:345",
    "jp": "配膳のときに、なにか変わったことは\\nありませんでしたか？",
-   "en": "",
+   "en": "Did anything out of the ordinary happen when the trays were being served?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:346",
    "jp": "本膳を運んだときは、洪禅さんも\\n英泉さんも軽く会釈する程度で、",
-   "en": "",
+   "en": "When we brought in the formal trays, Kozen-san and Eisen-san both just nodded slightly,",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:347",
    "jp": "特に変わったことは……",
-   "en": "",
+   "en": "and there was nothing out of the ordinary, I don't think...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:348",
    "jp": "私も別段なにもおかしなところは\\n見当たりませんでした。",
-   "en": "",
+   "en": "I didn't notice anything particularly odd either.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:349",
    "jp": "ふむ……そうですか。",
-   "en": "",
+   "en": "Hmm... I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:350",
    "jp": "春代さん、大丈夫ですかね？",
-   "en": "",
+   "en": "Haruyo-san... Do you think she's all right?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:351",
    "jp": "え？\\n春代さんですか？",
-   "en": "",
+   "en": "Eh? Haruyo-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:353",
    "jp": "金田一さん、\\n私の話を聞いておられますか？",
-   "en": "",
+   "en": "Kindaichi-san, are you listening to what I'm saying?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:354",
    "jp": "も、も、もちろんですとも。\\n……話の続きを。",
-   "en": "",
+   "en": "O-O-Of course I am. ...Please, go on.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:360",
    "jp": "春代さん……。",
-   "en": "",
+   "en": "Haruyo-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:362",
    "jp": "大丈夫です、僕もついています。",
-   "en": "",
+   "en": "It's all right. I'm here with you, too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:363",
    "jp": "はい、ありがとうございます、\\n金田一さん……。",
-   "en": "",
+   "en": "Yes, thank you, Kindaichi-san...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:364",
    "jp": "辰弥さん、わたしは\\nあなたを信じていますからね。",
-   "en": "",
+   "en": "Tatsuya-san, I do believe in you, you know.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:365",
    "jp": "よほど弟の辰弥さんを\\n心配しているのだろう。",
-   "en": "",
+   "en": "She must be terribly worried about her younger brother, Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:366",
    "jp": "警部さん、ちょっと待ってください。\\n典子さんを呼んでください。",
-   "en": "",
+   "en": "Inspector, wait a moment, please. Could you call Noriko-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:367",
    "jp": "なんです、急に。\\n典子さんが何か？",
-   "en": "",
+   "en": "What's this all of a sudden? What about Noriko-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:368",
    "jp": "少し気になることがあるんです。",
-   "en": "",
+   "en": "There's something that bothers me a little.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:369",
    "jp": "……わかりました。\\n少々、お待ち下さい。",
-   "en": "",
+   "en": "...All right. Just wait a moment, would you?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:373",
    "jp": "典子さん、ぼくはあなたが廊下で\\nお兄さんを探しているのを見た。",
-   "en": "",
+   "en": "Noriko-san, I saw you out in the hallway, looking for your brother.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:374",
    "jp": "座敷に戻るのもおそかった。\\nあのときなにをしていましたか？",
-   "en": "",
+   "en": "You were late getting back to the parlor, too. What were you doing all that time?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:375",
    "jp": "あたし……お兄さまを探してました。",
-   "en": "",
+   "en": "I... I was looking for Oniisama.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:376",
    "jp": "慎太郎さんは、法要が終わってから\\nずっとこの部屋にいました。",
-   "en": "",
+   "en": "Shintaro-san has been in this room ever since the service ended.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:377",
    "jp": "あなたはいったい\\nだれを探していたのです？",
-   "en": "",
+   "en": "Just who was it you were looking for?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:378",
    "jp": "あたしが探してたのは\\nお兄さんじゃないわ。",
-   "en": "",
+   "en": "It wasn't my brother I was looking for.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:379",
    "jp": "じゃ、だれです？",
-   "en": "",
+   "en": "Then who was it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:380",
    "jp": "お兄さまよ。",
-   "en": "",
+   "en": "Oniisama, of course.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:381",
    "jp": "やっぱり慎太郎さんじゃないですか。",
-   "en": "",
+   "en": "But Oniisama means your big brother! So it was Shintaro-san after all!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:382",
    "jp": "あなたの言っていることは\\nつじつまが合わない。",
-   "en": "",
+   "en": "What you're telling me doesn't add up.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:383",
    "jp": "慎太郎さんを探すふりをして\\nどこへ行っていたのですか？",
-   "en": "",
+   "en": "Where did you go while you were pretending to look for Shintaro-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:384",
    "jp": "金田一さん、それについては\\n解決済みです。",
-   "en": "",
+   "en": "Kindaichi-san, that matter's already been settled.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:385",
    "jp": "え？　か、解決済み？\\nどういうことですか？",
-   "en": "",
+   "en": "Eh? S-Settled? What do you mean?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:386",
    "jp": "その時間帯、彼女は辰弥くんと\\nいっしょにいました。",
-   "en": "",
+   "en": "She was with Tatsuya-kun the whole time.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:387",
    "jp": "梅幸尼が先に帰ると言い出して\\n見送りに出ていたそうです。",
-   "en": "",
+   "en": "Sister Baiko said she'd be leaving early, and it seems the two of them went to see her off.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:388",
    "jp": "そのあと、台所にも行ったそうですが、\\n常に辰弥くんといたそうです。",
-   "en": "",
+   "en": "After that they went to the kitchen too, but she was with Tatsuya-kun all along, they say.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:389",
    "jp": "台所にいた人間と辰弥くん、\\n双方から裏も取れています。",
-   "en": "",
+   "en": "We've had it confirmed from both sides, by the people in the kitchen and by Tatsuya-kun.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:390",
    "jp": "……そうですか。",
-   "en": "",
+   "en": "...I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:393",
    "jp": "あ、の、典子さん。\\nご協力ありがとうございます。",
-   "en": "",
+   "en": "U-Um, Noriko-san. Thank you for your help.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:396",
    "jp": "……金田一さん。\\n話を戻していいですか？",
-   "en": "",
+   "en": "...Kindaichi-san. Mind if I get back to the matter in hand?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:397",
    "jp": "すいません、お願いします。",
-   "en": "",
+   "en": "I'm sorry. Please do.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:398",
    "jp": "典子さん、あなたは辰弥さんと\\n梅幸尼を見送った後、",
-   "en": "",
+   "en": "Noriko-san, after you and Tatsuya-san saw Sister Baiko off,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:399",
    "jp": "台所へ行きましたね？",
-   "en": "",
+   "en": "you went to the kitchen, didn't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:400",
    "jp": "ええ。",
-   "en": "",
+   "en": "Yes, I did.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:401",
    "jp": "なぜです？",
-   "en": "",
+   "en": "Why was that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:402",
    "jp": "なぜって……だめなことなの？",
-   "en": "",
+   "en": "Why...? Is it something I shouldn't have done?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:405",
    "jp": "台所では辰弥くんと\\nいっしょにいたそうです。",
-   "en": "",
+   "en": "By all accounts, she was with Tatsuya-kun in the kitchen.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:418",
    "jp": "……酢の物と典子さんがですか？",
-   "en": "",
+   "en": "...The vinegared dish and Noriko-san, you say?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:419",
    "jp": "いや、典子さんが酢の物に\\n触れるような機会はあっただろうか？",
-   "en": "",
+   "en": "No... Did Noriko-san ever have a chance to touch the vinegared dish?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:420",
    "jp": "もしそうなら、お島さんや\\n春代さんがなにか言うだろう。",
-   "en": "",
+   "en": "If she had, Oshima-san or Haruyo-san would have said something.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:421",
    "jp": "……いまは典子さんは\\n関係ないな。",
-   "en": "",
+   "en": "...I'd best leave Noriko-san out of it for now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:422",
    "jp": "すいません。\\nなんでもありません……",
-   "en": "",
+   "en": "I'm sorry. It's nothing...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:423",
    "jp": "そうですか……\\nでは、話を戻します。",
-   "en": "",
+   "en": "Is that so...? Then let's get back to the matter in hand.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:424",
    "jp": "典子さんですか？\\nもうお帰りになりましたけど。",
-   "en": "",
+   "en": "Noriko-san? I'm afraid she has already gone home.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:426",
    "jp": "あ、ああ。そ、そうですか。",
-   "en": "",
+   "en": "O-Oh. I-I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:427",
    "jp": "彼女と話をしたかったのですが……",
-   "en": "",
+   "en": "I was hoping to have a talk with her...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:429",
    "jp": "もう時間も時間ですし、\\nまた今度でよろしいんじゃありません？",
-   "en": "",
+   "en": "It is getting so late. Wouldn't another time do just as well?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:430",
    "jp": "ええ。そうします。\\nすいません、話の腰を折って。",
-   "en": "",
+   "en": "Yes, I'll do that. I'm sorry for interrupting.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

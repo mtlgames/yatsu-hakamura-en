@@ -4,28 +4,28 @@
   {
    "id": "s99_01_11:2",
    "jp": "お待たせしました。",
-   "en": "",
+   "en": "Thank you for waiting.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s99_01_11:5",
    "jp": "井川さん、こちらがお話しした\\n鶴子さんの息子さんの辰弥くんです。",
-   "en": "",
+   "en": "Ikawa-san, this is Tatsuya-kun, Tsuruko-san's son. The one I told you about.",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s99_01_11:11",
    "jp": "辰弥さんの実の祖父…",
-   "en": "",
+   "en": "Tatsuya-san's own grandfather...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_11:12",
    "jp": "この場に[x9]同席[/x]できれば、辰弥さんの\\n真贋を見極める手がかりを",
-   "en": "",
+   "en": "Perhaps by [x9]sitting in[/x] on Tatsuya-san's meeting I could find some clue",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

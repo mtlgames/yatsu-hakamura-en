@@ -4,210 +4,210 @@
   {
    "id": "s08_04_70:4",
    "jp": "行き止まり……ですね。",
-   "en": "",
+   "en": "It's a dead end... isn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:5",
    "jp": "さっきの場所に戻りましょう。\\nここにいては危険です。",
-   "en": "",
+   "en": "Let's go back to where we were before. It's dangerous to stay here.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:6",
    "jp": "ええ、引き返しましょう。",
-   "en": "",
+   "en": "Yes, let's turn back.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:7",
    "jp": "あっはっは。\\nいやあがった、いやあがった。",
-   "en": "",
+   "en": "Ahaha! Here they are! Here they are!",
    "speaker": "周",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:12",
    "jp": "話し声がするようだから、来てみれば\\nやっぱりここにいやあがった。",
-   "en": "",
+   "en": "I heard talkin', so I come to have a look, and here you are, just like I figured.",
    "speaker": "周",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:15",
    "jp": "てめえが探偵の金田一か。\\n余計なことばかりしやがって。",
-   "en": "",
+   "en": "So you're that detective, Kindaichi. Always stickin' your damn nose in.",
    "speaker": "周",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:16",
    "jp": "おい、若僧！\\nてめえひとりじゃ寂しかろう。",
-   "en": "",
+   "en": "Hey, whelp! You'd be lonesome all on your own, wouldn't you?",
    "speaker": "周",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:17",
    "jp": "その探偵を冥土の道連れにしてやろう！",
-   "en": "",
+   "en": "I'll send that detective along with you to the next world!",
    "speaker": "周",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:19",
    "jp": "辰弥さん、ふたり同時に\\n飛び出しましょう。",
-   "en": "",
+   "en": "Tatsuya-san, let's both rush out at the same time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:20",
    "jp": "あいつも同時にふたりは\\n襲えないはずですから……",
-   "en": "",
+   "en": "He can't very well go for two of us at once...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:22",
    "jp": "ええ……",
-   "en": "",
+   "en": "Right...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:23",
    "jp": "行きますよ……\\nせーのっ！",
-   "en": "",
+   "en": "Here we go... Ready... now!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:27",
    "jp": "おい！　待ちやがれ！",
-   "en": "",
+   "en": "Hey! Hold it, damn you!",
    "speaker": "周",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:28",
    "jp": "聞いてください。[x9]犯人は慎太郎[/x]さんかも\\n知れないのです！",
-   "en": "",
+   "en": "Please listen. It may be that the [x9]killer is Shintaro[/x]-san!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:29",
    "jp": "金田一さん、いまはそんなことを\\nいっている場合ではありません。",
-   "en": "",
+   "en": "Kindaichi-san, this is no time to be saying such things!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:30",
    "jp": "[x9]他に容疑者はいない[/x]か\\nよく考えてみましょう。",
-   "en": "",
+   "en": "Let's think it over. Are we quite sure there are [x9]no other suspects[/x]?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:31",
    "jp": "それどころじゃありません。\\n逃げることだけ考えてください。",
-   "en": "",
+   "en": "We can't worry about that now. Please think only of getting away!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:32",
    "jp": "犯人の左の小指を噛んだと、\\n春代さんが言ったんですね？",
-   "en": "",
+   "en": "Haruyo-san said she'd bitten the killer's left little finger, is that right?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:33",
    "jp": "たしかにそう言いました。\\n犯人は[x9]左の小指を噛まれ[/x]ています。",
-   "en": "",
+   "en": "Yes, that's what I said. The killer has a [x9]bitten left pinky[/x].",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:34",
    "jp": "しかし、ここを逃げ延びなければ\\n意味がありません……",
-   "en": "",
+   "en": "But it means nothing unless we get out of here alive...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:35",
    "jp": "博労の吉蔵は辰弥さんを\\n逆恨みしているのです。",
-   "en": "",
+   "en": "Kichizo, the cattle trader, blames you for something you never did, Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:36",
    "jp": "誤解を解くには真犯人を\\n探し出すしかありません。",
-   "en": "",
+   "en": "The only way to clear up the misunderstanding is to find the real killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:37",
    "jp": "逃げて生き延びなければ、\\nそれもできません。",
-   "en": "",
+   "en": "We can't do that either, unless we escape and stay alive.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:38",
    "jp": "……その通りです。",
-   "en": "",
+   "en": "...You're quite right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:39",
    "jp": "西屋の野村荘吉さんについて\\n知っていることはありませんか？",
-   "en": "",
+   "en": "Is there anything you know about Sokichi Nomura-san of the House of the West?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:41",
    "jp": "長英さんに英泉さんですが……",
-   "en": "",
+   "en": "Now, Choei-san and Eisen-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:43",
    "jp": "新居医師について\\n何か気づいたことはありますか？",
-   "en": "",
+   "en": "Have you noticed anything about Dr. Arai?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:45",
    "jp": "美也子さんについてどう思いますか？",
-   "en": "",
+   "en": "What do you think of Miyako-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:47",
    "jp": "[x9]犯人は美也子[/x]さんだと\\nようやくわかったのに……",
-   "en": "",
+   "en": "Just when we've finally learned that the [x9]killer is Miyako[/x]-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_04_70:48",
    "jp": "ええ。だからこそ、\\n逃げ延びましょう。",
-   "en": "",
+   "en": "Yes. That's exactly why we have to get away.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

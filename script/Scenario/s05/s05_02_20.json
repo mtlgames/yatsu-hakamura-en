@@ -4,21 +4,21 @@
   {
    "id": "s05_02_20:5",
    "jp": "金田一さん！\\nえらいことになりました！",
-   "en": "",
+   "en": "Kindaichi-san! Something terrible has happened!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_20:6",
    "jp": "どうしたんですか、警部？",
-   "en": "",
+   "en": "What's wrong, Inspector?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_20:7",
    "jp": "いいから、こちらへ。",
-   "en": "",
+   "en": "Never mind that, just come this way.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -32,70 +32,70 @@
   {
    "id": "s05_02_20:12",
    "jp": "[x9]濃茶の尼寺へ[/x]来たんですが、\\nここがそうですよね？",
-   "en": "",
+   "en": "I've come [x9]to the hermitage[/x] of the Koicha nun. This is the place, isn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_20:13",
    "jp": "何を言ってるんですか。\\nとにかくこっちへ来てください。",
-   "en": "",
+   "en": "What are you talking about? Just come over here, please.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_20:14",
    "jp": "ぼくはちょっと[x9]久野医師宅へ[/x]\\n行ってみます。",
-   "en": "",
+   "en": "I'm just going [x9]to Dr. Kuno's house[/x] for a bit.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_20:15",
    "jp": "なにを言ってるんですか。\\nとにかくこっちへ来てください。",
-   "en": "",
+   "en": "What are you talking about? Just come over here, please.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_20:16",
    "jp": "久野先生の[x9]蔵書[/x]は\\nたいしたものでしたよ。",
-   "en": "",
+   "en": "Dr. Kuno's [x9]book collection[/x] was really quite something.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_20:17",
    "jp": "そんなことはいいですから、\\nとにかくこっちへ来てください。",
-   "en": "",
+   "en": "Never mind about that. Just come over here, please.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s05_02_20:18",
    "jp": "久野先生の離れはもぬけの殻でした。\\n[x9]布団[/x]も敷いたときのままで……",
-   "en": "",
+   "en": "Dr. Kuno's annex was deserted. The [x9]bedding[/x] was just as it had been laid out...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_20:20",
    "jp": "久野医師宅の離れに[x9]文机[/x]がありました。\\nぼくが思うに、久野先生は……",
-   "en": "",
+   "en": "There was a [x9]writing desk[/x] in the annex at Dr. Kuno's house. If you ask me, Dr. Kuno...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_20:22",
    "jp": "[x9]ポケット日記[/x]の件ですが……",
-   "en": "",
+   "en": "About that [x9]pocket diary[/x]...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_02_20:24",
    "jp": "ポケット日記は[x9]盗まれたカバン[/x]の中に\\n入れていたそうです。",
-   "en": "",
+   "en": "It seems he kept the pocket diary in the [x9]stolen bag[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

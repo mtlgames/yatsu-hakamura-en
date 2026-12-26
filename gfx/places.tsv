@@ -1,0 +1,21 @@
+file	image	clear	text	box	font	size	ink	opts
+Sfx/Sfx_100	0	0,0,72,32=none	Eight\nGraves	0,0,72,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_101	0	0,0,72,32=none	Tajimi\nHouse	0,0,72,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_102	0	0,0,64,32=none	Nomura\nHouse	0,0,64,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_103	0	0,0,96,32=none	Koicha\nHermitage	0,0,96,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_104	0	0,0,64,32=none	Police\nPost	0,0,64,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_105	0	0,0,64,32=none	Satomura\nHouse	0,0,64,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_106	0	0,0,96,32=none	Eight Graves\nShrine	0,0,96,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_107	0	0,0,72,32=none	Monkey's\nSeat	0,0,72,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_108	0	0,0,72,32=none	Tengu's\nNose	0,0,72,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_109	0	0,0,72,32=none	Crossroads\nof Echoes	0,0,72,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_110	0	0,0,72,32=none	Will-o'-the-\nWisp Pool	0,0,72,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_111	0	0,0,64,32=none	Fox's Den	0,0,64,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_112	0	0,0,64,32=none	Dragon's\nJaws	0,0,64,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_113	0	0,0,64,32=none	Kuno\nHouse	0,0,64,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_114	0	0,0,64,32=none	Keisho-in	0,0,64,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_115	0	0,0,96,32=none	Sannomiya\nStation, Kobe	0,0,96,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_116	0	0,0,64,32=none	Tobacco\nShop	0,0,64,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_117	0	0,0,128,32=none	Suwa Law Office	0,0,128,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_118	0	0,0,64,32=none	Police\nStation	0,0,64,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_119	0	0,0,64,32=none	On the\nTrain	0,0,64,32	serif	14	#f8f8f8	outline=#000000:1 left top aa

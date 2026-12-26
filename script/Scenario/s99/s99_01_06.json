@@ -4,14 +4,14 @@
   {
    "id": "s99_01_06:0",
    "jp": "こ、これは……！",
-   "en": "",
+   "en": "Th-This is...!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_06:1",
    "jp": "体中、縦横無尽に無数の傷痕が……",
-   "en": "",
+   "en": "Scars, countless scars, running every which way all over his body...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -25,49 +25,49 @@
   {
    "id": "s99_01_06:3",
    "jp": "傷の具合はどうです、金田一先生？",
-   "en": "",
+   "en": "What do you make of the scars, Kindaichi-sensei?",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s99_01_06:4",
    "jp": "たいへん古い傷のようですね。\\n白い肌に紫の傷痕が残っている。",
-   "en": "",
+   "en": "They seem very old. The purple scars stand out against his pale skin.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_06:5",
    "jp": "まるで、子供の頃に焼け火箸でも\\nむちゃくちゃに当てがったような……",
-   "en": "",
+   "en": "It's as if someone had pressed red-hot fire tongs all over him when he was a child...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_06:6",
    "jp": "この傷はいったいどうして？",
-   "en": "",
+   "en": "How on earth did you get these scars?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_06:7",
    "jp": "わかりません……",
-   "en": "",
+   "en": "I don't know...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_01_06:8",
    "jp": "子供の頃に母に聞きましたが\\n決まって急に泣き出したり……",
-   "en": "",
+   "en": "I asked my mother when I was a child, but every time, she'd suddenly burst out crying...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_01_06:9",
    "jp": "恐怖で取り乱したりといった\\n[x9]発作[/x]のようなものを起こしましたから。",
-   "en": "",
+   "en": "...or go wild with terror. She'd have [x9]attacks[/x] of some kind, you see.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

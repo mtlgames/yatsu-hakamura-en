@@ -4,126 +4,126 @@
   {
    "id": "s04_03_10:5",
    "jp": "ここが慶勝院よ。",
-   "en": "",
+   "en": "This is Keisho-in.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:6",
    "jp": "尼寺というより、小さな庵室と\\nいった感じですね。",
-   "en": "",
+   "en": "It's less a convent than a little hermitage, isn't it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:7",
    "jp": "ええ、でも濃茶の妙蓮みたいな\\nいいかげんな尼とちがって、",
-   "en": "",
+   "en": "Yes, but unlike Myoren of Koicha, who hardly takes her vows seriously,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:8",
    "jp": "梅幸さんはきちんと修行なさってるから\\n村では尊敬されているわ。",
-   "en": "",
+   "en": "Baiko-san is devoted to her religious duties. That's why the villagers look up to her.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:9",
    "jp": "麻呂尾寺の住持の長英さんからも\\n信頼されているもの。",
-   "en": "",
+   "en": "Even Choei-san, the head priest of Maroo-ji, puts his trust in her.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:10",
    "jp": "おやっ？",
-   "en": "",
+   "en": "Hm?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:11",
    "jp": "どうしました、金田一さん？",
-   "en": "",
+   "en": "What is it, Kindaichi-san?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:12",
    "jp": "障子の中が明るいですね。\\n電気がついてるようだ。",
-   "en": "",
+   "en": "It's bright behind the paper screens. The electric light seems to be on.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:14",
    "jp": "梅幸さんが、\\n消し忘れたのじゃないかしら？",
-   "en": "",
+   "en": "Perhaps Baiko-san forgot to turn it off?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:16",
    "jp": "……だと、いいんですが。",
-   "en": "",
+   "en": "...I hope that's all it is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:17",
    "jp": "私が見てきましょう。",
-   "en": "",
+   "en": "I'll go and have a look.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:18",
    "jp": "おひとりでだいじょうぶ？",
-   "en": "",
+   "en": "Will you be all right on your own?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:19",
    "jp": "梅幸さんとの約束ですから。",
-   "en": "",
+   "en": "That is what I promised Baiko-san.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:22",
    "jp": "こんにちは、梅幸さん。\\nいらっしゃいますか？",
-   "en": "",
+   "en": "Good day, Baiko-san. Are you at home?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:23",
    "jp": "辰弥です。約束通り\\nひとりでお話をうかがいに来ました。",
-   "en": "",
+   "en": "It's Tatsuya. I've come alone to hear what you have to tell me, as I promised.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:24",
    "jp": "梅幸さん、いませんか？",
-   "en": "",
+   "en": "Baiko-san, are you there?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:25",
    "jp": "……いないのかな？",
-   "en": "",
+   "en": "...Perhaps she's out?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:26",
    "jp": "ちょっと失礼します。\\nおじゃまさせてもらいますよ。",
-   "en": "",
+   "en": "Excuse me, please. I'm coming in.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -137,21 +137,21 @@
   {
    "id": "s04_03_10:30",
    "jp": "梅幸さんが死んでいる……",
-   "en": "",
+   "en": "Baiko-san is dead...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:33",
    "jp": "美也子さん、\\n濃茶の尼のことなんですが……",
-   "en": "",
+   "en": "Miyako-san, about the Koicha nun...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_03_10:34",
    "jp": "その話はあとにしましょう。",
-   "en": "",
+   "en": "Let's talk about that later, shall we?",
    "speaker": "森美也子",
    "box": "dialog"
   }

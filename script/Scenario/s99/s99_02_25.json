@@ -4,70 +4,70 @@
   {
    "id": "s99_02_25:0",
    "jp": "……ご、ご臨終です。",
-   "en": "",
+   "en": "...H-He has passed away.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_02_25:1",
    "jp": "……そんなっ！",
-   "en": "",
+   "en": "...No, he can't have!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_02_25:2",
    "jp": "あまり興奮なすったので、\\nみずから死期を早めたのでしょう……。",
-   "en": "",
+   "en": "He became so terribly excited that he must have hastened his own death...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_02_25:5",
    "jp": "兄さんのこの死に方は……",
-   "en": "",
+   "en": "The way my brother died, it's just like...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_02_25:7",
    "jp": "あ、や、や、そのままそのまま。\\nそのまま、お待ち下さい。",
-   "en": "",
+   "en": "Oh, p-please, stay as you are. Leave everything just as it is, if you would.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_25:9",
    "jp": "なんですか、あなたは？",
-   "en": "",
+   "en": "And who might you be, sir?",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_02_25:10",
    "jp": "金田一耕助、私立探偵です。",
-   "en": "",
+   "en": "Kosuke Kindaichi, private detective.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_25:11",
    "jp": "ああ、春代さんの言っていた\\n辰弥くんの友人だとかいう……",
-   "en": "",
+   "en": "Ah, the fellow Haruyo-san spoke of, some friend or other of Tatsuya-kun's...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s99_02_25:12",
    "jp": "久弥さんの死因ですが、\\nまちがいありませんか？",
-   "en": "",
+   "en": "About the cause of Hisaya-san's death. Are you quite certain of it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_25:13",
    "jp": "興奮して、[x9]死期を早めた[/x]んだ。\\nまちがいない。",
-   "en": "",
+   "en": "He got excited, and that [x9]hastened his death[/x]. There is no mistake about it.",
    "speaker": "久野恒実",
    "box": "dialog"
   }

@@ -1,0 +1,61 @@
+file	image	clear	text	box	font	size	ink	opts
+Sfx/Sfx_50	0	0,0,88,48=none	Private Detective	0,0,88,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_50	0		Kosuke\nKindaichi	0,16,88,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_51	0	0,0,72,32=none	Tatsuya\nTerada	0,0,72,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_52	0	0,0,96,48=none	Inspector	0,0,96,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_52	0		Tsunejiro\nIsokawa	0,16,96,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_53	0	0,0,80,48=none	Detective	0,0,80,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_53	0		Sawai	0,16,80,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_54	0	0,0,80,48=none	Detective	0,0,80,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_54	0		Kawase	0,16,80,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_55	0	0,0,96,48=none	Tatsuya's\nGreat-Aunt	0,0,96,30	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_55	0		Kotake Tajimi	0,31,96,17	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_56	0	0,0,96,48=none	Tatsuya's\nGreat-Aunt	0,0,96,30	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_56	0		Koume Tajimi	0,31,96,17	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_57	0	0,0,96,48=none	Head of the Tajimis	0,0,96,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_57	0		Hisaya\nTajimi	0,16,96,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_58	0	0,0,96,48=none	Tatsuya's Sister	0,0,96,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_58	0		Haruyo\nTajimi	0,16,96,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_59	0	0,0,80,48=none	Doctor	0,0,80,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_59	0		Tsunemi\nKuno	0,16,80,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_60	0	0,0,96,48=none	Tatsuya's Cousin	0,0,96,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_60	0		Shintaro\nSatomura	0,16,96,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_61	0	0,0,80,48=none	Shintaro's Sister	0,0,80,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_61	0		Noriko\nSatomura	0,16,80,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_62	0	0,0,48,48=none	Maid	0,0,48,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_62	0		Oshima	0,16,48,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_63	0	0,0,72,48=none	Cattle Trader	0,0,72,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_63	0		Ushimatsu\nIkawa	0,16,72,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_64	0	0,0,96,32=none	Kuno's Wife	0,0,96,32	serif	14	#f8f8f8	outline=#000000:1 left aa
+Sfx/Sfx_65	0	0,0,80,48=none	Miyako\nMori	0,14,80,34	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_66	0	0,0,80,48=none	Head of the\nHouse of the West	0,0,80,30	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_66	0		Sokichi Nomura	0,31,80,17	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_67	0	0,0,80,48=none	Cattle Trader	0,0,80,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_67	0		Kichizo\nKataoka	0,16,80,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_68	0	0,0,64,48=none	Lawyer	0,0,64,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_68	0		Suwa	0,16,64,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_69	0	0,0,64,48=none	Foreman,\nHouse of\nthe West	0,0,64,35	serif	10	#f8f8f8	outline=#000000:1 left top aa gap=-2
+Sfx/Sfx_69	0		Shu	0,35,64,13	serif	13	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_70	0	0,0,32,48=none	Cattle\nDrover	0,0,32,30	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_70	0		Tetsu	0,31,32,17	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_71	0	0,0,32,48=none	Cattle\nDrover	0,0,32,30	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_71	0		Shin	0,31,32,17	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_72	0	0,0,64,48=none	The Koicha\nNun	0,0,64,30	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_72	0		Myoren	0,31,64,17	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_73	0	0,0,64,48=none	Nun of\nKeisho-in	0,0,64,30	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_73	0		Baiko	0,31,64,17	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_74	0	0,0,72,48=none	Abbot of\nRenko-ji	0,0,72,30	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_74	0		Kozen	0,31,72,17	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_75	0	0,0,88,48=none	Head Priest\nof Maroo-ji	0,0,88,30	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_75	0		Choei	0,31,88,17	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_76	0	0,0,64,48=none	Choei's\nDeputy	0,0,64,30	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_76	0		Eisen	0,31,64,17	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_77	0	0,0,80,48=none	Doctor	0,0,80,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_77	0		Shuhei\nArai	0,16,80,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_79	0	0,0,128,48=none	Village Headman	0,0,128,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_79	0		Shozaemon\nTajimi	0,16,128,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_80	0	0,0,96,48=none	Head of the Tajimis	0,0,96,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_80	0		Yozo\nTajimi	0,16,96,32	serif	14	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_81	0	0,0,96,32=none	Okisa Tajimi	0,0,96,32	serif	14	#f8f8f8	outline=#000000:1 left aa
+Sfx/Sfx_82	0	0,0,80,48=none	Tatsuya's Mother	0,0,80,16	serif	12	#f8f8f8	outline=#000000:1 left top aa
+Sfx/Sfx_82	0		Tsuruko\nIkawa	0,16,80,32	serif	14	#f8f8f8	outline=#000000:1 left top aa

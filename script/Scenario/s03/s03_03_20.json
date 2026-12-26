@@ -4,105 +4,105 @@
   {
    "id": "s03_03_20:1",
    "jp": "お兄さま……\\nどこにいるのかしら？",
-   "en": "",
+   "en": "Oniisama... Where can he be?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:3",
    "jp": "ああ、いたいた……",
-   "en": "",
+   "en": "Ah, there she is...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:4",
    "jp": "典子さん。ちょっといいですか？",
-   "en": "",
+   "en": "Noriko-san, do you have a moment?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:6",
    "jp": "あの……どちらさまですか？",
-   "en": "",
+   "en": "Um... Who are you?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:7",
    "jp": "ぼくは辰弥さんに雇われた\\n私立探偵の金田一耕助といいます。",
-   "en": "",
+   "en": "My name is Kosuke Kindaichi. I'm a private detective, hired by Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:8",
    "jp": "少し、あなたに伺いたいことが……",
-   "en": "",
+   "en": "There are a few things I'd like to ask you...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:9",
    "jp": "あたし、お兄さまに\\nたいせつなご用事があるの。",
-   "en": "",
+   "en": "I have to see Oniisama, and it's important.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:10",
    "jp": "あとにしてもらえますか。",
-   "en": "",
+   "en": "Could you make it later, please?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:12",
    "jp": "やれやれ……\\n取り付く島もないな。",
-   "en": "",
+   "en": "Good grief... She won't give me a chance.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:13",
    "jp": "ここはいったん退散したフリをして\\n様子を見てみよう。",
-   "en": "",
+   "en": "I'll pretend to go away for now, and see what she does.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:14",
    "jp": "わかりました。\\nではまた、後ほど。",
-   "en": "",
+   "en": "I understand. I'll see you later, then.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:21",
    "jp": "あっ、いたわ。",
-   "en": "",
+   "en": "Oh! There he is.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:22",
    "jp": "おや辰弥さんじゃないか。",
-   "en": "",
+   "en": "Why, that's Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:23",
    "jp": "お兄さま……",
-   "en": "",
+   "en": "Oniisama...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:25",
    "jp": "ああ、典子さん、なにかご用ですか？",
-   "en": "",
+   "en": "Oh, Noriko-san, did you want me for something?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -116,140 +116,140 @@
   {
    "id": "s03_03_20:27",
    "jp": "なんだ……お兄さまとは、\\n辰弥さんのことだったのか。",
-   "en": "",
+   "en": "Well, well... So the \"Oniisama\" she was looking for was Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:28",
    "jp": "年上の従兄弟だから、そう言っても\\nおかしくはないが……",
-   "en": "",
+   "en": "He's her cousin, and he's older, so there's nothing odd in her calling him a big brother, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:29",
    "jp": "慶勝院のご院主さまが、\\nお兄さまにちょっと……",
-   "en": "",
+   "en": "The head of Keisho-in wants to see you for a moment, Oniisama...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:30",
    "jp": "ああ、そう。ご院主さま。\\nご院主さん、どちら？",
-   "en": "",
+   "en": "Oh, I see. The head of the convent. Where is she, Noriko-san?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:31",
    "jp": "こちら……",
-   "en": "",
+   "en": "This way...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:35",
    "jp": "慶勝院のご院主？\\nそれはたしか……梅幸尼のことだ。",
-   "en": "",
+   "en": "The head of Keisho-in? If I remember rightly... that's Sister Baiko.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:36",
    "jp": "梅幸尼が辰弥さんに何の用事だろう？",
-   "en": "",
+   "en": "What could Sister Baiko want with Tatsuya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:37",
    "jp": "用があるなら八つ墓明神から辰弥さんと\\n帰ったときに済ませればいいのに……",
-   "en": "",
+   "en": "She came back from the Eight Graves Shrine with Tatsuya-san. She could have settled it then...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:39",
    "jp": "少し気になるな……\\n様子を見に行こう。",
-   "en": "",
+   "en": "It bothers me a little... I'll go and see what's happening.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:41",
    "jp": "あ、あ、あの……\\n少し聞きたいことが……",
-   "en": "",
+   "en": "U-U-Um... There's something I'd like to ask you...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:42",
    "jp": "えっと、あの……\\nすみません、今忙しいんです……",
-   "en": "",
+   "en": "Well, um... I'm sorry, but I'm busy just now...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:43",
    "jp": "辰弥さん、他に聞きたいことも\\nあるのです。いま、いいですか？",
-   "en": "",
+   "en": "Tatsuya-san, there are some other things I'd like to ask you. Is now a good time?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:44",
    "jp": "金田一先生、すみませんが、\\nもう行かなくては……",
-   "en": "",
+   "en": "Kindaichi-sensei, I'm sorry, but I really have to go...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:45",
    "jp": "このあとお膳を運びます。\\nお部屋でお待ち下さい。",
-   "en": "",
+   "en": "We're about to bring in the trays. Would you please wait in the room?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:86",
    "jp": "あ、あ、あの……典子さん。\\nご[x9]自分の席に着く[/x]ようにしたら……",
-   "en": "",
+   "en": "U-U-Um... Noriko-san, perhaps you'd better [x9]take your seat[/x]...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:91",
    "jp": "あ、あ、あの……\\n春代さんの様子を見たいのですが……",
-   "en": "",
+   "en": "U-U-Um... I'd like to look in on Haruyo-san, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:92",
    "jp": "はぁ。",
-   "en": "",
+   "en": "Oh?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:93",
    "jp": "春代さんは台所じゃないかしら。",
-   "en": "",
+   "en": "I think Haruyo-san's in the kitchen, isn't she?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:95",
    "jp": "あっ。",
-   "en": "",
+   "en": "Oh!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_03_20:101",
    "jp": "台所に行ってみるか。",
-   "en": "",
+   "en": "Maybe I'll try the kitchen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

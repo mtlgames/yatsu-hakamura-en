@@ -4,70 +4,70 @@
   {
    "id": "s02_05_00:4",
    "jp": "あら、西屋の若奥様、\\nいらっしゃいませ。",
-   "en": "",
+   "en": "Oh, it's the young mistress of the House of the West! Welcome, ma'am.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:7",
    "jp": "表のあの騒ぎは何事でございます？",
-   "en": "",
+   "en": "Whatever is all that commotion out front?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:8",
    "jp": "なんでもないのよ。捨てておきなさい。\\nそれよりお島（しま）さん、",
-   "en": "",
+   "en": "It's nothing. Just leave them be. More importantly, Oshima-san,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:9",
    "jp": "奥へ行って美也子が辰弥さんを\\nお連れしてきたと、いってくださいな。",
-   "en": "",
+   "en": "would you go inside and tell them that Miyako has brought Tatsuya-san?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:11",
    "jp": "辰弥様……？",
-   "en": "",
+   "en": "Tatsuya-sama...?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:12",
    "jp": "……はじめ…まして。",
-   "en": "",
+   "en": "...How do you... do?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:13",
    "jp": "寺田……いや、田治見辰弥です。",
-   "en": "",
+   "en": "I'm Tatsuya Terada... I mean, Tatsuya Tajimi.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:14",
    "jp": "まぁ……。",
-   "en": "",
+   "en": "Oh, my...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:16",
    "jp": "お、お入り下さいませ。",
-   "en": "",
+   "en": "P-Please, do come in.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:19",
    "jp": "奥様ぁ！\\n辰弥様が戻られました！",
-   "en": "",
+   "en": "Ma'am! Ma'am! Tatsuya-sama has come home!",
    "speaker": "お島",
    "box": "dialog"
   },
@@ -81,119 +81,119 @@
   {
    "id": "s02_05_00:21",
    "jp": "あら辰弥さん。\\n緊張してらっしゃるの？",
-   "en": "",
+   "en": "Oh, Tatsuya-san. Are you nervous?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:22",
    "jp": "え、ええ……。\\n緊張というかなんというか……。",
-   "en": "",
+   "en": "Y-Yes... Nervous, or... I don't quite know what to call it...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:23",
    "jp": "堂々としなさい。\\nあなたの家なんだから。",
-   "en": "",
+   "en": "Hold your head high. It's your own house, after all.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:27",
    "jp": "いやはや、立派な家ですねぇ。",
-   "en": "",
+   "en": "My, my, what a magnificent house.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:28",
    "jp": "そりゃそうよ。",
-   "en": "",
+   "en": "Well, naturally.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:29",
    "jp": "田治見家といえば\\nこの村を代表する家ですからね。",
-   "en": "",
+   "en": "The Tajimi family is the foremost family in this village, you know.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:30",
    "jp": "さあ、辰弥さん。行きましょう。",
-   "en": "",
+   "en": "Come, Tatsuya-san. Let's go in.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:31",
    "jp": "ええ。",
-   "en": "",
+   "en": "Yes.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:38",
    "jp": "まあまあまあ、西屋の若奥様、\\nさ、どうぞ、どうぞ。",
-   "en": "",
+   "en": "Oh my, oh my, the young mistress of the House of the West! Please, do come in, do come in.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:39",
    "jp": "春代さん、おつれしてきましたよ。\\nお待ちかねの辰弥さん。",
-   "en": "",
+   "en": "I've brought him, Haruyo-san. Here is Tatsuya-san, the one you've been waiting for.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:40",
    "jp": "辰弥さん、こちらがあなたのお姉さまの\\n春代さんですよ。",
-   "en": "",
+   "en": "Tatsuya-san, this is your sister, Haruyo-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:41",
    "jp": "あの……辰弥さん、あちらの方は？",
-   "en": "",
+   "en": "Um... Tatsuya-san, who is that gentleman?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:42",
    "jp": "ああ、紹介をしなくてはなりませんね。\\n金田一さん、こちらへ。",
-   "en": "",
+   "en": "Oh, yes, I should introduce him. Kindaichi-san, over here, please.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:46",
    "jp": "こちらは、\\n私立探偵の金田一先生です。",
-   "en": "",
+   "en": "This is Kindaichi-sensei. He's a private detective.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:47",
    "jp": "ぶっそうなので私がお願いして、\\nついてきてもらいました。",
-   "en": "",
+   "en": "Things have been rather dangerous, so I asked him to come along with me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:48",
    "jp": "まあまあ、それは遠いところまで\\nわざわざ……",
-   "en": "",
+   "en": "Oh my, and you came all this long way for us...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:49",
    "jp": "や、あの、どうも。金田一です。",
-   "en": "",
+   "en": "Oh, um, hello. I'm Kindaichi.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -207,679 +207,679 @@
   {
    "id": "s02_05_00:51",
    "jp": "あのう……勝手にお客を呼んで\\nいけなかったですか？",
-   "en": "",
+   "en": "Um... Was it wrong of me to invite a guest without asking?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:52",
    "jp": "いえ、突然だったものだから。\\nみなさまには私から伝えておきますね。",
-   "en": "",
+   "en": "Oh, no, it was only rather sudden. I shall let everyone know, so please don't worry.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:54",
    "jp": "異様な風体の老婆でしたね。\\n尼さんの服装をしていたようですが。",
-   "en": "",
+   "en": "What a weird-looking old woman that was. She seemed to be dressed as a nun, though.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:55",
    "jp": "あれでいて本物の尼さんなのよ。\\n妙蓮さんというのだけれど……",
-   "en": "",
+   "en": "She's a real nun, believe it or not. Her name is Myoren-san...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:56",
    "jp": "みんな濃茶の尼だとか、濃茶婆あだとか\\n呼んでいるわ。",
-   "en": "",
+   "en": "but everyone calls her the Koicha nun, or the old Koicha hag.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:57",
    "jp": "[x9]八つ墓村[/x]に到着そうそう\\nえらく歓迎されましたな。",
-   "en": "",
+   "en": "That was quite a welcome, and we've only just arrived in [x9]Eight Graves[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:58",
    "jp": "さっき会った吉蔵さんが村中に\\n触れ歩いたんでしょう。",
-   "en": "",
+   "en": "I expect Kichizo-san, the man we met earlier, has been spreading the news all over the village.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:59",
    "jp": "村の人は好奇心だけはあるから。",
-   "en": "",
+   "en": "Curiosity is the one thing the villagers have plenty of, you see.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:60",
    "jp": "家に入ればもうあんな目には\\nあわないで済むでしょう。",
-   "en": "",
+   "en": "Now that we're in the house, you won't have to go through anything like that again.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:61",
    "jp": "先ほど、博労の吉蔵さんもいましたね。",
-   "en": "",
+   "en": "Kichizo-san, the cattle trader, was there just now too, wasn't he?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:62",
    "jp": "濃茶の尼に、あたしたちのことを\\n告げにいったのは、吉蔵さんね。",
-   "en": "",
+   "en": "Then it was Kichizo-san who went and told the Koicha nun about us.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:63",
    "jp": "吉蔵さんも迷信深い方だから\\n濃茶の尼の言葉に惑わされてるのよ。",
-   "en": "",
+   "en": "Kichizo-san is superstitious too, so he's been led astray by the Koicha nun's talk.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:64",
    "jp": "辰弥さんへ警告状を書いたのは\\n濃茶の尼と考えるのが自然ですね。",
-   "en": "",
+   "en": "The natural conclusion is that the Koicha nun wrote the warning letter to Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:65",
    "jp": "濃茶の尼があの警告状を書いたの？",
-   "en": "",
+   "en": "The Koicha nun wrote that warning letter?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:66",
    "jp": "あたしにはちょっと……\\n信じられないわ。",
-   "en": "",
+   "en": "I'm sorry, but I... I simply can't believe it.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:67",
    "jp": "この春に八つ墓明神の双生児杉が\\n雷で裂けたのを見てから、",
-   "en": "",
+   "en": "This spring she saw one of the Twin Cedars at the Eight Graves Shrine split by lightning,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:68",
    "jp": "あの人はずっとあんな調子なのよ。",
-   "en": "",
+   "en": "and she's been like that ever since.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:69",
    "jp": "濃茶の尼のあの言動は\\n村中、知らない人がいませんわ。",
-   "en": "",
+   "en": "But there isn't a soul in the village who doesn't know how the Koicha nun carries on.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:70",
    "jp": "なるほど……。",
-   "en": "",
+   "en": "I see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:71",
    "jp": "警告状を書いたのは、濃茶の尼ではなく\\n別の人物だと、ぼくは思っています。",
-   "en": "",
+   "en": "I believe the warning letter was written not by the Koicha nun, but by someone else.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:72",
    "jp": "ああ、さっきの話の続きね。",
-   "en": "",
+   "en": "Oh, you mean what we were talking about earlier.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:73",
    "jp": "もし警告状を書いたのが濃茶の尼\\nだとすると、",
-   "en": "",
+   "en": "If it was the Koicha nun who wrote the warning letter,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:74",
    "jp": "濃茶の尼は諏訪さんも\\n見つけられなかった辰弥さんの居所を",
-   "en": "",
+   "en": "then the Koicha nun, when even Suwa-san couldn't find where Tatsuya-san was living,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:75",
    "jp": "つきとめた、ということになります。",
-   "en": "",
+   "en": "somehow managed to track it down.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:76",
    "jp": "たしかに……そうね。",
-   "en": "",
+   "en": "Yes... that's true.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:77",
    "jp": "ぼくの中で警告状を書いた人物像と\\n濃茶の尼の印象がつながらないのです。",
-   "en": "",
+   "en": "In my mind, the sort of person who wrote the warning letter and the Koicha nun just don't fit together.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:78",
    "jp": "もしかすると、警告状を書いた人物は\\n濃茶の尼が口走る言葉からヒントを得て",
-   "en": "",
+   "en": "Perhaps the person who wrote the warning letter took a hint from the Koicha nun's ravings",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:79",
    "jp": "こういった恐ろしい文句を\\nひねりだしたんじゃないか、と。",
-   "en": "",
+   "en": "and used it to dream up those frightening phrases.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:80",
    "jp": "ぼくはそう考えています。",
-   "en": "",
+   "en": "That's what I think.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:81",
    "jp": "なるほどね……",
-   "en": "",
+   "en": "I see what you mean...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:82",
    "jp": "美也子さん、ちょっと伺いたいのですが\\n汽車で事件の話をしていただいた際",
-   "en": "",
+   "en": "Miyako-san, there's something I'd like to ask you. When you told us about the tragedy on the train...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:84",
    "jp": "異様な風体の要蔵さんがと\\nおっしゃってましたね。",
-   "en": "",
+   "en": "you mentioned Yozo-san in a weird outfit, didn't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:85",
    "jp": "いったい、どの様な格好だったのです？",
-   "en": "",
+   "en": "What on earth was he wearing?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:86",
    "jp": "……事件のときの\\n要蔵さんの話ね。",
-   "en": "",
+   "en": "...You mean Yozo-san, at the time of the tragedy.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:87",
    "jp": "その時、村にいたわけじゃないから\\nこれも聞いた話でしかないのだけど……",
-   "en": "",
+   "en": "I wasn't in the village at the time, so this is only what I've heard, too, but...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:88",
    "jp": "辰弥さん？　辰弥さんなの？",
-   "en": "",
+   "en": "Tatsuya-san? Is that you, Tatsuya-san?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:90",
    "jp": "あら、春代さんだわ。",
-   "en": "",
+   "en": "Oh, it's Haruyo-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:91",
    "jp": "金田一さん、この話はやめましょう。\\n田治見家でする話じゃないわ。",
-   "en": "",
+   "en": "Kindaichi-san, let's drop this subject. It isn't something to discuss in the Tajimi house.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:94",
    "jp": "要蔵さんが生きていた証拠があると\\nおっしゃってましたね。",
-   "en": "",
+   "en": "You said there was evidence that Yozo-san was alive, didn't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:95",
    "jp": "いったい、どの様な証拠なのですか？",
-   "en": "",
+   "en": "What kind of evidence is it, exactly?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:97",
    "jp": "それは、要蔵さんが行方不明に\\nなってからの話らしいんだけど……",
-   "en": "",
+   "en": "Well, it seems this happened after Yozo-san went missing...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:104",
    "jp": "八つ墓明神の祟りとおっしゃって\\nましたね。",
-   "en": "",
+   "en": "You spoke of the curse of the gods of the Eight Graves, didn't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:105",
    "jp": "それは、いったい何なのです？",
-   "en": "",
+   "en": "What exactly is that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:106",
    "jp": "……二十六年前\\nの事件の話ね。",
-   "en": "",
+   "en": "...You mean the tragedy of 26 years ago.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:107",
    "jp": "あの事件は八つ墓明神の八つの墓が\\n四つずつの生け贄を求めたんですって。",
-   "en": "",
+   "en": "They say each of the eight graves at Eight Graves Shrine demanded four sacrifices that night.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:113",
    "jp": "要蔵さんは無関係な人を殺したと\\nおっしゃってましたが",
-   "en": "",
+   "en": "You said that Yozo-san killed people who had nothing to do with it, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:114",
    "jp": "具体的には、どの様な事件だったの\\nですか？",
-   "en": "",
+   "en": "What happened, exactly, in that tragedy?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:116",
    "jp": "あたしも聞いた話でしかないのだけど…",
-   "en": "",
+   "en": "Though I only know it from what I've been told...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:121",
    "jp": "春代さん、ぼくのこの\\n服装について、どう思われます？",
-   "en": "",
+   "en": "Haruyo-san, what do you think of these clothes of mine?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:122",
    "jp": "あら、まあたいへん。\\n行き届かなくてすみません。",
-   "en": "",
+   "en": "Oh, oh dear! I'm so sorry, how thoughtless of me.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:123",
    "jp": "すぐにお風呂と着替えの\\n用意をさせますから。",
-   "en": "",
+   "en": "I shall have a bath and a change of clothes made ready for you at once.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:124",
    "jp": "いえ、これはこのままで。",
-   "en": "",
+   "en": "No, no, I'm fine just as I am.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:125",
    "jp": "でも、服はしわだらけですし、\\n肩のところにはフケも……",
-   "en": "",
+   "en": "But your clothes are all creased, and there is, um, dandruff on your shoulders...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:126",
    "jp": "これはいわば、ぼくの\\nトレードマークみたいなものですから。",
-   "en": "",
+   "en": "You see, this is what you might call my trademark.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:127",
    "jp": "このスタイルを崩したくない。\\nこのまま放っておいてください。",
-   "en": "",
+   "en": "I don't want to spoil the style. Please, just leave me the way I am.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:128",
    "jp": "はあ、わかりました。",
-   "en": "",
+   "en": "Oh... Very well, then.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:129",
    "jp": "[x9]八つ墓村[/x]に、最近なにか\\n変わったことはありませんか？",
-   "en": "",
+   "en": "Has anything out of the ordinary happened in [x9]Eight Graves[/x] lately?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:130",
    "jp": "特になにもありませんよ。\\n小さな狭い村ですもの。",
-   "en": "",
+   "en": "Nothing in particular, I'm afraid. It is such a small, narrow village.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:131",
    "jp": "ここは日本のどこにでもあるような\\n静かで、のどかな田舎の村ですよ。",
-   "en": "",
+   "en": "It's a quiet, peaceful country village, like any you might find in Japan.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:132",
    "jp": "もっとも、わたしは嫁いだときしか\\n村の外へ出てないので……",
-   "en": "",
+   "en": "Of course, the only time I ever left the village was when I was married...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:133",
    "jp": "むつかしいことは言えませんけど。",
-   "en": "",
+   "en": "so I cannot speak of anything very difficult.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:134",
    "jp": "そういえば亡くなった丑松さんは\\n博労だったそうですね。",
-   "en": "",
+   "en": "Come to think of it, I hear the late Ushimatsu-san was a cattle trader.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:135",
    "jp": "はあ、まあ生前は田治見の牛も\\n世話してもらってました。",
-   "en": "",
+   "en": "Oh, yes, well... When he was alive, he looked after the Tajimi cattle for us, too.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:136",
    "jp": "丑松さん、ほんとうに\\nお気の毒でしたわ。",
-   "en": "",
+   "en": "Poor Ushimatsu-san. I really do feel so sorry for him.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:137",
    "jp": "せっかく孫の辰弥さんに会えたのに\\nこんなことになってしまうなんて。",
-   "en": "",
+   "en": "To think this should happen, just when he'd finally met his grandson Tatsuya-san.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:138",
    "jp": "八つ墓村には吉蔵さんという\\n博労もおられるようですが。",
-   "en": "",
+   "en": "I believe there's another cattle trader in Eight Graves, a Kichizo-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:139",
    "jp": "吉蔵さんは西屋さんの牛が多いから\\nうちにはあまり顔を見せません。",
-   "en": "",
+   "en": "Kichizo-san deals mostly with cattle from the House of the West, so we don't see much of him here.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:140",
    "jp": "あの……こみいった事情が\\nいろいろありますから。",
-   "en": "",
+   "en": "You see... there are all sorts of complicated circumstances.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:141",
    "jp": "そうですか。",
-   "en": "",
+   "en": "I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:142",
    "jp": "濃茶の尼はご存知ですか？",
-   "en": "",
+   "en": "Do you know the Koicha nun?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:143",
    "jp": "濃茶の……妙蓮さんですわね。\\nあの方がなにか？",
-   "en": "",
+   "en": "The Koicha... Oh, you mean Myoren-san. Is something the matter with her?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:144",
    "jp": "ここへ来る途中で会ったんですよ。\\nひどいことを言われました……",
-   "en": "",
+   "en": "We ran into her on our way here. She said some terrible things to me...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:145",
    "jp": "……そう。",
-   "en": "",
+   "en": "...Did she.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:146",
    "jp": "いつか折りがあったら\\nわたしから言っておきますね。",
-   "en": "",
+   "en": "If I ever have the chance, I'll speak to her about it.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:147",
    "jp": "でも、けして悪く思わないでね。\\nあの方もかわいそうな人なの。",
-   "en": "",
+   "en": "But please, don't think badly of her. She's a poor, unhappy soul, too.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:148",
    "jp": "昔、旦那さんと子どもを一度に\\nなくしたから、ああなってしまったの。",
-   "en": "",
+   "en": "Long ago she lost her husband and her child, both at once, and it made her the way she is.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:149",
    "jp": "わたしたちが恨まれたからって\\nあの方を憎むようにはならないで。",
-   "en": "",
+   "en": "Even if she bears a grudge against us, please don't ever come to hate her for it.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:150",
    "jp": "ええ、わかっています。",
-   "en": "",
+   "en": "Yes, I understand.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:151",
    "jp": "別の人物ではないかと思いませんか？",
-   "en": "",
+   "en": "Don't you think it might be someone else?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:152",
    "jp": "はあ、あの……金田一さん。\\nなにをおっしゃってるんでしょう。",
-   "en": "",
+   "en": "Oh, um... Kindaichi-san? I'm afraid I don't know what you mean.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:153",
    "jp": "別の人物って……まさか……",
-   "en": "",
+   "en": "Someone else... You can't mean...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:154",
    "jp": "辰弥さん！？",
-   "en": "",
+   "en": "Tatsuya-san!?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:155",
    "jp": "ち、ちがいます。金田一さん、\\n突然、なにを言い出すのですか。",
-   "en": "",
+   "en": "N-No, that's not true! Kindaichi-san, what are you saying, all of a sudden?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:156",
    "jp": "いかん、うっかり思いついたことを\\n適当に質問してしまった……",
-   "en": "",
+   "en": "Oh no. I went and asked the first thing that popped into my head...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:157",
    "jp": "い、いや、決して、辰弥さんが\\nニセ物なんてことはありません。",
-   "en": "",
+   "en": "N-No, no, Tatsuya-san is certainly not an impostor or anything of the kind.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:158",
    "jp": "ぼくがちゃんと確認しましたから\\nご心配しないでください。",
-   "en": "",
+   "en": "I made quite sure of it myself, so please don't worry.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:159",
    "jp": "そう言いたかったんです。",
-   "en": "",
+   "en": "That's what I was trying to say.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:160",
    "jp": "びっくりさせないでくださいまし。\\n心臓に悪いじゃないですか。",
-   "en": "",
+   "en": "Oh, please don't startle me like that. It's bad for my heart.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:162",
    "jp": "ところで春代さん、ここへ来る間に\\n美也子さんから聞いたのですが",
-   "en": "",
+   "en": "By the way, Haruyo-san, on our way here Miyako-san was telling us",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:164",
    "jp": "例の事件の際、異様な風体の\\n要蔵さんが暴れ回ったと。",
-   "en": "",
+   "en": "that at the time of that tragedy, Yozo-san went on a rampage in a weird outfit.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:166",
    "jp": "そ、そんな話を……",
-   "en": "",
+   "en": "Oh, th-that story...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:167",
    "jp": "き、金田一さん！\\n何をいきなり……",
-   "en": "",
+   "en": "K-Kindaichi-san! What are you saying, out of the blue...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:169",
    "jp": "こ、これは失敬！\\n不躾なもので……",
-   "en": "",
+   "en": "I-I beg your pardon! I have no manners at all...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:170",
    "jp": "いえ、いいんですよ……",
-   "en": "",
+   "en": "No, please, it's quite all right...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:175",
    "jp": "要蔵さんが生きていた証拠があると\\nいう話ですね。",
-   "en": "",
+   "en": "I hear there's evidence that Yozo-san was alive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:186",
    "jp": "八つ墓明神の祟りの事は\\nご存知ですか？",
-   "en": "",
+   "en": "Do you know about the curse of the gods of the Eight Graves?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:196",
    "jp": "要蔵さんは無関係な人を殺した\\nということですが……",
-   "en": "",
+   "en": "I've heard that Yozo-san killed people who had nothing to do with it...",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

@@ -4,70 +4,70 @@
   {
    "id": "s99_06_16:2",
    "jp": "さて、どう答えたものか……",
-   "en": "",
+   "en": "Now then, how should I answer that...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_16:3",
    "jp": "久野夫人から、なにか重要な証言が\\n聞きだせればよいが。",
-   "en": "",
+   "en": "If only I could get Mrs. Kuno to tell me something useful...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_16:4",
    "jp": "たしかにすべての証拠は\\n久野先生の犯行を示しています。",
-   "en": "",
+   "en": "It's true that all the evidence points to Dr. Kuno having done it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_16:5",
    "jp": "ポケット日記、筆跡、鳥打帽、\\nアリバイもなく、毒薬も入手できます。",
-   "en": "",
+   "en": "The pocket diary, the handwriting, the flat cap. He has no alibi, and he could get hold of poison.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_16:6",
    "jp": "ああ……では、主人が……",
-   "en": "",
+   "en": "Oh... Then it really was my husband...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_06_16:7",
    "jp": "ただ、動機がありません。\\nなぜこんなことをするのか？",
-   "en": "",
+   "en": "Only, there's no motive. Why would he do such a thing?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_16:8",
    "jp": "呪われているんです、きっと。",
-   "en": "",
+   "en": "He's cursed, I'm sure of it.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_06_16:9",
    "jp": "あなたまで濃茶の尼のようなことを\\n言わないでください。",
-   "en": "",
+   "en": "Please, ma'am, don't you start talking like the Koicha nun as well.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_16:10",
    "jp": "でも、そうとしか考えられないじゃ\\nありませんか。",
-   "en": "",
+   "en": "But what else is one to think, I ask you?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_06_16:11",
    "jp": "[x9]要蔵さんと同じ[/x]ように、どこか\\nおかしいんです、うちの主人は。",
-   "en": "",
+   "en": "He's [x9]the same as Yozo-san[/x]. There's something wrong with him, with that husband of mine.",
    "speaker": "久野の妻",
    "box": "dialog"
   }

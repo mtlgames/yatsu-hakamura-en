@@ -4,616 +4,616 @@
   {
    "id": "soukan_01:0",
    "jp": "飄々とした探偵\\n依頼で神戸へ訪れる",
-   "en": "",
+   "en": "Easygoing detective, in Kobe on a job",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:1",
    "jp": "殺人事件の捜査のため\\n八つ墓村へ訪れた探偵",
-   "en": "",
+   "en": "Detective on a murder case in Eight Graves",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:10",
    "jp": "虎造の長男",
-   "en": "",
+   "en": "Torazo's eldest son",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:11",
    "jp": "虎造の長男\\n諏訪が探していた青年",
-   "en": "",
+   "en": "Torazo's eldest son, the man Suwa sought",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:12",
    "jp": "鶴子の息子\\n田治見家の跡継ぎ",
-   "en": "",
+   "en": "Tsuruko's son, heir to the Tajimi family",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:13",
    "jp": "亀井と鶴子の息子",
-   "en": "",
+   "en": "Son of Kamei and Tsuruko",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:20",
    "jp": "岡山県警の警部\\n金田一と旧知の仲",
-   "en": "",
+   "en": "Okayama inspector, Kindaichi's old friend",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:30",
    "jp": "神戸市警の刑事",
-   "en": "",
+   "en": "Detective, Kobe city police",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:40",
    "jp": "岡山県警の刑事",
-   "en": "",
+   "en": "Detective, Okayama police",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:50",
    "jp": "辰弥の大伯母\\n双児の姉妹",
-   "en": "",
+   "en": "Tatsuya's great-aunts, twin sisters",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:60",
    "jp": "辰弥の大伯母\\n小竹とは双児の姉妹",
-   "en": "",
+   "en": "Tatsuya's great-aunt, Kotake's twin sister",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:61",
    "jp": "辰弥の大伯母\\n何者かに誘拐される",
-   "en": "",
+   "en": "Tatsuya's great-aunt, abducted by someone",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:62",
    "jp": "辰弥の大伯母\\n何者かに絞殺される",
-   "en": "",
+   "en": "Tatsuya's great-aunt, strangled by someone",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:63",
    "jp": "辰弥の大伯母、小竹と\\n間違われ絞殺される",
-   "en": "",
+   "en": "Tatsuya's great-aunt, killed in Kotake's place",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:70",
    "jp": "辰弥の兄\\n田治見家の当主",
-   "en": "",
+   "en": "Tajimi family head, Tatsuya's older brother",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:71",
    "jp": "辰弥の兄\\n肺病により他界する",
-   "en": "",
+   "en": "Tatsuya's older brother died of lung disease",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:72",
    "jp": "辰弥の兄\\n何者かに毒殺される",
-   "en": "",
+   "en": "Tatsuya's older brother, poisoned",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:80",
    "jp": "辰弥の姉、体が弱く\\n嫁ぎ先から離縁される",
-   "en": "",
+   "en": "Tatsuya's older sister, frail and divorced",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:81",
    "jp": "辰弥の姉\\n何者かに殺害される",
-   "en": "",
+   "en": "Tatsuya's older sister, murdered",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:82",
    "jp": "辰弥の姉\\n何者かに殺害される",
-   "en": "",
+   "en": "Tatsuya's older sister, murdered",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:90",
    "jp": "八つ墓村の医師",
-   "en": "",
+   "en": "Doctor in Eight Graves",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:91",
    "jp": "辰弥の叔父\\n八つ墓村の医師",
-   "en": "",
+   "en": "Tatsuya's uncle, doctor in Eight Graves",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:92",
    "jp": "辰弥の叔父で医師\\n村から失踪する",
-   "en": "",
+   "en": "Tatsuya's uncle, the village doctor, missing",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:93",
    "jp": "辰弥の叔父で医師\\n死体となり発見される",
-   "en": "",
+   "en": "Tatsuya's uncle, the doctor, found dead",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:94",
    "jp": "辰弥の叔父で医師\\n何者かに毒殺される",
-   "en": "",
+   "en": "Tatsuya's uncle, the doctor, poisoned",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:100",
    "jp": "辰弥の従兄弟\\n元軍人",
-   "en": "",
+   "en": "Tatsuya's cousin, former soldier",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:110",
    "jp": "慎太郎の妹",
-   "en": "",
+   "en": "Shintaro's younger sister",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:120",
    "jp": "田治見家の女中",
-   "en": "",
+   "en": "Maid of the Tajimi family",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:130",
    "jp": "鶴子の父で\\n辰弥の母方の祖父",
-   "en": "",
+   "en": "Tsuruko's father, Tatsuya's grandfather",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:131",
    "jp": "辰弥の祖父\\n何者かに毒殺される",
-   "en": "",
+   "en": "Tatsuya's grandfather, poisoned by someone",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:132",
    "jp": "毒殺された辰弥の祖父\\n八つ墓村の博労",
-   "en": "",
+   "en": "Tatsuya's granddad, a village cattle trader",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:140",
    "jp": "久野医師夫人",
-   "en": "",
+   "en": "Dr. Kuno's wife",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:150",
    "jp": "謎の女性",
-   "en": "",
+   "en": "Mysterious woman",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:151",
    "jp": "諏訪の知人",
-   "en": "",
+   "en": "Acquaintance of Suwa",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:152",
    "jp": "荘吉の義妹",
-   "en": "",
+   "en": "Sokichi's sister-in-law",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:153",
    "jp": "荘吉の義妹\\n夫はすでに他界",
-   "en": "",
+   "en": "Sokichi's sister-in-law, a widow",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:160",
    "jp": "諏訪に金田一を\\n紹介した人物",
-   "en": "",
+   "en": "Man who introduced Kindaichi to Suwa",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:161",
    "jp": "八つ墓村の分限者\\n西家の主人",
-   "en": "",
+   "en": "Eight Graves rich man, runs House of the West",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:170",
    "jp": "八つ墓村の博労",
-   "en": "",
+   "en": "Cattle trader in Eight Graves",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:180",
    "jp": "神戸の弁護士\\n金田一に仕事を依頼",
-   "en": "",
+   "en": "Kobe lawyer who hired Kindaichi",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:190",
    "jp": "西屋の若者頭",
-   "en": "",
+   "en": "Leader of young hands, House of the West",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:200",
    "jp": "八つ墓村の若者",
-   "en": "",
+   "en": "Young man of Eight Graves",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:210",
    "jp": "八つ墓村の村人",
-   "en": "",
+   "en": "Villager of Eight Graves",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:220",
    "jp": "八つ墓の祟りを信じる\\n怪しげな尼",
-   "en": "",
+   "en": "Eerie nun who believes in the Eight Graves curse",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:221",
    "jp": "濃茶に住む尼\\n盗癖がある",
-   "en": "",
+   "en": "Nun living in Koicha, has a habit of stealing",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:222",
    "jp": "濃茶に住む尼\\n何者かに絞殺される",
-   "en": "",
+   "en": "Nun living in Koicha, strangled by someone",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:230",
    "jp": "慶勝院の尼",
-   "en": "",
+   "en": "Nun of Keisho-in",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:231",
    "jp": "慶勝院の尼\\n何者かに毒殺される",
-   "en": "",
+   "en": "Nun of Keisho-in, poisoned by someone",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:240",
    "jp": "蓮光寺の和尚",
-   "en": "",
+   "en": "Abbot of Renko-ji",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:241",
    "jp": "蓮光寺の和尚\\n何者かに毒殺される",
-   "en": "",
+   "en": "Abbot of Renko-ji, poisoned by someone",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:250",
    "jp": "麻呂尾寺の住持",
-   "en": "",
+   "en": "Head priest of Maroo-ji",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:260",
    "jp": "麻呂尾寺の坊主\\n長英の名代",
-   "en": "",
+   "en": "Monk of Maroo-ji, Choei's deputy",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:261",
    "jp": "麻呂尾寺の坊主\\n名を変えた亀井本人",
-   "en": "",
+   "en": "Maroo-ji monk, Kamei under a new name",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:270",
    "jp": "八つ墓村の医師\\n丑松の主治医",
-   "en": "",
+   "en": "Ushimatsu's own doctor in Eight Graves",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:280",
    "jp": "辰弥の大伯母\\n小梅とは双児の姉妹",
-   "en": "",
+   "en": "Tatsuya's great-aunt, Koume's twin sister",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:290",
    "jp": "田治見家の祖先\\n村人七人を惨殺し自害",
-   "en": "",
+   "en": "Tajimi ancestor slew seven locals and himself",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:300",
    "jp": "庄左衛門の子孫",
-   "en": "",
+   "en": "Shozaemon's descendant",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:301",
    "jp": "辰弥の父\\nすでに他界している",
-   "en": "",
+   "en": "Tatsuya's father, already dead",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:302",
    "jp": "辰弥の父、二十六年前\\n村人を惨殺し姿を消す",
-   "en": "",
+   "en": "Tatsuya's father, gone 26 years since killing 32",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:303",
    "jp": "辰弥の父、鍾乳洞内で\\n屍蝋となり発見される",
-   "en": "",
+   "en": "Tatsuya's father, found in a cave as grave wax",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:310",
    "jp": "要蔵の妻\\n要蔵に殺害される",
-   "en": "",
+   "en": "Yozo's wife, murdered by Yozo",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:320",
    "jp": "要蔵の妾\\n息子と共に失踪する",
-   "en": "",
+   "en": "Yozo's mistress, vanished with her son",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:321",
    "jp": "辰弥の母\\nすでに他界している",
-   "en": "",
+   "en": "Tatsuya's mother, already dead",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:330",
    "jp": "八つ墓村の訓導",
-   "en": "",
+   "en": "Schoolteacher in Eight Graves",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:331",
    "jp": "八つ墓村の訓導\\n要蔵事件後、村を去る",
-   "en": "",
+   "en": "Schoolteacher who left Eight Graves over Yozo",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:340",
    "jp": "辰弥の父",
-   "en": "",
+   "en": "Tatsuya's father",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:341",
    "jp": "辰弥の義父",
-   "en": "",
+   "en": "Tatsuya's stepfather",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:342",
    "jp": "辰弥の義父\\n戦災により亡くなる",
-   "en": "",
+   "en": "Tatsuya's stepfather, killed in an air raid",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:350",
    "jp": "要蔵の弟\\nすでに他界している",
-   "en": "",
+   "en": "Yozo's younger brother, already dead",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:360",
    "jp": "荘吉の弟で美也子の夫\\nすでに他界している",
-   "en": "",
+   "en": "Miyako's late husband, Sokichi's little brother",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:370",
    "jp": "辰弥の母\\nすでに他界している",
-   "en": "",
+   "en": "Tatsuya's mother, already dead",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:380",
    "jp": "辰弥の義父",
-   "en": "",
+   "en": "Tatsuya's stepfather",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:381",
    "jp": "辰弥の義父\\n戦災により亡くなる",
-   "en": "",
+   "en": "Tatsuya's stepfather, killed in an air raid",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:390",
    "jp": "鶴子の息子\\n田治見家の跡継ぎ",
-   "en": "",
+   "en": "Tsuruko's son, heir to the Tajimi family",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:391",
    "jp": "亀井と鶴子の息子",
-   "en": "",
+   "en": "Son of Kamei and Tsuruko",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:400",
    "jp": "八つ墓村の訓導\\n要蔵事件後、村を去る",
-   "en": "",
+   "en": "Schoolteacher who left Eight Graves over Yozo",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:410",
    "jp": "麻呂尾寺の坊主\\n長英の名代",
-   "en": "",
+   "en": "Monk of Maroo-ji, Choei's deputy",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:411",
    "jp": "麻呂尾寺の坊主\\n名を変えた亀井本人",
-   "en": "",
+   "en": "Maroo-ji monk, Kamei under a new name",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:420",
    "jp": "辰弥の祖父\\n何者かに毒殺される",
-   "en": "",
+   "en": "Tatsuya's grandfather, poisoned by someone",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:430",
    "jp": "慶勝院の尼\\n何者かに毒殺される",
-   "en": "",
+   "en": "Nun of Keisho-in, poisoned by someone",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:440",
    "jp": "麻呂尾寺の住持",
-   "en": "",
+   "en": "Head priest of Maroo-ji",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:450",
    "jp": "蓮光寺の和尚\\n何者かに毒殺される",
-   "en": "",
+   "en": "Abbot of Renko-ji, poisoned by someone",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:460",
    "jp": "八つ墓村の医師\\n丑松の主治医",
-   "en": "",
+   "en": "Ushimatsu's own doctor in Eight Graves",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:470",
    "jp": "辰弥の大伯母、小竹と\\n間違われ絞殺される",
-   "en": "",
+   "en": "Tatsuya's great-aunt, killed in Kotake's place",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:480",
    "jp": "荘吉の義妹\\n夫はすでに他界",
-   "en": "",
+   "en": "Sokichi's sister-in-law, a widow",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:490",
    "jp": "荘吉の弟で美也子の夫\\nすでに他界している",
-   "en": "",
+   "en": "Miyako's late husband, Sokichi's little brother",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:500",
    "jp": "三宮駅のそばにある\\nたばこ屋の店員",
-   "en": "",
+   "en": "Tobacco shop clerk by Sannomiya Station",
    "speaker": "",
    "box": "soukan"
   },
   {
    "id": "soukan_01:510",
    "jp": "荘吉の義妹\\n夫はすでに他界",
-   "en": "",
+   "en": "Sokichi's sister-in-law, a widow",
    "speaker": "",
    "box": "soukan"
   }

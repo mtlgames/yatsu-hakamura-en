@@ -4,21 +4,21 @@
   {
    "id": "s99_02_02:3",
    "jp": "これから長い汽車の旅か。\\nさっき買った新聞でも読むか。",
-   "en": "",
+   "en": "Now for a long train ride. Shall I read that newspaper I just bought?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_02:4",
    "jp": "それとも八つ墓村について\\n美也子さんに聞いてみるか？",
-   "en": "",
+   "en": "Or shall I ask Miyako-san about the village of Eight Graves?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_02_02:5",
    "jp": "[x9]辰弥さんの父親[/x]、\\n田治見要蔵さんのことも、",
-   "en": "",
+   "en": "Then there's [x9]Tatsuya-san's father[/x], Yozo Tajimi-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

@@ -4,63 +4,63 @@
   {
    "id": "s99_06_09:4",
    "jp": "警部ーッ！",
-   "en": "",
+   "en": "Inspectooor!",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s99_06_09:6",
    "jp": "どうした、川瀬君、そんなにあわてて。",
-   "en": "",
+   "en": "What is it, Kawase-kun? What's all the rush?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_06_09:8",
    "jp": "崖下に、こんなものが！",
-   "en": "",
+   "en": "Sir! I found this at the foot of the cliff!",
    "speaker": "川瀬",
    "box": "dialog"
   },
   {
    "id": "s99_06_09:11",
    "jp": "これは……鳥打帽のようですね。",
-   "en": "",
+   "en": "This looks like... a flat cap, doesn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_09:12",
    "jp": "……あっ！",
-   "en": "",
+   "en": "...Oh!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_06_09:13",
    "jp": "辰弥さん、どうしました？",
-   "en": "",
+   "en": "Tatsuya-san, what's the matter?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_09:17",
    "jp": "あ……いえ……\\nはっきりとはわかりませんが……",
-   "en": "",
+   "en": "Oh... no... I can't say for certain, but...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_06_09:18",
    "jp": "その帽子、\\n慎太郎さんがかぶっていたような……",
-   "en": "",
+   "en": "I think I saw Shintaro-san wearing that cap...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_06_09:19",
    "jp": "かぶっていたような？\\nたしかに里村[x9]慎太郎の鳥打帽[/x]ですか？",
-   "en": "",
+   "en": "You think? Are you certain it's Satomura's? That this is [x9]Shintaro's flat cap[/x]?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

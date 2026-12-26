@@ -4,56 +4,56 @@
   {
    "id": "s99_03_02:1",
    "jp": "探偵さんは行かないのですか？",
-   "en": "",
+   "en": "Will you not be coming, Mr. Detective?",
    "speaker": "梅幸",
    "box": "dialog"
   },
   {
    "id": "s99_03_02:3",
    "jp": "ああ、いやいや。行きます。\\nもちろん、一緒に行きますが……",
-   "en": "",
+   "en": "Oh, no, no, I'm coming. Of course I'm coming with you, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_03_02:4",
    "jp": "ここまでずっと歩いてきたので、\\n少し疲れたなと。",
-   "en": "",
+   "en": "I've been walking all the way here, and I'm a little tired, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_03_02:5",
    "jp": "ほほほ。\\n若いんですから頑張って下さいね。",
-   "en": "",
+   "en": "Oh ho ho. A young man like you ought to manage a little more walking!",
    "speaker": "梅幸",
    "box": "dialog"
   },
   {
    "id": "s99_03_02:8",
    "jp": "ふむ……",
-   "en": "",
+   "en": "Hmm...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_03_02:9",
    "jp": "双生児杉も見れたことだし\\nぼくも戻るか。",
-   "en": "",
+   "en": "Well, I've had my look at the Twin Cedars, so I suppose I'll head back, too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_03_02:10",
    "jp": "しかし、八つ墓村の祟りと言うが……",
-   "en": "",
+   "en": "Still, they talk about the curse of Eight Graves, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_03_02:11",
    "jp": "丑松、久弥[x9]毒殺事件[/x]がこの杉と\\nなにか関係あるとでもいうのだろうか。",
-   "en": "",
+   "en": "the [x9]poisonings[/x] of Ushimatsu and Hisaya... Are they saying those have something to do with this cedar?",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

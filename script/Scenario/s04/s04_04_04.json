@@ -4,203 +4,203 @@
   {
    "id": "s04_04_04:3",
    "jp": "いや、どうも、遅くなって。\\n隣村まで往診にいっていたもんだから。",
-   "en": "",
+   "en": "Well, well, my apologies for the delay. I was out on a call in the next village, you see.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:5",
    "jp": "いやあ、お手間を取らせてすみません。\\nまた一つ事件が起こったもんですから。",
-   "en": "",
+   "en": "Not at all, Doctor. Sorry to put you to the trouble. There's been another incident, you see.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:7",
    "jp": "やっぱり、例の事件のつづきですか？",
-   "en": "",
+   "en": "So it is more of that same business, is it?",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:8",
    "jp": "それだったら、私は\\nごめんこうむりたいのだが……",
-   "en": "",
+   "en": "In that case, sir, I should prefer to be excused...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:9",
    "jp": "前に一度、失敗しているし。\\n……新居君はいないのですか。",
-   "en": "",
+   "en": "I have already blundered once, after all. ...Is Arai-kun not here?",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:10",
    "jp": "新居先生は、洪禅さんの死体解剖の件で\\n何か準備があるとかで町へ。",
-   "en": "",
+   "en": "Dr. Arai has gone to town. He had something to prepare for the autopsy on Kozen-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:12",
    "jp": "そうですか……",
-   "en": "",
+   "en": "Has he, now...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:13",
    "jp": "洪禅君のことで、昨夜、\\n電報を打ってありますから、",
-   "en": "",
+   "en": "I sent off a telegram about Kozen-kun last night,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:14",
    "jp": "まもなく警察の嘱託医の\\n医学博士が来るでしょう。",
-   "en": "",
+   "en": "so the police surgeon, a doctor of medicine, should be here before long.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:15",
    "jp": "そうしたら、当然こちらも\\n解剖してもらいますが、",
-   "en": "",
+   "en": "When he comes, we'll have him do the autopsy on this one too, of course,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:16",
    "jp": "その前に少しだけでも\\n診ていただきたい。",
-   "en": "",
+   "en": "but before that, I'd like you to take a look at her, if only a quick one.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:17",
    "jp": "そういうことなら、やむをえませんね…",
-   "en": "",
+   "en": "If that is how matters stand, I suppose I have no choice...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:20",
    "jp": "先生、どうかしましたか。\\n体調でも悪いのですか？",
-   "en": "",
+   "en": "Is something the matter, Doctor? Are you feeling unwell?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:21",
    "jp": "ああ、いや、ちょっと。\\n過労ですかな、体がだるくて……",
-   "en": "",
+   "en": "Ah, no, it is nothing much. Overwork, I dare say. I feel sluggish all over...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:22",
    "jp": "そりゃあ、いけませんな。",
-   "en": "",
+   "en": "Oh, that's no good at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:23",
    "jp": "医者の不養生といって、とにかく\\n無理をなさりがちなものだから。",
-   "en": "",
+   "en": "They do say doctors never look after themselves. You're all too apt to overdo it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:26",
    "jp": "……いかがですか、お見立ては？",
-   "en": "",
+   "en": "...Well, Doctor, what's your opinion?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:27",
    "jp": "洪禅君や久弥さんと同じだと\\n思われます……恐らくですが。",
-   "en": "",
+   "en": "The same as Kozen-kun and Hisaya-san, it would appear... In all likelihood, that is.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:28",
    "jp": "いずれ、警察の嘱託医の博士が\\n確かなところを言ってくれるでしょう。",
-   "en": "",
+   "en": "The police surgeon will give you a definite answer when he comes, no doubt.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:29",
    "jp": "で、死後何時間ぐらいでしょうか？",
-   "en": "",
+   "en": "And how many hours has she been dead, would you say?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:30",
    "jp": "さあ……十四時間から十六時間は\\n経っているかと……。",
-   "en": "",
+   "en": "Well now... I should think 14 to 16 hours have passed...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:31",
    "jp": "いま十一時だから、だいたい昨夜の\\n七時から九時ごろの出来事でしょうな。",
-   "en": "",
+   "en": "It's 11 now. That puts the time of death between 7 and 9 last night, I should say.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:32",
    "jp": "……いや、それも警察の博士に\\n決定してもらったほうがいい……。",
-   "en": "",
+   "en": "...No, you had better let the police surgeon settle that point as well...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:33",
    "jp": "私はあまり、こういう事件は\\n得意でないので……。",
-   "en": "",
+   "en": "Cases of this sort are not exactly my strong suit...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:34",
    "jp": "得意かどうかではなく、\\n医学的な判断をしていただければ……。",
-   "en": "",
+   "en": "It isn't a question of strong suits. If you could just give us your medical judgment...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:35",
    "jp": "まぁ、一応しますがね、\\n確かなことは警察の方にお任せします。",
-   "en": "",
+   "en": "Well, I shall do what I can, but for anything definite I leave it to the police.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:36",
    "jp": "はあ……そうですか……。",
-   "en": "",
+   "en": "Oh... I see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:37",
    "jp": "……他にはなにをすれば\\nいいんでしょうか？",
-   "en": "",
+   "en": "...And what else am I supposed to do?",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:38",
    "jp": "そうですねぇ……。",
-   "en": "",
+   "en": "Let me think...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -214,931 +214,931 @@
   {
    "id": "s04_04_04:40",
    "jp": "……特に用事がないようですね。",
-   "en": "",
+   "en": "...It seems there is nothing in particular.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:41",
    "jp": "じゃ、私はこれで……。",
-   "en": "",
+   "en": "In that case, I shall be off...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:42",
    "jp": "ああ、先生、ちょっと。",
-   "en": "",
+   "en": "Oh, Doctor, just a moment.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:44",
    "jp": "ちょっと待ってください。",
-   "en": "",
+   "en": "Please wait a moment.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:46",
    "jp": "何ですか？",
-   "en": "",
+   "en": "What is it?",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:47",
    "jp": "先生に、もう一つ見ていただきたい\\nものがあるのです。",
-   "en": "",
+   "en": "There's one more thing I'd like you to look at, Doctor.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:48",
    "jp": "先生、この筆跡に\\n心当たりはありませんか？",
-   "en": "",
+   "en": "Doctor, do you have any idea whose handwriting this is?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:53",
    "jp": "……ひっ！",
-   "en": "",
+   "en": "...Eek!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:54",
    "jp": "ああ、先生はご存知なんですね。\\nこの筆跡を……",
-   "en": "",
+   "en": "Ah, so you do recognize the handwriting, Doctor...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:55",
    "jp": "知らん、私は知らん！",
-   "en": "",
+   "en": "I don't. I don't know it, I tell you!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:59",
    "jp": "先生、どうかしましたか？\\nずいぶん汗をかかれているようだ。",
-   "en": "",
+   "en": "Is something wrong, Doctor? You seem to be sweating quite a lot.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:60",
    "jp": "それに、ふるえている……",
-   "en": "",
+   "en": "And you're trembling...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:61",
    "jp": "あんまり妙なことが書いてあるから\\nびっくりして……",
-   "en": "",
+   "en": "What is written there is so very peculiar that it gave me a start...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:62",
    "jp": "だれがそんなことを書いたか知らんが、\\nそいつはバカか、おかしなヤツだ。",
-   "en": "",
+   "en": "I don't know who wrote such a thing, but the fellow is a fool, or not right in the head.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:63",
    "jp": "私はなにも知らん。\\n私はなにも……",
-   "en": "",
+   "en": "I know nothing. I know nothing whatever...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:64",
    "jp": "この事件については私は\\nまったくなにも知らんのだ。",
-   "en": "",
+   "en": "About this case, sir, I know absolutely nothing at all!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:67",
    "jp": "久野先生の今の態度\\n絶対に何か隠している……",
-   "en": "",
+   "en": "The way Dr. Kuno acted just now... He's hiding something, that's certain...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:68",
    "jp": "それに久弥さんの薬の件。\\nやはり[x9]久野が犯人[/x]なのか？",
-   "en": "",
+   "en": "And there's the matter of Hisaya-san's medicine. Can it be that [x9]Kuno is the killer[/x] after all?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:71",
    "jp": "は、は、は、先生、この間の失敗以来、\\nよっぽど神経質になっているとみえる。",
-   "en": "",
+   "en": "Ha, ha, ha! The doctor's nerves have been in a bad way ever since that blunder of his, it seems.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:72",
    "jp": "だれも先生の知ったことだと\\nいってやせんのに。",
-   "en": "",
+   "en": "And nobody even said the doctor knew anything about it!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:73",
    "jp": "いや、警部さん。",
-   "en": "",
+   "en": "No, Inspector.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:74",
    "jp": "いまの久野先生の態度は\\nなかなか暗示的でしたよ。",
-   "en": "",
+   "en": "The way Dr. Kuno acted just now was really quite suggestive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:75",
    "jp": "……ぼくにはね。",
-   "en": "",
+   "en": "...To me, at any rate.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:76",
    "jp": "暗示的？　どういうことです？",
-   "en": "",
+   "en": "Suggestive? How do you mean?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:77",
    "jp": "このメモの切り取られた部分に\\nどういう名前が並んでいたか。",
-   "en": "",
+   "en": "I mean which names were on the part of this note that was cut off.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:78",
    "jp": "少なくとも一組だけは\\nわかるような気がしますよ。",
-   "en": "",
+   "en": "I have a feeling that I know one pair of them, at least.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:79",
    "jp": "なんだって！？\\n誰なんです、それは？",
-   "en": "",
+   "en": "What's that!? Whose name is it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:80",
    "jp": "いや……一組というからには、\\n誰と誰の名前なんです？",
-   "en": "",
+   "en": "No, wait... You said a pair. Who are the two of them?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:81",
    "jp": "村の医者、久野恒実氏。\\nそれと村の疎開医、新居修平氏。",
-   "en": "",
+   "en": "The village doctor, Tsunemi Kuno. And the doctor evacuated here, Shuhei Arai.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:82",
    "jp": "このお二人の名前が\\n医者という項目の下に並んでいる。",
-   "en": "",
+   "en": "The names of those two, side by side, under the heading \"Doctors\".",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:83",
    "jp": "じゅうぶん考えられることです。",
-   "en": "",
+   "en": "It's perfectly possible.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:84",
    "jp": "久野先生に新居先生か……\\nたしかに二人とも医者だ。",
-   "en": "",
+   "en": "Dr. Kuno and Dr. Arai... They're both doctors, true enough.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:85",
    "jp": "では、金田一さんは彼らが\\n次に命をねらわれると？",
-   "en": "",
+   "en": "Then you think they'll be the killer's next targets, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:86",
    "jp": "残りのメモが見つかるまで\\nなんとも言えません。",
-   "en": "",
+   "en": "I can't say anything until the rest of the note is found.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:87",
    "jp": "いずれにせよ、この紙片が\\n手に入ったのは何よりのことでしたよ。",
-   "en": "",
+   "en": "In any case, it's a great stroke of luck that this scrap of paper came into our hands.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:88",
    "jp": "犯人がわざと落としていったのか、",
-   "en": "",
+   "en": "Did the killer drop it here on purpose,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:89",
    "jp": "それともだれかが、なにか\\n理由があっておいていったのか、",
-   "en": "",
+   "en": "or did somebody else leave it here, for some reason or other?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:90",
    "jp": "いずれにしても、犯人の意図、\\nあるいは意図らしくみせかけるものが、",
-   "en": "",
+   "en": "Either way, the killer's intentions, or something made to look like them,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:91",
    "jp": "これでハッキリしたわけですからね。",
-   "en": "",
+   "en": "have now become clear to us.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:92",
    "jp": "警部さん、この紙片は\\n大事にとっておいてください。",
-   "en": "",
+   "en": "Inspector, please keep this scrap of paper somewhere safe.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:93",
    "jp": "……うむ。",
-   "en": "",
+   "en": "...Hmm. I will.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:94",
    "jp": "美也子さんや辰弥さんは新来者だから\\nこの筆跡に見覚えがないのでしょうが、",
-   "en": "",
+   "en": "Miyako-san and Tatsuya-san are newcomers, so I suppose they wouldn't recognize the handwriting,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:95",
    "jp": "なに、どうせ狭い村のことだ。",
-   "en": "",
+   "en": "but after all, it's a small village.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:96",
    "jp": "だれかきっと、この筆跡を\\n知ってるものがあるはずですよ。",
-   "en": "",
+   "en": "There's bound to be somebody who knows this handwriting.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:97",
    "jp": "先生は尻切れ草履をご存知ですか？",
-   "en": "",
+   "en": "Doctor, do you know about the worn-out sandals?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:98",
    "jp": "かかとが切れてしまった\\n草履のことかね？",
-   "en": "",
+   "en": "Sandals with the heels worn away, do you mean?",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:99",
    "jp": "そうです、そうです。",
-   "en": "",
+   "en": "That's right, that's right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:100",
    "jp": "私はそんなもの履いてない。\\n何の話をしているんだ。",
-   "en": "",
+   "en": "I do not wear such things. What are you talking about, sir?",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:101",
    "jp": "濃茶の尼がその尻切れ草履を\\n履いていて、その足が……",
-   "en": "",
+   "en": "The Koicha nun was wearing worn-out sandals like that, and her feet...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:102",
    "jp": "……それがどうしたんだ。",
-   "en": "",
+   "en": "...And what of it?",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:103",
    "jp": "いや……関係なさそうですね。\\nすいません。",
-   "en": "",
+   "en": "No... It doesn't seem to matter. I'm sorry.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:104",
    "jp": "関係ないことは\\nだまっていてくれないか。",
-   "en": "",
+   "en": "Then kindly keep quiet about things that don't matter!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:106",
    "jp": "知らん、知らん。\\n私はそんなものは知らん。",
-   "en": "",
+   "en": "I don't know, I don't know! I know nothing about any such thing!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:107",
    "jp": "ところで、濃茶の尼の履いている\\n尻切れ草履ですが……",
-   "en": "",
+   "en": "By the way, about those worn-out sandals the Koicha nun wears...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:108",
    "jp": "それがこのメモと、どんな関係が？",
-   "en": "",
+   "en": "And what has that to do with this note?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:109",
    "jp": "関係ありませんかね？",
-   "en": "",
+   "en": "You don't think there's a connection?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:110",
    "jp": "まさか草履が二つで一組だから\\n言ってるんじゃないだろうね？",
-   "en": "",
+   "en": "You're not bringing that up because sandals come in pairs, are you?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:112",
    "jp": "大きな風呂敷包みは死因と\\n関係ありませんかね？",
-   "en": "",
+   "en": "Could a big cloth bundle have anything to do with the cause of death?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:113",
    "jp": "風呂敷……この遺体と\\nなんの関係があるんだね？",
-   "en": "",
+   "en": "A cloth bundle? What could that possibly have to do with this body?",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:114",
    "jp": "……関係なさそうですね。",
-   "en": "",
+   "en": "...Nothing, it seems.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:116",
    "jp": "大きな風呂敷包み……は\\n関係ありませんよね？",
-   "en": "",
+   "en": "A big cloth bundle... has nothing to do with it, I suppose?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:117",
    "jp": "そんなこと知らん！",
-   "en": "",
+   "en": "How should I know!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:118",
    "jp": "この近くで出会った濃茶の尼が、\\n大きな風呂敷包みを手にしてました。",
-   "en": "",
+   "en": "The Koicha nun, whom we met near here, was carrying a big cloth bundle.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:119",
    "jp": "風呂敷と、このメモが\\nどうつながるのかね？",
-   "en": "",
+   "en": "How does a cloth bundle tie in with this note, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:120",
    "jp": "つながり……ませんか？",
-   "en": "",
+   "en": "It... doesn't?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:121",
    "jp": "わしには皆目、見当がつかんぞ。",
-   "en": "",
+   "en": "I can't make head or tail of it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:122",
    "jp": "いまのは忘れてください。\\nこちらのかんちがいです。",
-   "en": "",
+   "en": "Please forget I said that. It was a mistake on my part.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:123",
    "jp": "濃茶の尼の言う通りに\\nなっているのです。",
-   "en": "",
+   "en": "It's all happening just as the Koicha nun said.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:124",
    "jp": "金田一先生、あなたまで\\n祟りの話をするのかね。",
-   "en": "",
+   "en": "Kindaichi-sensei! Don't tell me that you too are going to talk about curses?",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:125",
    "jp": "しかし、これは事実です。\\nぼくが思うに……",
-   "en": "",
+   "en": "But it's a fact. The way I see it...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:126",
    "jp": "推理もけっこうだが、私の仕事を\\nじゃましないでほしいもんだね。",
-   "en": "",
+   "en": "Deduction is all very well, but I'll thank you not to interfere with my work.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:127",
    "jp": "ああ、これは失礼。\\nお仕事を続けてください。",
-   "en": "",
+   "en": "Oh, I beg your pardon. Please, do go on with your work.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:128",
    "jp": "このメモは濃茶の尼の言う通りの\\n祟りに合わせているのですよ。",
-   "en": "",
+   "en": "This note is made to fit the curse, you see, just as the Koicha nun tells it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:129",
    "jp": "私はなにも関係ない。\\nほんとうに知らんのじゃ！",
-   "en": "",
+   "en": "I have nothing to do with it. I really do not know!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:130",
    "jp": "このメモは濃茶の尼の言う通りの\\n祟りに合わせて、書かれています。",
-   "en": "",
+   "en": "This note was written to fit the curse, just as the Koicha nun tells it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:131",
    "jp": "双生児杉が出てくるから\\nまちがいないだろう。",
-   "en": "",
+   "en": "It mentions the Twin Cedars, so there can't be much doubt about that.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:132",
    "jp": "いま、ぼくに言えるのは……",
-   "en": "",
+   "en": "What I can say at this point is...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:133",
    "jp": "辰弥さんは死体の第一発見者であって\\n犯人でも容疑者でもないんですよ。",
-   "en": "",
+   "en": "that Tatsuya-san was the first to find the body. He is neither the killer nor a suspect.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:134",
    "jp": "死亡推定時刻がはっきりすれば、\\nきっと辰弥さんの無罪が……",
-   "en": "",
+   "en": "Once we're clear about the time of death, I'm sure Tatsuya-san's innocence will be...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:135",
    "jp": "私は検死の専門家じゃない。\\nそんなにくわしくわかるはずがない。",
-   "en": "",
+   "en": "I am no expert in post-mortems. You can't expect me to know it so precisely.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:136",
    "jp": "まあまあ、そう言わずに。\\nもっとよく調べてみてください。",
-   "en": "",
+   "en": "Now, now, don't say that. Please examine her a little more closely.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:137",
    "jp": "この字は辰弥さんの筆跡ではないと\\n思うのですが……",
-   "en": "",
+   "en": "I don't believe this is Tatsuya-san's handwriting, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:138",
    "jp": "だれのだっていいだろう。\\n単なる紙切れじゃないか。",
-   "en": "",
+   "en": "What does it matter whose it is? It is only a scrap of paper!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:139",
    "jp": "これは、死体のそばにあった\\n重要な証拠物件です。",
-   "en": "",
+   "en": "It's an important piece of evidence. It was lying beside the body.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:140",
    "jp": "これを書いたのが辰弥さんでないと\\n証明できれば……",
-   "en": "",
+   "en": "If we can prove it wasn't Tatsuya-san who wrote this...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:141",
    "jp": "だから、私は知らん。\\n私にできっこない。",
-   "en": "",
+   "en": "I keep telling you, I don't know. I couldn't possibly prove any such thing.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:142",
    "jp": "警部、このメモの字は\\n辰弥さんの筆跡じゃありませんよね？",
-   "en": "",
+   "en": "Inspector, this note isn't in Tatsuya-san's handwriting, is it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:143",
    "jp": "それは鑑識に協力を仰いで\\n正式に鑑定してもらった方がいい。",
-   "en": "",
+   "en": "We'd better have the police laboratory make an official examination of the handwriting.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:144",
    "jp": "すべての発端はなんだと思いますか？",
-   "en": "",
+   "en": "What do you think is the start of it all?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:145",
    "jp": "発端？　死因のことかね？\\nいままでと同じ毒物だろう。",
-   "en": "",
+   "en": "The start? The cause of death, do you mean? The same poison as before, I should think.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:146",
    "jp": "くわしいことは専門家でないから\\n私にはわからんが……",
-   "en": "",
+   "en": "I am no expert, so I can't give you the details...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:147",
    "jp": "これが、すべての発端だと\\nぼくは考えているのです。",
-   "en": "",
+   "en": "I believe that this is the start of it all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:148",
    "jp": "そんなこと……\\n私の知ったことじゃない！",
-   "en": "",
+   "en": "That... That is no concern of mine!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:149",
    "jp": "このメモがすべての発端だとすると\\n行きつく先はどこだと思われますか？",
-   "en": "",
+   "en": "If this note is the start of it all, where do you think it will end?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:150",
    "jp": "そりゃあ、切り取られた部分に\\n続きがあるんだろう。",
-   "en": "",
+   "en": "Why, the rest of it must have been on the part that was cut off, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:151",
    "jp": "そう考えるのが自然ですね。",
-   "en": "",
+   "en": "That's the natural way to look at it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:152",
    "jp": "金田一さんは、この続きがないって\\n考えているのかい。",
-   "en": "",
+   "en": "Do you think there isn't any more to it, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:153",
    "jp": "四月の二十四日と二十五日の\\nページに書かれたからといって……",
-   "en": "",
+   "en": "Just because it was written on the page for April 24 and 25...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:154",
    "jp": "その日に、この表を書いたとは\\n限りません。",
-   "en": "",
+   "en": "doesn't mean that the list was written on those days.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:155",
    "jp": "極論すれば、梅幸尼を殺したあと、\\n書いたかも知れないのです。",
-   "en": "",
+   "en": "To take it to the extreme, it might even have been written after Sister Baiko was killed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:156",
    "jp": "だが、なんのために。",
-   "en": "",
+   "en": "But what for?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:157",
    "jp": "殺してから殺人計画を立てても\\n意味がないじゃないか。",
-   "en": "",
+   "en": "There's no sense in drawing up a murder plan after the murder's been done, is there?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:158",
    "jp": "われわれの捜査を\\nかくらんするためです。",
-   "en": "",
+   "en": "To throw our investigation into confusion.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:159",
    "jp": "このメモは重要な証拠物件ですが、\\n過信は禁物です。",
-   "en": "",
+   "en": "This note is an important piece of evidence, but we mustn't rely on it too much.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:160",
    "jp": "うむ、気をつけよう。",
-   "en": "",
+   "en": "Hmm. We'll be careful.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:161",
    "jp": "この事件では二人のうち\\n一人が殺されているのです。",
-   "en": "",
+   "en": "In this case, one of each pair is being killed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:162",
    "jp": "二人？　三人だろう？\\nいや四人か……",
-   "en": "",
+   "en": "Two? Three, surely? No, it would be four...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:163",
    "jp": "えっ！？",
-   "en": "",
+   "en": "What!?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:164",
    "jp": "私が診たのは洪禅君と東屋の主人、\\nそれ以外にも丑松さんも……",
-   "en": "",
+   "en": "I examined Kozen-kun and the master of the House of the East. Then there's Ushimatsu-san...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:165",
    "jp": "だから、同じ毒の四人の被害者のうちの\\n一人じゃないか。",
-   "en": "",
+   "en": "So she is one out of four victims of the same poison, is she not?",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:166",
    "jp": "これは、項目ごとに並んでいる\\n二人のうち一人を殺すという……",
-   "en": "",
+   "en": "Under each heading there are two people side by side, and one of the two is to be killed...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:167",
    "jp": "奇妙な殺害計画の\\n一端かも知れません。",
-   "en": "",
+   "en": "This may be one part of some strange murder plan like that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:168",
    "jp": "おかしなことを言うな！",
-   "en": "",
+   "en": "Don't talk nonsense!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:169",
    "jp": "それは探偵小説の考えじゃ。\\n実際の事件とは関係ない。",
-   "en": "",
+   "en": "That is an idea out of a detective novel. It has nothing to do with a real case.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:170",
    "jp": "関係ないに決まっとる！",
-   "en": "",
+   "en": "Of course it has nothing to do with it!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:171",
    "jp": "このメモは、項目ごとに並んでいる\\n二人のうち一人を殺すという……",
-   "en": "",
+   "en": "In this note, there are two people side by side under each heading, and one of the two is to be killed...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:173",
    "jp": "なんとも狂信的な連続殺人事件だ。",
-   "en": "",
+   "en": "Good heavens! What sort of fanatic would commit a series of murders like this?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:174",
    "jp": "一刻も早くつかまえる必要があります。",
-   "en": "",
+   "en": "The killer has to be caught as soon as possible.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:175",
    "jp": "いまのままでは村中が、\\n脅えと恐れで大騒ぎになるからな。",
-   "en": "",
+   "en": "If it goes on like this, the whole village will be in an uproar with fear and dread.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:176",
    "jp": "それだけじゃありません！",
-   "en": "",
+   "en": "And that's not all!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:177",
    "jp": "たったいま気づいたのですが……",
-   "en": "",
+   "en": "Something has only just occurred to me...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:178",
    "jp": "ん、なんだね？",
-   "en": "",
+   "en": "Hm? What is it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:179",
    "jp": "メモの続きは、こうとも考えられます。",
-   "en": "",
+   "en": "The rest of the note might also have gone like this:",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:180",
    "jp": "岡山県警本部長　磯川常次郎。\\n私立探偵　金田一耕助。",
-   "en": "",
+   "en": "Chief of the Okayama Prefectural Police, Tsunejiro Isokawa. Private detective, Kosuke Kindaichi.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:182",
    "jp": "決して、他人事とは限りません。",
-   "en": "",
+   "en": "We may be on that list ourselves, you know.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:183",
    "jp": "警部、ようやく解りましたよ。\\nこの事件、久野が犯人です。",
-   "en": "",
+   "en": "Inspector, I've finally got it. In this case, Kuno is the killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:184",
    "jp": "どういうことだね？\\n一体何を証拠に……",
-   "en": "",
+   "en": "What do you mean? What proof have you got...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:185",
    "jp": "久弥さんの薬の件、いや、それ以前に\\n薬品の知識に長けている",
-   "en": "",
+   "en": "There's Hisaya-san's medicine. No, more to the point, Kuno knows a great deal about drugs.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:186",
    "jp": "そして、先ほどメモを見たときの態度。\\n明らかに動揺していました。",
-   "en": "",
+   "en": "And then, the way he acted when he saw the note just now. He was clearly shaken.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:187",
    "jp": "金田一さんが言うのなら、\\n信用できなくもないが……",
-   "en": "",
+   "en": "If you say so, Kindaichi-san, I'm half inclined to believe it, but...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:188",
    "jp": "事は一刻を争います。",
-   "en": "",
+   "en": "There isn't a moment to lose.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:189",
    "jp": "これ以上、死人を出さないためにも\\n久野の身柄を。",
-   "en": "",
+   "en": "Please take Kuno into custody, before anyone else dies.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_04_04:190",
    "jp": "わかりました。",
-   "en": "",
+   "en": "Very well.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

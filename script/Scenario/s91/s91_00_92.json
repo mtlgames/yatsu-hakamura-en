@@ -4,133 +4,133 @@
   {
    "id": "s91_00_92:3",
    "jp": "うーん、どうもやっかいなことに\\n巻き込まれたなぁ。",
-   "en": "",
+   "en": "Hmm, I seem to have got myself mixed up in something messy.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:4",
    "jp": "人間関係について、\\n整理したほうがよさそうだ。",
-   "en": "",
+   "en": "I'd better sort out how all these people are connected.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:5",
    "jp": "今まで出会った人物の関係は、\\nこの相関図で確認しよう。",
-   "en": "",
+   "en": "I can check how the people I've met so far are related on this relation chart.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:6",
    "jp": "相関図では上画面に拡大図、\\n下画面に全体図が表示される。",
-   "en": "",
+   "en": "On the relation chart, the upper screen shows an enlarged view and the lower screen the whole chart.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:8",
    "jp": "見たい場所へ移動するには、\\n下画面の「赤枠」をスライドさせれば、",
-   "en": "",
+   "en": "To move to the part I want to see, I slide the red frame on the lower screen,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:10",
    "jp": "「赤枠」の移動に沿って、\\n上画面の拡大図も移動するぞ。",
-   "en": "",
+   "en": "and the enlarged view on the upper screen moves along with the red frame.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:12",
    "jp": "あと、下画面の\\n「上下切替」をタッチすると、",
-   "en": "",
+   "en": "Also, if I touch \"Swap Screens\" on the lower screen,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:13",
    "jp": "上画面と下画面の表示を切り替えて、",
-   "en": "",
+   "en": "the upper screen and the lower screen trade places,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:19",
    "jp": "上画面に全体図、\\n下画面に拡大図を表示するぞ。",
-   "en": "",
+   "en": "with the whole view on the upper screen and the enlarged view on the lower screen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:20",
    "jp": "切り替え後も、\\n下画面の拡大図を直接スライドすれば、",
-   "en": "",
+   "en": "After swapping, I can slide the enlarged view on the lower screen directly",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:22",
    "jp": "読みたい場所へと、\\n移動できる。",
-   "en": "",
+   "en": "to move to the part I want to read.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:23",
    "jp": "下画面に拡大図を表示中は、\\n人物の絵をタッチで、",
-   "en": "",
+   "en": "While the enlarged view is on the lower screen, I can touch a person's picture",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:25",
    "jp": "その人物の簡単な説明を\\n見ることができる。",
-   "en": "",
+   "en": "to read a short description of that person.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:26",
    "jp": "説明中に「チェック」をタッチで、\\nその人物に×印を付けられるぞ。",
-   "en": "",
+   "en": "If I touch \"Check\" while the description is showing, that person gets marked with an X.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:27",
    "jp": "×印を消す場合は、\\nもう一度「チェック」をタッチしよう。",
-   "en": "",
+   "en": "To remove the X, I touch \"Check\" once more.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:28",
    "jp": "気になる人物にはチェックを\\n入れておいたほうがいいな。",
-   "en": "",
+   "en": "I'd better check off anyone who catches my attention.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:31",
    "jp": "確認が終ったら\\n下画面の「戻る」をタッチで、",
-   "en": "",
+   "en": "When I've finished looking, I touch \"Back\" on the lower screen",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:33",
    "jp": "もとの画面に戻ろう。",
-   "en": "",
+   "en": "to return to the previous screen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s91_00_92:34",
    "jp": "さて、それじゃ、\\n相関図を見てみようかな。",
-   "en": "",
+   "en": "Now then, let's have a look at the relation chart.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

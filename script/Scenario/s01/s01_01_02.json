@@ -4,399 +4,399 @@
   {
    "id": "s01_01_02:2",
    "jp": "ほほぉ、なるほどねぇ……。",
-   "en": "",
+   "en": "Oho, well, well...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:4",
    "jp": "新聞は下画面のメニューの中にある、\\n「新聞一覧」でいつでも読めるぞ。",
-   "en": "",
+   "en": "You can read your newspapers at any time under \"Newspapers\" in the lower screen's menu.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:5",
    "jp": "事件の息抜きなんぞに、\\n読み直すのもいいかもな。",
-   "en": "",
+   "en": "Rereading them might make a nice break from a case.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:6",
    "jp": "パヅルに熱中して、\\n事件を忘れない程度にしないとな。",
-   "en": "",
+   "en": "I just mustn't get so caught up in the puzzles that I forget the case.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:8",
    "jp": "あのぉ、お客さん。",
-   "en": "",
+   "en": "Um, sir?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:9",
    "jp": "ん？　代金ならもう払ったが……",
-   "en": "",
+   "en": "Hm? I've already paid you, haven't I...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:10",
    "jp": "あなた、もしかして[x9]寺田辰弥[/x]さんじゃ？\\n……ラヂオで言っていた。",
-   "en": "",
+   "en": "You wouldn't be [x9]Tatsuya Terada[/x]-san, would you? ...The one from the radio?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:11",
    "jp": "ええっ！　ぼ、ぼくが？",
-   "en": "",
+   "en": "What!? M-Me?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:12",
    "jp": "弁護士をやとって、ラヂオや新聞で\\n大々的に探してくれるなんて、",
-   "en": "",
+   "en": "Hiring a lawyer and searching for you all over the radio and the newspapers...",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:13",
    "jp": "お客さんのご親族は、きっと、\\nたいそう大金持ちなんでしょうね。",
-   "en": "",
+   "en": "Your relatives must be terribly rich, sir!",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:14",
    "jp": "や、あの……ぼ、ぼくは……",
-   "en": "",
+   "en": "N-No, um... I-I'm...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:15",
    "jp": "参ったな。\\n完全に誤解されてしまったぞ。",
-   "en": "",
+   "en": "Oh, dear. She's got entirely the wrong idea.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:16",
    "jp": "好奇心に満ちたこの手のご婦人は\\nやすやすと逃がしてはくれまい。",
-   "en": "",
+   "en": "A lady this full of curiosity won't let me get away easily.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:17",
    "jp": "警察の取り調べ並みにやっかいだ。\\nうーむ……",
-   "en": "",
+   "en": "This is as bad as being questioned by the police. Hmm...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:18",
    "jp": "ここは素直に名乗って[x9]諏訪法律事務所[/x]へ\\n行く用件を伝えよう。",
-   "en": "",
+   "en": "I'd better just give my name and tell her I have business at the [x9]Suwa Law Office[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:19",
    "jp": "質問中は、下画面の重要語を\\n開くことはできないが、",
-   "en": "",
+   "en": "During questioning, you can't open the key phrases on the lower screen,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:20",
    "jp": "その代わり、聞くべきタイミングで\\n重要語が表示される。",
-   "en": "",
+   "en": "but when it's time to ask something, the key phrases will appear by themselves.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:21",
    "jp": "言いたいこと、聞きたいことを\\n的確に判断して、",
-   "en": "",
+   "en": "Judge carefully what you want to say or ask,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:22",
    "jp": "相手にぶつけてやろう。",
-   "en": "",
+   "en": "and then throw it at the other person.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:23",
    "jp": "ぶつけるのは簡単。",
-   "en": "",
+   "en": "Throwing it is easy.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:24",
    "jp": "重要語を上画面にスライドすれば、\\nそれでぶつけられるぞ。",
-   "en": "",
+   "en": "Just slide the key phrase to the upper screen, and off it goes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:25",
    "jp": "ぼ、ぼくは、その……\\nて、寺田辰弥さんをですね。",
-   "en": "",
+   "en": "I-I'm, um... T-Tatsuya Terada-san, you see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:26",
    "jp": "やっぱり！\\n思ったとおりですわ！",
-   "en": "",
+   "en": "I knew it! It's just as I thought!",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:27",
    "jp": "何も、そんなみすぼらしい格好\\nしなくても……",
-   "en": "",
+   "en": "But really, you needn't go about in such shabby clothes...",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:28",
    "jp": "あっ！すみません……\\nそんなつもりじゃ……",
-   "en": "",
+   "en": "Oh! I'm sorry... I didn't mean it like that...",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:29",
    "jp": "ご、誤解ですよ！\\nそうじゃなくて、その……",
-   "en": "",
+   "en": "Y-You've got it all wrong! That's not it, I mean...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:30",
    "jp": "ぼくは寺田辰弥さんを探しに……",
-   "en": "",
+   "en": "I'm searching for Tatsuya Terada-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:31",
    "jp": "そうそう！探してらしたんですよ。\\nご親族の方も、これで一安心ですね。",
-   "en": "",
+   "en": "That's right! They've been searching for you! Your family can rest easy at last.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:32",
    "jp": "それにしても[x9]寺田辰弥[/x]さん……\\nいままでどこで何してらしたんですか？",
-   "en": "",
+   "en": "But [x9]Tatsuya Terada[/x]-san... Where have you been, and what have you been doing all this time?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:33",
    "jp": "確かに諏訪法律事務所へは行きますが\\nぼくは寺田辰弥さんじゃありません。",
-   "en": "",
+   "en": "It's true that I'm going to the Suwa Law Office, but I'm not Tatsuya Terada-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:34",
    "jp": "ぼくは私立探偵の\\n金田一耕助というものです。",
-   "en": "",
+   "en": "My name is Kosuke Kindaichi. I'm a private detective.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:35",
    "jp": "えっ！\\nそうだったんですか！",
-   "en": "",
+   "en": "Oh! Is that so?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:36",
    "jp": "てっきりラヂオで言ってた人だと\\nばっかり……",
-   "en": "",
+   "en": "And here I was, so sure you were the man from the radio...",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:37",
    "jp": "その寺田辰弥さんという方を\\n探す手伝いに来たのです。",
-   "en": "",
+   "en": "I've come to help look for this Tatsuya Terada-san, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:38",
    "jp": "そうでしたか。\\nそれで諏訪法律事務所へ。",
-   "en": "",
+   "en": "So that's it. And that's why you're going to the Suwa Law Office.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:39",
    "jp": "ええ、そうです。依頼人のツテで\\nどうしてもと頼まれましてね。",
-   "en": "",
+   "en": "Yes, exactly. I was asked through a client's connections, and they wouldn't take no for an answer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:40",
    "jp": "あたし、思い込みが強くて……\\nすみませんでした……",
-   "en": "",
+   "en": "I'm always jumping to conclusions... I'm so sorry...",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:42",
    "jp": "あ、あのですね、ぼくが\\n日東ビルへ行くのはですね……",
-   "en": "",
+   "en": "Um, y-you see, the reason I'm going to the Nitto Building is...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:43",
    "jp": "道ならさっき教えたばかりですよ。\\nもうお忘れですか？",
-   "en": "",
+   "en": "But I only just told you the way. Have you forgotten already?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:44",
    "jp": "北長狭通三丁目は元町の方ですから\\nこの道をまっすぐです。",
-   "en": "",
+   "en": "3-chome, Kitanagasa-dori is over toward Motomachi, so it's straight along this street.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:45",
    "jp": "少し歩けばすぐに見つかると思います。",
-   "en": "",
+   "en": "Walk a little way and I'm sure you'll find it.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:46",
    "jp": "しまった……日東ビルについて\\n今さら聞いても意味がない。",
-   "en": "",
+   "en": "Oh, no... There's no point in asking about the Nitto Building now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:47",
    "jp": "家族が心配してらっしゃるんですから\\nこんな所で油を売っていないで",
-   "en": "",
+   "en": "Your family's worried about you, so you shouldn't be dawdling in a place like this.",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:48",
    "jp": "早く元気なお顔を見せてあげた方が\\nいいんじゃありません？",
-   "en": "",
+   "en": "Wouldn't it be better to hurry up and show them you're alive and well?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:49",
    "jp": "完全にぼくを尋ね人の\\n寺田辰弥とカンチガイしている。",
-   "en": "",
+   "en": "She's completely convinced that I'm the missing man, Tatsuya Terada.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:50",
    "jp": "きちんと日東ビルへ行く理由を話して\\n誤解を解かないと……",
-   "en": "",
+   "en": "I have to explain properly why I'm going to the Nitto Building and clear this up...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:51",
    "jp": "やれやれ。とんだ時間を食った。",
-   "en": "",
+   "en": "Good grief. What a waste of time that was.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:52",
    "jp": "さて、この辺りで、ここまでの進行を\\n記録しておこうかな。",
-   "en": "",
+   "en": "Now then, this might be a good place to save my progress so far.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:53",
    "jp": "次に開始したときに\\nここから始められるようにね。",
-   "en": "",
+   "en": "That way, I can pick up where I left off next time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:55",
    "jp": "記録するには、\\n下画面の「保存」をタッチして、",
-   "en": "",
+   "en": "To save, touch \"Save\" on the lower screen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:56",
    "jp": "保存するか確認の文章が出てくるから\\nそこで「はい」をタッチするだけだ。",
-   "en": "",
+   "en": "You'll be asked whether you want to save. Just touch \"Yes\", and that's all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:57",
    "jp": "これで、次始めるときには\\nここから始まるぞ。",
-   "en": "",
+   "en": "Now you can pick up right here next time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:59",
    "jp": "それでは、諏訪法律事務所へ\\n行くとするか。",
-   "en": "",
+   "en": "Well then, off to the Suwa Law Office.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:62",
    "jp": "あ、あの……\\n日東ビルは……",
-   "en": "",
+   "en": "U-Um... The Nitto Building is...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:69",
    "jp": "やっぱり、[x9]寺田辰弥[/x]さんなんですね！\\n思ったとおりですわ！",
-   "en": "",
+   "en": "So you ARE [x9]Tatsuya Terada[/x]-san! It's just as I thought!",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:72",
    "jp": "ご、誤解です。そうじゃなくて……\\nぼくは寺田辰弥さんを探しに……",
-   "en": "",
+   "en": "Y-You've got it wrong. That's not it... I'm searching for Tatsuya Terada-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_01_02:74",
    "jp": "それにしてもいままで\\nどこで何してらしたんですか？",
-   "en": "",
+   "en": "But tell me, where have you been, and what have you been doing all this time?",
    "speaker": "店員",
    "box": "dialog"
   }

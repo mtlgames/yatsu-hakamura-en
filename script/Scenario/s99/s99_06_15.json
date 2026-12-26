@@ -4,91 +4,91 @@
   {
    "id": "s99_06_15:2",
    "jp": "お恥ずかしい話ですが……\\n落武者の埋蔵金を探していたのです。",
-   "en": "",
+   "en": "I am ashamed to say it... I was searching for the fugitive warriors' buried gold.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s99_06_15:3",
    "jp": "え？　埋蔵金？",
-   "en": "",
+   "en": "What? Buried gold?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_15:4",
    "jp": "それは八つ墓村に伝わる、\\n例の三千両の黄金というやつですか？",
-   "en": "",
+   "en": "You mean those 3,000 ryo in gold, the ones in the legend of Eight Graves?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_15:5",
    "jp": "ええ、そうです……",
-   "en": "",
+   "en": "Yes. That is correct...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s99_06_15:6",
    "jp": "それを探すため、\\n夜になると出歩いていたのです……",
-   "en": "",
+   "en": "I have been going out at night to search for it...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s99_06_15:7",
    "jp": "つるはしを持っていたのは\\nそのためですか……",
-   "en": "",
+   "en": "So that's why you were carrying a pickaxe...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_15:8",
    "jp": "それにしても元軍人のあなたが、\\nうさんくさい埋蔵金探しとは……",
-   "en": "",
+   "en": "Even so, a former military man like you, hunting for some dubious buried treasure...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_15:9",
    "jp": "……日本が戦争に負けて、私は\\n生き甲斐をなくしてしまいました。",
-   "en": "",
+   "en": "...When Japan lost the war, I lost my reason for living.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s99_06_15:10",
    "jp": "再起しようにも、元手がありません。",
-   "en": "",
+   "en": "I would make a fresh start, but I have no capital.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s99_06_15:11",
    "jp": "東屋を頼ろうにも、なぜか私は\\n嫌われていて……",
-   "en": "",
+   "en": "I cannot turn to the House of the East. For some reason, I am disliked there...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s99_06_15:12",
    "jp": "このままでは自分の結婚どころか\\n典子を嫁にやることすらできません。",
-   "en": "",
+   "en": "As things stand, I cannot even arrange a marriage for Noriko, let alone take a wife.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s99_06_15:13",
    "jp": "それで伝説の黄金を求めて\\nあちこち掘り返していたと？",
-   "en": "",
+   "en": "And so you've been digging here, there and everywhere for the legendary gold?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_15:14",
    "jp": "あの日もそうして山を歩いていたら、\\n尼寺から[x9]逃げ出す人影[/x]が見えて、",
-   "en": "",
+   "en": "I was walking the hills that night, too, when I saw a [x9]figure running away[/x] from the hermitage.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   }

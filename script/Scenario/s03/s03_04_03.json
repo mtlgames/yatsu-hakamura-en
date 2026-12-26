@@ -4,14 +4,14 @@
   {
    "id": "s03_04_03:2",
    "jp": "むむっ……。",
-   "en": "",
+   "en": "Mmph...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_04_03:3",
    "jp": "……せ、[w30]先生？",
-   "en": "",
+   "en": "...D-[w30]Doctor?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -25,77 +25,77 @@
   {
    "id": "s03_04_03:5",
    "jp": "もう……こと切れてますね……。",
-   "en": "",
+   "en": "He's... already gone, I'm afraid...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_04_03:6",
    "jp": "そんな……！",
-   "en": "",
+   "en": "It can't be...!",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s03_04_03:10",
    "jp": "うそ……[w60]し、[w30]死んじゃったの……？",
-   "en": "",
+   "en": "No...[w60] Is he... [w30]is he dead...?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_04_03:12",
    "jp": "だ、誰だ！　[w60]誰の仕業だ！",
-   "en": "",
+   "en": "Wh-Who was it!? [w60]Who did this!?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s03_04_03:18",
    "jp": "お、[w30]お兄さま、[w60]わたし怖いわ……",
-   "en": "",
+   "en": "O-[w30]Oniisama, [w60]I'm scared...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_04_03:23",
    "jp": "あ、[w30]あ、[w30]新居君。",
-   "en": "",
+   "en": "A-[w30]A-[w30]Arai-kun.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s03_04_03:24",
    "jp": "な、[w60]なんでしょう。",
-   "en": "",
+   "en": "Wh-[w60]What is it?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_04_03:25",
    "jp": "こ、[w30]こ、[w30]これはどうなっとるんじゃ。\\nな、[w30]なんでこんなことに。",
-   "en": "",
+   "en": "Wh-[w30]Wh-[w30]What is the meaning of this? H-[w30]How could such a thing happen?",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s03_04_03:26",
    "jp": "私に聞かれましても……。",
-   "en": "",
+   "en": "I'm afraid I can't tell you that...",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_04_03:27",
    "jp": "…[w30]…[w30]なんてことだ……。",
-   "en": "",
+   "en": "...[w30]...[w30]What a dreadful business...",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s03_04_03:28",
    "jp": "皆さん、落ち着いて。\\n落ち着いて下さい。",
-   "en": "",
+   "en": "Everyone, stay calm. Please, stay calm.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

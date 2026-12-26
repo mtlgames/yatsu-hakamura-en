@@ -4,161 +4,161 @@
   {
    "id": "s05_01_00:0",
    "jp": "いったいどうしたっていうんですか？\\nこんな真夜中に擦り傷だらけで来て。",
-   "en": "",
+   "en": "What on earth happened to you? Coming in at dead of night, covered in scrapes!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:1",
    "jp": "いや、面目ない。",
-   "en": "",
+   "en": "Well, um... How embarrassing.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:2",
    "jp": "消毒して、包帯を巻いときましたけど\\n服も泥だらけですよ。",
-   "en": "",
+   "en": "I've disinfected them and bandaged you up, but your clothes are all muddy too.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:3",
    "jp": "どこで怪我したんですか？",
-   "en": "",
+   "en": "Where did you get hurt?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:4",
    "jp": "いや、ははは……どうやら\\n寝ぼけてしまったようで……",
-   "en": "",
+   "en": "Well, ha ha ha... It seems I was, um, half asleep...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:5",
    "jp": "寝ぼけて、泥だらけで傷だらけに……\\n離れで寝てたんじゃないんですか？",
-   "en": "",
+   "en": "Half asleep, and covered in mud and scratches...? Weren't you in bed in the annex?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:6",
    "jp": "あ、いや、ずっとあそこにいました。\\nつい、えーっと……そう、",
-   "en": "",
+   "en": "Oh, n-no, I was there the whole time. I just, um, let me see... That's it,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:7",
    "jp": "庭に転げ落ちてしまって。",
-   "en": "",
+   "en": "I went and fell out into the garden.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:8",
    "jp": "庭って……雨戸を開けたんですか？\\n戸締まりしておいたはずですよ。",
-   "en": "",
+   "en": "The garden...? You opened the storm shutters? I'm sure I locked up.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:9",
    "jp": "本当に寝ぼけてたんでしょうなあ。",
-   "en": "",
+   "en": "I really must have been half asleep, mustn't I?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:10",
    "jp": "便所へ行くつもりが、まちがえて開けて、\\nすってんころりん、と。",
-   "en": "",
+   "en": "I meant to go to the toilet, opened them by mistake, and head over heels I went.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:11",
    "jp": "まあ、あきれた。",
-   "en": "",
+   "en": "Well, honestly!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:12",
    "jp": "恥ずかしいので、みなさんには\\nご内密にしてください。",
-   "en": "",
+   "en": "It's embarrassing, so please keep it a secret from the others.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:13",
    "jp": "はいはい。わかりましたから、\\n早く寝てくださいな。",
-   "en": "",
+   "en": "Yes, yes, I understand. Now, please hurry up and get to bed.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:14",
    "jp": "いや助かりました。\\nおやすみなさい。",
-   "en": "",
+   "en": "Oh, you're a lifesaver. Good night.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:15",
    "jp": "昭和２Ｘ年７月４日\\n八つ墓村・田治見家",
-   "en": "",
+   "en": "July 4, 194X. Eight Graves, the Tajimi house",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:16",
    "jp": "どこかで声が聞こえる。\\nぼくの名を呼ぶ声が……",
-   "en": "",
+   "en": "I could hear a voice somewhere. A voice calling my name...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:17",
    "jp": "先生！　金田一先生！",
-   "en": "",
+   "en": "Sensei! Kindaichi-sensei!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:18",
    "jp": "先生、起きてください。\\n金田一先生！",
-   "en": "",
+   "en": "Sensei, please wake up. Kindaichi-sensei!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:19",
    "jp": "う、うーん……いったいなんだい、\\nこんな朝っぱらから。",
-   "en": "",
+   "en": "Mm, mmm... What on earth is it, at this hour of the morning?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:22",
    "jp": "先生、たいへんなんですよ。\\n早く起きてください。",
-   "en": "",
+   "en": "Sensei, something terrible's happened! Please, get up, quickly!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:23",
    "jp": "お島さんか、たいへんってのは\\n手にした、その新聞のこと？",
-   "en": "",
+   "en": "Oh, Oshima-san. Something terrible? You mean in that newspaper you're holding?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s05_01_00:25",
    "jp": "新聞を入手した。\\n「　七月四日　山陽日報\\n　八つ墓村、四人目の被害者」",
-   "en": "",
+   "en": "Obtained a newspaper: \"July 4, Sanyo Nippo - Eight Graves: Fourth Victim\"",
    "speaker": "",
    "box": "dialog"
   }

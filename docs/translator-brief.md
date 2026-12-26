@@ -52,7 +52,17 @@ passes and still reads well; if you can't, report it as `UNSURE`.
 - Short exclamations carry the actor: ふむ "Hmm", うわっ "Whoa!", ひいっ "Eek!", ああ "Oh" / "Yes" by context. A bare `……` is `...`.
 
 ## Mistakes from earlier reviews
-- (none yet)
+- Half of a question or list dropped: どこで何して is "where, and doing what". The weapon, the way and the number in a crime are clues.
+- Half-siblings and in-laws: keep who is older and which parent is shared (腹違いの兄姉: older half-brother and half-sister).
+- Titles dropped after a name (諏訪弁護士 -> Suwa-san the lawyer), and さん/くん/さま dropped when the line felt long.
+- Tutorial hints made vague: say exactly what the player should do and with what ("the right person and the right moment").
+- A joke that depends on a misheard or half-finished sentence must still be possible in the English: check the next line's reaction.
+- Literal echoes: "piling up contradictions", "a truly cruel case, that one". Say what a person would say.
+- The unknown killer, kidnapper or letter-writer is never "he" or "his" unless the Japanese says so: "whoever", "the killer", "they". The sex is a late reveal.
+- "The Tajimis" is wrong: "the Tajimi family".
+- 身の上 is "personal history" or "circumstances", not "birth": Tatsuya doesn't know what the secret is about.
+- 井川老人 "old Ikawa-san", 久弥氏 "Hisaya-san": the honorific goes missing most often in narration and lists of victims.
+- A pause in the middle of a sentence split over two entries: no comma between a subject and its verb.
 
 ## Consistency
 Never edit `glossary.md` or anything in `tools/` or `script/`. For a recurring name or term not in the glossary, grep

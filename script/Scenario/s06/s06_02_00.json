@@ -4,35 +4,35 @@
   {
    "id": "s06_02_00:2",
    "jp": "姉さん、姉さん！\\nちょっと待ってください。",
-   "en": "",
+   "en": "Sister, Sister! Please, wait a moment!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:5",
    "jp": "何を怒っているのですか？\\nなぜ一言も口をきいてくれないのです。",
-   "en": "",
+   "en": "What are you angry about? Why won't you say a single word to me?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:6",
    "jp": "わたし……わたし……\\n何も怒っちゃいませんわ。",
-   "en": "",
+   "en": "I... I... I am not angry about anything.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:7",
    "jp": "いいえ、姉さんは怒ってます。\\n悪いところがあったらあやまります。",
-   "en": "",
+   "en": "No, Sister, you are angry. If I've done something wrong, I'll apologize.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:8",
    "jp": "姉さんに冷たくされたら、\\nどうしてよいのかわかりません。",
-   "en": "",
+   "en": "If you turn cold to me, Sister, I don't know what I'm to do.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -46,539 +46,539 @@
   {
    "id": "s06_02_00:10",
    "jp": "姉さんの言うとおりにします。\\nその代わり、機嫌を直してください。",
-   "en": "",
+   "en": "I'll do whatever you say, Sister. Only please, don't be cross with me anymore.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:12",
    "jp": "辰弥さん……",
-   "en": "",
+   "en": "Tatsuya-san...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:13",
    "jp": "あなたに悪いところなんてないわ。\\nわたしが悪かったのよ。",
-   "en": "",
+   "en": "You have done nothing wrong. It was I who was in the wrong.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:14",
    "jp": "辰弥さん、堪忍して。堪忍して。\\nわたしがあなたに冷たくするなんて。",
-   "en": "",
+   "en": "Forgive me, Tatsuya-san. Forgive me. To think that I should be cold to you...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:15",
    "jp": "ううっ……",
-   "en": "",
+   "en": "Ohh... Ohh...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:22",
    "jp": "どうかしましたか？",
-   "en": "",
+   "en": "Is something the matter?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:23",
    "jp": "姉さんが急に泣き出して……",
-   "en": "",
+   "en": "My sister suddenly burst into tears...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:24",
    "jp": "疲れているんじゃありませんか？\\nだから、感情が高ぶりやすくなる。",
-   "en": "",
+   "en": "Perhaps she's tired. It's easy to get upset when you're tired, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:25",
    "jp": "きっとそうですよ。\\n姉さん、もう帰りましょう。",
-   "en": "",
+   "en": "I'm sure that's it. Sister, let's go home now.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:26",
    "jp": "でも、このまま帰るわけには……\\n小梅伯母さんの安否がわかるまでは。",
-   "en": "",
+   "en": "But I cannot go home like this... not until we know whether Aunt Koume is safe.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:27",
    "jp": "では、座って休まれてはどうですか？\\n手頃な場所を探してきましょう。",
-   "en": "",
+   "en": "Then how about sitting down for a rest? I'll go and find a suitable spot.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:28",
    "jp": "金田一さん、おねがいします。",
-   "en": "",
+   "en": "Thank you, Kindaichi-san. Please do.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:31",
    "jp": "……ほんとにわたし、\\n今夜はどうかしているわ。",
-   "en": "",
+   "en": "...Truly, I don't know what is the matter with me tonight.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:32",
    "jp": "なんでもないことに腹が立ったり、\\n急に泣き出したくなったり……",
-   "en": "",
+   "en": "I lose my temper over nothing at all, and all at once I want to cry...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:35",
    "jp": "お姉さま、お気分はいかがですか？",
-   "en": "",
+   "en": "Sister, are you feeling any better?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:36",
    "jp": "ああ、典子さん、ごめんなさいね。\\nあなた、びっくりなすったでしょう。",
-   "en": "",
+   "en": "Oh, Noriko-san, I'm so sorry. I must have startled you.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:37",
    "jp": "いいえ。\\nそれより、あたし、心配だわ。",
-   "en": "",
+   "en": "Oh, no! But I'm worried about you.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:38",
    "jp": "ああっ！",
-   "en": "",
+   "en": "Ahh!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:40",
    "jp": "金田一さん、どうしました？",
-   "en": "",
+   "en": "Kindaichi-san, what is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:41",
    "jp": "あれを見てください。",
-   "en": "",
+   "en": "Look at that!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:46",
    "jp": "天狗の鼻のような岩が……",
-   "en": "",
+   "en": "That rock, it looks just like a tengu's nose...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:47",
    "jp": "さっきの春代さんが持ってきた地図に\\n天狗の鼻という地名がありましたね。",
-   "en": "",
+   "en": "On the map Haruyo-san brought us, there was a place called the Tengu's Nose, wasn't there?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:48",
    "jp": "では、ここが？",
-   "en": "",
+   "en": "Then this is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:51",
    "jp": "地図で確認してみましょう。",
-   "en": "",
+   "en": "Let's check it on the map.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:52",
    "jp": "姉さんから借りてきます。",
-   "en": "",
+   "en": "I'll borrow it from my sister.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:55",
    "jp": "ふむ……\\n地名が三つ書き込んでありますね。",
-   "en": "",
+   "en": "Hmm... There are three place names written on it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:56",
    "jp": "「猿の腰掛」「天狗の鼻」「木霊の辻」",
-   "en": "",
+   "en": "\"Monkey's Seat,\" \"Tengu's Nose\" and \"Crossroads of Echoes.\"",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:57",
    "jp": "あと、地名の横に、\\n歌が書いてありますね。",
-   "en": "",
+   "en": "And beside each name, there's a verse.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:58",
    "jp": "麻の葉の　乱れ乱れて　いくみちの\\n一里塚こそ　[x9]猿の腰掛[/x]",
-   "en": "",
+   "en": "\"Where the paths tangle like hemp leaves, tangle and tangle, your milestone is the [x9]Monkey's Seat[/x].\"",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:59",
    "jp": "あまかける　[x9]天狗の鼻[/x]に　憩いなば\\n木霊の辻に　耳傾けよ",
-   "en": "",
+   "en": "\"If you rest on the [x9]Tengu's Nose[/x] that soars to heaven, lend your ear to the Crossroads of Echoes.\"",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:60",
    "jp": "六道の　鬼と仏の　わかれ路よ\\n[x9]木霊の辻[/x]を　心してゆけ",
-   "en": "",
+   "en": "\"Where the paths of demons and Buddhas part, tread with care the [x9]Crossroads of Echoes[/x].\"",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:61",
    "jp": "これは、どういう意味でしょう？",
-   "en": "",
+   "en": "What does it all mean, I wonder?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:66",
    "jp": "そ、そうですね……",
-   "en": "",
+   "en": "W-Well, let me see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:67",
    "jp": "この先の道を行くには、この歌の意味を\\n読み解く必要があるのだろうか？",
-   "en": "",
+   "en": "Do we have to work out what these verses mean before we can go any farther?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:68",
    "jp": "ただでさえ暗く入り組んだ鍾乳洞……\\n慎重に読み解かなければ……",
-   "en": "",
+   "en": "The limestone cave is dark and tangled enough as it is... We'd better read them with care...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:69",
    "jp": "鎧武者が動いたのは、\\n猿の腰掛でしたよね。",
-   "en": "",
+   "en": "It was at the Monkey's Seat that the armored warrior moved, wasn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:70",
    "jp": "つまり、あそこが歌にある一里塚\\n「猿の腰掛」ということですね。",
-   "en": "",
+   "en": "So that spot is the milestone in the verse, the \"Monkey's Seat.\"",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:71",
    "jp": "そうなりますね。",
-   "en": "",
+   "en": "It would seem so.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:72",
    "jp": "最初の猿の腰掛の歌、",
-   "en": "",
+   "en": "The first verse, the one about the Monkey's Seat...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:73",
    "jp": "麻の葉の　乱れ乱れて　いくみちの\\n一里塚こそ　猿の腰掛",
-   "en": "",
+   "en": "\"Where the paths tangle like hemp leaves, tangle and tangle, your milestone is the Monkey's Seat.\"",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:74",
    "jp": "これは鎧武者のあった猿の腰掛が\\nこの地下迷宮の第一の目印、",
-   "en": "",
+   "en": "So the Monkey's Seat, where the armored warrior was, is the first landmark in this maze,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:75",
    "jp": "ここから千々に乱れた道が続いている、\\nといったところでしょう。",
-   "en": "",
+   "en": "and from there on the paths run off in a hopeless tangle. Something like that, I should think.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:76",
    "jp": "この天狗の鼻のことが書いてある\\n二番目の歌……",
-   "en": "",
+   "en": "The second verse, the one that mentions this Tengu's Nose...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:77",
    "jp": "あまかける　天狗の鼻に　憩いなば\\n木霊の辻に　耳傾けよ",
-   "en": "",
+   "en": "\"If you rest on the Tengu's Nose that soars to heaven, lend your ear to the Crossroads of Echoes.\"",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:78",
    "jp": "この近くに「木霊の辻」という場所が\\nあるんでしょうね。",
-   "en": "",
+   "en": "There must be a place near here called the \"Crossroads of Echoes.\"",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:79",
    "jp": "木霊の辻に耳傾けよ、とは？",
-   "en": "",
+   "en": "But what does it mean, lend your ear to the Crossroads of Echoes?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:80",
    "jp": "ここで耳を澄ましていれば\\nなにか聞こえるのかも知れません。",
-   "en": "",
+   "en": "If we listen carefully here, perhaps we'll hear something.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:82",
    "jp": "……何も聞こえませんね。",
-   "en": "",
+   "en": "...I don't hear anything.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:83",
    "jp": "とすると、別の意味なのか……",
-   "en": "",
+   "en": "Then maybe it means something else...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:84",
    "jp": "三番目の木霊の辻の歌は……",
-   "en": "",
+   "en": "The third verse, about the Crossroads of Echoes...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:85",
    "jp": "六道の　鬼と仏の　わかれ路よ\\n木霊の辻を　心してゆけ",
-   "en": "",
+   "en": "\"Where the paths of demons and Buddhas part, tread with care the Crossroads of Echoes.\"",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:86",
    "jp": "これはさっぱりわかりませんね。",
-   "en": "",
+   "en": "I can't make head or tail of this one.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:87",
    "jp": "どこかに木霊の辻という\\n分かれ道があるんでしょうね。",
-   "en": "",
+   "en": "There must be a fork somewhere that's called the Crossroads of Echoes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:99",
    "jp": "だとすると、別の意味なのか……\\nうーん。",
-   "en": "",
+   "en": "In that case, maybe it means something else... Hmm.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:118",
    "jp": "この木霊の辻というのは、\\n天狗の鼻の歌の中にも出てきました。",
-   "en": "",
+   "en": "This Crossroads of Echoes came up in the verse about the Tengu's Nose, too.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:119",
    "jp": "では、この近くに木霊の辻という\\n分かれ道があるんでしょう。",
-   "en": "",
+   "en": "Then there must be a fork near here that's called the Crossroads of Echoes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:120",
    "jp": "この地図の歌からは、\\nそれ以上はわかりませんね。",
-   "en": "",
+   "en": "That's all we can tell from the verses on this map, I'm afraid.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:121",
    "jp": "結局、どれもわかったような、\\nわからないような……",
-   "en": "",
+   "en": "So in the end, I'm still not quite sure we understand any of them...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:122",
    "jp": "まだ木霊の辻という場所も\\n見つかってませんからね。",
-   "en": "",
+   "en": "Well, we haven't even found the Crossroads of Echoes yet, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:123",
    "jp": "もっと先まで行ってみましょうか？",
-   "en": "",
+   "en": "Shall we go on a little farther?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:124",
    "jp": "しかし、姉さんの具合が心配です。",
-   "en": "",
+   "en": "But I'm worried about my sister.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:127",
    "jp": "わたしは大丈夫です。\\n小梅伯母さまを探しに行きましょう。",
-   "en": "",
+   "en": "I am all right. Let us go and look for Aunt Koume.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:128",
    "jp": "姉さんは心臓が悪いのですから\\n無理は禁物です。",
-   "en": "",
+   "en": "You have a bad heart, Sister. You mustn't overdo it.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:129",
    "jp": "でも、こうしている間にも\\n伯母さまは……",
-   "en": "",
+   "en": "But even while we stand here, my aunt may be...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:130",
    "jp": "春代さんの様子では\\nもう無理はできそうにない。",
-   "en": "",
+   "en": "By the look of her, Haruyo-san can't take much more of this.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:131",
    "jp": "かといって、さらわれた小梅様を\\n放っておくわけには……",
-   "en": "",
+   "en": "All the same, we can't just abandon Koume-sama, when she's been carried off...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:132",
    "jp": "急いで、次の目印の\\n[x9]木霊の辻を探す[/x]べきか、",
-   "en": "",
+   "en": "Should we hurry on and find the [x9]Crossroads of Echoes[/x] in the verse, our next landmark?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:133",
    "jp": "地図の歌にあるように\\nこの天狗の鼻で[x9]耳をすます[/x]か、",
-   "en": "",
+   "en": "Or do as the verse on the map says, and [x9]listen closely[/x], here at the Tengu's Nose?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:134",
    "jp": "さて、どうする？",
-   "en": "",
+   "en": "Now then, which is it to be?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:135",
    "jp": "どうしましょう、金田一さん？",
-   "en": "",
+   "en": "What shall we do, Kindaichi-san?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:136",
    "jp": "鎧武者が動いて小梅様をさらったのが\\n猿の腰掛でしたね。",
-   "en": "",
+   "en": "It was at the Monkey's Seat that the armored warrior moved and carried off Koume-sama, wasn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:137",
    "jp": "ええ、そうですが……\\nそれが？",
-   "en": "",
+   "en": "Yes, it was, but... what about it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:138",
    "jp": "この地図によると\\n猿の腰掛が一里塚なんです。",
-   "en": "",
+   "en": "According to this map, the Monkey's Seat is only the first milestone.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:139",
    "jp": "だとすると、ぼくたちはずいぶんと\\n遠出してしまったことになる。",
-   "en": "",
+   "en": "If that's so, then we've come a very long way from home.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:140",
    "jp": "でも、ここまで来て……",
-   "en": "",
+   "en": "But when we've come this far...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:141",
    "jp": "辰弥さん、この先の木霊の辻は\\n鬼と仏のわかれ路だそうですよ。",
-   "en": "",
+   "en": "Tatsuya-san, the Crossroads of Echoes up ahead is where the paths of demons and Buddhas part, it says.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:142",
    "jp": "調査の手間を考えると、\\nこの人数では……",
-   "en": "",
+   "en": "When I think of the work it would take to search it, with only the few of us...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -592,406 +592,406 @@
   {
    "id": "s06_02_00:144",
    "jp": "いったん戻りましょう。",
-   "en": "",
+   "en": "Let's turn back for now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:145",
    "jp": "警察の手を借りて、\\n調査するのが近道だと思います。",
-   "en": "",
+   "en": "I think the quickest way is to get the police to help us search.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:146",
    "jp": "……わかりました。",
-   "en": "",
+   "en": "...All right.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:150",
    "jp": "急いで次の分かれ道、\\n木霊の辻を探しましょう。",
-   "en": "",
+   "en": "Let's hurry and find the next fork, the Crossroads of Echoes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:151",
    "jp": "しかし……姉さんが……",
-   "en": "",
+   "en": "But... my sister is...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:152",
    "jp": "行きましょう、足手まといにならぬよう\\nついていきますから……",
-   "en": "",
+   "en": "Let us go. I'll keep up with you, and I'll try not to be a burden...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:153",
    "jp": "姉さん、随分と顔色がわるいじゃあ\\nありませんか！",
-   "en": "",
+   "en": "Sister, you look terribly pale!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:154",
    "jp": "わたしは大丈夫です……\\n大丈夫ですよ……",
-   "en": "",
+   "en": "I am all right... Really, I am all right...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:155",
    "jp": "いえ、大丈夫なんかじゃありません。",
-   "en": "",
+   "en": "No, Sister. You are not all right at all.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:156",
    "jp": "春代さん……\\nだいぶ具合が悪そうだ。",
-   "en": "",
+   "en": "Haruyo-san... She does look very ill.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:157",
    "jp": "木霊の辻を探すのは\\n難しそうだな……",
-   "en": "",
+   "en": "Looking for the Crossroads of Echoes is going to be difficult...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:158",
    "jp": "しょうがない……",
-   "en": "",
+   "en": "There's nothing else for it...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:160",
    "jp": "小梅様は磯川警部に連絡して\\nいっしょに探してもらいます。",
-   "en": "",
+   "en": "I'll get word to Inspector Isokawa and have him help us look for Koume-sama.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:161",
    "jp": "そんなことをしたら、伯母さまたちが\\nお父さまを……",
-   "en": "",
+   "en": "But if you do that, what my aunts did with Father will...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:162",
    "jp": "いいえ、辰弥さんだって\\n疑われてしまいますわ。",
-   "en": "",
+   "en": "Oh, but Tatsuya-san would come under suspicion too!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:163",
    "jp": "要蔵さんのことはもう時効でしょう。\\nいまはそれどころじゃありません。",
-   "en": "",
+   "en": "The matter of Yozo-san must be past the statute of limitations. We've more urgent worries now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:164",
    "jp": "辰弥さんの方は……\\nなんとかなります。",
-   "en": "",
+   "en": "And as for Tatsuya-san... well, I'll manage something.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:165",
    "jp": "いまは引き返して、\\n警察に捜索を要請しましょう。",
-   "en": "",
+   "en": "For now, let's turn back and ask the police to start a search.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:166",
    "jp": "……ごめんなさい。\\n私が足手まといなばかりに……",
-   "en": "",
+   "en": "...I'm so sorry. It's all because I am such a burden to you...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:167",
    "jp": "姉さん。気に病む必要は無いですよ。",
-   "en": "",
+   "en": "Sister, please. There's no need to let it trouble you.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:168",
    "jp": "戻りましょう。",
-   "en": "",
+   "en": "Let's go back.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:169",
    "jp": "ありがとう……辰弥さん。",
-   "en": "",
+   "en": "Thank you... Tatsuya-san.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:173",
    "jp": "みなさん、耳をすましてください。\\nなにか聞こえてきませんか？",
-   "en": "",
+   "en": "Everyone, listen closely, please. Can't you hear something?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:174",
    "jp": "金田一さん、いきなりなにを？",
-   "en": "",
+   "en": "Kindaichi-san? What's this all of a sudden?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:175",
    "jp": "あまかける　天狗の鼻に　憩いなば\\n木霊の辻に　耳傾けよ……ですよ。",
-   "en": "",
+   "en": "\"If you rest on the Tengu's Nose that soars to heaven, lend your ear to the Crossroads of Echoes.\" You see?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:176",
    "jp": "いまの春代さんは、はげしく\\n歩き回れる状態じゃありません。",
-   "en": "",
+   "en": "Haruyo-san is in no condition to go tramping about just now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:177",
    "jp": "体を休めながら、周囲の音に\\n気を配ってみてください。",
-   "en": "",
+   "en": "So while you rest, please pay attention to the sounds around us.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:178",
    "jp": "金田一さん、すみません。\\nわたしの体が弱いばっかりに……",
-   "en": "",
+   "en": "Kindaichi-san, I'm so sorry. If only I were not so frail...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:179",
    "jp": "怪我の功名という言葉もあります。\\nなにが幸いするかわかりませんよ。",
-   "en": "",
+   "en": "They do say good can come of a mishap. You never know what may turn out to be a blessing.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:180",
    "jp": "……お心遣い感謝します。",
-   "en": "",
+   "en": "...Thank you. You are very considerate.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:183",
    "jp": "しっ！",
-   "en": "",
+   "en": "Shh!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:184",
    "jp": "ちょっと、あれ、なに？\\nなんの音？",
-   "en": "",
+   "en": "Wait, what is that? What is that sound?",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:185",
    "jp": "姉さん、なにか聞こえますか？",
-   "en": "",
+   "en": "Sister, do you hear something?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:186",
    "jp": "ヒィィィィーーーッ！",
-   "en": "",
+   "en": "Eeeeeeeek!",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:190",
    "jp": "ヒーーーッ！",
-   "en": "",
+   "en": "Eeeeeek!",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:191",
    "jp": "ヒーッ！",
-   "en": "",
+   "en": "Eeek!",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:192",
    "jp": "ーーッ！",
-   "en": "",
+   "en": "...eeek!",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:193",
    "jp": "いまのは……",
-   "en": "",
+   "en": "That was...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:194",
    "jp": "この奥からです、見に行きましょう。",
-   "en": "",
+   "en": "It came from further in. Let's go and see!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:196",
    "jp": "こんなときになんですか？",
-   "en": "",
+   "en": "What is it, at a time like this?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:199",
    "jp": "ええ、それがなんでしょう。",
-   "en": "",
+   "en": "Yes, but what about it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:204",
    "jp": "心していかねばなりません。",
-   "en": "",
+   "en": "We must tread with care.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:205",
    "jp": "まさか、鎧武者が動いて……",
-   "en": "",
+   "en": "Don't tell me the armored warrior is moving about...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:206",
    "jp": "そんなはずはありません。",
-   "en": "",
+   "en": "That can't be.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:207",
    "jp": "ねえ、耳をすまして……",
-   "en": "",
+   "en": "Please, listen closely...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:215",
    "jp": "木霊の辻を探しましょう！",
-   "en": "",
+   "en": "Let's look for the Crossroads of Echoes!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:216",
    "jp": "でも、姉さんが……",
-   "en": "",
+   "en": "But my sister...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:217",
    "jp": "二人とも静かにして。",
-   "en": "",
+   "en": "Please be quiet, both of you.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:218",
    "jp": "木霊の辻はこの近くです。\\nいますぐ探したいところですが……",
-   "en": "",
+   "en": "The Crossroads of Echoes is close by. I'd like to look for it right away, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:219",
    "jp": "わたしは一人で戻ります。\\n金田一さんたちは小梅様を。",
-   "en": "",
+   "en": "I shall go back alone. Kindaichi-san, please go on with the others and find Koume-sama.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:220",
    "jp": "無理ですよ、姉さん、\\nその体じゃ、家に帰る前に……",
-   "en": "",
+   "en": "You can't, Sister. In your condition, before you even reached the house, you'd...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:221",
    "jp": "春代さん、あなたまで倒れたら\\n辰弥さんはどうなるのです。",
-   "en": "",
+   "en": "Haruyo-san, if you collapse too, what will become of Tatsuya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:222",
    "jp": "小梅様は必ず探し出しますから\\nここは帰りましょう。",
-   "en": "",
+   "en": "We shall find Koume-sama, I am sure of it. For now, let us go home.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:223",
    "jp": "[x9]英泉さんが洞窟に[/x]いるとは……",
-   "en": "",
+   "en": "To think we'd find [x9]Eisen-san in the cave[/x]...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:224",
    "jp": "英泉さん、すごい形相でしたね。\\nまったく動けませんでした。",
-   "en": "",
+   "en": "What a dreadful look Eisen-san had on his face. I couldn't move a muscle.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:225",
    "jp": "それにしても、どうしてここに？\\n英泉さんが犯人なのでしょうか？",
-   "en": "",
+   "en": "But what was he doing here? Could Eisen-san be the culprit?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:226",
    "jp": "あとで磯川警部にいって、\\n問いただしてもらいましょう。",
-   "en": "",
+   "en": "I'll tell Inspector Isokawa later and have him question the man.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_00:227",
    "jp": "いまはそれより、小梅様を\\n探す方が先決です。",
-   "en": "",
+   "en": "Right now, finding Koume-sama comes first.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

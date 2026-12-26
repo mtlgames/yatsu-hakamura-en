@@ -4,182 +4,182 @@
   {
    "id": "s06_04_30:2",
    "jp": "数時間後",
-   "en": "",
+   "en": "Several hours later",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:5",
    "jp": "これはどうもご足労いただきまして……",
-   "en": "",
+   "en": "Thank you so much for coming all this way...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:6",
    "jp": "いえ……",
-   "en": "",
+   "en": "Not at all...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:7",
    "jp": "さっそく見ていただきたいものが\\nあるんですが……",
-   "en": "",
+   "en": "There's something I'd like you to look at right away, if you would...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:10",
    "jp": "これは！",
-   "en": "",
+   "en": "Oh! This is...!",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:11",
    "jp": "ご主人が失踪されたときになくなった\\n鳥打帽にまちがいありませんか？",
-   "en": "",
+   "en": "Is this without a doubt the flat cap that went missing when your husband disappeared?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:12",
    "jp": "まちがいありません。\\nこれをどこで……？",
-   "en": "",
+   "en": "Without a doubt. Where did you find it...?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:13",
    "jp": "鍾乳洞で殺された小梅様のそばの\\n崖下に落ちていました。",
-   "en": "",
+   "en": "At the foot of a cliff in the limestone cave, near Koume-sama, who was murdered there.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:14",
    "jp": "ああ……そんな……\\nそれじゃあ……",
-   "en": "",
+   "en": "Oh... Oh, no... Then that means...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:15",
    "jp": "帽子の中に、こんなメモも\\n残されていました。",
-   "en": "",
+   "en": "And this note had been left inside the cap.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:18",
    "jp": "ご主人の字だと思われますか？",
-   "en": "",
+   "en": "Do you think this is your husband's handwriting?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:20",
    "jp": "……こういうクセのある字でした。\\nああ、そんな……",
-   "en": "",
+   "en": "...His hand did have these same quirks. Oh, it can't be...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:21",
    "jp": "やっぱり、主人が犯人なのですか？",
-   "en": "",
+   "en": "Then is my husband the culprit after all?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:22",
    "jp": "さて、どう答えたものか……",
-   "en": "",
+   "en": "Now then, how should I answer that...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:23",
    "jp": "久野夫人から、なにか重要な証言が\\n聞きだせればよいが。",
-   "en": "",
+   "en": "If only I could get Mrs. Kuno to tell me something useful...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:24",
    "jp": "たしかにすべての証拠は\\n久野先生の犯行を示しています。",
-   "en": "",
+   "en": "It's true that all the evidence points to Dr. Kuno having done it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:25",
    "jp": "ポケット日記、筆跡、鳥打帽、\\nアリバイもなく、毒薬も入手できます。",
-   "en": "",
+   "en": "The pocket diary, the handwriting, the flat cap. He has no alibi, and he could get hold of poison.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:26",
    "jp": "ああ……では、主人が……",
-   "en": "",
+   "en": "Oh... Then it really was my husband...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:27",
    "jp": "ただ、動機がありません。\\nなぜこんなことをするのか？",
-   "en": "",
+   "en": "Only, there's no motive. Why would he do such a thing?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:28",
    "jp": "呪われているんです、きっと。",
-   "en": "",
+   "en": "He's cursed, I'm sure of it.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:29",
    "jp": "あなたまで濃茶の尼のようなことを\\n言わないでください。",
-   "en": "",
+   "en": "Please, ma'am, don't you start talking like the Koicha nun as well.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:30",
    "jp": "でも、そうとしか考えられないじゃ\\nありませんか。",
-   "en": "",
+   "en": "But what else is one to think, I ask you?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:31",
    "jp": "[x9]要蔵さんと同じ[/x]ように、どこか\\nおかしいんです、うちの主人は。",
-   "en": "",
+   "en": "He's [x9]the same as Yozo-san[/x]. There's something wrong with him, with that husband of mine.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:32",
    "jp": "奥さん、ご主人をそんな風に\\n言うのは……",
-   "en": "",
+   "en": "Ma'am, you really shouldn't talk about your husband like that...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:33",
    "jp": "だって、人殺しの小説を読んで\\n楽しんでいるのですよ。",
-   "en": "",
+   "en": "Well, he reads novels about murder, if you please, and enjoys them.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:34",
    "jp": "私がいくらやめてと頼んでも聞かず、\\n離れで探偵小説ばかり読んで……",
-   "en": "",
+   "en": "I've begged and begged him to stop, but he won't listen. Always in the annex with his detective novels...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
@@ -193,455 +193,455 @@
   {
    "id": "s06_04_30:38",
    "jp": "そういえば、一度だけ\\n見たことがありました。",
-   "en": "",
+   "en": "Come to think of it, there was one time that I saw him.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:39",
    "jp": "見た？　なにをです？",
-   "en": "",
+   "en": "Saw him? Doing what?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:40",
    "jp": "離れで主人がニヤニヤ笑いながら\\nポケット日記をつけているのを。",
-   "en": "",
+   "en": "My husband was in the annex, writing in his pocket diary with a great smirk on his face.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:41",
    "jp": "もしかしたら、あのとき……",
-   "en": "",
+   "en": "Perhaps that was when he...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:42",
    "jp": "[x9]探偵小説の影響[/x]というわけですか。",
-   "en": "",
+   "en": "So you put it down to the influence of [x9]detective novels[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:43",
    "jp": "ええ……。",
-   "en": "",
+   "en": "Yes, I do...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:44",
    "jp": "確かに今現在、最も怪しいのは\\n久野先生である事は事実。",
-   "en": "",
+   "en": "There's no denying that Dr. Kuno is our prime suspect at present.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:45",
    "jp": "洪禅さんが死んだ時も医者とは\\n思えないほど動揺していた。",
-   "en": "",
+   "en": "When Kozen-san died, too, he was more shaken than you'd ever expect of a doctor.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:46",
    "jp": "しかも、あのメモは久野先生のものだと\\n断定して良さそうだ。",
-   "en": "",
+   "en": "What's more, it seems safe to conclude that the note is Dr. Kuno's.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:47",
    "jp": "動機は分からないが、全ての証拠は\\n[x9]久野先生が犯人[/x]であると示している。",
-   "en": "",
+   "en": "I don't know the motive, but all the evidence says that [x9]Dr. Kuno did it[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:48",
    "jp": "さて、どこから話しはじめたものか……",
-   "en": "",
+   "en": "Now then, where should I begin...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:50",
    "jp": "要蔵さんと同じということは……\\n血に飢えた殺人鬼ということですか？",
-   "en": "",
+   "en": "The same as Yozo-san, you say... You mean a murderous fiend, thirsting for blood?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:51",
    "jp": "ええ。きっと八つ墓明神に\\n呪われたんです、主人は。",
-   "en": "",
+   "en": "Yes. My husband has been cursed by the gods of the Eight Graves, I'm sure of it.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:52",
    "jp": "医者たる者が\\n無差別に人を殺すだなんて……",
-   "en": "",
+   "en": "A doctor, of all people, killing anyone and everyone...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:53",
    "jp": "要蔵さんや田治見のご先祖と同じで\\n呪われてしまったんですよ、きっと。",
-   "en": "",
+   "en": "He's been cursed, just like Yozo-san and that ancestor of the Tajimi family. He must have been.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:54",
    "jp": "ですが、先祖の名主や要蔵さんとは\\n手口があまりにもちがいすぎます。",
-   "en": "",
+   "en": "But the methods are far too different from those of Yozo-san, or the headman, his ancestor.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:55",
    "jp": "計画性が高く、\\n暴力性に乏しい。",
-   "en": "",
+   "en": "There's a great deal of planning here, and very little violence.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:56",
    "jp": "ぼくは祟りや呪いなんかではないと\\nそう、思っていますがね。",
-   "en": "",
+   "en": "Speaking for myself, I don't believe it's a curse or a haunting at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:57",
    "jp": "そうでしょうか……",
-   "en": "",
+   "en": "Do you really think so...?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:58",
    "jp": "私にはとてもそうは思えませんけど。",
-   "en": "",
+   "en": "Well, I can't bring myself to see it that way.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:59",
    "jp": "探偵小説の影響を受けて\\n実際に殺人を犯してしまったと？",
-   "en": "",
+   "en": "You mean that detective novels influenced him, and he went and committed murder in real life?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:60",
    "jp": "だって、変わった殺し方や\\n次々、人が死ぬのを楽しむんでしょ。",
-   "en": "",
+   "en": "Well, isn't that what they enjoy? Strange ways of killing, and people dying one after another?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:61",
    "jp": "それを読んで実際に\\nやってみたくなったんだわ。",
-   "en": "",
+   "en": "He read all that, and then he wanted to try it for himself.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:62",
    "jp": "あの本棚の中に、同じやり方が\\n載っている本があるんじゃないかしら。",
-   "en": "",
+   "en": "I wouldn't be surprised if there's a book on those shelves with the very same method in it.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:63",
    "jp": "ぼくも仕事柄、探偵小説は\\nたくさん読んでいますがね。",
-   "en": "",
+   "en": "In my line of work, I've read a good many detective novels myself, you know.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:64",
    "jp": "似たものはあっても、これは\\n本邦初、いや世界でも珍しい、",
-   "en": "",
+   "en": "There are some that come close, but this is a first for Japan. No, even in the whole world,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:65",
    "jp": "[x9]奇抜な発想[/x]だと思いますよ。",
-   "en": "",
+   "en": "I'd call it a rare and [x9]novel idea[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:66",
    "jp": "奇抜な発想を得たご主人は\\nどうしたと思います？",
-   "en": "",
+   "en": "And once he'd hit on this novel idea, what do you think your husband did?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:67",
    "jp": "……それをやってしまったから、",
-   "en": "",
+   "en": "...He went and did it, of course.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:68",
    "jp": "こんなたいへんなことに\\nなってるんじゃないですか。",
-   "en": "",
+   "en": "Isn't that why we're in this dreadful mess?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:69",
    "jp": "私はもう村のみなさんに\\nどう顔向けしたらよいか……",
-   "en": "",
+   "en": "How I'm ever to look the people of this village in the face again, I don't know...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:70",
    "jp": "いえ、奥さん。\\nご主人が実行に移す前です。",
-   "en": "",
+   "en": "No, ma'am. I mean before he'd put it into practice.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:71",
    "jp": "ポケット日記に名前を書いて……\\nたしかにあれは主人の筆致でした。",
-   "en": "",
+   "en": "He wrote those names in his pocket diary... It certainly was my husband's hand.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:72",
    "jp": "そうです。春の双生児杉の落雷に\\nヒントを得たご主人は、",
-   "en": "",
+   "en": "That's right. When lightning struck the Twin Cedars this spring, it gave your husband an idea,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:73",
    "jp": "いつも使っているポケット日記に\\nその発想を書き留めておいたんです。",
-   "en": "",
+   "en": "and he jotted that idea down in the pocket diary he always used.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:74",
    "jp": "八つ墓村伝説をからめた\\n殺人事件を考えていたんでしょうね。",
-   "en": "",
+   "en": "I imagine he was thinking up a murder case woven around the legend of Eight Graves.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:75",
    "jp": "それを濃茶の尼に盗まれたから\\n青くなって当然です。",
-   "en": "",
+   "en": "Then the Koicha nun stole it from him. No wonder he turned pale.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:76",
    "jp": "あるいは、それさえも\\n狂言かもしれません。",
-   "en": "",
+   "en": "Or perhaps even that was all an act.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:78",
    "jp": "いずれにせよ、村をあげて\\n鍾乳洞の探索を行いますから",
-   "en": "",
+   "en": "In any case, the whole village is going to turn out and search the limestone cave,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:79",
    "jp": "ご主人は見つかると思います。",
-   "en": "",
+   "en": "so I believe your husband will be found.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:80",
    "jp": "洞窟にある鎧武者について\\nなにかご存知ですか？",
-   "en": "",
+   "en": "Do you know anything about the armored warrior in the cave?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:81",
    "jp": "はっ？　鎧武者？\\nなんのことです？",
-   "en": "",
+   "en": "Pardon? An armored warrior? What are you talking about?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:82",
    "jp": "何か主人と関係あるのですか？",
-   "en": "",
+   "en": "Does it have something to do with my husband?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:84",
    "jp": "木霊の辻を探していたときに\\n英泉さんを見かけましてね……",
-   "en": "",
+   "en": "We were looking for the Crossroads of Echoes when we caught sight of Eisen-san, you see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:85",
    "jp": "英泉さんが、なぜあんなところに\\nいたんだと思います？",
-   "en": "",
+   "en": "Why do you think Eisen-san would be in a place like that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:86",
    "jp": "そのお話は\\n主人と関係があるのですか？",
-   "en": "",
+   "en": "Does that story have anything to do with my husband?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:87",
    "jp": "……いえ、まだわかりません。",
-   "en": "",
+   "en": "...Well, I don't know yet.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:88",
    "jp": "洞窟の中で耳をすましたら、\\n何が聞こえると思いますか？",
-   "en": "",
+   "en": "If you were to listen closely inside the cave, what do you suppose you'd hear?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:89",
    "jp": "何のお話ですか？",
-   "en": "",
+   "en": "What is this about, if I may ask?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:90",
    "jp": "木霊の辻という場所がありましてね。\\n不思議なことに音が反響するのです。",
-   "en": "",
+   "en": "There's a place called the Crossroads of Echoes, you see, where sounds echo in the strangest way.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:91",
    "jp": "……はあ、それが主人と\\nどんな関係が？",
-   "en": "",
+   "en": "...I see. And what has that to do with my husband?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:92",
    "jp": "いや、少々、興味深い\\n体験だったもので、つい……",
-   "en": "",
+   "en": "Well, it was a rather fascinating experience, so I got carried away...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:93",
    "jp": "……脱線しないでください。",
-   "en": "",
+   "en": "...Kindly keep to the subject.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:95",
    "jp": "ああ、すみません。\\nそれで……",
-   "en": "",
+   "en": "Oh, I'm sorry. Now then...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:101",
    "jp": "これは慎太郎さんの鳥打帽だと\\nいう人もあるんですが……",
-   "en": "",
+   "en": "There's also someone who says that this is Shintaro-san's flat cap...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:104",
    "jp": "いえ、主人のです。\\n……まちがいありません。",
-   "en": "",
+   "en": "No, it's my husband's. ...There's no doubt about it.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:105",
    "jp": "濃茶の尼が殺された晩、\\nご主人の様子はどうでした？",
-   "en": "",
+   "en": "How did your husband seem on the night the Koicha nun was killed?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:106",
    "jp": "前にもお話したとおり、\\n気分が悪いと、早々に部屋に……",
-   "en": "",
+   "en": "As I told you before, he said he felt unwell, and went off early to his room...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:107",
    "jp": "確かに奥さんのおっしゃるとおり\\n久野先生が犯人である可能性も……",
-   "en": "",
+   "en": "It's certainly possible, ma'am, as you say, that Dr. Kuno is the culprit...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:108",
    "jp": "や、やはり、そうなのですか！",
-   "en": "",
+   "en": "Th-Then it's true after all!",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:109",
    "jp": "い、いえ、まだ可能性の話で\\n[x9]久野先生が犯人[/x]だと決まった訳では……",
-   "en": "",
+   "en": "N-No, it's still only a possibility. It isn't settled that [x9]Dr. Kuno did it[/x]...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:110",
    "jp": "いえ、絶対に主人が犯人なのです！\\nあの人は狂ってしまったんですよ！",
-   "en": "",
+   "en": "No, my husband is the culprit, he must be! The man has gone mad, I tell you!",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:111",
    "jp": "いかん、動機のはっきりしない段階では\\nまだ言うべきではなかったか……",
-   "en": "",
+   "en": "Oh, dear. With the motive still unclear, perhaps it was too soon to say that...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:112",
    "jp": "ぼくは、あくまで[x9]久野先生が犯人[/x]という\\n可能性も捨てきれないと……",
-   "en": "",
+   "en": "All I'm saying is that I can't rule out the possibility that [x9]Dr. Kuno did it[/x]...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:113",
    "jp": "いえ、きっとそうなのです。\\nあの人の中に流れる血がさせたのです。",
-   "en": "",
+   "en": "No, I'm certain of it. The blood that runs in him made him do it.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
@@ -655,259 +655,259 @@
   {
    "id": "s06_04_30:116",
    "jp": "要蔵さんと手口がちがうと\\nおっしゃいましたけど……",
-   "en": "",
+   "en": "You did say his methods were different from Yozo-san's...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:117",
    "jp": "まったく同じことを\\n主人も考えたかも知れませんわ。",
-   "en": "",
+   "en": "But my husband may well have been thinking the very same thing.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:118",
    "jp": "探偵小説の知識が、異常な殺人性向を\\n歪め、隠している、と？",
-   "en": "",
+   "en": "You mean his knowledge of detective novels has twisted an abnormal urge to kill, and hidden it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:119",
    "jp": "ええ、そうです。\\nそうに違いありません。",
-   "en": "",
+   "en": "Yes, exactly. It can't be anything else.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:125",
    "jp": "ポケット日記に名前を書いて……\\nそのときに要蔵さんのように、",
-   "en": "",
+   "en": "He wrote those names in his pocket diary... and then, just like Yozo-san,",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:126",
    "jp": "きっと、血が騒いで\\n止まらなくなってしまったんです。",
-   "en": "",
+   "en": "I'm sure his blood was up, and he could no longer stop himself.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:127",
    "jp": "確かに奥さんのいう事にも\\n一理ある様な気がしてきたが……",
-   "en": "",
+   "en": "I must say, I'm beginning to feel she has a point...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:128",
    "jp": "[x9]奥さんの思い込み[/x]に影響されすぎて\\n冷静さを失っているだけかもしれない。",
-   "en": "",
+   "en": "But perhaps I've let [x9]his wife's delusion[/x] sway me too much, and I'm just not thinking calmly.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:129",
    "jp": "さて、どう結論づけたものか……",
-   "en": "",
+   "en": "Now then, what am I to conclude...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:130",
    "jp": "……やはり久野先生が\\n犯人なのかもしれません。",
-   "en": "",
+   "en": "...Perhaps Dr. Kuno is the culprit after all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:131",
    "jp": "やっぱり、そうなんですね！",
-   "en": "",
+   "en": "Then I was right!",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:132",
    "jp": "奥さんのいうとおり、殺人への偏執的な\\n興味がそうさせた……",
-   "en": "",
+   "en": "It's as you say, ma'am. A morbid fascination with murder drove him to it...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:133",
    "jp": "なによりも証拠がそれを\\n物語っています。",
-   "en": "",
+   "en": "And the evidence says so more plainly than anything.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:134",
    "jp": "残念ながら、そうとしか……",
-   "en": "",
+   "en": "I'm sorry to say it, but there's no other...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:136",
    "jp": "……久野先生の犯行という線は\\nそもそも、あり得なくはない。",
-   "en": "",
+   "en": "...It was always possible that Dr. Kuno did it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:137",
    "jp": "もしかしたら……",
-   "en": "",
+   "en": "It could be that...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:138",
    "jp": "単純な無差別殺人で\\nあってほしくないという、",
-   "en": "",
+   "en": "I simply didn't want this to be a case of random, senseless murder,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:139",
    "jp": "ぼく自身の願望が、事件を歪めて\\n見せていたのかも知れない……",
-   "en": "",
+   "en": "and that wish of mine may have clouded my judgment all along...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:140",
    "jp": "ご主人の事は、やはり奥さんの思い込み\\nだとしか言い様がありませんよ。",
-   "en": "",
+   "en": "As for your husband, ma'am, I'm afraid I can only call it a delusion on your part.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:141",
    "jp": "そ、そうでしょうか……",
-   "en": "",
+   "en": "D-Do you really think so...?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:142",
    "jp": "やはり、その様な事で殺人を犯すなど\\nあり得ない事です。",
-   "en": "",
+   "en": "I do. Nobody would commit murder over a thing like that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:145",
    "jp": "そうすれば、ご主人の口から\\n真実が語られるのではないでしょうか。",
-   "en": "",
+   "en": "Then we may well hear the truth from your husband's own lips.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:146",
    "jp": "それなら、いいのですが……",
-   "en": "",
+   "en": "I only hope you're right...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:155",
    "jp": "小梅様がさらわれたとき、\\n英泉さんが洞窟にいたんです。",
-   "en": "",
+   "en": "When Koume-sama was carried off, Eisen-san was in the cave.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:156",
    "jp": "それが主人と何か関係があるのですか？",
-   "en": "",
+   "en": "Does that have something to do with my husband?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:157",
    "jp": "まだわかりません。",
-   "en": "",
+   "en": "I don't know yet.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:170",
    "jp": "いえ、主人のです……",
-   "en": "",
+   "en": "No, it's my husband's...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:171",
    "jp": "これをどこで……？",
-   "en": "",
+   "en": "Where did you find this...?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:173",
    "jp": "えっ！？",
-   "en": "",
+   "en": "What!?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:175",
    "jp": "主人が……ああ……",
-   "en": "",
+   "en": "My husband... Oh, no...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:182",
    "jp": "いくら親戚だからって、久野先生が\\n[x9]要蔵さんと同じ[/x]なわけありませんよ。",
-   "en": "",
+   "en": "They may be relatives, but there's no way Dr. Kuno is the [x9]same as Yozo-san[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:183",
    "jp": "でも、そういう風に思うしか\\nないじゃないですか。",
-   "en": "",
+   "en": "But what else am I supposed to think?",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:184",
    "jp": "夫人は、夫が要蔵と同じ\\n異常者だと思いこむことで、",
-   "en": "",
+   "en": "By convincing herself that her husband is a madman like Yozo,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:185",
    "jp": "自分の夫が殺人犯だったという\\n事実から逃げようとしている。",
-   "en": "",
+   "en": "she's trying to run from the fact that the man she married is a murderer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:186",
    "jp": "容疑者の妻しては、\\nやむをえない真理だが……",
-   "en": "",
+   "en": "For the wife of a suspect, that's only human nature...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:187",
    "jp": "探偵であるぼくが、安易に\\nそれに流されてはならない。",
-   "en": "",
+   "en": "But I'm a detective. I can't let myself be swept along so easily.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_30:188",
    "jp": "いまはもっと別の可能性を\\n探るべきじゃないだろうか？",
-   "en": "",
+   "en": "Shouldn't I be looking into some other possibility by now?",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

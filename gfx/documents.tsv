@@ -1,0 +1,106 @@
+file	image	clear	text	box	font	size	ink	opts
+Event_4/Event_4_04_0	0	24,17,190,38=close:9;26,55,194,35=close:9;30,90,200,40=close:9;42,130,194,49=close:9						
+Event_4/Event_4_04_0	0		Twin\nCedars	22,24,44,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0		Koume's\nCedar	68,24,80,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0		Kotake's\nCedar	150,24,80,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0	164,31,52,1=#900808;164,44,52,1=#900808						
+Event_4/Event_4_04_0	0		Cattle\nTraders	27,53,44,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0		Ushimatsu\nIkawa	73,53,80,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0		Kichizo\nKataoka	155,53,80,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0	87,60,52,1=#900808;87,73,52,1=#900808						
+Event_4/Event_4_04_0	0		Rich\nMen	32,82,44,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0		Hisaya Tajimi\nHouse of the East	78,82,80,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0		Sokichi Nomura\nHouse of the West	160,82,80,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0	92,89,52,1=#900808;92,102,52,1=#900808						
+Event_4/Event_4_04_0	0		Priests	37,111,44,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0		Choei of\nMaroo-ji	83,111,80,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0		Kozen of\nRenko-ji	165,111,80,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0	179,118,52,1=#900808;179,131,52,1=#900808						
+Event_4/Event_4_04_0	0		Nuns	42,140,44,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0		Myoren of\nKoicha	88,140,80,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0		Baiko of\nUbagaichi	170,140,80,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0	184,147,52,1=#900808;184,160,52,1=#900808						
+Event_4/Event_4_27_0	0	100,46,44,34=close:9:40;100,80,52,58=close:9:40						
+Event_4/Event_4_27_0	0		Twin\nCedars	89,53,54,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_27_0	0		Koume's\nCedar	96,83,54,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_27_0	0		Kotake's\nCedar	102,113,54,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_28_0	0	98,46,54,92=close:9:40						
+Event_4/Event_4_28_0	0		Cattle\nTraders	89,53,54,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_28_0	0		Ushimatsu\nIkawa	96,83,54,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_28_0	0		Kichizo\nKataoka	102,113,54,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_29_0	0	100,46,54,104=close:9:40						
+Event_4/Event_4_29_0	0		Rich Men	86,47,54,13	hand	12	#101010	aa gap=0
+Event_4/Event_4_29_0	0		East:\nHisaya\nTajimi	93,64,54,39	hand	12	#101010	aa gap=0
+Event_4/Event_4_29_0	0		West:\nSokichi\nNomura	102,107,54,39	hand	12	#101010	aa gap=0
+Event_4/Event_4_30_0	0	100,48,46,86=close:9:40						
+Event_4/Event_4_30_0	0		Priests	89,60,54,13	hand	12	#101010	aa gap=0
+Event_4/Event_4_30_0	0		Choei of\nMaroo-ji	94,77,54,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_30_0	0		Kozen of\nRenko-ji	101,107,54,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_31_0	0	104,56,46,84=close:9:40						
+Event_4/Event_4_31_0	0		Nuns	96,60,54,13	hand	12	#101010	aa gap=0
+Event_4/Event_4_31_0	0		Myoren of\nKoicha	101,77,54,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_31_0	0		Baiko of\nUbagaichi	108,107,54,26	hand	12	#101010	aa gap=0
+Event_8/Event_8_14_0	0	100,54,50,80=close:9:40						
+Event_8/Event_8_14_0	0		Twins	92,73,54,13	hand	12	#101010	aa gap=0
+Event_8/Event_8_14_0	0		Kotake	96,90,54,13	hand	12	#101010	aa gap=0
+Event_8/Event_8_14_0	0		Koume	99,107,54,13	hand	12	#101010	aa gap=0
+Event_8/Event_8_15_0	0	100,50,58,90=close:9:40						
+Event_8/Event_8_15_0	0		Doctors	96,60,54,13	hand	12	#101010	aa gap=0
+Event_8/Event_8_15_0	0		Tsunemi\nKuno	101,77,54,26	hand	12	#101010	aa gap=0
+Event_8/Event_8_15_0	0		Shuhei\nArai	108,107,54,26	hand	12	#101010	aa gap=0
+Event_8/Event_8_18_0	0	100,48,46,90=close:9:40						
+Event_8/Event_8_18_0	0		Priests	89,60,54,13	hand	12	#101010	aa gap=0
+Event_8/Event_8_18_0	0		Choei of\nMaroo-ji	94,77,54,26	hand	12	#101010	aa gap=0
+Event_8/Event_8_18_0	0		Kozen of\nRenko-ji	101,107,54,26	hand	12	#101010	aa gap=0
+Cut_1/Cut_1_30_13	0	100,9,60,78=close:9						
+Cut_1/Cut_1_30_13	0		Twins	98,14,50,13	hand	12	#101010	aa gap=0
+Cut_1/Cut_1_30_13	0		Kotake	104,36,50,13	hand	12	#101010	aa gap=0
+Cut_1/Cut_1_30_13	0		Koume	112,58,50,13	hand	12	#101010	aa gap=0
+Cut_1/Cut_1_30_13	0	110,43,38,1=#900808						
+Cut_1/Cut_1_30_16	0	90,9,86,78=close:9						
+Cut_1/Cut_1_30_16	0		Doctors	122,12,48,13	hand	12	#101010	aa gap=0
+Cut_1/Cut_1_30_16	0		Tsunemi\nKuno	114,31,48,24	hand	12	#101010	aa gap=0
+Cut_1/Cut_1_30_16	0		Shuhei\nArai	100,59,48,24	hand	12	#101010	aa gap=0
+Cut_1/Cut_1_30_16	0	118,38,40,1=#900808;126,50,24,1=#900808						
+Cut_1/Cut_1_30_17	0	28,8,222,79=close:9						
+Cut_1/Cut_1_30_17	0		Twin Cedars	32,11,50,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0		Koume's Cedar	84,11,72,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0		Kotake's Cedar	158,11,72,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0	162,18,64,1=#900808						
+Cut_1/Cut_1_30_17	0		Cattle Traders	34,26,50,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0		Ushimatsu Ikawa	86,26,72,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0		Kichizo Kataoka	160,26,72,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0	90,33,64,1=#900808						
+Cut_1/Cut_1_30_17	0		Rich Men	36,41,50,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0		East: Hisaya Tajimi	88,41,72,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0		West: Sokichi Nomura	162,41,72,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0	92,48,64,1=#900808						
+Cut_1/Cut_1_30_17	0		Priests	38,56,50,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0		Choei of Maroo-ji	90,56,72,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0		Kozen of Renko-ji	164,56,72,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0	168,63,64,1=#900808						
+Cut_1/Cut_1_30_17	0		Nuns	40,71,50,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0		Myoren of Koicha	92,71,72,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0		Baiko of Ubagaichi	166,71,72,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0	170,78,64,1=#900808						
+Event_1/Event_1_11_0	0	30,17,212,162=close:9						
+Event_1/Event_1_11_0	0		You must not come back	38,24,128,16	hand	12	#000000	aa left glow=#b0b0b0
+Event_1/Event_1_11_0	0		to Eight Graves. If you come	34,38,150,16	hand	12	#000000	aa left glow=#b0b0b0
+Event_1/Event_1_11_0	0		back, no good will come of it.	34,52,162,16	hand	12	#000000	aa left glow=#b0b0b0
+Event_1/Event_1_11_0	0		The gods of the Eight Graves	42,66,162,16	hand	12	#000000	aa left glow=#b0b0b0
+Event_1/Event_1_11_0	0		are angry. If you come back,	50,80,158,16	hand	12	#000000	aa left glow=#b0b0b0
+Event_1/Event_1_11_0	0		oh, blood! Blood! Blood!	64,94,148,16	hand	12	#000000	aa left glow=#b0b0b0
+Event_1/Event_1_11_0	0		The great horror of 26	84,108,134,16	hand	12	#000000	aa left glow=#b0b0b0
+Event_1/Event_1_11_0	0		years ago will come to pass	86,122,148,16	hand	12	#000000	aa left glow=#b0b0b0
+Event_1/Event_1_11_0	0		again, and Eight Graves	88,136,148,16	hand	12	#000000	aa left glow=#b0b0b0
+Event_1/Event_1_11_0	0		will become a sea of blood.	90,150,146,16	hand	12	#000000	aa left glow=#b0b0b0
+Cut_1/Cut_1_30_05	0	30,9,206,78=close:9						
+Cut_1/Cut_1_30_05	0		You must not come back	38,9,128,13	hand	12	#000000	aa left
+Cut_1/Cut_1_30_05	0		to Eight Graves. If you come	34,22,150,13	hand	12	#000000	aa left
+Cut_1/Cut_1_30_05	0		back, no good will come of it.	34,35,162,13	hand	12	#000000	aa left
+Cut_1/Cut_1_30_05	0		The gods of the Eight Graves	42,48,162,13	hand	12	#000000	aa left
+Cut_1/Cut_1_30_05	0		are angry. If you come back,	50,61,158,13	hand	12	#000000	aa left
+Cut_1/Cut_1_30_05	0		oh, blood! Blood! Blood!	64,74,148,13	hand	12	#000000	aa left
+Cut_1/Cut_1_30_10	0	80,9,112,79=close:9						
+Cut_1/Cut_1_30_10	0		I am going into\nhiding for a while,\nbut I am absolutely\ninnocent, so please\ndo not worry...	82,12,100,72	hand	12	#101010	aa gap=0
+Cut_1/Cut_1_30_23	0	6,8,140,24=#000000	Eight Graves: Unsolved	6,7,140,26	serif	15	#f8f8f8	aa outline=#c00000:1

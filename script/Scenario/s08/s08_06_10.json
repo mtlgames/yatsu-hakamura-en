@@ -4,91 +4,91 @@
   {
    "id": "s08_06_10:3",
    "jp": "金田一さん、辰弥くんを洞窟から\\n助け出してくれたそうですね。",
-   "en": "",
+   "en": "Kindaichi-san, I hear you rescued Tatsuya-kun from the cave.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:4",
    "jp": "ええ、まあ。",
-   "en": "",
+   "en": "Yes, well, more or less.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:5",
    "jp": "辰弥くんに代わって\\n礼を言わせてもらいます。",
-   "en": "",
+   "en": "Allow me to thank you on Tatsuya-kun's behalf.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:6",
    "jp": "いや、なに……その間、慎太郎さんは\\n春代さんのお弔いを？",
-   "en": "",
+   "en": "Oh, it was nothing... And in the meantime, you were seeing to Haruyo-san's funeral, Shintaro-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:7",
    "jp": "はい。辰弥くんがいつ戻るか\\nわからなかったもので。",
-   "en": "",
+   "en": "Yes. There was no knowing when Tatsuya-kun would be back.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:8",
    "jp": "小竹様ひとりでは大変だろうと、\\nお手伝いさせていただきました。",
-   "en": "",
+   "en": "It would have been hard on Kotake-sama alone. So I lent a hand.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:9",
    "jp": "それで……犯人の方は\\n見つかりましたか？",
-   "en": "",
+   "en": "And... the killer? Have you found him?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:10",
    "jp": "このままではまたいつか辰弥くんは\\n村人から吊し上げられます。",
-   "en": "",
+   "en": "As things stand, the villagers will go after Tatsuya-kun again sooner or later.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:11",
    "jp": "辰弥くんを助けてください。",
-   "en": "",
+   "en": "Please help Tatsuya-kun.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:12",
    "jp": "もちろん、そのつもりですが……",
-   "en": "",
+   "en": "Of course, I mean to, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:13",
    "jp": "私に手伝えることがあれば、\\nなんでも協力します。",
-   "en": "",
+   "en": "If I can be of any help, I will do whatever you need.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:14",
    "jp": "では、正直に答えてください。",
-   "en": "",
+   "en": "Then please answer me honestly.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:15",
    "jp": "濃茶の尼が殺された晩、\\nあなたはどこにいましたか？",
-   "en": "",
+   "en": "Where were you on the night the Koicha nun was murdered?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -102,147 +102,147 @@
   {
    "id": "s08_06_10:18",
    "jp": "そ、それは……",
-   "en": "",
+   "en": "Th-That is...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:19",
    "jp": "慎太郎さんの顔に汗が噴き出した。\\nかすかに震えているように見える。",
-   "en": "",
+   "en": "Sweat broke out on Shintaro-san's face. He seemed to be trembling slightly.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:20",
    "jp": "あの晩、濃茶の尼寺の方向から\\n歩いてくる慎太郎さんを、",
-   "en": "",
+   "en": "That night, Shintaro-san came walking from the direction of the Koicha nun's hermitage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:21",
    "jp": "ぼくは今でも鮮明に覚えている。",
-   "en": "",
+   "en": "I still remember it vividly.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:22",
    "jp": "やはり、慎太郎さんは\\nなにか重大な秘密を隠している。",
-   "en": "",
+   "en": "Just as I thought, Shintaro-san is hiding some grave secret.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:23",
    "jp": "なぜ、そんなことを聞くのです。\\n金田一さんは私を疑っているのですか。",
-   "en": "",
+   "en": "Why do you ask me that? Do you suspect me, Kindaichi-san?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:24",
    "jp": "この事件、一見したところ\\n無差別の動機無き殺人に見えますが、",
-   "en": "",
+   "en": "At first glance, these look like random murders without a motive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:25",
    "jp": "それにしちゃあ、東屋の人間ばかりが\\n狙われすぎているのですよ。",
-   "en": "",
+   "en": "Yet rather too many people from the House of the East have been singled out, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:26",
    "jp": "おまけにいま、最も疑われているのは\\n辰弥さんです。",
-   "en": "",
+   "en": "On top of that, the one under the most suspicion now is Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:27",
    "jp": "そして、すっかり元気を無くした\\n小竹様も亡くなられた場合、",
-   "en": "",
+   "en": "And if Kotake-sama, who has quite lost her spirit, were to pass away as well,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:28",
    "jp": "田治見家の莫大な財産は\\nだれが相続することになるのか。",
-   "en": "",
+   "en": "who would inherit the vast fortune of the Tajimi family?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:29",
    "jp": "辰弥さんが神戸からやってこなければ、\\nあなたが継いだはずの遺産です。",
-   "en": "",
+   "en": "If Tatsuya-san hadn't come from Kobe, that estate would have been yours.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:30",
    "jp": "そんなものに興味など無い。\\n私にだって意地がある。",
-   "en": "",
+   "en": "I have no interest in such things. Even I have my pride.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:31",
    "jp": "では、なぜいつまでも、\\nこの村にいるのです？",
-   "en": "",
+   "en": "Then why have you stayed in this village all this time?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:32",
    "jp": "それは……軍人としての職を失い、\\n典子を養うためにやむなく……",
-   "en": "",
+   "en": "Because... I lost my post in the army. I had Noriko to support. There was no choice...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:33",
    "jp": "典子さんのためですか。",
-   "en": "",
+   "en": "For Noriko-san's sake, you say?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:34",
    "jp": "そういえば……\\n慎太郎さんと典子さんの母親は、",
-   "en": "",
+   "en": "That reminds me, Shintaro-san... I understand your mother was expecting Noriko-san when it happened.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:35",
    "jp": "事件のショックで典子さんを早産し、\\nそしてすぐに亡くなったそうですね。",
-   "en": "",
+   "en": "The shock brought on Noriko-san's birth too early, and your mother died soon afterward, I hear.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:36",
    "jp": "ええ……なにが言いたいのですか？",
-   "en": "",
+   "en": "Yes... What are you trying to say?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:37",
    "jp": "本家にうとまれ、\\n母は事件のショックで結果的に死亡……",
-   "en": "",
+   "en": "Shunned by the main family, your mother dead in the end from the shock of that day...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:38",
    "jp": "田治見家を恨む理由に\\nことかきませんね。",
-   "en": "",
+   "en": "You have no shortage of reasons to hate the Tajimi family.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -256,630 +256,630 @@
   {
    "id": "s08_06_10:40",
    "jp": "辰弥さんに届いた警告状、\\n見せしめのように殺された井川老人、",
-   "en": "",
+   "en": "The warning letter to Tatsuya-san. Old Ikawa-san, killed as if to set an example.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:41",
    "jp": "続いて、久弥さんが殺されたときに\\n気づくべきでしたが、",
-   "en": "",
+   "en": "Then Hisaya-san was murdered. I should have realized it at that point,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:42",
    "jp": "濃茶の尼の祟りの予言と、\\n洪禅さん、梅幸尼と殺されたことで",
-   "en": "",
+   "en": "but with the Koicha nun prophesying a curse, and Kozen-san and Sister Baiko killed,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:43",
    "jp": "ぼくはすっかり惑わされました。",
-   "en": "",
+   "en": "I was led completely astray.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:44",
    "jp": "だが、予定外の濃茶の尼を殺したとき、\\n犯人は初めて手抜かりをおかします。",
-   "en": "",
+   "en": "But in killing the Koicha nun, which wasn't planned, the killer slipped up for the first time.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:45",
    "jp": "手抜かりもなにも、\\n私はやっていない。",
-   "en": "",
+   "en": "What slip? I didn't do it.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:46",
    "jp": "では、濃茶の尼が亡くなった晩、\\nどこでなにをしていました？",
-   "en": "",
+   "en": "Then where were you on the night the Koicha nun died, and what were you doing?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:47",
    "jp": "それは……",
-   "en": "",
+   "en": "Because...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:48",
    "jp": "慎太郎さん。実はあの晩、\\nぼくはあなたを見かけているんですよ。",
-   "en": "",
+   "en": "Shintaro-san. The fact is, I saw you that night.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:50",
    "jp": "あなた……\\n濃茶の尼寺から歩いてきましたよね？",
-   "en": "",
+   "en": "You... You came walking from the Koicha nun's hermitage, didn't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:51",
    "jp": "顔も尋常じゃないほど、\\n強張っていました。",
-   "en": "",
+   "en": "And your face was quite unnaturally rigid.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:52",
    "jp": "私じゃない……私じゃ……",
-   "en": "",
+   "en": "Not me... It was not...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:53",
    "jp": "慎太郎さん。あなたはあの晩、\\n辰弥さんに目撃されているんですよ。",
-   "en": "",
+   "en": "Shintaro-san. Tatsuya-san saw you that night.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:55",
    "jp": "濃茶の尼寺の方から歩いてきたと、\\nそう証言しています。",
-   "en": "",
+   "en": "He's told us that you came walking from the direction of the Koicha nun's hermitage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:58",
    "jp": "その後、犯人は動機を悟られないのを\\nいいことに、小梅様、久野先生を殺し、",
-   "en": "",
+   "en": "After that, with the motive still safely hidden, the killer murdered Koume-sama and Dr. Kuno,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:59",
    "jp": "裏では、警察に投書したり、\\n役所に告発状を貼ったりして、",
-   "en": "",
+   "en": "secretly sent an anonymous letter to the police, posted an accusation at the village office,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:60",
    "jp": "辰弥さんを追い込み、そして、ついに\\n春代さんまでもその手にかけた。",
-   "en": "",
+   "en": "and drove Tatsuya-san into a corner. And then, at last, murdered even Haruyo-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:61",
    "jp": "こう考えると、すべての手がかりは\\n一人の人物を指し示しています。",
-   "en": "",
+   "en": "Seen that way, every clue points to one person.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:62",
    "jp": "慎太郎さん、犯人はあなたです。",
-   "en": "",
+   "en": "Shintaro-san, you're the killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:65",
    "jp": "ちがう！　私じゃない！\\n私がそんなことするものか！",
-   "en": "",
+   "en": "No! It was not me! I would never do such a thing!",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:66",
    "jp": "たしかに証拠はありません。\\nありませんが……",
-   "en": "",
+   "en": "It's true that I have no proof. None, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:67",
    "jp": "状況からみて、あなた以外、\\n犯人だと思えないのです。",
-   "en": "",
+   "en": "given the circumstances, I can't think of anyone but you as the killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:68",
    "jp": "慎太郎さん、お願いします。\\n正直にすべてを話してください。",
-   "en": "",
+   "en": "Shintaro-san, I beg you. Please be honest and tell me everything.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:70",
    "jp": "ぼくがこの事件を推理した結果、\\n[x9]他に容疑者はいない[/x]のです。",
-   "en": "",
+   "en": "I've reasoned this case through, and there are [x9]no other suspects[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:71",
    "jp": "……私はなにも……",
-   "en": "",
+   "en": "...I did nothing...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:72",
    "jp": "まぁ話はじっくり聞きましょう。",
-   "en": "",
+   "en": "Well, let's take our time and hear what you have to say.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:73",
    "jp": "犯人は左の小指を怪我している\\nという証言もあるのですが……",
-   "en": "",
+   "en": "There is testimony that the killer has a hurt left pinky, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:74",
    "jp": "でしたら私は違いますね。\\n怪我などしていないですから。",
-   "en": "",
+   "en": "Then it is not me. I have no injuries.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:75",
    "jp": "……ただこれはあくまで\\n辰弥さんひとりの証言なので、",
-   "en": "",
+   "en": "...But that's only the testimony of one person, Tatsuya-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:76",
    "jp": "信憑性は低いのですよ。",
-   "en": "",
+   "en": "so it isn't very reliable, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:77",
    "jp": "犯人は美也子さんかとも\\n思ったのですが……",
-   "en": "",
+   "en": "I did wonder if the killer might be Miyako-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:78",
    "jp": "み、美也子ですか？\\nなぜです？",
-   "en": "",
+   "en": "M-Miyako? Why?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:79",
    "jp": "……まぁそういう証言があった\\nということです。",
-   "en": "",
+   "en": "...Well, let's just say there was testimony to that effect.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:80",
    "jp": "ですが、ぼくはその証言が\\n当てにならないと判断し、",
-   "en": "",
+   "en": "But I decided that the testimony couldn't be trusted,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:81",
    "jp": "今ここに来ているんですよ。",
-   "en": "",
+   "en": "and that's why I'm here now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:83",
    "jp": "博労の吉蔵について\\nどう思われますか？",
-   "en": "",
+   "en": "What do you think of Kichizo, the cattle trader?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:84",
    "jp": "ちょっと考えれば\\nわかることですが、",
-   "en": "",
+   "en": "Anyone would see it, if he gave it a little thought.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:85",
    "jp": "辰弥くんが春代さんや久弥さん、\\n小梅様、丑松さんを殺す理由がない。",
-   "en": "",
+   "en": "Tatsuya-kun has no reason to kill Haruyo-san, Hisaya-san, Koume-sama or Ushimatsu-san.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:86",
    "jp": "……逆恨みなんでしょうね。\\n恐ろしいものです。",
-   "en": "",
+   "en": "...A misplaced grudge, I suppose. A frightening thing.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:87",
    "jp": "西屋の野村荘吉さんについては\\nどうお考えでしょう？",
-   "en": "",
+   "en": "What do you think of Sokichi Nomura-san, of the House of the West?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:88",
    "jp": "西屋のご主人まで\\n疑っているのですか？",
-   "en": "",
+   "en": "You suspect even the master of the House of the West?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:89",
    "jp": "私もくわしくは存じ上げませんが\\nあの方が人を殺したり、",
-   "en": "",
+   "en": "I do not know him well myself. But I cannot see him killing anyone,",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:90",
    "jp": "裏で人を操って、辰弥さんを\\n襲撃させるとは思えません。",
-   "en": "",
+   "en": "or secretly putting someone up to attacking Tatsuya-san.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:91",
    "jp": "長英さんに英泉さんですが……",
-   "en": "",
+   "en": "Now, Choei-san and Eisen-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:92",
    "jp": "お二人とも人格者です。\\n長英さんは言うに及ばず、",
-   "en": "",
+   "en": "Both are men of fine character. That goes without saying for Choei-san,",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:93",
    "jp": "英泉さんも住持様を助けて、\\nいろいろと骨を折っておられる。",
-   "en": "",
+   "en": "and Eisen-san works very hard to assist his head priest.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:94",
    "jp": "出自がわかりませんので、\\n村で悪く言う者もいたが、",
-   "en": "",
+   "en": "Nobody knows where he comes from, so there were some in the village who spoke ill of him.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:95",
    "jp": "相当な苦労をされてきた方と\\nお見受けしています。",
-   "en": "",
+   "en": "To my eye, he is a man who has been through a great deal of hardship.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:96",
    "jp": "なるほど。",
-   "en": "",
+   "en": "I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:97",
    "jp": "新居医師はどうですかね？",
-   "en": "",
+   "en": "What about Dr. Arai?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:98",
    "jp": "さあ……わかりません。",
-   "en": "",
+   "en": "Well... I could not say.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:99",
    "jp": "もともと体が頑健にできているので、\\n医者にはめったにかかりませんから。",
-   "en": "",
+   "en": "I have always had a strong constitution. I seldom see a doctor.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:100",
    "jp": "それに、私は東屋の親戚ですから、\\n行くとしても久野おじの診療所です。",
-   "en": "",
+   "en": "Besides, I am kin to the House of the East. If I went anywhere, it would be Uncle Kuno's clinic.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:101",
    "jp": "それも子供の頃の話ですがね。",
-   "en": "",
+   "en": "And that was when I was a child.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:102",
    "jp": "ここ数年は、風邪ひとつ引きませんよ。",
-   "en": "",
+   "en": "I have not had so much as a cold in years.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:103",
    "jp": "[x9]森美也子[/x]さんについて\\nうかがいたいのですが……",
-   "en": "",
+   "en": "I'd like to ask you about [x9]Miyako Mori[/x]-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:105",
    "jp": "美也子とは……\\n古くからの知り合いです。",
-   "en": "",
+   "en": "Miyako and I... have known each other a long time.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:106",
    "jp": "それだけですか？",
-   "en": "",
+   "en": "Is that all?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:107",
    "jp": "戦時中に親密なおつきあいだったとか\\n結婚のうわさがあったとか……",
-   "en": "",
+   "en": "I heard you were very close during the war, and that there was even talk of marriage...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:108",
    "jp": "終戦で……\\nすべてが変わってしまいましたから。",
-   "en": "",
+   "en": "When the war ended... everything changed.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:109",
    "jp": "いまはお互い立場がちがいます。",
-   "en": "",
+   "en": "Our positions are different now.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:110",
    "jp": "美也子さんはダイヤを買い占めて\\n資産を築いたようですね。",
-   "en": "",
+   "en": "I understand Miyako-san bought up diamonds and built a fortune.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:111",
    "jp": "あなたが東屋を相続できれば\\n釣り合いが取れる……",
-   "en": "",
+   "en": "If you could inherit the House of the East, you'd be a match for her...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:112",
    "jp": "何が言いたいのですか。",
-   "en": "",
+   "en": "What are you trying to say?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:113",
    "jp": "ぼくは事実を述べているまでです。",
-   "en": "",
+   "en": "I'm only stating the facts.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:115",
    "jp": "困りましたね。\\nあなたの他に容疑者はいません。",
-   "en": "",
+   "en": "This is awkward. There are no other suspects besides you.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:116",
    "jp": "もう一度、考え直さなくては……",
-   "en": "",
+   "en": "I'll have to think it all through again...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:117",
    "jp": "それでは。",
-   "en": "",
+   "en": "I'll be off, then.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:119",
    "jp": "金田一さん、待ってください。",
-   "en": "",
+   "en": "Kindaichi-san. Wait, please.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:121",
    "jp": "なんでしょう？",
-   "en": "",
+   "en": "What is it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:122",
    "jp": "すべて……お話しします。",
-   "en": "",
+   "en": "I will tell you... everything.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:123",
    "jp": "それでは、あなたがやっぱり\\n犯人だったのですね？",
-   "en": "",
+   "en": "Then you were the killer after all?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:124",
    "jp": "…………はい。",
-   "en": "",
+   "en": "......Yes.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:125",
    "jp": "慎太郎さん、もしもあなたが\\nすべてを告白してくれないのなら、",
-   "en": "",
+   "en": "Shintaro-san, if you won't confess everything to me,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:126",
    "jp": "ぼくは次に疑わしい人物を\\n犯人と見なさなくてはなりません。",
-   "en": "",
+   "en": "then I'll have to regard the next most suspicious person as the killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:127",
    "jp": "次に疑わしい人物。\\n誰ですか、それは？",
-   "en": "",
+   "en": "The next most suspicious person. Who is that?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:128",
    "jp": "美也子さんです。",
-   "en": "",
+   "en": "Miyako-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:129",
    "jp": "美也子が？",
-   "en": "",
+   "en": "Miyako?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:130",
    "jp": "美也子が私のために、\\n数多くの人を殺したというのですか？",
-   "en": "",
+   "en": "You're saying Miyako killed all those people for my sake?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:131",
    "jp": "そんな、まさか……",
-   "en": "",
+   "en": "No. That can't be...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:132",
    "jp": "実を言うと、ぼくも半信半疑なのです。",
-   "en": "",
+   "en": "To tell the truth, I'm only half convinced of it myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:133",
    "jp": "つまらない意地と誇りにこだわる\\n男のために、",
-   "en": "",
+   "en": "That for a man who clings to his petty pride and stubbornness,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:134",
    "jp": "彼女のような聡明な女性が\\n殺人事件を犯すとは……",
-   "en": "",
+   "en": "a woman as intelligent as she is would commit murder...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:135",
    "jp": "ぼくにはまだ信じられないのです。",
-   "en": "",
+   "en": "I still can't believe it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:137",
    "jp": "……ですがね、慎太郎さん。",
-   "en": "",
+   "en": "...But you see, Shintaro-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:138",
    "jp": "ぼくはひとつだけ……\\n怖れていることがあるんです。",
-   "en": "",
+   "en": "there's just one thing... that I'm afraid of.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:139",
    "jp": "ぼくが考えたように、美也子さんが\\nまだあなたを思っていたのなら……",
-   "en": "",
+   "en": "If Miyako-san still has feelings for you, as I think she does...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:140",
    "jp": "すべての罪をかぶって\\n自白してしまうような気がするのです。",
-   "en": "",
+   "en": "I have a feeling she'd take all the blame and confess.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:141",
    "jp": "美也子……",
-   "en": "",
+   "en": "Miyako...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_06_10:152",
    "jp": "……ただこれはあくまで\\n辰弥さんのうわ言なので、",
-   "en": "",
+   "en": "...But that's only something Tatsuya-san said in his delirium,",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

@@ -4,35 +4,35 @@
   {
    "id": "s99_03_03:2",
    "jp": "お島さん、お島さん。",
-   "en": "",
+   "en": "Oshima-san! Oshima-san!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_03_03:3",
    "jp": "はい、なんでしょう？",
-   "en": "",
+   "en": "Yes, sir, what is it?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s99_03_03:4",
    "jp": "どうしてお坊さんが\\n二人もいるのですか？",
-   "en": "",
+   "en": "Why are there two priests?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_03_03:7",
    "jp": "田治見家の代々の宗旨は禅宗で\\n菩提寺は村の、",
-   "en": "",
+   "en": "The Tajimi family has followed Zen for generations. Their family temple is the one here in the village,",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s99_03_03:8",
    "jp": "[x9]蓮光寺[/x]（れんこうじ）でした。",
-   "en": "",
+   "en": "[x9]Renko-ji[/x].",
    "speaker": "お島",
    "box": "dialog"
   }

@@ -4,56 +4,56 @@
   {
    "id": "s99_01_13:3",
    "jp": "どうです、金田一先生？",
-   "en": "",
+   "en": "Well, Kindaichi-sensei?",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s99_01_13:4",
    "jp": "どうなんです。お祖父さんの容体は？",
-   "en": "",
+   "en": "How is he? How's my grandfather?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_01_13:5",
    "jp": "残念ながら、もう……亡くなってます。",
-   "en": "",
+   "en": "I'm sorry to say that he's... already dead.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_13:6",
    "jp": "そんな！",
-   "en": "",
+   "en": "No!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_01_13:7",
    "jp": "持病の発作かなにかかね？",
-   "en": "",
+   "en": "Was it an attack of his old illness, or something like that?",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s99_01_13:8",
    "jp": "いや、この様子では……",
-   "en": "",
+   "en": "No, from the look of him...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_13:9",
    "jp": "警察の嘱託医が解剖してみないと\\nハッキリとはいえませんが、",
-   "en": "",
+   "en": "We can't be sure until the police surgeon performs an autopsy, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_13:10",
    "jp": "激烈な毒による[x9]中毒死[/x]……",
-   "en": "",
+   "en": "...[x9]death by poison[/x], and a very potent one at that...",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

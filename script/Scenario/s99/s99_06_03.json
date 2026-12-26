@@ -4,63 +4,63 @@
   {
    "id": "s99_06_03:0",
    "jp": "天狗の鼻のような岩が……",
-   "en": "",
+   "en": "That rock, it looks just like a tengu's nose...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_03:1",
    "jp": "さっきの春代さんが持ってきた地図に\\n天狗の鼻という地名がありましたね。",
-   "en": "",
+   "en": "On the map Haruyo-san brought us, there was a place called the Tengu's Nose, wasn't there?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_03:2",
    "jp": "では、ここが？",
-   "en": "",
+   "en": "Then this is it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_06_03:5",
    "jp": "地図で確認してみましょう。",
-   "en": "",
+   "en": "Let's check it on the map.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_03:6",
    "jp": "姉さんから借りてきます。",
-   "en": "",
+   "en": "I'll borrow it from my sister.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_06_03:9",
    "jp": "ふむ……\\n地名が三つ書き込んでありますね。",
-   "en": "",
+   "en": "Hmm... There are three place names written on it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_03:10",
    "jp": "「猿の腰掛」「天狗の鼻」「木霊の辻」",
-   "en": "",
+   "en": "\"Monkey's Seat,\" \"Tengu's Nose\" and \"Crossroads of Echoes.\"",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_03:11",
    "jp": "あと、地名の横に、\\n歌が書いてありますね。",
-   "en": "",
+   "en": "And beside each name, there's a verse.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_03:12",
    "jp": "麻の葉の　乱れ乱れて　いくみちの\\n一里塚こそ　[x9]猿の腰掛[/x]",
-   "en": "",
+   "en": "\"Where the paths tangle like hemp leaves, tangle and tangle, your milestone is the [x9]Monkey's Seat[/x].\"",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

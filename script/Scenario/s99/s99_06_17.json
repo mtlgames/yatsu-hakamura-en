@@ -4,28 +4,28 @@
   {
    "id": "s99_06_17:3",
    "jp": "要蔵さんと同じように、どこか\\nおかしいんです、うちの主人は。",
-   "en": "",
+   "en": "I'm afraid there's something wrong with my husband, just as there was with Yozo-san.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_06_17:4",
    "jp": "奥さん、ご主人をそんな風に\\n言うのは……",
-   "en": "",
+   "en": "Ma'am, you really shouldn't talk about your husband like that...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_17:5",
    "jp": "だって、人殺しの小説を読んで\\n楽しんでいるのですよ。",
-   "en": "",
+   "en": "Well, he reads novels about murder, if you please, and enjoys them.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_06_17:6",
    "jp": "私がいくらやめてと頼んでも聞かず、\\n離れで探偵小説ばかり読んで……",
-   "en": "",
+   "en": "I've begged and begged him to stop, but he won't listen. Always in the annex with his detective novels...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
@@ -39,35 +39,35 @@
   {
    "id": "s99_06_17:10",
    "jp": "そういえば、一度だけ\\n見たことがありました。",
-   "en": "",
+   "en": "Come to think of it, there was one time that I saw him.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_06_17:11",
    "jp": "見た？　なにをです？",
-   "en": "",
+   "en": "Saw him? Doing what?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_06_17:12",
    "jp": "離れで主人がニヤニヤ笑いながら\\nポケット日記をつけているのを。",
-   "en": "",
+   "en": "My husband was in the annex, writing in his pocket diary with a great smirk on his face.",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_06_17:13",
    "jp": "もしかしたら、あのとき……",
-   "en": "",
+   "en": "Perhaps that was when he...",
    "speaker": "久野の妻",
    "box": "dialog"
   },
   {
    "id": "s99_06_17:14",
    "jp": "[x9]探偵小説の影響[/x]というわけですか。",
-   "en": "",
+   "en": "So you put it down to the influence of [x9]detective novels[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

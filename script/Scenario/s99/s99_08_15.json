@@ -4,70 +4,70 @@
   {
    "id": "s99_08_15:2",
    "jp": "村で対立する二人のうち、一人を\\n殺していく狂信的殺人に見せかけ、",
-   "en": "",
+   "en": "It would look like the work of a fanatic, killing one of each pair of rivals in the village.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:3",
    "jp": "新居医師を殺して目的を果たし、\\nなおかつ自分は怪しまれないという",
-   "en": "",
+   "en": "He'd achieve his aim by killing Dr. Arai, and yet no one would suspect him.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:4",
    "jp": "完璧な殺人計画書です。",
-   "en": "",
+   "en": "It was the plan for a perfect murder.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:5",
    "jp": "それが盗癖のある\\n濃茶の尼に盗まれた。",
-   "en": "",
+   "en": "And it was stolen by the Koicha nun, who had a habit of thieving.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:6",
    "jp": "でしたら、やっぱり久野先生が\\n犯人なんじゃありませんか？",
-   "en": "",
+   "en": "In that case, wouldn't the killer be Dr. Kuno after all?",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:7",
    "jp": "ははははは、あの先生に\\nそんな度胸はありませんよ。",
-   "en": "",
+   "en": "Ha ha ha ha! That doctor hasn't got the nerve.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:8",
    "jp": "空想、妄想のたぐいです。",
-   "en": "",
+   "en": "It was all fancy and daydreams.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:9",
    "jp": "そうやって、仕事を奪われた自分の\\n不甲斐なさを慰めていたんでしょう。",
-   "en": "",
+   "en": "I suppose it helped him feel less of a failure for losing his patients to Dr. Arai.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:10",
    "jp": "久野先生のミスは、その空想を\\nポケット日記につい書きつけ、",
-   "en": "",
+   "en": "Dr. Kuno's mistake was to jot that fantasy down in his pocket diary,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:11",
    "jp": "あまつさえ、それを盗まれたことに\\nあります。",
-   "en": "",
+   "en": "and, on top of that, to let it be stolen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -81,63 +81,63 @@
   {
    "id": "s99_08_15:13",
    "jp": "カバンごと盗んだ濃茶の尼は、\\nおそらく捨ててしまったか、",
-   "en": "",
+   "en": "The Koicha nun stole it, bag and all. Then she probably threw it away,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:14",
    "jp": "庵室に放り出しておいたのでしょう。",
-   "en": "",
+   "en": "or left it lying about in her hermitage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:15",
    "jp": "それが真犯人の目に止まった。",
-   "en": "",
+   "en": "And there it caught the real killer's eye.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:16",
    "jp": "まあ、おそろしい。",
-   "en": "",
+   "en": "My, how frightful.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:17",
    "jp": "久野先生の字だと気づいた真犯人は\\n久野先生の性格や趣向から、",
-   "en": "",
+   "en": "The real killer recognized Dr. Kuno's handwriting and, knowing his character and his tastes,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:18",
    "jp": "いまいったことを\\nすべて把握したんでしょう。",
-   "en": "",
+   "en": "must have grasped everything I've just told you.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:19",
    "jp": "さらに、その殺人リストの中に、自分が\\n殺したい人が含まれているのに気づく。",
-   "en": "",
+   "en": "What's more, the killer noticed that this murder list included the very people they wanted dead.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:20",
    "jp": "東屋の人たちです。",
-   "en": "",
+   "en": "The people of the House of the East.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_08_15:21",
    "jp": "犯人の目的は\\n[x9]東屋の全滅[/x]にあったのですよ。",
-   "en": "",
+   "en": "The killer's aim, you see, was to [x9]wipe out the House of the East[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

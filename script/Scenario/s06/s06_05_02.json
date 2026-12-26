@@ -4,140 +4,140 @@
   {
    "id": "s06_05_02:9",
    "jp": "鬼火の淵は渡ることができましたが、\\n問題はここから先です。",
-   "en": "",
+   "en": "We've managed to get across the Will-o'-the-Wisp Pool, but the hard part starts here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:12",
    "jp": "いったい、いくつの枝分かれした\\n洞窟があるやら……",
-   "en": "",
+   "en": "There's no telling how many caves branch off from here...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:13",
    "jp": "ぬば玉の　闇より暗き　百八つの\\n狐の穴に　踏みぞ迷うな",
-   "en": "",
+   "en": "\"Darker than darkest night, the hundred and eight holes of the Fox's Den: let not your steps go astray.\"",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:14",
    "jp": "それは……あなたの守り袋にあった\\n地図に載っていた歌ですね。",
-   "en": "",
+   "en": "That's... the verse written on the map from your amulet pouch, isn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:15",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:16",
    "jp": "では、ここが狐の穴かも知れませんね。\\nその地図は使えませんか？",
-   "en": "",
+   "en": "Then this may well be the Fox's Den. Can't we use that map?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:19",
    "jp": "そう思って見たのですが、\\n古く、かすれていて、よく見えません。",
-   "en": "",
+   "en": "I thought so too and had a look, but it's old and faded, and I can't make it out.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:20",
    "jp": "それじゃ地図の意味がないな。\\nこれからどうしたものか……",
-   "en": "",
+   "en": "Then the map's no use to us. Now what are we to do...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:21",
    "jp": "金田一さん、\\n何か妙案はありませんか？",
-   "en": "",
+   "en": "Kindaichi-san, haven't you got some bright idea?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:22",
    "jp": "警部、綱を持ってきてましたね。\\nそいつを貸してください。",
-   "en": "",
+   "en": "Inspector, you brought a rope with you, didn't you? Please lend it to me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:23",
    "jp": "こうなったら、ひとつひとつ地道に\\n調べていくよりほかありませんよ。",
-   "en": "",
+   "en": "At this point, there's nothing for it but to search them patiently, one by one.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:24",
    "jp": "幸い狐の穴の数は、\\n歌の百八より少なそうですから。",
-   "en": "",
+   "en": "Luckily, the Fox's Den seems to have fewer holes than the hundred and eight in the verse.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:25",
    "jp": "綱を決して離さないでくださいよ。\\n文字通り、命綱ですからね。",
-   "en": "",
+   "en": "Please don't let go of the rope, whatever you do. It's my lifeline, quite literally.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:26",
    "jp": "わかりました。",
-   "en": "",
+   "en": "All right.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:34",
    "jp": "ずいぶんと時間がかかるな。",
-   "en": "",
+   "en": "He's taking his time, isn't he?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:35",
    "jp": "洞窟の先が枝分かれしていますから\\nしかたないですよ。",
-   "en": "",
+   "en": "It can't be quick, with the cave branching off like that up ahead.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:36",
    "jp": "まさか、金田一さんはその枝洞窟を\\nすべて探して回るつもりなのかね？",
-   "en": "",
+   "en": "Kindaichi-san doesn't mean to go round every last one of those branches, does he?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:37",
    "jp": "……たぶん。",
-   "en": "",
+   "en": "...I suppose he does.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:38",
    "jp": "うんざりするような探索だな。",
-   "en": "",
+   "en": "It makes me weary just to think of it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:39",
    "jp": "本当に金田一さんの熱心さには\\n頭が下がるよ。",
-   "en": "",
+   "en": "I take my hat off to Kindaichi-san. He really is dedicated.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -151,315 +151,315 @@
   {
    "id": "s06_05_02:42",
    "jp": "おーい、金田一さあーん！\\nまだですかー！",
-   "en": "",
+   "en": "Hellooo, Kindaichi-saaan! Are you still not done?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:43",
    "jp": "た、た、た、辰弥さん！\\nたいへんだ！",
-   "en": "",
+   "en": "T-T-T-Tatsuya-san! Something terrible!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:44",
    "jp": "どうした、金田一さん。\\n何かあったのか？",
-   "en": "",
+   "en": "What is it, Kindaichi-san? Has something happened?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:45",
    "jp": "金田一さん！\\n何を見つけたのですか？",
-   "en": "",
+   "en": "Kindaichi-san! What did you find?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:46",
    "jp": "男の死体です！\\n顔がくずれて、ひどい臭いだ！",
-   "en": "",
+   "en": "A man's body! The face has fallen apart, and the stench is awful!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:48",
    "jp": "なにっ！",
-   "en": "",
+   "en": "What!?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:51",
    "jp": "そういえば、あの鎧武者ですが、\\nどうやって洞窟に入れたんでしょう？",
-   "en": "",
+   "en": "By the way, about that armored warrior. How do you suppose they got it into the cave?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:52",
    "jp": "小竹様に尋ねたら、兜やら具足やら\\nばらばらに入れて、",
-   "en": "",
+   "en": "I asked Kotake-sama. She said they carried in the helmet and the armor piece by piece,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:53",
    "jp": "中で父に着せたそうですよ。",
-   "en": "",
+   "en": "and put it all on my father once they were inside.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:54",
    "jp": "ああ、そうか。\\nぼくは何を聞いてるんだろう。",
-   "en": "",
+   "en": "Oh, of course. What a thing for me to ask.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:55",
    "jp": "天狗の鼻で木霊の辻を探していた時\\n英泉さんを見かけた件ですが",
-   "en": "",
+   "en": "About that time we were at the Tengu's Nose, looking for the Crossroads of Echoes, and saw Eisen-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:56",
    "jp": "磯川警部によると、麻呂尾寺から\\n八つ墓村の東側へ来るときの",
-   "en": "",
+   "en": "According to Inspector Isokawa, when he comes from Maroo-ji to the east side of Eight Graves,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:57",
    "jp": "近道に利用してたそうですよ。",
-   "en": "",
+   "en": "he uses it as a shortcut.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:58",
    "jp": "じゃあ、あのときすごい形相を\\nしていたのは？",
-   "en": "",
+   "en": "Then why did he have such a terrible look on his face that time?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:59",
    "jp": "どうやら、小梅様の悲鳴を聞いて\\nおびえきっていたそうです。",
-   "en": "",
+   "en": "It seems he'd heard Koume-sama's scream and was frightened out of his wits.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:60",
    "jp": "そうだったんですか。",
-   "en": "",
+   "en": "So that's what it was.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:61",
    "jp": "そういえば、英泉さんが\\n洞窟にいた件ですが……",
-   "en": "",
+   "en": "By the way, about Eisen-san being in the cave...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:68",
    "jp": "耳をすませてください。\\n聞こえてきませんか？",
-   "en": "",
+   "en": "Listen carefully. Can't you hear it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:69",
    "jp": "あの……何がですか？",
-   "en": "",
+   "en": "Um... hear what?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:70",
    "jp": "ぼくには聞こえてくるんです。\\n久野先生の叫ぶ声が。",
-   "en": "",
+   "en": "I can hear it. Dr. Kuno's voice, crying out.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:71",
    "jp": "早く探してくれ。\\n早く見つけ出してくれってね。",
-   "en": "",
+   "en": "\"Look for me, quickly. Hurry up and find me,\" it says.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:72",
    "jp": "本当ですか？",
-   "en": "",
+   "en": "Is that true?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:73",
    "jp": "いや、気のせいですよ、もちろん。",
-   "en": "",
+   "en": "No, just my imagination, of course.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:74",
    "jp": "ただ、久野先生は自分が\\nあやしまれていると感じて",
-   "en": "",
+   "en": "Only, I think Dr. Kuno sensed that he was under suspicion,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:75",
    "jp": "怖くなって逃げ出しただけ……\\nそんな気がしてならないのです。",
-   "en": "",
+   "en": "got frightened and ran away, and that was all... I can't shake that feeling.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:76",
    "jp": "磯川警部の調べによると、あの鳥打帽は\\n慎太郎さんの帽子ではなく、",
-   "en": "",
+   "en": "From what Inspector Isokawa found out, that flat cap isn't Shintaro-san's.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:77",
    "jp": "やはり久野先生の\\n鳥打帽だったようです。",
-   "en": "",
+   "en": "It seems it was Dr. Kuno's flat cap after all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:78",
    "jp": "お騒がせしてすみませんでした。",
-   "en": "",
+   "en": "I'm sorry for all the fuss I caused.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:79",
    "jp": "格子縞の鳥打帽は、久野先生のもので\\nまちがいないようです。",
-   "en": "",
+   "en": "It seems there's no doubt that the checked flat cap belongs to Dr. Kuno.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:80",
    "jp": "その節はお騒がせしました。",
-   "en": "",
+   "en": "I'm sorry I made such a fuss about it back then.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:81",
    "jp": "濃茶の尼が殺された晩の\\n慎太郎のアリバイはありませんでした。",
-   "en": "",
+   "en": "Shintaro had no alibi for the night the Koicha nun was killed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:82",
    "jp": "小梅様の葬儀では、\\n実に機嫌がよくて……",
-   "en": "",
+   "en": "At Koume-sama's funeral, he was in remarkably good spirits...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:83",
    "jp": "私のかんちがいかと\\n思ったんですが……",
-   "en": "",
+   "en": "I did think it might just be my imagination, but...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:84",
    "jp": "洞窟狩りの村人たちによると、\\n要蔵さんと同じらしいですよ。",
-   "en": "",
+   "en": "According to the villagers on the cave hunt, it's the same as with Yozo-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:85",
    "jp": "前も山狩りして見つからなかったから\\n今度も見つからないと……",
-   "en": "",
+   "en": "They hunted the mountains for him back then and never found him, so they won't find anyone this time either...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:86",
    "jp": "……でも、父は\\n見つかったじゃないですか。",
-   "en": "",
+   "en": "...But my father was found, wasn't he?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:87",
    "jp": "ええ、結末まで同じにならないと\\nいいんですが……",
-   "en": "",
+   "en": "Yes. I just hope it doesn't end the same way too...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:88",
    "jp": "あの鍾乳洞は田治見家の離れへと\\nつながっており、",
-   "en": "",
+   "en": "That limestone cave leads to the annex of the Tajimi house,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:89",
    "jp": "そしてその鍾乳洞は、抜け道などとして\\n昔から村人たちが使用しています。",
-   "en": "",
+   "en": "and the villagers have long used that cave as a shortcut, among other things.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:90",
    "jp": "金田一さん。それがどうかしましたか？",
-   "en": "",
+   "en": "Kindaichi-san, is something the matter with that?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:91",
    "jp": "いえね、そうだとすれば、\\n相当物騒な事だとおもいまして。",
-   "en": "",
+   "en": "Well, you see, if that's so, it strikes me as a rather dangerous state of affairs.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:92",
    "jp": "言われてみれば確かに……",
-   "en": "",
+   "en": "Now that you mention it, I suppose it is...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:93",
    "jp": "辰弥さんは、久野先生が犯人だと\\n思いますか？",
-   "en": "",
+   "en": "Tatsuya-san, do you think Dr. Kuno is the culprit?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:94",
    "jp": "私には、判りかねます。\\n洞窟狩りで久野先生が見つかれば……",
-   "en": "",
+   "en": "I really couldn't say. If the cave hunt turns up Dr. Kuno...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_05_02:95",
    "jp": "そうですね。\\n先ずは、久野先生を見つけなければ……",
-   "en": "",
+   "en": "You're right. First of all, we have to find Dr. Kuno...",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

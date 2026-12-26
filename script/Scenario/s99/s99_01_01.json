@@ -4,21 +4,21 @@
   {
    "id": "s99_01_01:2",
    "jp": "あのぉ、お客さん。",
-   "en": "",
+   "en": "Um, sir?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s99_01_01:3",
    "jp": "ん？　代金ならもう払ったが……",
-   "en": "",
+   "en": "Hm? I've already paid you, haven't I...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_01:4",
    "jp": "あなた、もしかして[x9]寺田辰弥[/x]さんじゃ？\\n……ラヂオで言っていた。",
-   "en": "",
+   "en": "You wouldn't be [x9]Tatsuya Terada[/x]-san, would you? ...The one from the radio?",
    "speaker": "店員",
    "box": "dialog"
   }

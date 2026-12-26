@@ -4,266 +4,266 @@
   {
    "id": "s04_07_21:2",
    "jp": "あの窓に人影が……お兄さまも\\nごらんになったでしょう？",
-   "en": "",
+   "en": "There's someone at that window... You saw him too, didn't you, Oniisama?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:3",
    "jp": "鳥打帽をかぶった、\\n男の人っぽいけど……",
-   "en": "",
+   "en": "It looks like a man in a flat cap, but...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:4",
    "jp": "……それがどうかしたの？",
-   "en": "",
+   "en": "...What about it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:8",
    "jp": "だって、おかしいわ。\\nあれ、尼寺なんですもの。",
-   "en": "",
+   "en": "Well, it's strange! That's a nun's hermitage, you know.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:9",
    "jp": "典ちゃん、もしかして\\n濃茶の尼という人の尼寺かい？",
-   "en": "",
+   "en": "Nori-chan, is that by any chance the hermitage of the one they call the Koicha nun?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:10",
    "jp": "ええ、そうよ。\\nあれが妙蓮さんの尼寺よ。",
-   "en": "",
+   "en": "Yes, that's right. That's Myoren-san's hermitage.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:11",
    "jp": "こんな時間に男の人がいるなんて\\nおかしいわ。",
-   "en": "",
+   "en": "It's strange for a man to be there at this hour.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:12",
    "jp": "濃茶の尼にも、\\n親しい人がいるんだろう、きっと。",
-   "en": "",
+   "en": "Even the Koicha nun must have someone she's close to, I'm sure.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:13",
    "jp": "そう、かしら……",
-   "en": "",
+   "en": "I... wonder...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:14",
    "jp": "とにかく、今日はもうお帰り。\\nぐずぐずしていると一時になるよ。",
-   "en": "",
+   "en": "Anyway, you'd better go home now. If you dawdle, it'll be 1 o'clock.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:15",
    "jp": "そうね。早く戻らないと。\\nおやすみなさい。",
-   "en": "",
+   "en": "You're right. I'd better hurry back. Good night.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:16",
    "jp": "おやすみ。",
-   "en": "",
+   "en": "Good night.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:20",
    "jp": "いかん。辰弥さんより先に離れに戻り、\\n寝たふりをしなければ……",
-   "en": "",
+   "en": "Uh-oh. I've got to get back to the annex before Tatsuya-san and pretend to be asleep...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:23",
    "jp": "はぁ……はぁ……",
-   "en": "",
+   "en": "Haah... haah...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:25",
    "jp": "足音がする……\\n辰弥さんか？",
-   "en": "",
+   "en": "I hear footsteps... Tatsuya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:27",
    "jp": "いや、違う。丘の上の尼寺から\\nだれか降りてきている。",
-   "en": "",
+   "en": "No, it isn't. Someone's coming down from the hermitage on the hill.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:28",
    "jp": "こんなところを濃茶の尼に見つかったら\\nそれこそ、ひとたまりもないぞ。",
-   "en": "",
+   "en": "If the Koicha nun catches me in a place like this, I'm well and truly done for.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:29",
    "jp": "いったん隠れてやり過ごそう。",
-   "en": "",
+   "en": "I'll hide for now and let her go by.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:31",
    "jp": "やぶの中なら\\n見つかる心配はないだろう。",
-   "en": "",
+   "en": "In the bushes, there should be no danger of being seen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:32",
    "jp": "まったく……人騒がせな……",
-   "en": "",
+   "en": "Good grief... What a nuisance that woman is...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:33",
    "jp": "……おや？",
-   "en": "",
+   "en": "...Hm?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:34",
    "jp": "濃茶の尼じゃない？\\nだれだあれは？",
-   "en": "",
+   "en": "That's not the Koicha nun? Who is it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:35",
    "jp": "し、慎太郎さん！？",
-   "en": "",
+   "en": "S-Shintaro-san!?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:36",
    "jp": "……す、すさまじい形相だ。",
-   "en": "",
+   "en": "...W-What a dreadful look on his face.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:38",
    "jp": "いったい、これはどういうことだ？",
-   "en": "",
+   "en": "What on earth does this mean?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:39",
    "jp": "典子さんの話によると\\n慎太郎さんは毎晩出歩いてるという。",
-   "en": "",
+   "en": "According to Noriko-san, Shintaro-san goes out every night.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:40",
    "jp": "いったい、どこへ行っているんだ？",
-   "en": "",
+   "en": "Where on earth does he go?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:41",
    "jp": "それに美也子さんとの関係も\\n前に聞いた話と食い違う。",
-   "en": "",
+   "en": "And what I heard about him and Miyako-san doesn't match what I was told before.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:42",
    "jp": "かつて参謀本部で身を立てながら、\\nいまは浪人同然の慎太郎さん。",
-   "en": "",
+   "en": "Shintaro-san once made a name for himself on the General Staff. Now he's as good as jobless.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:43",
    "jp": "彼は、田治見家の跡継ぎの座を\\n辰弥さんに横取りされた形。",
-   "en": "",
+   "en": "As things stand, Tatsuya-san has taken his place as heir to the Tajimi family.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:44",
    "jp": "そのうえ、梅幸尼のお膳を運ぶように\\n辰弥さんに伝えたのは、",
-   "en": "",
+   "en": "What's more, the one who told Tatsuya-san to have Sister Baiko's tray taken to her",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:45",
    "jp": "慎太郎さんの妹の典子さん。",
-   "en": "",
+   "en": "was Shintaro-san's younger sister, Noriko-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:46",
    "jp": "そして彼女は辰弥さんに\\n急接近している……",
-   "en": "",
+   "en": "And she is getting very close to Tatsuya-san, very quickly...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:47",
    "jp": "慎太郎さんの行動には\\nどんな意味があるというのだ？",
-   "en": "",
+   "en": "What can Shintaro-san's actions mean?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:48",
    "jp": "あっ！",
-   "en": "",
+   "en": "Ah!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:51",
    "jp": "い、いまここを通ったのは\\n慎太郎さん、か？",
-   "en": "",
+   "en": "W-Was that Shintaro-san who just went by here?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:52",
    "jp": "濃茶の尼寺にいたのは\\n慎太郎さんだったのか……",
-   "en": "",
+   "en": "So it was Shintaro-san in the Koicha nun's hermitage...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:53",
    "jp": "それにしても、\\nあの形相は……",
-   "en": "",
+   "en": "But even so, that look on his face...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -277,35 +277,35 @@
   {
    "id": "s04_07_21:55",
    "jp": "いや、いまはそんなことを\\n考えている場合じゃない。",
-   "en": "",
+   "en": "No, this is no time to be thinking about that.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:56",
    "jp": "金田一さんに気づかれる前に\\n離れに戻らなくては。",
-   "en": "",
+   "en": "I have to get back to the annex before Kindaichi-san notices.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:59",
    "jp": "し、しまった！\\n辰弥さんに先を越されたら……",
-   "en": "",
+   "en": "Oh, n-no! If Tatsuya-san gets there before me...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:60",
    "jp": "ぼくがあの屋敷にいなかったことが\\n田治見家全員にわかってしまう。",
-   "en": "",
+   "en": "Everyone at the Tajimi house will know that I wasn't there.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s04_07_21:61",
    "jp": "ここはなんとしても、\\n先回りしないと……",
-   "en": "",
+   "en": "Whatever it takes, I've got to get back first...",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

@@ -81,21 +81,21 @@
   {
    "id": "Test:20",
    "jp": " この物語はフィクションです。\\n実在する場所、人物、団体名など\\n  とは一切関係ありません。",
-   "en": "",
+   "en": " This story is a work of fiction.\\n It has no connection whatsoever with any real place, person or organization.",
    "speaker": "",
    "box": "notice"
   },
   {
    "id": "Test:21",
    "jp": "このゲームではタッチペンを使用します。\\n用意ができたら画面をタッチして下さい。",
-   "en": "",
+   "en": "This game is played with the stylus.\\nWhen you are ready, touch the screen.",
    "speaker": "",
    "box": "notice"
   },
   {
    "id": "Test:22",
    "jp": "タッチペンで名前を入力して下さい。\\n｢戻る｣をタッチすると前の画面に戻ります。",
-   "en": "",
+   "en": "Write your name with the stylus.\\nTouch \"Back\" to return to the previous screen.",
    "speaker": "",
    "box": "notice"
   }

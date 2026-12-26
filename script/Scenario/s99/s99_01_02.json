@@ -4,63 +4,63 @@
   {
    "id": "s99_01_02:2",
    "jp": "あなた、もしかして寺田辰弥さんじゃ？\\n……ラヂオで言っていた。",
-   "en": "",
+   "en": "You wouldn't be Tatsuya Terada-san, would you? ...The one from the radio?",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s99_01_02:3",
    "jp": "ええっ！　ぼ、ぼくが？",
-   "en": "",
+   "en": "What!? M-Me?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_02:4",
    "jp": "弁護士をやとって、ラヂオや新聞で\\n大々的に探してくれるなんて、",
-   "en": "",
+   "en": "Hiring a lawyer and searching for you all over the radio and the newspapers...",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s99_01_02:5",
    "jp": "お客さんのご親族は、きっと、\\nたいそう大金持ちなんでしょうね。",
-   "en": "",
+   "en": "Your relatives must be terribly rich, sir!",
    "speaker": "店員",
    "box": "dialog"
   },
   {
    "id": "s99_01_02:6",
    "jp": "や、あの……ぼ、ぼくは……",
-   "en": "",
+   "en": "N-No, um... I-I'm...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_02:7",
    "jp": "参ったな。\\n完全に誤解されてしまったぞ。",
-   "en": "",
+   "en": "Oh, dear. She's got entirely the wrong idea.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_02:8",
    "jp": "好奇心に満ちたこの手のご婦人は\\nやすやすと逃がしてはくれまい。",
-   "en": "",
+   "en": "A lady this full of curiosity won't let me get away easily.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_02:9",
    "jp": "警察の取り調べ並みにやっかいだ。\\nうーむ……",
-   "en": "",
+   "en": "This is as bad as being questioned by the police. Hmm...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_01_02:10",
    "jp": "ここは素直に名乗って[x9]諏訪法律事務所[/x]へ\\n行く用件を伝えよう。",
-   "en": "",
+   "en": "I'd better just give my name and tell her I have business at the [x9]Suwa Law Office[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

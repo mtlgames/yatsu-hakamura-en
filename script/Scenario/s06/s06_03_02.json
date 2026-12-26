@@ -4,378 +4,378 @@
   {
    "id": "s06_03_02:1",
    "jp": "これでも読んで、気を落ち着けて\\n待つ以外ないか……",
-   "en": "",
+   "en": "I suppose all I can do is read this, calm myself down and wait...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:3",
    "jp": "金田一先生、\\n外に警部さんがお見えです。",
-   "en": "",
+   "en": "Kindaichi-sensei, the Inspector is outside to see you.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:5",
    "jp": "今、行きます！",
-   "en": "",
+   "en": "I'm coming!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:11",
    "jp": "早朝から呼び出されたと思ったら、\\nこんなことになっていようとは……",
-   "en": "",
+   "en": "I get called out at the crack of dawn, and what do I find? A fine state of affairs...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:12",
    "jp": "田治見家に秘密の抜け道があって、\\n自由に出入りできるですって？",
-   "en": "",
+   "en": "There's a secret way out of the Tajimi house, and people can come and go as they please, you say?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:13",
    "jp": "その上、小梅様が誘拐された……",
-   "en": "",
+   "en": "And on top of that, Koume-sama has been kidnapped...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:14",
    "jp": "ええ、まあそういうことです。",
-   "en": "",
+   "en": "Yes, well... that's about the size of it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:15",
    "jp": "金田一さん、あなたのことは、\\n完全に信頼しているが、",
-   "en": "",
+   "en": "Kindaichi-san, I trust you completely, you know that.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:16",
    "jp": "こういうことを知っていたら、\\nもっと早く教えてもらいたいものです。",
-   "en": "",
+   "en": "But if you knew a thing like this, I do wish you'd told me sooner.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:17",
    "jp": "それについてはあやまります。",
-   "en": "",
+   "en": "I do apologize for that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:18",
    "jp": "これ以上、捜査を混乱させては\\nいけないと思いまして。",
-   "en": "",
+   "en": "I was afraid of throwing the investigation into even more confusion, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:19",
    "jp": "……わかりました。",
-   "en": "",
+   "en": "...Very well.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:20",
    "jp": "もっと、くわしく聞きたいところだが、\\nいまは捜索を優先させましょう。",
-   "en": "",
+   "en": "I'd like to hear a good deal more about it, but the search comes first.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:21",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:32",
    "jp": "ここが天狗の鼻と呼ばれる場所です。",
-   "en": "",
+   "en": "This is the place they call the Tengu's Nose.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:33",
    "jp": "ふむ……岩の形が天狗の鼻に\\n見えるから、そういう名前ですか。",
-   "en": "",
+   "en": "Hmm... The rock looks like a tengu's nose, hence the name, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:34",
    "jp": "ええ。では奥へまいりましょう。",
-   "en": "",
+   "en": "Yes. Well then, let's go further in.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:36",
    "jp": "鎧武者が動いて小梅様をさらったと\\n小竹様は言っていました。",
-   "en": "",
+   "en": "Kotake-sama said that the armored warrior moved and carried off Koume-sama.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:37",
    "jp": "その鎧が八つ墓村の伝説にある\\n尼子の大将のもので……",
-   "en": "",
+   "en": "And that armor belonged to the Amago general in the legend of Eight Graves...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:38",
    "jp": "鎧の中には二十六年前の事件の犯人、\\n田治見要蔵が屍蝋となって入っている。",
-   "en": "",
+   "en": "while inside it is the culprit of 26 years ago, Yozo Tajimi, turned to grave wax.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:39",
    "jp": "まったく恐ろしい話ですな。",
-   "en": "",
+   "en": "Good heavens, what a ghastly story.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:45",
    "jp": "小梅様は木霊の辻の先にいるはずです。\\n急いで洞窟へ行きましょう。",
-   "en": "",
+   "en": "Koume-sama must be somewhere past the Crossroads of Echoes. Let's hurry to the cave.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:46",
    "jp": "緊急事態ですね。",
-   "en": "",
+   "en": "This is an emergency, then.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:47",
    "jp": "ええ、ことは一刻を争います。",
-   "en": "",
+   "en": "Yes, there isn't a moment to lose.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:48",
    "jp": "本来なら、全員から\\n事情聴取をするところですが……",
-   "en": "",
+   "en": "By rights, I ought to take a statement from every one of you...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:49",
    "jp": "小梅様の命がかかってる以上、\\nやむをえません。",
-   "en": "",
+   "en": "but with Koume-sama's life at stake, that will have to wait.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:50",
    "jp": "小梅様は、この先にいるはずです。\\n急いで木霊の辻を探しましょう。",
-   "en": "",
+   "en": "Koume-sama must be somewhere up ahead. Let's hurry and find the Crossroads of Echoes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:51",
    "jp": "しかし、木霊の辻といわれても\\nなにがなにやら……",
-   "en": "",
+   "en": "Crossroads of Echoes, you say, but I can't make head or tail of it...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:52",
    "jp": "どんな場所なんだね？\\nわしにはさっぱりわからんよ。",
-   "en": "",
+   "en": "What sort of place is it, eh? I haven't the faintest idea.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:53",
    "jp": "きっと、音が反響する\\n分かれ道があるのです！",
-   "en": "",
+   "en": "There must be a fork in the path where sounds echo!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:54",
    "jp": "ああ、なるほど。\\nとにかく、行ってみようか。",
-   "en": "",
+   "en": "Ah, I see. Well, let's go and have a look, anyway.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:55",
    "jp": "不可解なことに、麻呂尾寺の\\n[x9]英泉さんが洞窟に[/x]いたのです。",
-   "en": "",
+   "en": "What baffles me is that we saw the monk from Maroo-ji, [x9]Eisen-san in the cave[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:56",
    "jp": "ふむ、いずれ英泉にも\\n話を聞かにゃなるまいな。",
-   "en": "",
+   "en": "Hmm. Then I'll need to have a talk with Eisen, too, sooner or later.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:57",
    "jp": "それにしても……",
-   "en": "",
+   "en": "All the same...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:59",
    "jp": "ここで麻呂尾寺の英泉を\\n見かけたわけですね。",
-   "en": "",
+   "en": "So this is where you saw Eisen of Maroo-ji.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:60",
    "jp": "ええ、恐ろしい表情でした。",
-   "en": "",
+   "en": "Yes, and he had a terrible look on his face.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:61",
    "jp": "まさか英泉さんが……",
-   "en": "",
+   "en": "Surely Eisen-san isn't...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:62",
    "jp": "めったなことを言うもんじゃない。\\n特にきみは微妙な立場なんだから。",
-   "en": "",
+   "en": "You shouldn't say such things lightly. Least of all you, in the delicate position you're in.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:63",
    "jp": "他人をおとしいれようという風に\\n聞こえてしまう。",
-   "en": "",
+   "en": "It sounds as if you're trying to pin the blame on somebody else.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:64",
    "jp": "すみません。\\n決してそんなつもりじゃ……",
-   "en": "",
+   "en": "I'm sorry. I never meant it that way...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:65",
    "jp": "まあまあ警部、あとで英泉さんに\\n事情を聞いてみましょう。",
-   "en": "",
+   "en": "Now, now, Inspector. Let's ask Eisen-san for his side of it later.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:66",
    "jp": "少なくとも、英泉さんは\\nこの地下道の存在を知っており、",
-   "en": "",
+   "en": "At the very least, Eisen-san knew about this underground passage,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:67",
    "jp": "懐中電灯を用意した上で、\\n真夜中にここにいたのですから。",
-   "en": "",
+   "en": "and he was here in the dead of night, with a flashlight ready.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:68",
    "jp": "知らずに迷い込んだとは\\n思えません。",
-   "en": "",
+   "en": "I can't believe he simply wandered in by accident.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:69",
    "jp": "そうですな。あとで英泉を呼んで\\n聞き出しましょう。",
-   "en": "",
+   "en": "Quite so. I'll call Eisen in later and get it out of him.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:70",
    "jp": "天狗の鼻で耳をすませば\\n何か聞こえるかも知れません。",
-   "en": "",
+   "en": "If we listen closely at the Tengu's Nose, we may hear something.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:71",
    "jp": "木霊の辻はその先です。\\nそちらに小梅様がいるはずです。",
-   "en": "",
+   "en": "The Crossroads of Echoes is just beyond it. That's where Koume-sama should be.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:72",
    "jp": "小梅様の足取りは、\\nそこまで調べがついてるのですね。",
-   "en": "",
+   "en": "So you've already traced Koume-sama's movements that far.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:73",
    "jp": "わかりました。\\n後は警察が引き継ぎましょう。",
-   "en": "",
+   "en": "Very good. The police will take over from here.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:74",
    "jp": "洞窟の案内を頼みますよ。",
-   "en": "",
+   "en": "I'll count on you to guide us through the cave, though.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:75",
    "jp": "地図にあった歌のように\\nここで耳をすませてみましょう。",
-   "en": "",
+   "en": "Let's do as the verse on the map says, and listen closely here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:76",
    "jp": "おいおい、金田一さん、いまは\\nそんなことをしている場合じゃ……",
-   "en": "",
+   "en": "Hold on, Kindaichi-san, this is hardly the time for that sort of...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:77",
    "jp": "しっ！　静かに。",
-   "en": "",
+   "en": "Shh! Quiet.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:78",
    "jp": "きっと何か聞こえるはずです。",
-   "en": "",
+   "en": "We're sure to hear something.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -389,35 +389,35 @@
   {
    "id": "s06_03_02:81",
    "jp": "……おや？",
-   "en": "",
+   "en": "...Hm?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:82",
    "jp": "なにも聞こえませんけど……",
-   "en": "",
+   "en": "I don't hear anything, but...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:83",
    "jp": "どうなっているんだね？",
-   "en": "",
+   "en": "What's going on, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:84",
    "jp": "おかしいな、こんなはずでは……",
-   "en": "",
+   "en": "That's odd, it shouldn't be like this...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_03_02:85",
    "jp": "金田一さん、先へ進みましょう。",
-   "en": "",
+   "en": "Kindaichi-san, let's press on.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

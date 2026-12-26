@@ -4,217 +4,217 @@
   {
    "id": "s06_02_02:4",
    "jp": "どうやら行ったようです。",
-   "en": "",
+   "en": "It seems he's gone.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:5",
    "jp": "お兄さま！\\nたいへんよ、お姉さまが……",
-   "en": "",
+   "en": "Oniisama! It's terrible, your sister...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:9",
    "jp": "姉さん、どうしたんですか？\\n顔が真っ青です。",
-   "en": "",
+   "en": "Sister, what's wrong? You're as white as a sheet.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:10",
    "jp": "……平気です。\\nそれより小梅伯母さまが……",
-   "en": "",
+   "en": "...I am quite all right. Never mind me, it's Aunt Koume who...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:11",
    "jp": "額には冷たい汗が流れ、\\nいまにも気を失いそうだ……",
-   "en": "",
+   "en": "There's cold sweat running down her forehead. She looks ready to faint at any moment...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:12",
    "jp": "春代さんは心臓が悪いのですから\\n無理は禁物です。",
-   "en": "",
+   "en": "Haruyo-san, you have a weak heart. You mustn't overdo it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:13",
    "jp": "どうかご自分のお体を\\n大切にしてください。",
-   "en": "",
+   "en": "Please, do take care of yourself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:14",
    "jp": "でも、こうしている間にも\\n伯母さまは……",
-   "en": "",
+   "en": "But even while we stand here, my aunt may be...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:15",
    "jp": "小梅様は磯川警部に連絡して\\nいっしょに探してもらいます。",
-   "en": "",
+   "en": "I'll get word to Inspector Isokawa and have him help us look for Koume-sama.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:16",
    "jp": "そんなことをしたら、伯母さまたちが\\nお父さまを……",
-   "en": "",
+   "en": "But if you do that, what my aunts did with Father will...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:17",
    "jp": "いいえ、辰弥さんだって\\n疑われてしまいますわ。",
-   "en": "",
+   "en": "Oh, but Tatsuya-san would come under suspicion too!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:24",
    "jp": "要蔵さんのことはもう時効でしょう。\\nいまはそれどころじゃありません。",
-   "en": "",
+   "en": "The matter of Yozo-san must be past the statute of limitations. We've more urgent worries now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:25",
    "jp": "辰弥さんの方は……\\nなんとかなります。",
-   "en": "",
+   "en": "And as for Tatsuya-san... well, I'll manage something.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:26",
    "jp": "いったん戻りましょう。",
-   "en": "",
+   "en": "Let's turn back for now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:27",
    "jp": "鎧武者が動いて小梅様をさらったのが\\n猿の腰掛でしたね。",
-   "en": "",
+   "en": "It was at the Monkey's Seat that the armored warrior moved and carried off Koume-sama, wasn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:28",
    "jp": "ええ、それがなんでしょう。",
-   "en": "",
+   "en": "Yes, but what about it?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:29",
    "jp": "この地図によると\\n猿の腰掛が一里塚なんです。",
-   "en": "",
+   "en": "According to this map, the Monkey's Seat is only the first milestone.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:30",
    "jp": "だとすると、ぼくたちはずいぶんと\\n遠出してしまったことになる。",
-   "en": "",
+   "en": "If that's so, then we've come a very long way from home.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:31",
    "jp": "でも、ここまで来て……",
-   "en": "",
+   "en": "But when we've come this far...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:32",
    "jp": "辰弥さん、この先の木霊の辻は\\n鬼と仏のわかれ路だそうですよ。",
-   "en": "",
+   "en": "Tatsuya-san, the Crossroads of Echoes up ahead is where the paths of demons and Buddhas part, it says.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:33",
    "jp": "心していかねばなりません。",
-   "en": "",
+   "en": "We must tread with care.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:34",
    "jp": "木霊の辻はこの近くです。\\nいますぐ探したいところですが……",
-   "en": "",
+   "en": "The Crossroads of Echoes is close by. I'd like to look for it right away, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:35",
    "jp": "わたしは一人で戻ります。\\n金田一さんたちは小梅様を。",
-   "en": "",
+   "en": "I shall go back alone. Kindaichi-san, please go on with the others and find Koume-sama.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:36",
    "jp": "無理ですよ、姉さん、\\nその体じゃ、家に帰る前に……",
-   "en": "",
+   "en": "You can't, Sister. In your condition, before you even reached the house, you'd...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:37",
    "jp": "春代さん、あなたまで倒れたら\\n辰弥さんはどうなるのです。",
-   "en": "",
+   "en": "Haruyo-san, if you collapse too, what will become of Tatsuya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:38",
    "jp": "小梅様は必ず探し出しますから\\nここは帰りましょう。",
-   "en": "",
+   "en": "We shall find Koume-sama, I am sure of it. For now, let us go home.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:39",
    "jp": "[x9]英泉さんが洞窟に[/x]いるとは……",
-   "en": "",
+   "en": "To think we'd find [x9]Eisen-san in the cave[/x]...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:40",
    "jp": "英泉さん、すごい形相でしたね。\\nまったく動けませんでした。",
-   "en": "",
+   "en": "What a dreadful look Eisen-san had on his face. I couldn't move a muscle.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:41",
    "jp": "それにしても、どうしてここに？\\n英泉さんが犯人なのでしょうか？",
-   "en": "",
+   "en": "But what was he doing here? Could Eisen-san be the culprit?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:42",
    "jp": "あとで磯川警部にいって、\\n問いただしてもらいましょう。",
-   "en": "",
+   "en": "I'll tell Inspector Isokawa later and have him question the man.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_02_02:43",
    "jp": "いまはそれより、小梅様を\\n探す方が先決です。",
-   "en": "",
+   "en": "Right now, finding Koume-sama comes first.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

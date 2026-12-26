@@ -4,420 +4,420 @@
   {
    "id": "s06_04_10:0",
    "jp": "数時間後",
-   "en": "",
+   "en": "Several hours later",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:3",
    "jp": "や、どうも、ご足労をおかけしました。\\n私立探偵の金田一耕助です。",
-   "en": "",
+   "en": "Ah, hello. Thank you for taking the trouble to come. I'm Kosuke Kindaichi, a private detective.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:4",
    "jp": "事件を調べに田治見家に来た\\n探偵さんですね。",
-   "en": "",
+   "en": "The detective who came to the Tajimi house to look into the case, I take it.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:5",
    "jp": "刑事さんに呼ばれて来ましたが\\n何のご用かな？",
-   "en": "",
+   "en": "I have come because a police detective summoned me. What is it you require?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:6",
    "jp": "実は昨夜、東屋の小梅様が\\n鍾乳洞で殺されました。",
-   "en": "",
+   "en": "The fact is, last night Koume-sama of the House of the East was murdered in the limestone cave.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:7",
    "jp": "……えっ！",
-   "en": "",
+   "en": "...What!",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:8",
    "jp": "そして、ちょうどその時分、\\n同じ洞窟の中で……",
-   "en": "",
+   "en": "And at just about that time, in that same cave...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:9",
    "jp": "あなたが目撃されているのですが。",
-   "en": "",
+   "en": "you were seen, Eisen-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:10",
    "jp": "わ、私が疑われているのですか？\\n誰ですか、そんなことを言う者は。",
-   "en": "",
+   "en": "A-Am I under suspicion? Who is it that says such a thing?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:11",
    "jp": "まさか東屋の辰弥じゃ\\nありますまいな。",
-   "en": "",
+   "en": "It would not be Tatsuya of the House of the East, by any chance?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:12",
    "jp": "見た人は複数おります。\\nぼくもそのうちの一人です。",
-   "en": "",
+   "en": "More than one person saw you. I'm one of them myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:13",
    "jp": "なぜ辰弥さんだと思ったのですか。\\nなにか心当たりでも？",
-   "en": "",
+   "en": "Why did you think it was Tatsuya-san? Is there something that makes you say so?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:15",
    "jp": "いや、そういうわけでは……",
-   "en": "",
+   "en": "No, it is not that...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:16",
    "jp": "この村の人たちは、みなあの男が\\nあやしいと言っているからです。",
-   "en": "",
+   "en": "It is only that the people of this village all say that man is suspicious.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:17",
    "jp": "洞窟の中で見かけたあなたは、\\nそれはもう恐ろしい形相でしたよ。",
-   "en": "",
+   "en": "When we saw you in the cave, you had a perfectly terrible look on your face, you know.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:18",
    "jp": "人殺しを見たか、さもなくば\\n人を殺してきたかのような……",
-   "en": "",
+   "en": "As if you'd seen a murder, or else had just come from murdering someone...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:19",
    "jp": "そんな！　ちがいます！",
-   "en": "",
+   "en": "No! That is not so!",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:20",
    "jp": "私はただ……世にも恐ろしい\\n悲鳴を聞いて、それで……",
-   "en": "",
+   "en": "I merely... heard a scream, a most dreadful scream, and so I...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:21",
    "jp": "恥ずかしながら、動揺したのです。\\nまだまだ修行が足りませぬ。",
-   "en": "",
+   "en": "I am ashamed to say that I lost my composure. My training is still far from sufficient.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:22",
    "jp": "どうしてあの洞窟にいたのですか？",
-   "en": "",
+   "en": "Why were you in that cave?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:24",
    "jp": "ご存知の通り、私のいる麻呂尾寺は\\n西隣の村にあります。",
-   "en": "",
+   "en": "As you are aware, Maroo-ji, where I reside, is in the next village to the west.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:25",
    "jp": "そこから八つ墓村の東の外れ、\\n濃茶のあたりまで行くには、",
-   "en": "",
+   "en": "To go from there to Koicha, on the eastern edge of Eight Graves,",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:26",
    "jp": "起伏の多い山道を\\n抜けなければなりません。",
-   "en": "",
+   "en": "one must follow a mountain path that climbs and descends repeatedly.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:27",
    "jp": "あの洞窟を[x9]地下道として使えば[/x]\\n半分の時間で済むのです。",
-   "en": "",
+   "en": "If one uses that cave [x9]as an underground passage[/x], it can be done in half the time.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:28",
    "jp": "なるほど。\\nずいぶんお詳しいですな。",
-   "en": "",
+   "en": "I see. You're very well informed about it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:29",
    "jp": "地下道はむかしから\\nよく利用されていたのですか？",
-   "en": "",
+   "en": "Has that underground passage been in regular use since the old days?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:30",
    "jp": "そんなことはありません！",
-   "en": "",
+   "en": "Nothing of the kind!",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:31",
    "jp": "いま話したことはみな、住職の長英様に\\n教えていただいたのです。",
-   "en": "",
+   "en": "All that I have just told you, I learned from our head priest, Choei-sama.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:32",
    "jp": "……私は[x9]終戦後[/x]に\\nこちらへ来たものですから。",
-   "en": "",
+   "en": "...For I myself only came here [x9]after the war[/x].",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:33",
    "jp": "だいぶ動揺しているが、\\nすべて真実なのだろうか？",
-   "en": "",
+   "en": "He's badly shaken, but is everything he says the truth?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:34",
    "jp": "ふむ……",
-   "en": "",
+   "en": "Hmm...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:35",
    "jp": "どの辺りから攻めたものか……",
-   "en": "",
+   "en": "Now then, where should I start in on him...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:36",
    "jp": "鍾乳洞を地下道のように\\n使うというのは？",
-   "en": "",
+   "en": "What's this about using the limestone cave as an underground passage?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:37",
    "jp": "鍾乳洞は八つ墓村の地下を\\n網目のように張り巡っているのです。",
-   "en": "",
+   "en": "The limestone cave forms a network of passages beneath the village of Eight Graves.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:38",
    "jp": "それは、村中の人が\\n知っていることなのですか？",
-   "en": "",
+   "en": "And does everyone in the village know that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:39",
    "jp": "ある程度は知っているでしょう。",
-   "en": "",
+   "en": "To a certain extent, I should think that they do.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:40",
    "jp": "迷ったら、出てこられなくなるので\\n奥まで入り込む人は少ないですが。",
-   "en": "",
+   "en": "Few of them venture far inside, however, for those who lose their way do not come out again.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:41",
    "jp": "だとすると、この村の誰もが\\n鍾乳洞から地下道を通じて、",
-   "en": "",
+   "en": "In that case, anyone in this village could go from the limestone cave, by the underground passage,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:42",
    "jp": "[x9]田治見家の離れへ[/x]\\n出入りできることになる。",
-   "en": "",
+   "en": "[x9]to the Tajimi annex[/x], and come and go as they please.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:43",
    "jp": "いままでのアリバイが\\n成り立たないかもしれない……",
-   "en": "",
+   "en": "The alibis we've had up to now may not stand up any more...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:44",
    "jp": "麻呂尾寺には終戦後に来たそうですが、\\nその前はどちらに？",
-   "en": "",
+   "en": "I hear you came to Maroo-ji after the war. Where were you before that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:45",
    "jp": "大陸におりました。\\n満州の奥地で苦行を。",
-   "en": "",
+   "en": "I was on the continent, practicing austerities in the depths of Manchuria.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:46",
    "jp": "修行されていたのですね。",
-   "en": "",
+   "en": "So you were in training there.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:47",
    "jp": "戦争のおかげで否応なしに\\n本土へ送り返されて、",
-   "en": "",
+   "en": "Then, thanks to the war, I was sent back to the homeland whether I would or no,",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:48",
    "jp": "旧知の長英様におすがりする\\n他に道は無かったのです。",
-   "en": "",
+   "en": "and had no other course than to throw myself on the mercy of Choei-sama, whom I had long known.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:49",
    "jp": "そうでなければ、いわくつきの\\n八つ墓村の近くへなど……",
-   "en": "",
+   "en": "Were it not for that, I would never have come near Eight Graves, with its dark history...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:50",
    "jp": "ご苦労、お察しします。",
-   "en": "",
+   "en": "It must have been very hard for you.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:51",
    "jp": "洞窟の中に鎧武者がありますが、\\nそこへ行ったことは？",
-   "en": "",
+   "en": "There's an armored warrior in the cave. Have you ever been to the place where it stands?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:52",
    "jp": "鎧武者……？",
-   "en": "",
+   "en": "An armored warrior...?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:53",
    "jp": "そんなものがあるのですか？\\nそれは見たこともないですね。",
-   "en": "",
+   "en": "Is there such a thing? No, I have never set eyes on it.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:54",
    "jp": "ちょうど、木霊の辻を探していた\\nところだったんですよ、そうしたら……",
-   "en": "",
+   "en": "We were just looking for the Crossroads of Echoes at the time, you see, when all of a sudden...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:56",
    "jp": "木霊の辻！\\nどうして、その名前を……",
-   "en": "",
+   "en": "The Crossroads of Echoes! How do you come to know that name...?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:58",
    "jp": "おや？　地名をご存知ですか。",
-   "en": "",
+   "en": "Oh? Then you know what the place is called?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:59",
    "jp": "あ、いや……",
-   "en": "",
+   "en": "Ah, no...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:60",
    "jp": "英泉さんは、木霊の辻という地名を\\nどうして、ご存知なのですか？",
-   "en": "",
+   "en": "Eisen-san, how is it that you know the name Crossroads of Echoes?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:61",
    "jp": "その地名は洞窟の地図に\\n書かれているだけなんですが。",
-   "en": "",
+   "en": "That name is written on a map of the cave, and nowhere else.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:62",
    "jp": "その……それは……",
-   "en": "",
+   "en": "That is... Well...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:64",
    "jp": "ちょっと、そのような場所に\\n心当たりがあっただけです。",
-   "en": "",
+   "en": "It is merely that I could think of a place to fit such a name.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:65",
    "jp": "木霊のように音が反響する場所が\\nあるんですよ。",
-   "en": "",
+   "en": "There is a spot where sounds rebound, like echoes.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:66",
    "jp": "地図なんて知りません。",
-   "en": "",
+   "en": "I know nothing of any map.",
    "speaker": "英泉",
    "box": "dialog"
   },
@@ -431,329 +431,329 @@
   {
    "id": "s06_04_10:68",
    "jp": "まあ、いいでしょう。",
-   "en": "",
+   "en": "Well, let's leave it at that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:70",
    "jp": "東屋の新家、里村の慎太郎さんは\\n鳥打帽を持ってますか？",
-   "en": "",
+   "en": "Does Shintaro-san of the Satomura family, a branch of the House of the East, own a flat cap?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:71",
    "jp": "あるいはかぶっているところを\\n見かけませんでしたか？",
-   "en": "",
+   "en": "Or have you ever happened to see him wearing one?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:72",
    "jp": "慎太郎さんは知っていますが\\n鳥打帽……？",
-   "en": "",
+   "en": "I am acquainted with Shintaro-san, but a flat cap...?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:73",
    "jp": "ちょっと心当たりはないです。",
-   "en": "",
+   "en": "I am afraid I recall nothing of the sort.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:74",
    "jp": "そうですか。",
-   "en": "",
+   "en": "I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:75",
    "jp": "久野先生が格子縞の鳥打帽を\\nかぶっていたのを見ませんでしたか？",
-   "en": "",
+   "en": "Did you ever see Dr. Kuno wearing a checked flat cap?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:76",
    "jp": "ああ、たしかそのような帽子を\\nかぶっていた気がします。",
-   "en": "",
+   "en": "Ah, yes, I do believe he wore a cap of that kind.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:77",
    "jp": "外でお見かけしたときは\\nいつも帽子をかぶっておられました。",
-   "en": "",
+   "en": "Whenever I saw him out of doors, he was always wearing a cap.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:78",
    "jp": "すると、あの帽子はやはり\\n久野先生のものか……",
-   "en": "",
+   "en": "Then that cap must be Dr. Kuno's after all...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:79",
    "jp": "濃茶の尼が殺された晩は\\nどうしていましたか？",
-   "en": "",
+   "en": "What were you doing on the night the Koicha nun was killed?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:80",
    "jp": "寺で休んでおりました。",
-   "en": "",
+   "en": "I was at the temple, resting.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:81",
    "jp": "昨夜のように洞窟へ入ったり\\nしてませんね？",
-   "en": "",
+   "en": "You didn't go into the cave, as you did last night?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:82",
    "jp": "その日は長英様の具合が悪く\\nずっと看病していました。",
-   "en": "",
+   "en": "Choei-sama was unwell that day, and I was nursing him the whole time.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:83",
    "jp": "疑わしいとお思いなら、\\n長英様に聞いてみてください。",
-   "en": "",
+   "en": "If you doubt my word, please ask Choei-sama himself.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:84",
    "jp": "ふむ、なるほど。",
-   "en": "",
+   "en": "Hmm, I see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:85",
    "jp": "洞窟の中で耳をすましたら、\\n何が聞こえると思いますか？",
-   "en": "",
+   "en": "If you were to listen closely inside the cave, what do you suppose you'd hear?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:86",
    "jp": "……何のことですかな？",
-   "en": "",
+   "en": "...What can you be referring to?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:87",
    "jp": "鍾乳洞にとある場所がありましてね。\\n不思議なことに音が反響するのです。",
-   "en": "",
+   "en": "There's a certain spot in the limestone cave, you see, where sounds echo in the strangest way.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:88",
    "jp": "そうですか……",
-   "en": "",
+   "en": "Is that so...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:89",
    "jp": "……鍾乳洞には不思議なことが\\nたくさんありますからな。",
-   "en": "",
+   "en": "...There are a great many strange things in a limestone cave.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:90",
    "jp": "人知の計り知れんことも\\nきっと多いでしょう。",
-   "en": "",
+   "en": "And no doubt there is much that lies beyond human understanding.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:91",
    "jp": "ええ、なかなか興味深い体験でした。",
-   "en": "",
+   "en": "Yes, it was quite a fascinating experience.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:92",
    "jp": "で……それがなにか？",
-   "en": "",
+   "en": "And... what of it?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:93",
    "jp": "ああ、すみません。\\n話がそれた様で……",
-   "en": "",
+   "en": "Oh, I'm sorry. I seem to have wandered off the subject...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:94",
    "jp": "はぁ……そうですか。",
-   "en": "",
+   "en": "Ah... Indeed.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:95",
    "jp": "田治見家の離れへ\\n行ったことはありますか？",
-   "en": "",
+   "en": "Have you ever been to the annex of the Tajimi house?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:96",
    "jp": "いいえ、一度もありません。",
-   "en": "",
+   "en": "No, not once.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:97",
    "jp": "法要などがあっても、\\n離れなんぞには入りませんよ。",
-   "en": "",
+   "en": "Even when I go there for a memorial service, I have no occasion to enter the annex.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:98",
    "jp": "なるほど……",
-   "en": "",
+   "en": "I see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:100",
    "jp": "大陸におりました。\\n満州の奥地で修行をしておりました。",
-   "en": "",
+   "en": "I was on the continent, training in the depths of Manchuria.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:104",
    "jp": "今日はありがとうございました。",
-   "en": "",
+   "en": "Thank you very much for today.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:105",
    "jp": "田治見家の離れへ行ったことは？",
-   "en": "",
+   "en": "Have you ever been to the annex of the Tajimi house?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:108",
    "jp": "だいたい、あそこは閉めきられていて、\\n入ることはできないですし。",
-   "en": "",
+   "en": "In any case, the place is kept shut up. It would not be possible to enter.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:109",
    "jp": "ふむ……。",
-   "en": "",
+   "en": "Hmm...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:111",
    "jp": "閉めきられていると、\\nなぜご存知なんです？",
-   "en": "",
+   "en": "And how is it that you know it's kept shut up?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:112",
    "jp": "それは……檀家さんや、\\n長英様から聞いたのです。",
-   "en": "",
+   "en": "That is... I heard it from the parishioners, and from Choei-sama.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:113",
    "jp": "昔の事件と関係する\\n離れが田治見家にある、と。",
-   "en": "",
+   "en": "That the Tajimi house has an annex, one connected with the events of long ago.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:114",
    "jp": "どうにも、信用できませんね……",
-   "en": "",
+   "en": "I'm afraid I find that rather hard to believe...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:115",
    "jp": "夜な夜な、鍾乳洞をうろついてる\\nことを黙っていたあなたが、",
-   "en": "",
+   "en": "You kept quiet about roaming the limestone cave night after night.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:116",
    "jp": "離れへ行ってないと言っても、\\n説得力がありませんな。",
-   "en": "",
+   "en": "So when you tell me you've never been to the annex, it isn't very convincing, is it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:117",
    "jp": "し、失礼な！",
-   "en": "",
+   "en": "H-How dare you!",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:118",
    "jp": "私は鍾乳洞を\\n近道に利用していただけで……",
-   "en": "",
+   "en": "I merely used the limestone cave as a shortcut...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:119",
    "jp": "鍾乳洞を使って離れへ行くなど\\nそんなことしていない！",
-   "en": "",
+   "en": "Using the limestone cave to go to the annex? I have done no such thing!",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:121",
    "jp": "……鍾乳洞を使って……離れに。",
-   "en": "",
+   "en": "...Using the limestone cave... to go to the annex.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:123",
    "jp": "英泉さん。ぼくは一言も\\n言っていないですよ。",
-   "en": "",
+   "en": "Eisen-san. I never said one single word",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:124",
    "jp": "鍾乳洞が離れに続いていると。",
-   "en": "",
+   "en": "about the limestone cave leading to the annex.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -767,154 +767,154 @@
   {
    "id": "s06_04_10:130",
    "jp": "いや、あ、そ、それは……",
-   "en": "",
+   "en": "No, ah, th-that is...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:131",
    "jp": "だが、ひとつ気になるのは……",
-   "en": "",
+   "en": "But there's one thing that bothers me...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:132",
    "jp": "鍾乳洞が離れへ続いていると\\n知っていた場合、",
-   "en": "",
+   "en": "If he knew that the limestone cave led to the annex,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:133",
    "jp": "久弥さんの薬をすり替えるような\\n手間をかけるだろうか？",
-   "en": "",
+   "en": "would he have gone to all the trouble of switching Hisaya-san's medicine?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:134",
    "jp": "小梅様の件も同じだ。\\n鍾乳洞ではなく家で毒殺した方が、",
-   "en": "",
+   "en": "It's the same with Koume-sama. Poisoning her in the house, and not in the limestone cave,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:135",
    "jp": "より、辰弥さんに疑惑の目が\\n向きやすいだろう……",
-   "en": "",
+   "en": "would have made it far easier to turn suspicion on Tatsuya-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:136",
    "jp": "それに……",
-   "en": "",
+   "en": "and besides...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:137",
    "jp": "この人は洪禅さんが殺されたとき、\\n自分も危険な目にあっている。",
-   "en": "",
+   "en": "he was in danger himself when Kozen-san was killed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:138",
    "jp": "この人は離れに行っている。\\nだが犯人らしからぬ行動をしている。",
-   "en": "",
+   "en": "He has been to the annex. And yet he doesn't behave the way a culprit would.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:139",
    "jp": "……なぜだ？",
-   "en": "",
+   "en": "...Why is that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:140",
    "jp": "私は……離れなど行っていない……\\nまして、人殺しなど……",
-   "en": "",
+   "en": "I... have never been to any annex... much less killed anyone...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:143",
    "jp": "あ、そういうことか！",
-   "en": "",
+   "en": "Oh, so that's it!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:145",
    "jp": "え？　な、なんですか？",
-   "en": "",
+   "en": "Pardon? Wh-What is it?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:146",
    "jp": "なるほど、なるほど。\\nそういうことだったか。",
-   "en": "",
+   "en": "I see, I see. So that's how it was.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:147",
    "jp": "一人で納得して、\\nなにがわかったっていうんですか。",
-   "en": "",
+   "en": "You nod away to yourself, but what is it that you claim to have understood?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:148",
    "jp": "いやいや、失礼。\\n英泉さん、ひとつ謎が解けました。",
-   "en": "",
+   "en": "Oh, do forgive me. Eisen-san, I've just solved one of our riddles.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:149",
    "jp": "謎？　なんのことですか。",
-   "en": "",
+   "en": "A riddle? What riddle do you mean?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:150",
    "jp": "やはり、あなたはあの地下道を通って\\n離れに行ったことがありますよ。",
-   "en": "",
+   "en": "You have been to the annex after all, by way of that underground passage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:151",
    "jp": "……な、なんでそう言えるんです。",
-   "en": "",
+   "en": "...H-How can you say such a thing?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:152",
    "jp": "春代さんに命じられ、\\n田治見家の奉公人が見たという、",
-   "en": "",
+   "en": "The Tajimi servant who kept watch on Haruyo-san's orders reported seeing a monk,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:153",
    "jp": "屏風の中の絵から抜け出した\\nお坊さんというのは……",
-   "en": "",
+   "en": "one who had slipped out of the painting on the screen. And that monk...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:154",
    "jp": "英泉さん、\\nあなたのことだったんですね。",
-   "en": "",
+   "en": "Eisen-san, that was you, wasn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -928,112 +928,112 @@
   {
    "id": "s06_04_10:156",
    "jp": "春代さんが拾った、\\n三首の歌が書かれた地図……",
-   "en": "",
+   "en": "And the map that Haruyo-san picked up, with the three verses on it...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:157",
    "jp": "あれも、あなたのものでしょう？",
-   "en": "",
+   "en": "That's yours as well, isn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:158",
    "jp": "私は……",
-   "en": "",
+   "en": "I...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:159",
    "jp": "私はただ……興味本位で\\n洞窟を探検しただけで……",
-   "en": "",
+   "en": "I was merely... exploring the cave, out of curiosity...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:160",
    "jp": "小梅様を殺したりなど、\\nしていません。",
-   "en": "",
+   "en": "I did not kill Koume-sama, or do anything of the kind.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:161",
    "jp": "お願いです。信じてください。",
-   "en": "",
+   "en": "I beg of you. Please believe me.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:162",
    "jp": "ええ、わかってます。\\nあなたに洪禅さんは殺せません。",
-   "en": "",
+   "en": "Yes, I know. You couldn't have killed Kozen-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:163",
    "jp": "洪禅さんと並んでお経を読んでいて、\\n台所で毒を入れられませんからね。",
-   "en": "",
+   "en": "You were beside Kozen-san, reading sutras, so you couldn't have added poison in the kitchen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:164",
    "jp": "それに半々の確率で自分が\\n死ぬ可能性もあります。",
-   "en": "",
+   "en": "Besides, there was a fifty-fifty chance that you'd be the one to die.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:165",
    "jp": "あなたを連続殺人の犯人と考えるのは\\n無理があります。",
-   "en": "",
+   "en": "It just doesn't make sense to think of you as the culprit behind this string of murders.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:167",
    "jp": "……ありがとうございます。",
-   "en": "",
+   "en": "...Thank you. I am most grateful.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:168",
    "jp": "いやはや、しかし驚いた。",
-   "en": "",
+   "en": "My, my. Still, that did surprise me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:169",
    "jp": "なんでまた離れなんかに？",
-   "en": "",
+   "en": "Why on earth would you go to the annex, of all places?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:170",
    "jp": "そして、なぜ、\\n地図を書くことができるんです？",
-   "en": "",
+   "en": "And how is it that you know the cave well enough to draw a map of it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:171",
    "jp": "それは……",
-   "en": "",
+   "en": "That is...",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:172",
    "jp": "……それは？",
-   "en": "",
+   "en": "...That is?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1047,147 +1047,147 @@
   {
    "id": "s06_04_10:174",
    "jp": "いえ、申し訳ないですが、\\n事件に関係のないことです。",
-   "en": "",
+   "en": "No. Forgive me, but it has nothing to do with the case.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:175",
    "jp": "本当ですか？",
-   "en": "",
+   "en": "Is that true?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:176",
    "jp": "……しかし、わたしにとっては\\nとてもとても大事な事情なんです。",
-   "en": "",
+   "en": "...To me, however, it is a matter of the very greatest importance.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:177",
    "jp": "時期が来たら、\\nわたしからお話しますので。",
-   "en": "",
+   "en": "When the time comes, I shall tell you of it myself.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:178",
    "jp": "そうですか。わかりました。",
-   "en": "",
+   "en": "Ah, I see. Very well.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:179",
    "jp": "今日のところは、\\nもう結構ですよ。",
-   "en": "",
+   "en": "Well, that will be all for today.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:180",
    "jp": "そうですか。またなにかありましたら、\\nお呼びください。",
-   "en": "",
+   "en": "I see. If there is anything further, please send for me.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:181",
    "jp": "では、失礼。",
-   "en": "",
+   "en": "Then I shall take my leave.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:184",
    "jp": "屏風から抜け出す坊主の正体は\\nわかったが、",
-   "en": "",
+   "en": "So now I know who the monk that slips out of the screen really is, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:185",
    "jp": "事件の犯人ではないかも\\nしれないな……",
-   "en": "",
+   "en": "he may not be the culprit in this case...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:186",
    "jp": "いずれにせよ、",
-   "en": "",
+   "en": "Be that as it may,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:187",
    "jp": "鍾乳洞を調査して\\n久野先生が発見されれば",
-   "en": "",
+   "en": "if we search the limestone cave and Dr. Kuno is found,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:188",
    "jp": "いろいろと明らかになるだろう……",
-   "en": "",
+   "en": "a good many things should become clear...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:191",
    "jp": "そんなものがあるのですか？",
-   "en": "",
+   "en": "Is there such a thing?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:195",
    "jp": "木霊の辻！\\nどうして、その場所を……",
-   "en": "",
+   "en": "The Crossroads of Echoes! How do you come to know of that place...?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:197",
    "jp": "ぼくも聞きたいですね、ぜひとも。",
-   "en": "",
+   "en": "I'd very much like to ask you that same question.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:209",
    "jp": "……何のことかな？",
-   "en": "",
+   "en": "...What can you mean?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:213",
    "jp": "……それがどう関係しているのです？",
-   "en": "",
+   "en": "...And what bearing does that have on the matter?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:218",
    "jp": "慎太郎さんは知っていますが\\n鳥打帽とは……？",
-   "en": "",
+   "en": "I am acquainted with Shintaro-san, but what is this about a flat cap...?",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:219",
    "jp": "わかりません。",
-   "en": "",
+   "en": "I do not know.",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s06_04_10:239",
    "jp": "迷ったら、出てこられなくなるので\\n奥まで入り込む人は少ないが……。",
-   "en": "",
+   "en": "Few venture very far inside, for anyone who loses his way may never find his way out again...",
    "speaker": "英泉",
    "box": "dialog"
   }

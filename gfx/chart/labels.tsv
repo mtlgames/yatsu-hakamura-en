@@ -1,0 +1,62 @@
+map	box	text	size
+1	5,8,10,2	Satomura Family	10
+2	5,47,8,2	Kuno Family	10
+3	35,28,16,2	Tajimi (House of the East)	10
+4	35,28,16,2	Tajimi (House of the East)	10
+5	61,105,15,2	Nomura (House of the West)	10
+6	6,105,10,2	Okayama Police	10
+7	81,105,15,2	House of the West: Others	10
+8	91,26,6,3	Former\nLovers	10
+9	75,21,6,3	Cattle\nTrader	10
+10	75,12,6,3	Physician	11
+11	60,36,4,3	Couple	11
+11	51,47,5,3	Son	12
+11	66,47,5,3	Daughter	11
+11	59,57,6,3	Siblings	11
+12	38,47,4,3	Twins	11
+13	45,57,5,3	Great-\nAunt	10
+14	51,21,6,3	Descendant	11
+15	8,25,4,3	Son	12
+15	21,25,5,3	Daughter	11
+15	14,34,6,3	Siblings	11
+16	30,39,4,3	Kin	12
+17	30,57,4,3	Kin	12
+18	15,57,4,3	Couple	11
+19	59,77,6,3	Brothers	11
+20	67,86,6,3	Late\nHusband	10
+21	52,87,4,3	Distant\nKin	10
+22	77,77,4,3	Cattle\nTrader	10
+23	37,21,6,3	Servant	11
+24	114,67,5,3	Master	11
+25	30,97,4,3	Works\nwith	10
+26	15,97,4,3	Officer	11
+27	51,66,6,3	Rich Men	11
+27	84,66,5,3	Cattle\nTraders	10
+27	100,66,4,3	Nuns	12
+27	114,66,4,3	Priests	11
+28	14,25,4,3	Son	12
+29	62,85,4,3	Sister-\nin-law	10
+30	51,66,6,3	Rich Men	11
+31	114,47,5,3	Master	11
+32	76,21,4,3	Mistress	10
+32	92,17,4,3	Couple	11
+32	84,27,4,3	Son	12
+32	91,27,6,3	Former\nLovers	10
+33	84,47,4,3	Grand-\nfather	10
+34	77,36,4,3	Real\nFather	10
+35	77,57,4,3	Cattle\nTrader	10
+36	38,66,4,3	Twins	11
+37	22,66,4,3	Doctors	11
+38	67,66,7,3	Widows	12
+39	60,77,4,3	Sister-\nin-law	10
+39	61,85,6,3	Brothers	11
+39	67,87,6,3	Late\nHusband	10
+40	91,36,4,3	Real\nFather	10
+41	106,37,6,3	Same\nPerson	10
+42	45,97,4,3	Hires	11
+43	84,47,4,3	Son	12
+44	77,46,4,3	Real\nFather	10
+45	91,46,4,3	Step-\nfather	10
+46	92,36,4,3	Couple	11
+47	83,26,5,3	Daughter	11
+48	77,36,4,3	Mistress	10

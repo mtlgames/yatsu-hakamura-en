@@ -1,0 +1,17 @@
+file	image	clear	text	box	font	size	ink	opts
+Event_1/Event_1_00_0	0	8,51,240,100=dark:Event_2/Event_2_00_0+Event_3/Event_3_00_0+Event_4/Event_4_00_0+Event_5/Event_5_00_0+Event_6/Event_6_00_0+Event_7/Event_7_00_0+Event_8/Event_8_00_0;14,52,22,26=14,84;62,48,24,30=88,48	Chapter 1	14,46,120,32	brush	22	#f8f8f8	left aa
+Event_1/Event_1_00_0	0		Missing Person	16,78,224,66	brush	32	#f8f8f8	aa
+Event_2/Event_2_00_0	0	8,51,240,100=dark:Event_1/Event_1_00_0+Event_3/Event_3_00_0+Event_4/Event_4_00_0+Event_5/Event_5_00_0+Event_6/Event_6_00_0+Event_7/Event_7_00_0+Event_8/Event_8_00_0;14,52,22,26=14,84;62,48,24,30=88,48	Chapter 2	14,46,120,32	brush	22	#f8f8f8	left aa
+Event_2/Event_2_00_0	0		Under Suspicion	16,78,224,66	brush	32	#f8f8f8	aa
+Event_3/Event_3_00_0	0	8,51,240,100=dark:Event_1/Event_1_00_0+Event_2/Event_2_00_0+Event_4/Event_4_00_0+Event_5/Event_5_00_0+Event_6/Event_6_00_0+Event_7/Event_7_00_0+Event_8/Event_8_00_0;14,52,22,26=14,84;62,48,24,30=88,48	Chapter 3	14,46,120,32	brush	22	#f8f8f8	left aa
+Event_3/Event_3_00_0	0		The Shrine of\nEight Graves	16,78,224,66	brush	26	#f8f8f8	aa
+Event_4/Event_4_00_0	0	8,51,240,100=dark:Event_1/Event_1_00_0+Event_2/Event_2_00_0+Event_3/Event_3_00_0+Event_5/Event_5_00_0+Event_6/Event_6_00_0+Event_7/Event_7_00_0+Event_8/Event_8_00_0;14,52,22,26=14,84;62,48,24,30=88,48	Chapter 4	14,46,120,32	brush	22	#f8f8f8	left aa
+Event_4/Event_4_00_0	0		The Fourth\nVictim	16,78,224,66	brush	26	#f8f8f8	aa
+Event_5/Event_5_00_0	0	8,51,240,100=dark:Event_1/Event_1_00_0+Event_2/Event_2_00_0+Event_3/Event_3_00_0+Event_4/Event_4_00_0+Event_6/Event_6_00_0+Event_7/Event_7_00_0+Event_8/Event_8_00_0;14,52,22,26=14,84;62,48,24,30=88,48	Chapter 5	14,46,120,32	brush	22	#f8f8f8	left aa
+Event_5/Event_5_00_0	0		Inside the Armor	16,78,224,66	brush	32	#f8f8f8	aa
+Event_6/Event_6_00_0	0	8,51,240,100=dark:Event_1/Event_1_00_0+Event_2/Event_2_00_0+Event_3/Event_3_00_0+Event_4/Event_4_00_0+Event_5/Event_5_00_0+Event_7/Event_7_00_0+Event_8/Event_8_00_0;14,52,22,26=14,84;62,48,24,30=88,48	Chapter 6	14,46,120,32	brush	22	#f8f8f8	left aa
+Event_6/Event_6_00_0	0		Haruyo's\nPassion	16,78,224,66	brush	26	#f8f8f8	aa
+Event_7/Event_7_00_0	0	8,51,240,100=dark:Event_1/Event_1_00_0+Event_2/Event_2_00_0+Event_3/Event_3_00_0+Event_4/Event_4_00_0+Event_5/Event_5_00_0+Event_6/Event_6_00_0+Event_8/Event_8_00_0;14,52,22,26=14,84;62,48,24,30=88,48	Chapter 7	14,46,120,32	brush	22	#f8f8f8	left aa
+Event_7/Event_7_00_0	0		Terror at the\nCrossroads of Echoes	16,78,224,66	brush	26	#f8f8f8	aa
+Event_8/Event_8_00_0	0	8,51,240,100=dark:Event_1/Event_1_00_0+Event_2/Event_2_00_0+Event_3/Event_3_00_0+Event_4/Event_4_00_0+Event_5/Event_5_00_0+Event_6/Event_6_00_0+Event_7/Event_7_00_0;14,52,22,26=14,84;62,48,24,30=88,48	Chapter 8	14,46,120,32	brush	22	#f8f8f8	left aa
+Event_8/Event_8_00_0	0		No Way Out	16,78,224,66	brush	32	#f8f8f8	aa

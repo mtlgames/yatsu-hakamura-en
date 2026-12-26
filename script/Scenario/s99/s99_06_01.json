@@ -4,35 +4,35 @@
   {
    "id": "s99_06_01:4",
    "jp": "おお、辰弥や、辰弥や、\\n仏が生きて動き出したのじゃ。",
-   "en": "",
+   "en": "Oh, Tatsuya, Tatsuya, the dead man moved! He came to life and moved!",
    "speaker": "田治見小竹",
    "box": "dialog"
   },
   {
    "id": "s99_06_01:9",
    "jp": "おお、おお、小梅さんは……\\n小梅さんが……",
-   "en": "",
+   "en": "Oh, oh, Koume-san... Koume-san was...",
    "speaker": "田治見小竹",
    "box": "dialog"
   },
   {
    "id": "s99_06_01:10",
    "jp": "小竹伯母様。小梅様がどうしたのです？\\nなにがあったのです？",
-   "en": "",
+   "en": "Auntie Kotake, what about Koume-sama? What happened?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s99_06_01:11",
    "jp": "さ、さ……さらわれたのじゃ……",
-   "en": "",
+   "en": "T-T... Taken... She was taken...",
    "speaker": "田治見小竹",
    "box": "dialog"
   },
   {
    "id": "s99_06_01:12",
    "jp": "[x9]小梅様がさらわれた[/x]！？",
-   "en": "",
+   "en": "[x9]Koume-sama was taken[/x]!?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

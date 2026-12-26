@@ -4,112 +4,112 @@
   {
    "id": "s07_07_00:2",
    "jp": "おはようございます、金田一先生。",
-   "en": "",
+   "en": "Good morning, Kindaichi-sensei.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:3",
    "jp": "これは今朝の新聞でございます。",
-   "en": "",
+   "en": "Here's this morning's newspaper for you.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:5",
    "jp": "新聞を入手した。\\n「　七月三十日　山陽日報\\n　ついに八人目の被害者」",
-   "en": "",
+   "en": "Obtained a newspaper: \"July 30, Sanyo Nippo - Eighth Victim Found\"",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:6",
    "jp": "村の有力者、長英さんの調停で\\n騒ぎが収まってくれれば良いのですが…",
-   "en": "",
+   "en": "If only Choei-san, with his standing in the village, could step in and settle this uproar...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:7",
    "jp": "村の人たちだって、普段は良い人ばかり\\nなんですよ……なのに……",
-   "en": "",
+   "en": "The village folk are all good people, you know, most days... And yet...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:8",
    "jp": "きっと尊敬されている長英さんの\\nおっしゃる事なら、みんなも……",
-   "en": "",
+   "en": "But if it comes from Choei-san, whom they all respect, I'm sure even they...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:9",
    "jp": "長英さんに期待しましょう。",
-   "en": "",
+   "en": "Let's put our hopes in Choei-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:10",
    "jp": "今回の一連の殺人事件……\\n犯人の目的は一体何なのでしょうか？",
-   "en": "",
+   "en": "This whole string of murders... What on earth is the culprit after?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:11",
    "jp": "私、難しい事は分かりませんけど\\nあの、お優しい春代様を殺した犯人は",
-   "en": "",
+   "en": "I don't know much about such things, Sensei, but whoever killed our kind Haruyo-sama",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:12",
    "jp": "人の心を失った鬼の様に思えて\\n仕方ありません。",
-   "en": "",
+   "en": "must be a demon who's lost all human feeling. I can't see it any other way.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:13",
    "jp": "金田一先生、必ず犯人を\\n見つけてください。",
-   "en": "",
+   "en": "Kindaichi-sensei, you find whoever did it. You simply must.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:14",
    "jp": "ご期待にそえるよう、\\nがんばりますよ。",
-   "en": "",
+   "en": "I'll do my best to live up to that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:15",
    "jp": "今回の辰弥さんを巡る騒動は\\n西屋が騒ぎの中心の様なのですが……",
-   "en": "",
+   "en": "The House of the West seems to be at the center of this uproar over Tatsuya-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:16",
    "jp": "私、難しい事は分かりませんけど……",
-   "en": "",
+   "en": "Well, I don't know much about such things, but...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:17",
    "jp": "西屋の人たちだって、\\nきっと恐ろしいんだと思います。",
-   "en": "",
+   "en": "I think the people at the House of the West must be frightened too.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:18",
    "jp": "昔の事件の記憶だって\\nあることでしょうし……だから……",
-   "en": "",
+   "en": "They'll have their memories of what happened back then, I'm sure... and so...",
    "speaker": "お島",
    "box": "dialog"
   },
@@ -123,35 +123,35 @@
   {
    "id": "s07_07_00:20",
    "jp": "辰弥さんが疑われて、一番得をするのが\\n慎太郎さんなのです。",
-   "en": "",
+   "en": "With Tatsuya-san under suspicion, the one who gains the most is Shintaro-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:21",
    "jp": "どう思われますか？",
-   "en": "",
+   "en": "What do you think of that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:22",
    "jp": "そんな、まさかあの方が……\\nあの方が犯人なのですか？",
-   "en": "",
+   "en": "Oh, surely he couldn't... You mean he's the culprit?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:23",
    "jp": "い、いえ、あくまで可能性の\\n話でしかないんですがね……",
-   "en": "",
+   "en": "N-No, no, it's nothing more than a possibility, you see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s07_07_00:24",
    "jp": "高僧でらっしゃる長英さんの説得で\\n騒ぎが収まってくれれば良いのですが…",
-   "en": "",
+   "en": "If only the word of a high priest like Choei-san would settle this uproar...",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

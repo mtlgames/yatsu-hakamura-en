@@ -4,21 +4,21 @@
   {
    "id": "s05_99_01:0",
    "jp": "ん、深い穴があるな\\nこれ以上すすむのは危険だな…",
-   "en": "",
+   "en": "Hm, there's a deep pit here. It'd be dangerous to go any further...",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s05_99_01:1",
    "jp": "背中から寒気がする…\\n後ろに何かあるのかな？",
-   "en": "",
+   "en": "I feel a chill down my back... Is there something behind me?",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s05_99_01:2",
    "jp": "奥を探索してみよう。",
-   "en": "",
+   "en": "Let's explore further in.",
    "speaker": "",
    "box": "dialog"
   }

@@ -4,7 +4,7 @@
   {
    "id": "s03_03_30:1",
    "jp": "よし、うまく抜け出せたぞ。\\nさっそく行ってみよう。",
-   "en": "",
+   "en": "Good, I managed to slip out. Now to go and have a look.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -18,154 +18,154 @@
   {
    "id": "s03_03_30:5",
    "jp": "……困ったな。",
-   "en": "",
+   "en": "...Now I'm in trouble.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:6",
    "jp": "ひとりで飛び出してきたから\\n場所がわからないぞ。",
-   "en": "",
+   "en": "I rushed out here by myself, so I have no idea where it is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:7",
    "jp": "村人に聞こうにも、このあたりに\\nまったくひとけがない。",
-   "en": "",
+   "en": "I'd ask one of the villagers, but there's nobody around here at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:8",
    "jp": "主だった村人は、みんな東屋の\\n法要に参加しているだろうし、",
-   "en": "",
+   "en": "Everybody who matters in the village must be at the service at the House of the East,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:9",
    "jp": "残りはもう夕方だからな。\\n家で食事の準備でもしてるのだろう。",
-   "en": "",
+   "en": "and it's evening already, so the rest are probably at home getting supper ready.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:11",
    "jp": "そういえば、ぼくもお腹がすいてきた。",
-   "en": "",
+   "en": "Come to think of it, I'm getting hungry myself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:12",
    "jp": "これから食事ってときに\\n抜け出してしまったからなぁ。",
-   "en": "",
+   "en": "That's what I get for slipping out just when we were about to eat.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:13",
    "jp": "やはり、ここは一度、\\n田治見家へ戻った方がいいな。",
-   "en": "",
+   "en": "Yes, I'd better go back to the Tajimi house for now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:16",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:17",
    "jp": "なんだ？　屋敷の中が騒がしいぞ。",
-   "en": "",
+   "en": "What's this? There's some kind of commotion inside the house.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:19",
    "jp": "ぐっ……うううっ……",
-   "en": "",
+   "en": "Ngh... Uuugh...",
    "speaker": "洪禅",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:20",
    "jp": "あ、く、くるしい！\\n……み、水……",
-   "en": "",
+   "en": "Ah... I-I can't breathe! W-Water...",
    "speaker": "洪禅",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:21",
    "jp": "これ、洪禅さん、ど、どうした？\\nしっかりせんか。",
-   "en": "",
+   "en": "Here, Kozen-san, wh-what's the matter? Pull yourself together, man!",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:24",
    "jp": "な、なんだ？　ぼくがいない間に\\nなにが起こったのだ？",
-   "en": "",
+   "en": "Wh-What's going on? What happened while I was gone?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:25",
    "jp": "と、とにかく部屋に入ろう！",
-   "en": "",
+   "en": "A-Anyway, I'd better get into that room!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:29",
    "jp": "よし、うまく抜け出せたぞ。",
-   "en": "",
+   "en": "Good, I managed to slip out.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:32",
    "jp": "この貯水池を回って……\\n崖を登っていくと……",
-   "en": "",
+   "en": "Around this reservoir... then up the bluff...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:35",
    "jp": "はぁ、はぁ……ここから……\\n細い小道を通って……",
-   "en": "",
+   "en": "Haah, haah... From here... I take the narrow path...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:38",
    "jp": "こ、この先に……",
-   "en": "",
+   "en": "A-And just ahead...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:41",
    "jp": "……そうだ、石段があったんだ。",
-   "en": "",
+   "en": "...Oh, that's right. There were those stone steps.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:45",
    "jp": "はあッ、はあッ……もう……\\nす、すぐそこのはずだ。",
-   "en": "",
+   "en": "Haah... haah... It should be... r-right up there by now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:48",
    "jp": "見えてきたぞ。",
-   "en": "",
+   "en": "There it is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -186,21 +186,21 @@
   {
    "id": "s03_03_30:54",
    "jp": "なにも変わったところはない。\\n単に落雷で折れた杉の木だ。",
-   "en": "",
+   "en": "There's nothing unusual about it. It's just a cedar that was broken by lightning.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:56",
    "jp": "無駄足、だったかな？",
-   "en": "",
+   "en": "Was it a wasted trip, I wonder?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_03_30:57",
    "jp": "……帰ろう。",
-   "en": "",
+   "en": "...I'd better head back.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

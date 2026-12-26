@@ -4,28 +4,28 @@
   {
    "id": "s99_07_02:2",
    "jp": "まずは警部さんの言うとおり、\\n村の有力者に調停を頼むのが一番です。",
-   "en": "",
+   "en": "First, as you say, Inspector, it would be best to ask someone influential in the village to mediate.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_02:3",
    "jp": "この村で、尊敬されている\\n有力者というと？",
-   "en": "",
+   "en": "Who would that be? Someone in this village with influence, whom people respect?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_02:4",
    "jp": "そうですな、たとえば西屋の\\n野村荘吉とかはどうでしょう？",
-   "en": "",
+   "en": "Let's see. What about Sokichi Nomura of the House of the West, for instance?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_02:5",
    "jp": "それは無理ですよ。\\n[x9]今度の騒ぎは西屋発[/x]といいますから。",
-   "en": "",
+   "en": "That's no good, I'm afraid. As for this uproar, they say [x9]the West began it[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

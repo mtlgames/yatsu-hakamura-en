@@ -4,119 +4,119 @@
   {
    "id": "s99_07_04:2",
    "jp": "金田一さんは、ついに\\n犯人がわかったのですか？",
-   "en": "",
+   "en": "Kindaichi-san, have you worked out who the culprit is at last?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:3",
    "jp": "いや、まだ確信はありません。\\nありませんが……",
-   "en": "",
+   "en": "No, I'm not certain yet. I'm not, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:4",
    "jp": "あやしい人なら思いつきます。",
-   "en": "",
+   "en": "I can think of someone suspicious.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:5",
    "jp": "あやしいだけで、\\n証拠はないですがね……",
-   "en": "",
+   "en": "Only suspicious, mind you. I haven't any proof...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:6",
    "jp": "それは誰ですか？",
-   "en": "",
+   "en": "Who is it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:7",
    "jp": "慎太郎さんです。",
-   "en": "",
+   "en": "Shintaro-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:8",
    "jp": "慎太郎？　里村慎太郎ですか？",
-   "en": "",
+   "en": "Shintaro? You mean Shintaro Satomura?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:9",
    "jp": "しかし、鬼火の淵で見つかった\\n鳥打帽は久野医師のものだったはず。",
-   "en": "",
+   "en": "But the flat cap they found at the Will-o'-the-Wisp Pool was supposed to be Dr. Kuno's.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:10",
    "jp": "それも久野先生を犯人にするために\\n真犯人が置いていったのでしょう。",
-   "en": "",
+   "en": "The real culprit must have left that there too, to make Dr. Kuno look guilty.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:11",
    "jp": "ぼくらが久野先生の遺体を\\n発見してしまったから、",
-   "en": "",
+   "en": "Only, we went and found Dr. Kuno's body,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:12",
    "jp": "無駄な工作になりましたがね。",
-   "en": "",
+   "en": "so all that trouble was for nothing.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:13",
    "jp": "それでなぜ里村慎太郎なんです？",
-   "en": "",
+   "en": "But why does that make it Shintaro Satomura?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:14",
    "jp": "辰弥さんが疑われ、村人に殺されたり\\n警察に逮捕された場合、",
-   "en": "",
+   "en": "Suppose Tatsuya-san is suspected, and the villagers kill him or the police arrest him.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:15",
    "jp": "一番得をする人は誰ですか？",
-   "en": "",
+   "en": "Who stands to gain the most?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:16",
    "jp": "そうか……遺産か……",
-   "en": "",
+   "en": "Of course... The inheritance, eh...?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:17",
    "jp": "辰弥さんが東屋の跡取りにならなければ\\n慎太郎さんが財産を手にするのです。",
-   "en": "",
+   "en": "If Tatsuya-san doesn't become heir to the House of the East, the fortune goes to Shintaro-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_04:18",
    "jp": "[x9]慎太郎さんを調べる[/x]\\n必要はあるでしょう。",
-   "en": "",
+   "en": "I think we do need to [x9]look into Shintaro[/x]-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

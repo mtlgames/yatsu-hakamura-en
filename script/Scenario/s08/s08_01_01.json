@@ -4,1792 +4,1792 @@
   {
    "id": "s08_01_01:0",
    "jp": "すると、この一連の事件の目的は\\n東屋の皆殺しにあると？",
-   "en": "",
+   "en": "You mean the purpose of all these murders is to wipe out the whole House of the East?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:1",
    "jp": "そうだとすると、[x9]犯人は慎太郎[/x]以外、\\n考えられないじゃないですか。",
-   "en": "",
+   "en": "If that's so, then the [x9]killer is Shintaro[/x]. Who else could it possibly be?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:2",
    "jp": "これで辰弥くんが犯人にされるか\\n村人に殺されでもしたら……",
-   "en": "",
+   "en": "If Tatsuya-kun is made out to be the culprit now, or the villagers kill him...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:3",
    "jp": "田治見家の遺産は、\\nすべて慎太郎のものになる。",
-   "en": "",
+   "en": "then the whole Tajimi estate goes to Shintaro.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:6",
    "jp": "殺された久弥さんも、\\n小梅様も、",
-   "en": "",
+   "en": "Hisaya-san and Koume-sama, both of them murdered,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:7",
    "jp": "慎太郎のことを嫌っていた。\\n動機としては充分ではないですか。",
-   "en": "",
+   "en": "couldn't stand Shintaro. Isn't that motive enough?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:8",
    "jp": "[x9]他に容疑者はいない[/x]でしょう？",
-   "en": "",
+   "en": "There are [x9]no other suspects[/x], are there?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:9",
    "jp": "……ですがね、いずれにせよ\\n物的証拠がとぼしいのです。",
-   "en": "",
+   "en": "...Even so, I'm afraid we have precious little physical evidence.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:10",
    "jp": "いまぼくが話したことはすべて推論、\\n想像の話でしかありません。",
-   "en": "",
+   "en": "Everything I've just told you is mere conjecture, I'm afraid.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:11",
    "jp": "解釈のひとつに過ぎないのですよ。",
-   "en": "",
+   "en": "It's only one way of reading things.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:12",
    "jp": "じゃあ、\\nどうしようもないじゃないですか。",
-   "en": "",
+   "en": "Then there's nothing we can do!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:13",
    "jp": "動かぬ証拠を見つけ出すか、\\n殺害の現場をおさえるか、",
-   "en": "",
+   "en": "We could find proof that can't be denied, or catch the killer in the act,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:14",
    "jp": "犯人を自白させるように\\n誘導するか……",
-   "en": "",
+   "en": "or else lead the killer into confessing...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:15",
    "jp": "それくらいしか、\\n方策はないでしょう。",
-   "en": "",
+   "en": "I'm afraid that's about all that's left to us.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:16",
    "jp": "自白などするでしょうか。",
-   "en": "",
+   "en": "Would this killer ever confess, I wonder?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:17",
    "jp": "やってみるしかありません。\\nもう時間がないのです。",
-   "en": "",
+   "en": "We can only try. There's no time left.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:18",
    "jp": "長英さんの説得で、多くの村人は\\n一時的に落ち着きを取り戻しましたが",
-   "en": "",
+   "en": "Choei-san managed to calm many of the villagers for the time being,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:19",
    "jp": "吉蔵や、周といったもともと辰弥さんに\\n恨みを抱いている者たちにとっては",
-   "en": "",
+   "en": "but for Kichizo, Shu and the others who had a grudge against Tatsuya-san from the start,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:20",
    "jp": "なんの効果もないでしょう。",
-   "en": "",
+   "en": "it won't have done any good at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:21",
    "jp": "いや、むしろ辰弥さん殺害を\\n焦っているかもしれません。",
-   "en": "",
+   "en": "In fact, they may be all the more impatient to kill Tatsuya-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:22",
    "jp": "それじゃあ、辰弥くんが\\n危ないじゃないですか！",
-   "en": "",
+   "en": "But then Tatsuya-kun's in danger!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:23",
    "jp": "犯人の自白を期待して説得に行くか、\\n[x9]辰弥さんの保護[/x]を優先するか……",
-   "en": "",
+   "en": "Do we go and press the killer to confess, or do we [x9]protect Tatsuya-san[/x] first...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:24",
    "jp": "むずかしい問題です。",
-   "en": "",
+   "en": "It's a difficult question.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:25",
    "jp": "やはり犯人は慎太郎さんでしょうか？",
-   "en": "",
+   "en": "Is the killer Shintaro-san after all, I wonder?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:26",
    "jp": "動機はじゅうぶんあるように\\n思えますが……",
-   "en": "",
+   "en": "He has motive enough, it seems to me...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:27",
    "jp": "転がり込む寸前だった\\n田治見家の財産、これがひとつ。",
-   "en": "",
+   "en": "The Tajimi fortune was on the very point of dropping into his lap. That's one.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:28",
    "jp": "ふたつめは長年にわたる\\n東屋から受けた仕打ち。",
-   "en": "",
+   "en": "Two: all those years of ill treatment by the House of the East.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:29",
    "jp": "みっつめとして、たしか慎太郎の母親は\\n要蔵に殺されているはずです。",
-   "en": "",
+   "en": "And three: Shintaro's mother, if I remember rightly, was murdered by Yozo.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:30",
    "jp": "遺産、親子二代にわたってうけた屈辱、\\n母親の仇……",
-   "en": "",
+   "en": "The inheritance, the humiliation borne by parent and child alike, a mother to avenge...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:31",
    "jp": "最初から、東屋全滅をねらっていると\\nわかっていれば容疑者筆頭ですよ。",
-   "en": "",
+   "en": "If we'd known from the start that the plan was to wipe out the House of the East, he'd have been our prime suspect.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:32",
    "jp": "わしには[x9]犯人は慎太郎[/x]としか\\n考えられませんなあ。",
-   "en": "",
+   "en": "I can't see it any other way. The [x9]killer is Shintaro[/x], if you ask me.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:33",
    "jp": "果たしてそうだろうか？",
-   "en": "",
+   "en": "Is he really, I wonder?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:34",
    "jp": "たしかに慎太郎さんは\\n大金を必要としている人間だ。",
-   "en": "",
+   "en": "It's true that Shintaro-san is a man who needs a great deal of money.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:35",
    "jp": "だが、話した印象だと\\nそのために人を殺すような人間には、",
-   "en": "",
+   "en": "But from the way he talked, he didn't strike me as someone who'd kill people for it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:36",
    "jp": "とても思えない……",
-   "en": "",
+   "en": "I really can't believe that of him...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:37",
    "jp": "慎太郎さんが大金を得ることで\\n得をする人物、",
-   "en": "",
+   "en": "Someone who stands to gain if Shintaro-san comes into a fortune...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:38",
    "jp": "そこになにかある気がする……",
-   "en": "",
+   "en": "I have a feeling there's something in that...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:39",
    "jp": "本当に慎太郎さんの\\n[x9]他に容疑者はいない[/x]のでしょうか？",
-   "en": "",
+   "en": "Apart from Shintaro-san, are there really [x9]no other suspects[/x]?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:40",
    "jp": "慎太郎以上にあやしい人物が\\nいるのですか？",
-   "en": "",
+   "en": "You mean there's someone more suspicious than Shintaro?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:41",
    "jp": "少し考えてみます。",
-   "en": "",
+   "en": "Let me think about it a little.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:47",
    "jp": "辰弥さんの保護を優先しましょう。",
-   "en": "",
+   "en": "Let's see to Tatsuya-san's safety first.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:48",
    "jp": "しかし、早急に犯人を見つけないと\\n村人たちがだまってませんよ。",
-   "en": "",
+   "en": "But the villagers won't sit quiet if we don't find the killer soon, you know.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:49",
    "jp": "犯人を逮捕しても、辰弥さんが\\n助かるという保障はありません。",
-   "en": "",
+   "en": "Even if we arrest the killer, there's no guarantee that Tatsuya-san will be saved.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:50",
    "jp": "昨日までの吉蔵の態度をみると、\\n彼は警察をまるで信用していません。",
-   "en": "",
+   "en": "Judging by Kichizo's behavior up through yesterday, he has no faith in the police at all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:51",
    "jp": "ぼくらが仮に尋問に成功して、\\n犯人が自白したとしても、",
-   "en": "",
+   "en": "Suppose our questioning did succeed, and the killer confessed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:52",
    "jp": "吉蔵たちが信じてくれるでしょうか。",
-   "en": "",
+   "en": "Would Kichizo and the others believe us?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:53",
    "jp": "真犯人が見つかったとなれば、\\n彼らも大人しくするでしょう。",
-   "en": "",
+   "en": "Surely they'd calm down once the real killer was found.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:54",
    "jp": "ぼくはそうは思いません。",
-   "en": "",
+   "en": "I don't think so.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:55",
    "jp": "むしろ彼らの激情は\\n事件の犯人へではなく、",
-   "en": "",
+   "en": "It seems to me that all that fury of theirs isn't aimed at the killer,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:56",
    "jp": "辰弥さん自身に向けているように\\n思えます。",
-   "en": "",
+   "en": "but at Tatsuya-san himself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:57",
    "jp": "たしかに……",
-   "en": "",
+   "en": "That's true enough...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:58",
    "jp": "それに、犯人の自供に\\n時間がかかってしまえば、",
-   "en": "",
+   "en": "Besides, if it takes too long to get a confession from the killer,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:59",
    "jp": "その間に、辰弥さんが殺されかねない。",
-   "en": "",
+   "en": "Tatsuya-san could well be murdered in the meantime.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:60",
    "jp": "じゃあ、どうしようって言うんです、\\n金田一さん。",
-   "en": "",
+   "en": "Then what do you say we should do, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:61",
    "jp": "ぼくは犯人の逮捕よりも、\\n人命を優先したい。",
-   "en": "",
+   "en": "I want to put saving a life before arresting the killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:62",
    "jp": "いまにも起きようとしている\\n殺人を見過ごすわけにはいきません。",
-   "en": "",
+   "en": "A murder may happen at any moment. I can't just look the other way.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:63",
    "jp": "なるほど。お考えはわかりました。",
-   "en": "",
+   "en": "I see. I understand how you feel.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:64",
    "jp": "ですが、吉蔵たちも鬼火の淵に陣取り、\\n誰一人通さない構えだそうですよ。",
-   "en": "",
+   "en": "But I hear Kichizo's lot have camped at the Will-o'-the-Wisp Pool and won't let a soul past.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:65",
    "jp": "どうやって、辰弥くんの\\n救出へ行くのです？",
-   "en": "",
+   "en": "How do you mean to get through and rescue Tatsuya-kun?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:66",
    "jp": "ぼくに考えがあります。",
-   "en": "",
+   "en": "I have an idea.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:67",
    "jp": "というと？",
-   "en": "",
+   "en": "And what might that be?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:68",
    "jp": "実は、久野先生を探す洞窟狩りのとき、\\n抜け孔を見つけてあるのです。",
-   "en": "",
+   "en": "The fact is, during the cave hunt for Dr. Kuno, I found a secret passage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:69",
    "jp": "なんですと？\\nいつのまに。",
-   "en": "",
+   "en": "You what? When did you manage that?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:70",
    "jp": "兎の穴のごとき狭い道ですから、\\nぼくみたいな小柄な者しか通れません。",
-   "en": "",
+   "en": "It's as narrow as a rabbit hole, so only someone small like me can get through.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:71",
    "jp": "金田一さんはそれでいいとして、\\nわれわれはどうすれば？",
-   "en": "",
+   "en": "That's fine for you, Kindaichi-san, but what are we supposed to do?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:72",
    "jp": "待機して、洞窟の様子に\\n気をつけていてください。",
-   "en": "",
+   "en": "Please stand by, and keep an eye on what's happening in the cave.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:73",
    "jp": "わかりました。",
-   "en": "",
+   "en": "Very well.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:74",
    "jp": "それでは、行ってまいります。",
-   "en": "",
+   "en": "Well then, I'll be off.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:75",
    "jp": "お気をつけて……",
-   "en": "",
+   "en": "Do be careful...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:77",
    "jp": "村人を説得し、暴動を鎮めたものの、\\n真犯人を捕まえなくては意味はない。",
-   "en": "",
+   "en": "The villagers have been talked round and the riot is over, but it means nothing until we catch the real killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:78",
    "jp": "だが、こうしている今も辰弥さんは\\n洞窟で吉蔵らに追われている。",
-   "en": "",
+   "en": "And even now, Tatsuya-san is being hunted through the cave by Kichizo and his men.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:79",
    "jp": "犯人に当たりをつけて\\n自白させることを優先するか、",
-   "en": "",
+   "en": "Do I put a name to the killer and try for a confession first,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:80",
    "jp": "それとも辰弥さん救出を\\n優先するか。",
-   "en": "",
+   "en": "or do I rescue Tatsuya-san first?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:81",
    "jp": "で、金田一さん。\\nどうするんです？",
-   "en": "",
+   "en": "Well, Kindaichi-san? What's it to be?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:82",
    "jp": "警部さんは\\n犯人は慎太郎だと言いましたが、",
-   "en": "",
+   "en": "Inspector, you said that the killer is Shintaro,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:83",
    "jp": "ぼくにはどうもそうは思えないのです。",
-   "en": "",
+   "en": "but somehow I just can't see it that way.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:84",
    "jp": "そうですか？",
-   "en": "",
+   "en": "You can't?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:85",
    "jp": "復讐と財産。\\nこれ以上の動機がありますか？",
-   "en": "",
+   "en": "Revenge and money. What better motive could there be?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:86",
    "jp": "殺された人々から考えると、\\n動機があるように見えます。",
-   "en": "",
+   "en": "If you look at who was killed, he does seem to have a motive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:87",
    "jp": "ですが、以前慎太郎さんと\\n話した印象からは、",
-   "en": "",
+   "en": "But going by the impression I had when I talked with Shintaro-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:88",
    "jp": "そんな目的で人を殺めるような人間とは\\n考えにくいのですよ。",
-   "en": "",
+   "en": "it's hard to believe he's the sort of man who'd kill people for that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:89",
    "jp": "……では、他にいるんですか？\\n容疑者が。",
-   "en": "",
+   "en": "...Then is there someone else? Another suspect?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:90",
    "jp": "わたしは他に容疑者がいるとは\\n思えませんが。",
-   "en": "",
+   "en": "I can't think there are any other suspects, myself.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:91",
    "jp": "やはり犯人は慎太郎さんだと思います。\\n動機を考えると一番疑わしい。",
-   "en": "",
+   "en": "I think the killer is Shintaro-san after all. Given the motive, he's the most suspicious.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:92",
    "jp": "ぼくは慎太郎さんのところへ\\n行ってみます。",
-   "en": "",
+   "en": "I'm going to go and see Shintaro-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:93",
    "jp": "では、わしも同行しましょう。",
-   "en": "",
+   "en": "Then I'd better come along with you.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:94",
    "jp": "……いえ、慎太郎さんを追い込む\\n確実な証拠はなにもないのです。",
-   "en": "",
+   "en": "...No. We don't have any solid evidence to corner Shintaro-san with.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:95",
    "jp": "警察の人間が動いてはまずいでしょう。",
-   "en": "",
+   "en": "It wouldn't do for the police to make a move yet.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:96",
    "jp": "むぅ……",
-   "en": "",
+   "en": "Hrrm...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:97",
    "jp": "ぼく一人で行きます。",
-   "en": "",
+   "en": "I'll go alone.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:98",
    "jp": "その代わり、警部さんは\\n辰弥さんの保護をお願いします。",
-   "en": "",
+   "en": "In return, Inspector, I'd like you to see to Tatsuya-san's safety.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:99",
    "jp": "……わかりました。",
-   "en": "",
+   "en": "...Very well.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:100",
    "jp": "われわれは鍾乳洞におもむき、\\n吉蔵と周をおさえます。",
-   "en": "",
+   "en": "We'll go to the limestone cave and hold back Kichizo and Shu.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:101",
    "jp": "抵抗したら、駐在に引っ張りますから\\nご安心ください。",
-   "en": "",
+   "en": "If they put up a fight, we'll haul them off to the police post, so don't you worry.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:102",
    "jp": "では。",
-   "en": "",
+   "en": "Well then.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:103",
    "jp": "健闘を祈ります。",
-   "en": "",
+   "en": "I wish you the best of luck.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:107",
    "jp": "ぼくにはどうも慎太郎さんが\\n犯人とは思えないのですよ。",
-   "en": "",
+   "en": "I'm afraid I just can't believe that Shintaro-san is the killer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:108",
    "jp": "慎太郎さんがやったにしては、\\nあまりにもややこしく、回りくどい、",
-   "en": "",
+   "en": "If Shintaro-san did it, then it's all far too complicated and roundabout.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:109",
    "jp": "非常に間接的な、\\n財産奪取方法だと思うのです。",
-   "en": "",
+   "en": "It's a terribly indirect way to get hold of a fortune, I think.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:110",
    "jp": "ううむ……そういうものでしょうか？",
-   "en": "",
+   "en": "Hrrm... Is that how it strikes you?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:111",
    "jp": "財産が目当てなら、辰弥さんを殺して\\nあとはのんびり待てばいい。",
-   "en": "",
+   "en": "If he's after the fortune, he only has to kill Tatsuya-san, then sit back and wait.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:112",
    "jp": "いずれは自分のものになるはずです。",
-   "en": "",
+   "en": "Sooner or later it's bound to be his.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:113",
    "jp": "しかし、それでは復讐が\\n果たせないんじゃないですか。",
-   "en": "",
+   "en": "But then he wouldn't get his revenge, would he?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:114",
    "jp": "少なくとも久弥氏も、春代さんも\\n跡を継ぐことはできない。",
-   "en": "",
+   "en": "Well, at any rate, neither Hisaya-san nor Haruyo-san could have carried on the family line.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:115",
    "jp": "小梅様や小竹様が悔しがりながらも\\n慎太郎さんを跡継ぎにせざるをえない。",
-   "en": "",
+   "en": "Koume-sama and Kotake-sama would have had no choice but to make Shintaro-san the heir, however bitter it was.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:116",
    "jp": "これ以上の復讐があるでしょうか？",
-   "en": "",
+   "en": "Could there be any better revenge than that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:117",
    "jp": "生かしておくのも悔しいほど、\\n憎んでいたんじゃありませんか？",
-   "en": "",
+   "en": "Mightn't he have hated them so much that he couldn't bear to let them live?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:118",
    "jp": "だとしたら、なぜ、いまなのでしょう？",
-   "en": "",
+   "en": "If so, then why now, of all times?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:119",
    "jp": "陸軍で参謀本部まで登りつめた男が\\nいままでなにもせずにいた。",
-   "en": "",
+   "en": "This is a man who rose as high as the General Staff in the army, and all this time he did nothing.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:120",
    "jp": "それが、ここへきて急に\\n財産欲と復讐心に目覚めたというのが",
-   "en": "",
+   "en": "That he should suddenly wake up now with a thirst for money and revenge...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:121",
    "jp": "どうにも腑に落ちんのですよ。",
-   "en": "",
+   "en": "It just doesn't sit right with me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:122",
    "jp": "しかし、そう言われましても、\\n他に容疑者など思いつきませんな。",
-   "en": "",
+   "en": "That's all very well, but I can't think of any other suspects.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:123",
    "jp": "事件に関係する人物も\\n次々殺されていますから……",
-   "en": "",
+   "en": "The people connected with the case are being murdered one after another...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:127",
    "jp": "事件に関係する人物……\\nそれですよ！",
-   "en": "",
+   "en": "The people connected with the case... That's it!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:128",
    "jp": "ヒントはやはり、あのメモです。",
-   "en": "",
+   "en": "The clue is in those notes, just as I thought.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:129",
    "jp": "もしかすると、あの殺人計画表の中に\\n犯人は隠れているかも知れません。",
-   "en": "",
+   "en": "Perhaps the killer's name is hiding in plain sight on that very murder list.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:130",
    "jp": "なんですって？",
-   "en": "",
+   "en": "What's that you say?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:131",
    "jp": "用意周到な犯人のことですから、\\nリストの中に名前があがっていれば",
-   "en": "",
+   "en": "This is a very careful killer. Someone whose own name is on the list",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:132",
    "jp": "容疑者から外されやすいことも\\n考慮していたのではないでしょうか？",
-   "en": "",
+   "en": "is less likely to fall under suspicion. Mightn't the killer have counted on that too?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:133",
    "jp": "なるほど。金田一さんは\\nメモの生き残った人物の中に",
-   "en": "",
+   "en": "I see. So, Kindaichi-san, among the people in the notes who are still alive,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:134",
    "jp": "真犯人が隠れていると、\\nそう言いたいのですか？",
-   "en": "",
+   "en": "the real killer is hiding. Is that what you're telling me?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:135",
    "jp": "そうです。\\nもう一度、考え直してみましょう。",
-   "en": "",
+   "en": "Yes. Let's go over it all once more.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:136",
    "jp": "あの殺人リストで\\n生き残った人といえば……",
-   "en": "",
+   "en": "The people on that murder list who are still alive are...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:138",
    "jp": "まずは井川老人が殺されたから、\\n残ったのは[x9]博労の吉蔵[/x]ですな。",
-   "en": "",
+   "en": "First, old Ikawa-san was killed, so that leaves the [x9]cattle trader Kichizo[/x].",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:141",
    "jp": "次に分限者は[x9]西屋の野村荘吉[/x]。",
-   "en": "",
+   "en": "Next, the rich men. That leaves [x9]Sokichi Nomura of the House of the West[/x].",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:144",
    "jp": "和尚の洪禅が殺されて、坊主は……\\nこの場合、[x9]長英か英泉[/x]なのか。",
-   "en": "",
+   "en": "Abbot Kozen was killed. So which monk does that leave us, [x9]Choei or Eisen[/x]?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:148",
    "jp": "尼は梅幸尼も、濃茶の尼も\\n殺されていて関係がない。",
-   "en": "",
+   "en": "The nuns, Sister Baiko and the Koicha nun, were both killed, so they're out of it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:152",
    "jp": "その次は……小梅様？\\nいや、小竹様のほうか？",
-   "en": "",
+   "en": "After that comes... Koume-sama? No, Kotake-sama, is it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:153",
    "jp": "小竹様は除外してかまわないでしょう。\\n小梅様をさらって殺せるはずがない。",
-   "en": "",
+   "en": "I think we can rule out Kotake-sama. She could never have carried off Koume-sama and killed her.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:156",
    "jp": "うむ、そうだな。そうすると、あとは\\n医者の[x9]新居修平[/x]か。",
-   "en": "",
+   "en": "Hmm, quite so. Then that leaves the doctor, [x9]Shuhei Arai[/x].",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:157",
    "jp": "これでぜんぶだな。",
-   "en": "",
+   "en": "And that's the lot.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:158",
    "jp": "もうひとり忘れてますよ。\\n春代さんのときの未亡人。",
-   "en": "",
+   "en": "You're forgetting one more. The widows, in Haruyo-san's case.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:161",
    "jp": "[x9]森美也子[/x]か？",
-   "en": "",
+   "en": "[x9]Miyako Mori[/x], you mean?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:162",
    "jp": "しかし、あれはメモが残ってなかった。",
-   "en": "",
+   "en": "But there was no note left that time.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:166",
    "jp": "ええ、あくまでも推測ですが、\\n久野先生のポケット日記のメモ、",
-   "en": "",
+   "en": "Yes, this is only a guess, but take the page from Dr. Kuno's pocket diary.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:167",
    "jp": "あれに書かれていなかったとは\\nいえないでしょう？",
-   "en": "",
+   "en": "We can't say for certain that it wasn't written there, can we?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:168",
    "jp": "切り取ったと思われる余白は\\nまだあるのではないでしょうか？",
-   "en": "",
+   "en": "Mightn't there be another strip of that page, one that was cut off?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:169",
    "jp": "……ふむ。",
-   "en": "",
+   "en": "...Hmm.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:170",
    "jp": "では、金田一さんは\\nいまあげた人物の中に、",
-   "en": "",
+   "en": "So, Kindaichi-san, among the people we've just named,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:171",
    "jp": "慎太郎よりも、あやしい人物がいると\\nお考えなのですね？",
-   "en": "",
+   "en": "you think there's someone more suspicious than Shintaro?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:172",
    "jp": "ええ。",
-   "en": "",
+   "en": "Yes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:173",
    "jp": "で……それはいったい誰なんです？",
-   "en": "",
+   "en": "Well... who on earth is it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:188",
    "jp": "これが真犯人だといっても、\\n信じてくれるでしょうか。",
-   "en": "",
+   "en": "If I said that this was the real killer, would you believe me?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:214",
    "jp": "警部さん、ぼくは慎太郎さんのところへ\\n行ってみます。",
-   "en": "",
+   "en": "Inspector, I'm going to go and see Shintaro-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:217",
    "jp": "ぼく一人で行きます。\\n警部さんは辰弥さんの保護を。",
-   "en": "",
+   "en": "I'll go alone. Inspector, please see to Tatsuya-san's safety.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:218",
    "jp": "……わかりました。\\n慎太郎の方はおねがいします。",
-   "en": "",
+   "en": "...Very well. I'll leave Shintaro to you.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:227",
    "jp": "ぼくらが仮に慎太郎なり、美也子の\\n自白に成功して、",
-   "en": "",
+   "en": "Suppose we did succeed in getting Shintaro or Miyako to confess.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:229",
    "jp": "それに、犯人の自供に失敗したり、\\n成功しても時間がかかってしまえば、",
-   "en": "",
+   "en": "Besides, if we fail to get a confession, or if we do get one but it takes too long,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:241",
    "jp": "先生はそれでいいとして、\\nわれわれはどうすればいいかね。",
-   "en": "",
+   "en": "That's fine for you, Sensei, but what are we supposed to do, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:243",
    "jp": "それと慎太郎さんと美也子さんの\\n見張りをお願いします。",
-   "en": "",
+   "en": "And please keep a watch on Shintaro-san and Miyako-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:245",
    "jp": "博労の吉蔵はどうでしょうか？",
-   "en": "",
+   "en": "How about Kichizo, the cattle trader?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:246",
    "jp": "動機は申し分ないほどありますね。",
-   "en": "",
+   "en": "As far as motive goes, he couldn't ask for a better one.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:247",
    "jp": "若い頃、要蔵に妻を殺された恨みで\\n東屋にはいい感情を抱いてません。",
-   "en": "",
+   "en": "Yozo murdered his wife when he was young. He's had no love for the House of the East since.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:248",
    "jp": "井川丑松とは同じ博労ということで\\n商売上のもめごとも起こしています。",
-   "en": "",
+   "en": "He and Ushimatsu Ikawa were both cattle traders, and they'd had quarrels over business too.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:249",
    "jp": "それに、濃茶の尼を殺されて、\\n辰弥くんを逆恨みしています。",
-   "en": "",
+   "en": "And he blames Tatsuya-kun, quite unfairly, for the Koicha nun's murder.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:250",
    "jp": "ですが、金田一さん。",
-   "en": "",
+   "en": "But look here, Kindaichi-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:251",
    "jp": "犯人が吉蔵だとすると、\\n濃茶の尼を殺すのはおかしいですよ。",
-   "en": "",
+   "en": "If Kichizo's the killer, it makes no sense for him to murder the Koicha nun.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:252",
    "jp": "そうですねぇ……",
-   "en": "",
+   "en": "Well, let me think...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:253",
    "jp": "それに、吉蔵は東屋の法要に\\n顔を出していませんね。",
-   "en": "",
+   "en": "Besides, Kichizo never showed his face at the memorial service at the House of the East.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:254",
    "jp": "洪禅さんや、梅幸尼の膳に\\n毒を盛ることなどできません。",
-   "en": "",
+   "en": "He couldn't have put poison on Kozen-san's tray, or on Sister Baiko's.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:255",
    "jp": "ううむ……となると、\\nさすがに無理がありますね。",
-   "en": "",
+   "en": "Hrrm... In that case, it really is a bit of a stretch.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:256",
    "jp": "自分で言っておきながら、\\nなんですが……",
-   "en": "",
+   "en": "I know I was the one who brought him up, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:257",
    "jp": "吉蔵の場合、いまも棍棒を片手に\\n辰弥さんを追い回してますからね。",
-   "en": "",
+   "en": "Kichizo is chasing Tatsuya-san around with a club in his hand even now, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:258",
    "jp": "こんな回りくどい殺人計画なんて\\n土台無理がありそうです。",
-   "en": "",
+   "en": "I really can't imagine him coming up with such a roundabout murder plan.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:259",
    "jp": "ふむ……やはり慎太郎が\\n真犯人なのでは？",
-   "en": "",
+   "en": "Hmm... So the real killer's Shintaro after all, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:260",
    "jp": "いや……もう少し他の人物について\\n考えてみましょう。",
-   "en": "",
+   "en": "No... Let's think a little more about the others.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:261",
    "jp": "西屋の野村荘吉さんについても\\n考えてみましょう。",
-   "en": "",
+   "en": "Let's consider Sokichi Nomura-san of the House of the West, too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:263",
    "jp": "東屋の一族が全滅すれば、\\n八つ墓村一の権力者になれますね。",
-   "en": "",
+   "en": "If the House of the East were wiped out, he'd be the most powerful man in the village of Eight Graves.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:264",
    "jp": "洪禅さんが殺された法要にも\\n出席しています。",
-   "en": "",
+   "en": "He was at the memorial service where Kozen-san was killed, too.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:265",
    "jp": "東屋の親戚の久野医師や、\\n井川老人も邪魔なのかも知れません。",
-   "en": "",
+   "en": "Dr. Kuno, a relative of the House of the East, and old Ikawa-san may have been in his way as well.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:266",
    "jp": "これは裏を取ってみる価値が\\nあるかも知れません。",
-   "en": "",
+   "en": "This one might be worth looking into.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:268",
    "jp": "……ですが、やっぱりこれは\\n無理です。",
-   "en": "",
+   "en": "...But no, I'm afraid this one doesn't work after all.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:269",
    "jp": "どうしてですか、金田一さんが\\n言い出したことでしょう？",
-   "en": "",
+   "en": "Why not? It was you who brought it up, Kindaichi-san!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:270",
    "jp": "そうなのですが……西屋のご主人は\\n東屋に出入りしてましたか？",
-   "en": "",
+   "en": "Yes, it was, but... was the master of the House of the West a regular visitor to the House of the East?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:271",
    "jp": "そこまで親しい仲ではないでしょう。\\n村の東西に別れてますからね。",
-   "en": "",
+   "en": "They'd hardly be as friendly as that. They're at opposite ends of the village, east and west.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:272",
    "jp": "せいぜい冠婚葬祭で、\\n行き来するくらいじゃないですか。",
-   "en": "",
+   "en": "At most they'd call on each other for weddings and funerals, wouldn't they?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:273",
    "jp": "だとすると、久弥さんの持病の薬に\\n毒を入れる機会がないのです。",
-   "en": "",
+   "en": "In that case, he had no chance to put poison in the medicine Hisaya-san took for his illness.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:274",
    "jp": "うーん……そうですね。",
-   "en": "",
+   "en": "Hmm... Quite so.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:275",
    "jp": "待てよ！",
-   "en": "",
+   "en": "Wait a minute!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:276",
    "jp": "久野医師の診療所なら、\\nずさんですから可能じゃないですか？",
-   "en": "",
+   "en": "What about Dr. Kuno's clinic? They're so careless there, he could have done it, couldn't he?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:277",
    "jp": "……可能ですが、",
-   "en": "",
+   "en": "...He could, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:278",
    "jp": "西屋のご主人ともあろう人が\\n診療所へ出向くと思いますか？",
-   "en": "",
+   "en": "would a man like the master of the House of the West go to the clinic in person, do you think?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:279",
    "jp": "あっ、往診か……くそっ！\\nいい線までいったと思ったんだが……",
-   "en": "",
+   "en": "Ah, he'd have the doctor call on him... Damn! And I thought I was on to something there...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:280",
    "jp": "となると……やはり慎太郎が\\n真犯人なのでは？",
-   "en": "",
+   "en": "Which means... the real killer's Shintaro after all, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:282",
    "jp": "長英さんに英泉さんですが……",
-   "en": "",
+   "en": "Now, Choei-san and Eisen-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:283",
    "jp": "長英さんの方は\\n考えるまでもありません。",
-   "en": "",
+   "en": "As for Choei-san, there's no need even to consider him.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:284",
    "jp": "持病で伏せっていましたからなあ。\\n出歩くのは無理でしょう。",
-   "en": "",
+   "en": "He's been laid up with that illness of his. He can't very well go walking about.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:285",
    "jp": "もし、あれが仮病だとしても、\\nいかんせん目立ちすぎますね。",
-   "en": "",
+   "en": "And even if the illness were a sham, he's simply too conspicuous.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:286",
    "jp": "村中で知らない人がないほど\\n有名ですからなあ。",
-   "en": "",
+   "en": "He's so famous, there's not a soul in the village who doesn't know him.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:287",
    "jp": "鍾乳洞を利用して、こっそり東屋へ\\n出入りしたとも考えられますが、",
-   "en": "",
+   "en": "He might have used the limestone cave to slip in and out of the House of the East,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:288",
    "jp": "小梅様を抱きかかえて連れ去ったり、\\n春代さんを殺して逃げ去ったり、",
-   "en": "",
+   "en": "but to carry off Koume-sama in his arms, or to kill Haruyo-san and make his escape...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:289",
    "jp": "犯人だとしたら、常人離れした\\n体力を持つ老人ということに……",
-   "en": "",
+   "en": "If he's the killer, he's an old man with superhuman strength...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:290",
    "jp": "やはり、無理がありますね……",
-   "en": "",
+   "en": "No, it just doesn't work...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:291",
    "jp": "だとしたら、英泉さんですか？",
-   "en": "",
+   "en": "Then is it Eisen-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:292",
    "jp": "かなり怪しく思えるのですが、\\n洪禅さんが殺されたとき……",
-   "en": "",
+   "en": "He does look very suspicious to me, but when Kozen-san was killed...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:293",
    "jp": "ああ、そうでした。あの時は、\\n膳がどちらへ行くか五分五分でしたね。",
-   "en": "",
+   "en": "Oh, that's right. It was fifty-fifty which of them would get that tray, wasn't it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:294",
    "jp": "疑われないための工作で\\n自分が死んでは意味がないですからね。",
-   "en": "",
+   "en": "There's no sense in a trick to avoid suspicion if you end up dead yourself.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:295",
    "jp": "ううむ……なにかトリックでも\\nあるんですかね？",
-   "en": "",
+   "en": "Hrrm... Might there be some sort of trick to it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:296",
    "jp": "あの時の英泉さんの表情は\\n心底、おどろいた様子でしたよ。",
-   "en": "",
+   "en": "Judging by the look on Eisen-san's face at the time, he was shocked to the core.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:297",
    "jp": "あんなにもおどろき、\\nおびえた顔は見たことありません。",
-   "en": "",
+   "en": "I've never seen a face so shocked, or so frightened.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:298",
    "jp": "とても演技とは思えません。",
-   "en": "",
+   "en": "I really don't believe it was an act.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:299",
    "jp": "すると、この線も消えたか……",
-   "en": "",
+   "en": "So that's another lead gone...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:302",
    "jp": "新居医師はどうですかね？",
-   "en": "",
+   "en": "What about Dr. Arai?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:303",
    "jp": "久野先生の殺害計画に気づいて\\nそれを利用して……",
-   "en": "",
+   "en": "Say he got wind of Dr. Kuno's murder plan and made use of it...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:304",
    "jp": "逆襲に転じたというわけですか。",
-   "en": "",
+   "en": "And turned the tables on him, you mean?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:305",
    "jp": "そういや、新居先生もずいぶんと、\\n久野医師から嫌がらせを受けていたと",
-   "en": "",
+   "en": "Come to think of it, Dr. Arai had to put up with a good deal of spite from Dr. Kuno.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:306",
    "jp": "川瀬刑事が言ってましたよ。",
-   "en": "",
+   "en": "Detective Kawase was telling me about it.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:307",
    "jp": "ですが……変ですね。",
-   "en": "",
+   "en": "But... that's odd.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:308",
    "jp": "なにがですか？",
-   "en": "",
+   "en": "What is?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:309",
    "jp": "いや、なにね。最初に殺された\\n丑松老人は新居先生の患者なんですよ。",
-   "en": "",
+   "en": "Well, you see, old Ushimatsu-san, the first one killed, was Dr. Arai's patient.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:310",
    "jp": "なんでも、村で一番最初の患者で\\n村中に新居先生の腕を",
-   "en": "",
+   "en": "Dr. Arai's very first patient in the village, they say. He went round telling everybody",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:311",
    "jp": "触れ回って歩いたぐらいの\\nいわば恩人なんですがね。",
-   "en": "",
+   "en": "what a fine doctor he'd found. You might say Dr. Arai owed him a great deal.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:312",
    "jp": "そう考えると、やっぱり変ですね。",
-   "en": "",
+   "en": "When you look at it like that, it is odd.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:313",
    "jp": "久野先生を殺して、目的は果たしたのに\\nまだ殺人は続いている……",
-   "en": "",
+   "en": "And with Dr. Kuno dead, he'd got what he wanted, yet the murders still went on...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:314",
    "jp": "辰弥くんを犯人にして、\\n安全をはかりたいのでしょうか。",
-   "en": "",
+   "en": "Perhaps he wants to be on the safe side by making Tatsuya-kun out to be the culprit?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:315",
    "jp": "動けば動くほど、捕まる可能性が\\n高くなりますよ。",
-   "en": "",
+   "en": "The more he does, the more likely he is to be caught, you know.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:318",
    "jp": "森美也子さんはどうでしょう？",
-   "en": "",
+   "en": "What about Miyako Mori-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:320",
    "jp": "西屋の……森美也子ですか？",
-   "en": "",
+   "en": "Miyako Mori... of the House of the West?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:321",
    "jp": "井川老人が殺されたときも\\n神戸に行ってますし、",
-   "en": "",
+   "en": "When old Ikawa-san was killed, she'd gone to Kobe,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:322",
    "jp": "東屋にも、久野先生の診療所にも\\n出入りしてます。",
-   "en": "",
+   "en": "and she's in and out of both the House of the East and Dr. Kuno's clinic.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:323",
    "jp": "……社交的な若い女性なら、\\n村で顔が広くても当然でしょうな。",
-   "en": "",
+   "en": "...She's a sociable young woman. It's only natural she'd know everyone in the village.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:324",
    "jp": "それに東屋の法要にも出ています。",
-   "en": "",
+   "en": "She was at the memorial service at the House of the East, too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:325",
    "jp": "洪禅和尚と梅幸尼の膳に\\n毒を入れることも可能でしょう。",
-   "en": "",
+   "en": "She could have put poison on the trays of Abbot Kozen and Sister Baiko.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:326",
    "jp": "春代さんやお島さんとも\\n顔なじみですから、",
-   "en": "",
+   "en": "She was a familiar face to both Haruyo-san and Oshima-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:327",
    "jp": "台所に行ったとしても\\nあやしむ人はいません。",
-   "en": "",
+   "en": "so nobody would think it strange if she went into the kitchen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:328",
    "jp": "しかし、彼女には動機らしい\\n動機は思い当たりませんが……",
-   "en": "",
+   "en": "But I can't think of any real motive she might have had...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:329",
    "jp": "東屋の人間を次々に殺して、\\n彼女にどんな得があるんです？",
-   "en": "",
+   "en": "What would she get out of killing off the House of the East one by one?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:330",
    "jp": "美也子さんと慎太郎さんは\\n戦争中からの知り合いなのです。",
-   "en": "",
+   "en": "Miyako-san and Shintaro-san have known each other since the war was still on.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:331",
    "jp": "そして彼女の夫の死後、\\n二人は親密になったと聞いています。",
-   "en": "",
+   "en": "And I've heard that after her husband died, the two of them grew close.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:332",
    "jp": "だが、それは何年も昔のことでしょう。\\nいまはちがうんじゃありませんか？",
-   "en": "",
+   "en": "But that was years ago, surely? Isn't it different now?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:333",
    "jp": "終戦を境に、二人の境遇は変わり、\\n疎遠になったと聞きましたが……",
-   "en": "",
+   "en": "I heard that once the war was over, their circumstances changed and they drifted apart...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:334",
    "jp": "美也子はダイヤ相場でもうけて、\\n相当の資産があるとも言われてます。",
-   "en": "",
+   "en": "And they say Miyako made money speculating in diamonds, and has a tidy fortune.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:335",
    "jp": "いまさら金目当てに、危険の多い\\n犯罪をする必要がありますか？",
-   "en": "",
+   "en": "Why would she need to commit such risky crimes for money now?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:336",
    "jp": "ですがね、おかしいと思いませんか。",
-   "en": "",
+   "en": "You know, though, don't you find it strange?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:337",
    "jp": "なにがです？",
-   "en": "",
+   "en": "Find what strange?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:338",
    "jp": "彼女は終戦後から、なぜずっと\\n八つ墓村にいるのです？",
-   "en": "",
+   "en": "Why has she stayed in the village of Eight Graves ever since the war ended?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:339",
    "jp": "西屋の他に頼る家がないなら、\\nまだ察しもつきますが、",
-   "en": "",
+   "en": "If she had no family to turn to but the House of the West, I could understand it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:340",
    "jp": "資産はじゅうぶんある上に、\\n都会暮らしを嫌っているわけでもない。",
-   "en": "",
+   "en": "But she has plenty of money, and it isn't as if she dislikes city life.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:341",
    "jp": "それなのに、この村にいるのです。",
-   "en": "",
+   "en": "And yet here she is in this village.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:342",
    "jp": "金田一さん、なにが言いたいのです？",
-   "en": "",
+   "en": "What are you getting at, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:343",
    "jp": "慎太郎さんがいるからじゃないかと\\nぼくは思っているのですよ。",
-   "en": "",
+   "en": "I think it may be because Shintaro-san is here.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:344",
    "jp": "慎太郎さんは、一文無し同然ですから、",
-   "en": "",
+   "en": "Shintaro-san is as good as penniless.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:345",
    "jp": "誇りにかけて、自分から資産家の\\n美也子さんに結婚は申し込めない。",
-   "en": "",
+   "en": "Miyako-san is wealthy. His pride would never let him ask her to marry him.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:346",
    "jp": "じゃあ、金田一さんは美也子が\\n慎太郎のために犯罪をおかしたと？",
-   "en": "",
+   "en": "Then, Kindaichi-san, you think Miyako committed the crimes for Shintaro's sake?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:347",
    "jp": "美也子さんが慎太郎さんのために\\n犯罪をおかしているのか、",
-   "en": "",
+   "en": "Whether Miyako-san is committing the crimes for Shintaro-san's sake,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:348",
    "jp": "それともふたりで共謀しているのかは\\nわかりません。",
-   "en": "",
+   "en": "or whether the two of them are in it together, I don't know.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:349",
    "jp": "ですが、美也子さんを問い質す価値は\\nあるかと思います。",
-   "en": "",
+   "en": "But I do think it would be worth putting some questions to Miyako-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:350",
    "jp": "そういわれると非常に女性的な\\n犯罪にも思えますが……",
-   "en": "",
+   "en": "Now that you say so, it does seem a very womanly sort of crime...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:351",
    "jp": "正直、単なる印象や、\\n偏見のような気もしますな。",
-   "en": "",
+   "en": "To be honest, though, it sounds to me like no more than an impression, or a prejudice.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:352",
    "jp": "ううむ……さて、どうしたものか。",
-   "en": "",
+   "en": "Hrrm... Now, what's to be done?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:353",
    "jp": "美也子さんの方は、\\nぼくにまかせてください。",
-   "en": "",
+   "en": "Please leave Miyako-san to me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:354",
    "jp": "警部さんは辰弥さんの保護を。",
-   "en": "",
+   "en": "Inspector, I'd like you to see to Tatsuya-san's safety.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:355",
    "jp": "わかりました。\\n他ならぬ金田一さんの頼みだ。",
-   "en": "",
+   "en": "Very well. Since it's you who's asking, Kindaichi-san.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:356",
    "jp": "責任はわしが負いましょう。",
-   "en": "",
+   "en": "I'll take the responsibility.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:357",
    "jp": "美也子が自白するよう、\\nなんとかお願いします。",
-   "en": "",
+   "en": "Do whatever you can to get a confession out of Miyako.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_01:358",
    "jp": "ええ……なんとかしましょう。",
-   "en": "",
+   "en": "Yes... I'll manage it somehow.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

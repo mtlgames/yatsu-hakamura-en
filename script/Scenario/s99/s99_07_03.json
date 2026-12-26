@@ -4,28 +4,28 @@
   {
    "id": "s99_07_03:2",
    "jp": "それは無理ですよ。\\n今度の騒ぎは西屋発といいますから。",
-   "en": "",
+   "en": "I'm afraid that won't work. They say this uproar started at the House of the West.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_03:3",
    "jp": "天狗の鼻で、吉蔵が言ってました。",
-   "en": "",
+   "en": "Kichizo told me so, at the Tengu's Nose.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s99_07_03:4",
    "jp": "となると、こういう村社会で\\n力を持っとるのは、坊さんだが……",
-   "en": "",
+   "en": "In that case, the ones with power in a village like this are the priests...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s99_07_03:5",
    "jp": "警察の言うことは聞かなくても、\\n[x9]高僧の説得[/x]なら聞くものです。",
-   "en": "",
+   "en": "They may not listen to the police, but they'll listen to [x9]a high priest's word[/x].",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

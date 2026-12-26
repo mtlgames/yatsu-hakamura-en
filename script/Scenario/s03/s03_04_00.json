@@ -4,455 +4,455 @@
   {
    "id": "s03_04_00:0",
    "jp": "座敷へ戻ると、すでに一同が\\n着席して待っていた。",
-   "en": "",
+   "en": "When I returned to the parlor, everyone was already seated and waiting.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:1",
    "jp": "上座正面には蓮光寺の和尚洪禅さんと\\n麻呂尾寺の英泉さんが二人並び\\nその左側に辰弥さんの席が空けてあり、\\n小梅様と小竹様が並んで座っている。",
-   "en": "",
+   "en": "At the head, side by side, sat Abbot Kozen of Renko-ji and Eisen-san of Maroo-ji. To their left was Tatsuya-san's empty seat, then Koume-sama and Kotake-sama.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:2",
    "jp": "その次が春代さんの席らしく\\n辰弥さんの席同様、空いていた。",
-   "en": "",
+   "en": "The next seat seemed to be Haruyo-san's, and like Tatsuya-san's, it was empty.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:3",
    "jp": "さらに隣が辰弥さんの従兄弟、\\n里村慎太郎さんと妹の典子さん、\\n辰弥さんの叔父、久野恒実医師。\\nその妻や家族と続いている。",
-   "en": "",
+   "en": "Beyond it sat Tatsuya-san's cousins, Shintaro Satomura-san and his sister Noriko-san, then Tatsuya-san's uncle, Dr. Tsunemi Kuno, his wife and family.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:4",
    "jp": "右側には、村長をはじめ\\n村の有力者たちが並んでいる。\\n西屋の野村荘吉さんとその妻、\\nその隣に森美也子さん。\\nさらに横には久弥氏を解剖した\\n新居修平医師もいた。",
-   "en": "",
+   "en": "On the right sat the mayor and the leading men of the village: Sokichi Nomura-san of the House of the West and his wife, and next to them Miyako Mori-san. Beyond her was Dr. Shuhei Arai, who had performed the autopsy on Hisaya-san.",
    "speaker": "",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:5",
    "jp": "やがて、辰弥さんと春代さんが\\n本膳をささげて座敷に入ってきた。",
-   "en": "",
+   "en": "Before long, Tatsuya-san and Haruyo-san came into the parlor, bearing the formal trays.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:6",
    "jp": "辰弥さんが蓮光寺の洪禅さんに\\n春代さんが麻呂尾寺の英泉さんに",
-   "en": "",
+   "en": "Tatsuya-san set his before Kozen-san of Renko-ji, and Haruyo-san set hers before Eisen-san of Maroo-ji.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:7",
    "jp": "それぞれお膳を配ると、お島さんたちが\\nぼくらの会席膳を運んできた。",
-   "en": "",
+   "en": "Once they had served the priests, Oshima-san and the others brought in the banquet trays for the rest of us.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:10",
    "jp": "では、何もございませんけれど、\\nどうぞご遠慮なく……",
-   "en": "",
+   "en": "Well, it isn't much, I'm afraid, but please help yourselves...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:15",
    "jp": "金田一先生、お食事の方は\\nいかがですか？",
-   "en": "",
+   "en": "How are you finding the food, Kindaichi-sensei?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:18",
    "jp": "田舎料理ですけれど、先生の\\nお口に合うとよろしいのですが……",
-   "en": "",
+   "en": "It's only country cooking, but I hope it's to your taste, Sensei...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:19",
    "jp": "ああ、美味しいですよ。",
-   "en": "",
+   "en": "Oh, yes, it's delicious.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:20",
    "jp": "よかった。私、はりきって\\n味付けしましたのよ。",
-   "en": "",
+   "en": "I'm so glad! I put my heart into the seasoning, you know.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:21",
    "jp": "焼き加減や、煮加減にも気を使った\\n甲斐がありました。",
-   "en": "",
+   "en": "It was worth taking all that care over the grilling and the simmering, too.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:24",
    "jp": "どれが美味しかったですか？",
-   "en": "",
+   "en": "Which dish did you like?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:28",
    "jp": "一番良かったのは、\\n小鉢の酢の物ですね。",
-   "en": "",
+   "en": "The best was the vinegared dish, the one in the little bowl.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:29",
    "jp": "えっ……酢の物……",
-   "en": "",
+   "en": "Oh... The vinegared dish...",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:30",
    "jp": "あの、他の料理は……？",
-   "en": "",
+   "en": "Um, and the other dishes...?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:31",
    "jp": "他はまあまあです。",
-   "en": "",
+   "en": "The others are so-so.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:32",
    "jp": "……まあまあ、ですか。",
-   "en": "",
+   "en": "...So-so, are they?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:33",
    "jp": "それにしても洪禅さん。\\nすっかり貫禄が出てきましたなぁ。",
-   "en": "",
+   "en": "I must say, Kozen-san, you've become quite the dignified figure.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:34",
    "jp": "八つ墓明神には\\n神主や神官はいないのかな？",
-   "en": "",
+   "en": "Doesn't the Eight Graves Shrine have a priest, or anyone who looks after it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:35",
    "jp": "さあ、知りませんねぇ。",
-   "en": "",
+   "en": "Now that I couldn't tell you.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:36",
    "jp": "この村じゃ、祟り神みたいな\\nものですから。",
-   "en": "",
+   "en": "In this village it's more like a god that puts curses on people, you see.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:37",
    "jp": "バンカチと言うのは？",
-   "en": "",
+   "en": "What does Bankachi mean?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:38",
    "jp": "梅幸尼様が院主をしている\\n慶勝院がある姥ヶ市のことです。",
-   "en": "",
+   "en": "That's Ubagaichi, where Sister Baiko heads the convent of Keisho-in.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:39",
    "jp": "慶勝院は麻呂尾寺の\\n末寺になりますので、",
-   "en": "",
+   "en": "Keisho-in is a branch temple of Maroo-ji,",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:40",
    "jp": "今日も梅幸尼様がお手伝いに\\n来てくださったのですよ。",
-   "en": "",
+   "en": "so Sister Baiko was good enough to come and help us today, too.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:41",
    "jp": "先ほどお帰りになりましたけど。",
-   "en": "",
+   "en": "She left a little while ago, though.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:42",
    "jp": "双生児杉について\\nなにか知っていることは？",
-   "en": "",
+   "en": "Do you know anything about the Twin Cedars?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:43",
    "jp": "あの杉の木が落雷で折れてからですよ。\\n濃茶の尼がおかしくなって、",
-   "en": "",
+   "en": "It all started when the lightning broke that cedar! That's when the Koicha nun went funny in the head,",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:44",
    "jp": "この村に恐ろしいことが\\n起こり始めたのは。",
-   "en": "",
+   "en": "and when terrible things began happening in this village.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:45",
    "jp": "この毒殺事件について\\nなにか気がついたことは？",
-   "en": "",
+   "en": "Have you noticed anything about these poisonings?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:46",
    "jp": "食事中にやめてください。\\n縁起でもない。",
-   "en": "",
+   "en": "Please, not while we're eating! It's bad luck.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:49",
    "jp": "先ほど聞き忘れましたが田治見家の\\n菩提寺の蓮光寺っていうのは？",
-   "en": "",
+   "en": "I forgot to ask you earlier. What is this Renko-ji, the Tajimi family temple?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:50",
    "jp": "八つ墓村に一つだけあるお寺です。\\n村の多くの人が檀家になってます。",
-   "en": "",
+   "en": "It's the only temple in Eight Graves. Many of the villagers belong to it.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:51",
    "jp": "麻呂尾寺について\\n何かご存知ですか？",
-   "en": "",
+   "en": "Do you know anything about Maroo-ji?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:52",
    "jp": "麻呂尾寺は隣村のお寺なんですけど、\\nちょうど村境にあって、",
-   "en": "",
+   "en": "Maroo-ji is a temple in the next village, but it stands right on the boundary,",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:53",
    "jp": "八つ墓村の方が近いんです。\\nそれで檀家もこちらが多いんですよ。",
-   "en": "",
+   "en": "and it's actually closer to Eight Graves. So more of its parishioners are from here.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:54",
    "jp": "麻呂尾寺の住持、\\n長英さんは、どういう方ですか？",
-   "en": "",
+   "en": "What sort of person is Choei-san, the head priest of Maroo-ji?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:55",
    "jp": "長英さんはたいへん人徳があって\\n八つ墓村でも尊敬されてるのですが、",
-   "en": "",
+   "en": "Choei-san is a man of great virtue, and he's respected here in Eight Graves, too,",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:56",
    "jp": "なにぶん高齢で、\\nとかく伏せりがちなのです。",
-   "en": "",
+   "en": "but he's very old, you see, and he's often ill in bed.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:57",
    "jp": "それでお勤めにはほとんど、\\n英泉さんが代わりに出ています。",
-   "en": "",
+   "en": "So it's nearly always Eisen-san who comes to the services in his place.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:58",
    "jp": "英泉さんはどんな方ですか？",
-   "en": "",
+   "en": "What sort of person is Eisen-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:59",
    "jp": "英泉さんは戦後になって麻呂尾寺に\\n入山されたと聞いています。",
-   "en": "",
+   "en": "I've heard that Eisen-san came to Maroo-ji after the war.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:60",
    "jp": "でも、もう五十過ぎだとかで\\n苦労されたように見えますね。",
-   "en": "",
+   "en": "But they say he's over 50, and he looks as if he's been through a great deal, doesn't he?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:61",
    "jp": "蓮光寺の和尚、洪禅さんは？",
-   "en": "",
+   "en": "And the abbot of Renko-ji, Kozen-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:62",
    "jp": "洪禅さんはまだ三十過ぎで\\n良い方なのですが、独身だそうです。",
-   "en": "",
+   "en": "Kozen-san's only just past 30. He's a good man, but they say he's still single.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:63",
    "jp": "村長と、西屋の御主人が結婚させようと\\nお相手を探して奔走していますわ。",
-   "en": "",
+   "en": "The mayor and the master of the House of the West are running all over the place to find him a wife!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:64",
    "jp": "いかん、自分の席につかねば！",
-   "en": "",
+   "en": "Oh no, I have to take my seat!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:66",
    "jp": "先生、何を言ってるんですか？\\nここが金田一先生のお席ですよ。",
-   "en": "",
+   "en": "Sensei, what are you talking about? This is your seat, Kindaichi-sensei.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:68",
    "jp": "……そういえば、そうでした。",
-   "en": "",
+   "en": "...Now that you mention it, so it is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:69",
    "jp": "お島さんに[x9]自分の席に着く[/x]ようにと\\n言われたもので……",
-   "en": "",
+   "en": "It's just that you told me to go and [x9]take my seat[/x], Oshima-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:70",
    "jp": "それは先ほどの話じゃないですか。\\n大丈夫ですか、先生。",
-   "en": "",
+   "en": "That was a good while ago! Are you all right, Sensei?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:71",
    "jp": "ぼくはなにを言ってるのだろう。\\n飲んでもいないのに酔ったかな？",
-   "en": "",
+   "en": "What am I saying? I haven't had a drop, and yet I must be drunk.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:72",
    "jp": "春代さん、大丈夫ですかね？",
-   "en": "",
+   "en": "Haruyo-san... Do you think she's all right?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:73",
    "jp": "なにがですか？\\n大変そうですが、大丈夫ですよ。",
-   "en": "",
+   "en": "In what way? She has her hands full, but she's all right.",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:74",
    "jp": "ここは、お島さんと話を合わせつつ、\\n春代さんの方を見てみよう。",
-   "en": "",
+   "en": "I'll keep up the chat with Oshima-san, and have a look over at Haruyo-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:75",
    "jp": "……ふむ。",
-   "en": "",
+   "en": "...Hmm.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:76",
    "jp": "やわらかな表情で\\n周囲の人にお酌している。",
-   "en": "",
+   "en": "She's pouring sake for the people around her, with a gentle look on her face.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:77",
    "jp": "どうやら、\\nぼくの考えすぎみたいですね。",
-   "en": "",
+   "en": "It seems I was worrying too much.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:78",
    "jp": "そうですよー。",
-   "en": "",
+   "en": "Of course you were!",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:79",
    "jp": "お島さん、\\n典子さんと話したいんだけど……",
-   "en": "",
+   "en": "Oshima-san, I'd like to talk to Noriko-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:80",
    "jp": "お斎がおわってからのほうが、\\nいいんじゃないですか？",
-   "en": "",
+   "en": "Wouldn't it be better to wait until the memorial meal is over?",
    "speaker": "お島",
    "box": "dialog"
   },
   {
    "id": "s03_04_00:81",
    "jp": "そりゃ、そうですね。\\n後で話してみます。",
-   "en": "",
+   "en": "Well, yes, you're right. I'll talk to her later.",
    "speaker": "金田一耕助",
    "box": "dialog"
   }

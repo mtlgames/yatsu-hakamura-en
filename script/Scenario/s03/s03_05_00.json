@@ -4,42 +4,42 @@
   {
    "id": "s03_05_00:3",
    "jp": "新居先生、死因は？",
-   "en": "",
+   "en": "Dr. Arai, what was the cause of death?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:5",
    "jp": "さあ、解剖してみなければ、\\n正確なことはいえませんが……",
-   "en": "",
+   "en": "Well, I can't say anything for certain without an autopsy, but...",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:7",
    "jp": "やはり、こちらの久弥さんの場合と\\n同じじゃないでしょうか。",
-   "en": "",
+   "en": "I suspect he died of the same thing as Hisaya-san here.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:8",
    "jp": "久野先生、あなたのご意見は\\nいかがですか？",
-   "en": "",
+   "en": "Dr. Kuno, what is your opinion?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:10",
    "jp": "え？　わ、わたしですか？",
-   "en": "",
+   "en": "Eh? M-My opinion?",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:11",
    "jp": "いや、なんとも……。",
-   "en": "",
+   "en": "No, I really couldn't say...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
@@ -53,1211 +53,1211 @@
   {
    "id": "s03_05_00:13",
    "jp": "久野先生、ふるえていますが\\n大丈夫ですか？",
-   "en": "",
+   "en": "Dr. Kuno, you're trembling. Are you all right?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:14",
    "jp": "え、ええ。も、もちろん。\\nだ、大丈夫です。",
-   "en": "",
+   "en": "Y-Yes, yes. O-Of course. I'm p-perfectly all right.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:15",
    "jp": "たしかに、久弥さんらと似たような\\n死に様だ……。",
-   "en": "",
+   "en": "It's true, he died in much the same way as Hisaya-san and Ushimatsu-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:16",
    "jp": "ということは……\\n同じ犯人のしわざ、だろうか。",
-   "en": "",
+   "en": "Then... could this be the work of the same culprit?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:17",
    "jp": "……みな殺人を目の当たりにして\\n混乱している。",
-   "en": "",
+   "en": "...Everyone's in confusion. They've just seen a murder with their own eyes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:18",
    "jp": "まずはこの場をおさめよう。",
-   "en": "",
+   "en": "First of all, let's get things here under control.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:19",
    "jp": "ともかく、みなさんを落ち着かせ、\\n自分の席へ着きましょう。",
-   "en": "",
+   "en": "At any rate, let's calm everyone down and have them take their own seats.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:20",
    "jp": "そうですね。みんな浮き足だって\\nバラバラに動いている。",
-   "en": "",
+   "en": "Yes, you're right. They're all in a panic, running this way and that.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:22",
    "jp": "みなさん、金田一先生の指示に従って、\\n元の席に戻ってください。",
-   "en": "",
+   "en": "Everyone, please do as Kindaichi-sensei says and go back to your original seats.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:23",
    "jp": "そういえば、春代さんは\\n体調が悪そうだったな。",
-   "en": "",
+   "en": "Come to think of it, Haruyo-san looked unwell.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:24",
    "jp": "卒倒などしていなければ\\nいいのだけれど……",
-   "en": "",
+   "en": "I only hope she hasn't fainted or anything...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:25",
    "jp": "どうしました？\\nあらぬ方を見て。",
-   "en": "",
+   "en": "Is something the matter? You're staring off into space.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:26",
    "jp": "あ、いえいえ……。\\n春代さんが具合悪そうだったので、",
-   "en": "",
+   "en": "Oh, no, no... It's just that Haruyo-san looked unwell earlier,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:27",
    "jp": "このショックで変調をきたしてないかと\\n思いましてね。",
-   "en": "",
+   "en": "and I was wondering whether this shock might have made her worse.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:28",
    "jp": "彼女はたしか\\n腎臓に持病があるらしいですね。",
-   "en": "",
+   "en": "If I remember rightly, she has a chronic kidney complaint.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:29",
    "jp": "久野先生の患者さんですから、\\n詳しいことは知りませんが。",
-   "en": "",
+   "en": "She is Dr. Kuno's patient, so I don't know the details.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:30",
    "jp": "わ、私は何も知らんぞ。",
-   "en": "",
+   "en": "I-I don't know a thing!",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:31",
    "jp": "知らないわけがないでしょう？\\n春代さんの主治医なんですから。",
-   "en": "",
+   "en": "Surely you must know. You are Haruyo-san's own doctor, after all.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:32",
    "jp": "……な、なんだ。\\n春代さんのことか。",
-   "en": "",
+   "en": "...O-Oh. You mean Haruyo-san.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:33",
    "jp": "たしかに疲れてはいるが、\\n病状は安定しておる。",
-   "en": "",
+   "en": "She is tired, to be sure, but her condition is stable.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:34",
    "jp": "本人も自分の体のことは\\nわかっておるから心配いらんよ。",
-   "en": "",
+   "en": "She understands her own health perfectly well. There is no need to worry.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:35",
    "jp": "そうですか。\\n安心しました。",
-   "en": "",
+   "en": "I see. That's a relief.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:36",
    "jp": "ただ……あれは心臓も弱いからな。\\nこんな驚くような……",
-   "en": "",
+   "en": "Only... she has a weak heart as well, you know. A shock like this...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:37",
    "jp": "興奮するような事件は\\n体に良くはない。",
-   "en": "",
+   "en": "Any incident that upsets her is bad for her health.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:39",
    "jp": "亡くなり方から見て、久弥さんや\\n丑松さん同様の事件だと思います。",
-   "en": "",
+   "en": "From the way he died, I believe this is the same as with Hisaya-san and Ushimatsu-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:40",
    "jp": "そこで、まずは典子さんに\\n話を聞いておきたいのです。",
-   "en": "",
+   "en": "So I'd like to begin by having a talk with Noriko-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:41",
    "jp": "典子さん？\\n里村の慎太郎さんの妹の？",
-   "en": "",
+   "en": "Noriko-san? Shintaro Satomura-san's younger sister?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:42",
    "jp": "実は彼女が席を外して、\\n出歩いていたのを見かけましてね。",
-   "en": "",
+   "en": "The fact is, I noticed that she'd left her seat and was walking about.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:43",
    "jp": "その行動が多少不審に思えたので、\\n今のうちに話を聞いておきたいのです。",
-   "en": "",
+   "en": "That struck me as a little suspicious, so I'd like to hear what she has to say right away.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:44",
    "jp": "わかりました。そういうことなら\\nそちらを優先させてください。",
-   "en": "",
+   "en": "I understand. In that case, please see to that first.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:45",
    "jp": "ぼくの見るところ、これは蓮光寺に\\nうらみを持つものの犯行です。",
-   "en": "",
+   "en": "As I see it, this is the work of someone with a grudge against Renko-ji.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:46",
    "jp": "なんですって！？",
-   "en": "",
+   "en": "What did you say!?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:47",
    "jp": "いままで犯人の動機、目的は\\nいっさいわからなかった。",
-   "en": "",
+   "en": "Until now, the culprit's motive and purpose were a complete mystery.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:48",
    "jp": "それがたったいま、見えたのです。",
-   "en": "",
+   "en": "But just this moment, I saw it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:49",
    "jp": "それが蓮光寺ですか？",
-   "en": "",
+   "en": "And it's Renko-ji?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:50",
    "jp": "はい。第一の殺人、井川丑松さん、\\n第二の殺人、田治見久弥さん、",
-   "en": "",
+   "en": "Yes. The first murder, Ushimatsu Ikawa-san. The second murder, Hisaya Tajimi-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:51",
    "jp": "二人の菩提寺は蓮光寺です。\\nそして、ついに和尚が殺された。",
-   "en": "",
+   "en": "Renko-ji was the family temple of both. And now, at last, its abbot has been killed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:52",
    "jp": "犯人の目的は蓮光寺を\\n貶めることなんです。",
-   "en": "",
+   "en": "The culprit means to disgrace Renko-ji.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:54",
    "jp": "岡山県警の磯川警部が来たら、\\nぼくの推理を伝えて",
-   "en": "",
+   "en": "When Inspector Isokawa of the Okayama police gets here, I'll tell him my deduction",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:55",
    "jp": "容疑者を洗い出してもらいます。\\n事件解決は近いですよ。",
-   "en": "",
+   "en": "and have him draw up a list of suspects. The case is as good as solved.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:56",
    "jp": "ご安心ください。",
-   "en": "",
+   "en": "You can set your mind at rest.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:57",
    "jp": "金田一先生……\\nご存知ないかも知れませんが、",
-   "en": "",
+   "en": "Kindaichi-sensei... You may not be aware of this, but",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:58",
    "jp": "蓮光寺は村一番のお寺です。\\n村民の多くが檀家ですよ。",
-   "en": "",
+   "en": "Renko-ji is the foremost temple in the village. Most of the villagers are its parishioners.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:59",
    "jp": "この辺りのたいていの家の\\n菩提寺なんですが……",
-   "en": "",
+   "en": "It's the family temple of nearly every house in these parts...",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:60",
    "jp": "や、や、や、これはチョット……\\n結論を急ぎすぎました。",
-   "en": "",
+   "en": "Oh, oh, oh dear, this is a bit... I jumped to a conclusion there.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:61",
    "jp": "これはもしかすると麻呂尾寺さんを\\n狙ったものかも知れません。",
-   "en": "",
+   "en": "Then it may be that this was aimed at Eisen-san of Maroo-ji.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:62",
    "jp": "洪禅さんじゃなくて、英泉さんを？\\nどういうことですか？",
-   "en": "",
+   "en": "Not at Kozen-san but at Eisen-san? What do you mean?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:63",
    "jp": "あくまで可能性の話ですが……",
-   "en": "",
+   "en": "It's only a possibility, mind you...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:64",
    "jp": "法要の参列者は会席膳、\\n対して、二人のお坊さんは本膳。",
-   "en": "",
+   "en": "The guests at the service had banquet trays, while the two priests had formal trays.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:65",
    "jp": "つまり洪禅さんと英泉さんだけが\\n同じものを食べていたわけです。",
-   "en": "",
+   "en": "In other words, only Kozen-san and Eisen-san were eating the same meal.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:66",
    "jp": "もしかすると、英泉さん、\\nあるいは長英さんを狙った毒が、",
-   "en": "",
+   "en": "It may be that poison meant for Eisen-san, or else for Choei-san,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:67",
    "jp": "何かの手違いで洪禅さんに\\n渡ってしまったのかも知れません。",
-   "en": "",
+   "en": "went to Kozen-san through some mix-up.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:68",
    "jp": "うーん、たしかに。\\nそういうことも考えられますね。",
-   "en": "",
+   "en": "Hmm, that's true. It is a conceivable explanation.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:69",
    "jp": "もちろん、これは推論です。あくまで\\n本膳に毒が入っていた場合の話です。",
-   "en": "",
+   "en": "Of course, that's only a theory. It assumes the food on the formal tray was poisoned.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:70",
    "jp": "だとしても台所や配膳の様子、\\nもろもろの状況を詳しく調べなければ、",
-   "en": "",
+   "en": "Even so, unless we look closely into the kitchen, the serving and all the rest of it,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:71",
    "jp": "ハッキリとしたことはわかりません。",
-   "en": "",
+   "en": "we can't say anything for certain.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:72",
    "jp": "その通りですね。私も洪禅さんの遺体を\\nもう少し調べてみます。",
-   "en": "",
+   "en": "You're quite right. I will examine Kozen-san's body a little further, too.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:73",
    "jp": "これは麻呂尾寺の住持、長英さんを\\n狙った事件です。",
-   "en": "",
+   "en": "This crime was aimed at Choei-san, the head priest of Maroo-ji.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:74",
    "jp": "久弥さんと強い結びつきがあるのは\\n崇拝していた長英さんです。",
-   "en": "",
+   "en": "The one with a strong tie to Hisaya-san is Choei-san, whom he revered.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:75",
    "jp": "長英さんを？\\n今日はお見えになってませんが？",
-   "en": "",
+   "en": "At Choei-san? But he isn't even here today.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:76",
    "jp": "それに長英さんはたいへんな人格者で\\n八つ墓村にも多くの崇拝者がいます。",
-   "en": "",
+   "en": "Besides, Choei-san is a man of the finest character. Many in Eight Graves revere him, too.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:77",
    "jp": "うらみを買うなんてこと\\nありえませんよ。",
-   "en": "",
+   "en": "It's impossible that anyone would bear him a grudge.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:78",
    "jp": "しかし、久弥さんとつながる線は\\nそれぐらいしか……",
-   "en": "",
+   "en": "But that's about the only thread that leads to Hisaya-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:79",
    "jp": "井川丑松さんは長英さんとは\\n関係ありませんが。",
-   "en": "",
+   "en": "Ushimatsu Ikawa-san had no connection with Choei-san, however.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:80",
    "jp": "そ、そ、それは……うーむ……",
-   "en": "",
+   "en": "W-W-Well, that's... Hmmm...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:81",
    "jp": "金田一先生、探偵であるあなたが\\n思いつきで決めつけてはいけません。",
-   "en": "",
+   "en": "Kindaichi-sensei, you are a detective. You mustn't decide things on a mere whim.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:82",
    "jp": "村人が不安がっている上に\\n人が殺されたばかりなのですから。",
-   "en": "",
+   "en": "The villagers are frightened enough, and a man has only just been killed.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:83",
    "jp": "……おっしゃる通りです。",
-   "en": "",
+   "en": "...You're quite right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:84",
    "jp": "洪禅さんを狙ったとは限りません。\\n狙われたのは英泉さんかも……",
-   "en": "",
+   "en": "Kozen-san wasn't necessarily the target. It may have been Eisen-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:85",
    "jp": "英泉さんが？　なぜですか？",
-   "en": "",
+   "en": "Eisen-san? Why?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:88",
    "jp": "犯人は英泉さんを狙って\\n本膳に毒を入れたが、",
-   "en": "",
+   "en": "The culprit meant to kill Eisen-san and poisoned the food on the formal tray, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:90",
    "jp": "可能性としては十分考えられますね。",
-   "en": "",
+   "en": "As a possibility, it's well worth considering.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:95",
    "jp": "洪禅さんのこの亡くなり方は\\n久弥さん、丑松さんとまるで同じです。",
-   "en": "",
+   "en": "Kozen-san died in exactly the same way as Hisaya-san and Ushimatsu-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:96",
    "jp": "なるほど。\\n久野先生のご意見はいかがですか？",
-   "en": "",
+   "en": "I see. What is your opinion, Dr. Kuno?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:97",
    "jp": "久弥くんの時と同じ……\\nだったようにも思うが……",
-   "en": "",
+   "en": "The same as with Hisaya-kun... It did look rather like it, but...",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:98",
    "jp": "おそらく同じ毒物が使われてる\\n可能性が高いと思います。",
-   "en": "",
+   "en": "I think it's very likely that the same poison was used.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:99",
    "jp": "そうですね。私も同感です。",
-   "en": "",
+   "en": "Yes. I am of the same opinion.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:101",
    "jp": "わ、わしは……わからん。",
-   "en": "",
+   "en": "I-I... don't know.",
    "speaker": "久野恒実",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:103",
    "jp": "これは……八つ墓明神の祟りです！\\nぼくにはそうとしか思えません。",
-   "en": "",
+   "en": "This is... the curse of the gods of the Eight Graves! I can't see it any other way.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:104",
    "jp": "なんてことを言い出すのですか。\\n村の人も聞いているんですよ。",
-   "en": "",
+   "en": "What on earth are you saying? The villagers can hear you, you know.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:105",
    "jp": "しまった！\\nつい軽い気持ちで口に出して……",
-   "en": "",
+   "en": "Oh, no! It just slipped out, without my thinking...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:106",
    "jp": "村の人たちは私たちとちがって\\n殺人にはめったに立ち会わないのです。",
-   "en": "",
+   "en": "Unlike you and me, the villagers hardly ever find themselves present at a murder.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:107",
    "jp": "しかも、二十年以上前の殺人事件の\\n記憶が色濃く残っているのです。",
-   "en": "",
+   "en": "What's more, their memories of the murders over twenty years ago are still vivid.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:108",
    "jp": "言葉にはくれぐれも\\n注意してください。",
-   "en": "",
+   "en": "Please be very careful what you say.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:109",
    "jp": "八つ墓明神にある双生児杉……",
-   "en": "",
+   "en": "The Twin Cedars at the Eight Graves Shrine...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:110",
    "jp": "双生児杉がなにか？",
-   "en": "",
+   "en": "What about the Twin Cedars?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:111",
    "jp": "あの杉の木が折れてからなんですよ。\\nこの村で不吉なことが起きたのは。",
-   "en": "",
+   "en": "It was after that cedar came down, you see, that sinister things began in this village.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:112",
    "jp": "金田一先生まで、八つ墓村の\\n祟りだって言うのですか？",
-   "en": "",
+   "en": "Kindaichi-sensei, are even you going to tell me it's the curse of Eight Graves?",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:113",
    "jp": "ぼくもこんなことは認めたくなかった。\\nだが、しかし……",
-   "en": "",
+   "en": "I didn't want to admit such a thing either. And yet...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:114",
    "jp": "すでに三人もの被害者が\\n亡くなっているのです。",
-   "en": "",
+   "en": "Three victims have died already.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:115",
    "jp": "そして、目の前で洪禅さんが\\n亡くなったというのに……",
-   "en": "",
+   "en": "And even with Kozen-san dying right before my eyes...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:116",
    "jp": "ぼくは双生児杉のことしか\\n頭に思い浮かばなかったのです！",
-   "en": "",
+   "en": "the Twin Cedars were the only thing that came into my head!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:117",
    "jp": "これはもう推理なんかじゃない。",
-   "en": "",
+   "en": "This isn't deduction anymore.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:118",
    "jp": "ぼくの思考能力が、洞察力が\\nひどく落ちているとしか思えない。",
-   "en": "",
+   "en": "My powers of reasoning, my insight... They must have deserted me!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:119",
    "jp": "祟られているのは、ぼくだ。",
-   "en": "",
+   "en": "I'm the one who's cursed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:120",
    "jp": "金田一先生、落ち着いてください。\\n先生はきっと疲れているのです。",
-   "en": "",
+   "en": "Kindaichi-sensei, please calm yourself. I'm sure you are simply tired.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:121",
    "jp": "これは毒殺事件です。苦しみ方が\\n久弥さん、丑松さんと同じです。",
-   "en": "",
+   "en": "This is a poisoning. He suffered just as Hisaya-san and Ushimatsu-san did.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:122",
    "jp": "鑑識結果を待たなければ\\nはっきりとは言えませんが、",
-   "en": "",
+   "en": "I can't say so definitely until we have the laboratory results,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:123",
    "jp": "連続毒殺事件の可能性が高い、\\nと、ぼくは見ています。",
-   "en": "",
+   "en": "but as I see it, this is very likely a series of poisonings.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:124",
    "jp": "なるほど。\\n金田一先生もそう思われますか。",
-   "en": "",
+   "en": "I see. So you think so too, Kindaichi-sensei.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:125",
    "jp": "ええ。とにかく、まず動揺している\\n村の人たちを落ち着かせなくては。",
-   "en": "",
+   "en": "Yes. In any case, we must first calm the villagers down. They're badly shaken.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:126",
    "jp": "慌てて部屋から逃げ出した人も\\nたくさんいるようです。",
-   "en": "",
+   "en": "It seems a good many of them panicked and ran out of the room, too.",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:127",
    "jp": "すぐに呼び戻しましょう。",
-   "en": "",
+   "en": "Let's call them back at once.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:130",
    "jp": "典子さん、ぼくはあなたが廊下で\\nお兄さんを探しているのを見た。",
-   "en": "",
+   "en": "Noriko-san, I saw you out in the hallway, looking for your brother.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:131",
    "jp": "座敷に戻るのもおそかった。\\nあのときなにをしていましたか？",
-   "en": "",
+   "en": "You were late getting back to the parlor, too. What were you doing all that time?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:132",
    "jp": "あたし……お兄さまを探してました。",
-   "en": "",
+   "en": "I... I was looking for Oniisama.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:133",
    "jp": "慎太郎さんは、法要が終わってから\\nずっとこの部屋にいました。",
-   "en": "",
+   "en": "Shintaro-san has been in this room ever since the service ended.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:134",
    "jp": "あなたはいったい\\nだれを探していたのです？",
-   "en": "",
+   "en": "Just who was it you were looking for?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:135",
    "jp": "あたしが探してたのは\\nお兄さんじゃないわ。",
-   "en": "",
+   "en": "It wasn't my brother I was looking for.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:136",
    "jp": "じゃ、だれです？",
-   "en": "",
+   "en": "Then who was it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:137",
    "jp": "お兄さまよ。",
-   "en": "",
+   "en": "Oniisama, of course.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:138",
    "jp": "やっぱり慎太郎さんじゃないですか。",
-   "en": "",
+   "en": "But Oniisama means your big brother! So it was Shintaro-san after all!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:139",
    "jp": "あなたの言っていることは\\nつじつまが合わない。",
-   "en": "",
+   "en": "What you're telling me doesn't add up.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:140",
    "jp": "慎太郎さんを探すふりをして\\nどこへ行っていたのですか？",
-   "en": "",
+   "en": "Where did you go while you were pretending to look for Shintaro-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:142",
    "jp": "金田一さん、お兄さまというのは\\nたぶん、私のことです。",
-   "en": "",
+   "en": "Kindaichi-san, when she says Oniisama... I think she means me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:143",
    "jp": "お兄さま。",
-   "en": "",
+   "en": "Oniisama!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:144",
    "jp": "そ、そ、そ、そうだったんですか！",
-   "en": "",
+   "en": "S-S-So that's what it was!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:145",
    "jp": "典子さんは先に帰る梅幸尼さんに\\nたのまれて、私を呼びに……",
-   "en": "",
+   "en": "Sister Baiko was leaving early and asked Noriko-san to come and call me...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:146",
    "jp": "では、二人はずっといっしょに？",
-   "en": "",
+   "en": "Then the two of you were together the whole time?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:147",
    "jp": "ええ、ですから不審な行動は\\n取っていません。",
-   "en": "",
+   "en": "Yes. So she hasn't done anything suspicious.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:148",
    "jp": "私が証人になります。",
-   "en": "",
+   "en": "I'll be her witness.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:149",
    "jp": "典子さん、あなたは辰弥さんと\\n梅幸尼を見送った後、",
-   "en": "",
+   "en": "Noriko-san, after you and Tatsuya-san saw Sister Baiko off,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:150",
    "jp": "台所へ行きましたね？",
-   "en": "",
+   "en": "you went to the kitchen, didn't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:151",
    "jp": "ええ。",
-   "en": "",
+   "en": "Yes, I did.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:152",
    "jp": "なぜです？",
-   "en": "",
+   "en": "Why was that?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:153",
    "jp": "なぜって……だめなことなの？",
-   "en": "",
+   "en": "Why...? Is it something I shouldn't have done?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:155",
    "jp": "金田一さん、台所では\\nぼくと一緒にいました。",
-   "en": "",
+   "en": "Kindaichi-san, she was with me in the kitchen.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:156",
    "jp": "梅幸尼に膳を届けるので、\\nそのお願いをしていたのです。",
-   "en": "",
+   "en": "We were asking them to have a meal tray sent to Sister Baiko.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:157",
    "jp": "そうだったのですか。",
-   "en": "",
+   "en": "Oh, so that's what it was.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:160",
    "jp": "ですから、金田一さんも\\n席にお戻りください。",
-   "en": "",
+   "en": "So please, Kindaichi-san, won't you go back to your seat too?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:161",
    "jp": "辰弥さんがそう言うのならば\\n信用しない訳にもいきませんね。",
-   "en": "",
+   "en": "Well, if you say so, Tatsuya-san, I can hardly refuse to believe it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:162",
    "jp": "お騒がせして申し訳ない。",
-   "en": "",
+   "en": "I'm sorry to have made such a fuss.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:165",
    "jp": "ありがとう、お兄さま。",
-   "en": "",
+   "en": "Thank you, Oniisama.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:168",
    "jp": "見え透いた芝居をしおって！",
-   "en": "",
+   "en": "What a transparent piece of play-acting!",
    "speaker": "英泉",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:170",
    "jp": "現場保存は初動捜査の鉄則です。\\n警察が到着するまで動かないように。",
-   "en": "",
+   "en": "Preserving the scene is the first rule of an investigation. No one move until the police arrive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:171",
    "jp": "部屋から逃げた人を呼び戻し、\\n元の席に座るようにしてください。",
-   "en": "",
+   "en": "Please call back the people who ran out, and have them sit in their original seats.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:172",
    "jp": "新居先生と久野先生は、残された\\n洪禅さんのお膳を調べてください。",
-   "en": "",
+   "en": "Dr. Arai, Dr. Kuno, please examine the tray that Kozen-san left behind.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:173",
    "jp": "こんな時になんですが、\\n八つ墓明神についてどう思いますか？",
-   "en": "",
+   "en": "This is hardly the time to ask, but what do you think about the gods of the Eight Graves?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:174",
    "jp": "タタリでイケニエがいるって\\n濃茶の尼が言ってたわ。",
-   "en": "",
+   "en": "The Koicha nun said that it's a curse, and it needs sacrifices.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:175",
    "jp": "なんだかこわくって、\\nあたし、きらい。",
-   "en": "",
+   "en": "It's sort of scary, and I don't like it.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:176",
    "jp": "話は変わりますが\\nバンカチと言うのは？",
-   "en": "",
+   "en": "To change the subject, what is Bankachi?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:177",
    "jp": "慶勝院のある場所よ。",
-   "en": "",
+   "en": "It's the place where Keisho-in is.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:178",
    "jp": "話は変わりますが、双生児杉について\\nなにか知っていることは？",
-   "en": "",
+   "en": "To change the subject, do you know anything about the Twin Cedars?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:179",
    "jp": "双生児杉？　このおうちの裏山にある\\n二本杉のことね。",
-   "en": "",
+   "en": "The Twin Cedars? Oh, you mean the two cedars on the hill behind this house.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:180",
    "jp": "かみなりさまが落ちて、いまは\\n一本杉になっちゃってるわ。",
-   "en": "",
+   "en": "There was a great big flash of lightning, and now there's only one cedar left!",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:181",
    "jp": "毒殺の様ですね…\\n典子さん、何かご存知では？",
-   "en": "",
+   "en": "It looks like poisoning... Noriko-san, do you know anything about it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:182",
    "jp": "あたしは、何も……",
-   "en": "",
+   "en": "Me? No, nothing...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:183",
    "jp": "話は変わりますが\\n蓮光寺について何かご存知ですか？",
-   "en": "",
+   "en": "To change the subject, do you know anything about Renko-ji?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:184",
    "jp": "洪禅さんのお寺ね。\\nこんなことになってどうなるのかしら？",
-   "en": "",
+   "en": "That's Kozen-san's temple. What will become of it, now that this has happened?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:185",
    "jp": "話は変わりますが\\n麻呂尾寺はご存知ですか？",
-   "en": "",
+   "en": "To change the subject, do you know Maroo-ji?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:186",
    "jp": "隣村にあるお寺で、長英さんがいるわ。\\nでも、お年寄りだから……",
-   "en": "",
+   "en": "It's a temple in the next village, and Choei-san is there. But he's very old, so...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:187",
    "jp": "今日は英泉さんが代わりに\\n来てるでしょう。",
-   "en": "",
+   "en": "So Eisen-san came today in his place, you see?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:188",
    "jp": "話は変わりますが、麻呂尾寺の住持、\\n長英さんは、どういう方ですか？",
-   "en": "",
+   "en": "To change the subject, what sort of person is Choei-san, the head priest of Maroo-ji?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:189",
    "jp": "とてもえらいお坊さんだわ。",
-   "en": "",
+   "en": "He's a very great priest.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:190",
    "jp": "話は変わりますが\\n英泉さんはどんな方ですか？",
-   "en": "",
+   "en": "To change the subject, what sort of person is Eisen-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:191",
    "jp": "英泉さんなら、すぐそこにいるわ。\\nご本人に聞くのが一番よ。",
-   "en": "",
+   "en": "Eisen-san? He's right over there. It's best to ask him yourself.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:192",
    "jp": "話は変わりますが、洪禅さんについて\\n何か知っていることはありませんか？",
-   "en": "",
+   "en": "To change the subject, is there anything you know about Kozen-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:193",
    "jp": "独身で村長さんと西屋の御主人が\\nお嫁さんを探してるみたい。",
-   "en": "",
+   "en": "He was single. I think the mayor and the master of the House of the West were seeking him a bride.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:194",
    "jp": "からかわれて、ゆでだこみたいに\\n真っ赤になってらしたわ。",
-   "en": "",
+   "en": "They were teasing him, and he turned bright red, just like a boiled octopus.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:195",
    "jp": "ほんの、ついさっきまで。",
-   "en": "",
+   "en": "That was only a little while ago.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:196",
    "jp": "え？　お話はもういいのかしら？",
-   "en": "",
+   "en": "Oh? Are we finished talking already?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:197",
    "jp": "ええ。とりあえず、\\nご自分の席に着いてください。",
-   "en": "",
+   "en": "Yes. For now, please go and take your own seat.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:198",
    "jp": "そうですか……",
-   "en": "",
+   "en": "Oh, all right...",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:205",
    "jp": "この声は、英泉さん？\\nど、どうしたんだ？",
-   "en": "",
+   "en": "That voice... Is that Eisen-san? Wh-What's going on?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:208",
    "jp": "辰弥さんの言葉を信じましょう。\\nご協力ありがとうございます。",
-   "en": "",
+   "en": "I'll take Tatsuya-san's word for it. Thank you for your help.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:209",
    "jp": "典子さん、\\n春代さんの様子が変じゃないですか？",
-   "en": "",
+   "en": "Noriko-san, doesn't Haruyo-san seem a little strange to you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:210",
    "jp": "お姉さまの様子？",
-   "en": "",
+   "en": "Cousin Haruyo?",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:215",
    "jp": "気のせいじゃないかしら。",
-   "en": "",
+   "en": "I think you're just imagining it.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:216",
    "jp": "……ぼくの考えすぎみたいですね。",
-   "en": "",
+   "en": "...I must be worrying too much.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:217",
    "jp": "へんな、金田一さん。",
-   "en": "",
+   "en": "You're funny, Kindaichi-san.",
    "speaker": "里村典子",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:218",
    "jp": "あ、あの……",
-   "en": "",
+   "en": "Um, excuse me...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:219",
    "jp": "ううっ……どうして辰弥が……",
-   "en": "",
+   "en": "Ohh... Why must Tatsuya...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_05_00:220",
    "jp": "姉さん、落ち着いて。\\nとにかく席に戻りましょう。",
-   "en": "",
+   "en": "Sister, please calm down. Let's go back to our seats, at any rate.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   }

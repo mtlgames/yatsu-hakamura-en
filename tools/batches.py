@@ -19,6 +19,7 @@
     python -X utf8 tools/batches.py fit "text" [--box GROUP | --id ID]   width per line against that box's limit;
                                                           --id: that entry's limit and every check, as check runs them
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
+    python -X utf8 tools/batches.py terms bNNN ...        write build/terms_bNNN.txt again, after a glossary change
 
 From the skill's assets/batches.py; the ADAPTER section and its uses (split, merge, fit) fit this game's text format.
 A line stored many times (same speaker, box and Japanese) is batched once; merge and fix copy the English to the others.
@@ -55,7 +56,7 @@ FREE = {"[r]"}  # layout codes the English may place freely; one ending in ":" f
 VARIABLE = r"%\d*[sd]"  # a number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {"さん": "-san", "くん": "-kun", "様": "-sama", "さま": "-sama"}  # glossary.md, Style rules
-SHORT = {"keyword", "place"}  # labels too narrow for the glossary's full terms and honorifics
+SHORT = {"keyword", "place", "chapter"}  # labels too narrow for the glossary's full terms and honorifics
 NOT_SPLIT = {"answer", "clue"}  # crosswords: new English puzzles, not translations (docs/decisions.md D15)
 NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
@@ -135,6 +136,8 @@ def write_doc(path, doc):
 def needs_english(entry):
     """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
     already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
+    if entry.get("box") in ("answer", "clue"):  # script/crosswords.txt replaces them (tests/test_crossword.py checks all
+        return False  # 29 puzzles); CWQ_00_06 has no grid, so the game never shows it
     return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
 
 
@@ -402,15 +405,18 @@ def split(size):
             sys.exit(f"{path} already exists")
         rows = [f"{entry_key(e)}\t{e.get('speaker', '')}\t{e.get('box', '')}\t{limit_label(e)}\t{e['jp']}" for e in batch]
         path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
-        jps = " ".join(TOKEN.sub("", e["jp"]) for e in batch)
-        used = [(j, ens[0]) for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
-        # the user's phrasing rulings (glossary Phrasing table): every batch, checked by check
-        never = [f"never write\t{a}" + (f"  (write: {ens[0]})" if ens else "") for jpl, ens, av in terms if not jpl
-                 for a in av]
-        (ROOT / f"build/terms_{name}.txt").write_text("".join(f"{j}\t{e}\n" for j, e in used)
-                                                      + "".join(f"{x}\n" for x in never) + key_phrases(batch)
-                                                      or "(no glossary terms in this batch)\n", encoding="utf-8", newline="\n")
+        write_terms(name, batch, terms)
     print(f"{len(batches)} new batches in {TL}, {len(taken)} ids already batched")
+
+
+def write_terms(name, batch, terms):
+    jps = " ".join(TOKEN.sub("", e["jp"]) for e in batch)
+    used = [(j, " / ".join(ens)) for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
+    # the user's phrasing rulings (glossary Phrasing table): every batch, checked by check
+    never = [f"never write\t{a}" + (f"  (write: {ens[0]})" if ens else "") for jpl, ens, av in terms if not jpl for a in av]
+    (ROOT / f"build/terms_{name}.txt").write_text("".join(f"{j}\t{e}\n" for j, e in used)
+                                                  + "".join(f"{x}\n" for x in never) + key_phrases(batch)
+                                                  or "(no glossary terms in this batch)\n", encoding="utf-8", newline="\n")
 
 
 def read_out(batch):
@@ -625,6 +631,11 @@ def main(argv):
     cmd, args = argv[0], list(argv[1:])
     if cmd == "split":
         return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500)
+    if cmd == "terms" and args:
+        entries, terms_ = index(), glossary()
+        for name in args:
+            write_terms(name, [entries[r[0]] for r in read_tsv(TL / f"{name}.tsv")], terms_)
+        return 0
     if cmd == "terms":
         return terms()
     if cmd == "fit":

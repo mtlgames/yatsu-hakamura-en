@@ -4,1008 +4,1008 @@
   {
    "id": "s08_01_00:0",
    "jp": "村人もなんとか怒りを\\nやわらげてくれましたが、",
-   "en": "",
+   "en": "Well, the villagers have cooled down a bit, at any rate,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:1",
    "jp": "犯人を見つけ出さんことには、\\n辰弥さんの身もいつ危なくなるか……。",
-   "en": "",
+   "en": "but unless we find the culprit, there's no telling when Tatsuya-san will be in danger again...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:2",
    "jp": "ええ、そうですね。",
-   "en": "",
+   "en": "Yes, that's true.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:3",
    "jp": "村人の多くは、これで大人しく\\nなるでしょうが、",
-   "en": "",
+   "en": "Most of the villagers will probably keep quiet now,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:4",
    "jp": "肝心の吉蔵らは、この説得に\\n顔を出していないわけですからね。",
-   "en": "",
+   "en": "but the ones who matter, Kichizo and his men, never showed up to hear Choei-san out.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:5",
    "jp": "うむ。それに\\n西屋の若者頭の周もです。",
-   "en": "",
+   "en": "Quite so. And neither did Shu, the head of the young hands at the House of the West.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:6",
    "jp": "もともと辰弥くんに逆恨みを\\n抱いている連中は、",
-   "en": "",
+   "en": "Those fellows who've borne Tatsuya-kun an unjust grudge from the start",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:7",
    "jp": "洞窟から動こうとはしません。",
-   "en": "",
+   "en": "aren't about to budge from the cave.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:8",
    "jp": "ええ。依然として、辰弥さんの命が\\n狙われている状況に変わりありません。",
-   "en": "",
+   "en": "Yes. Nothing has changed: they're still after Tatsuya-san's life.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:9",
    "jp": "なんとしても、\\n犯人を見つけ出さないと。",
-   "en": "",
+   "en": "We have to find the culprit, whatever it takes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:12",
    "jp": "しかし、どうやって？\\n手がかりはほんのわずかです。",
-   "en": "",
+   "en": "But how? We've only the barest few clues.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:13",
    "jp": "そのわずかな手がかりから\\n犯人を割り出すしかないでしょう。",
-   "en": "",
+   "en": "Then we'll just have to work out who did it from those few clues.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:14",
    "jp": "ふむ……。",
-   "en": "",
+   "en": "Hmm...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:15",
    "jp": "では状況を整理しましょう。",
-   "en": "",
+   "en": "Now then, let's go over where we stand.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:16",
    "jp": "最大の手がかりは、\\nポケット日記のメモです。",
-   "en": "",
+   "en": "Our biggest clue is the note from the pocket diary.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:17",
    "jp": "なにか重大な証拠が\\nあのメモにあるんですか？",
-   "en": "",
+   "en": "Is there some vital piece of evidence in that note, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:18",
    "jp": "あのメモは最初、梅幸尼殺害現場から\\n発見されました。",
-   "en": "",
+   "en": "The first note was found where Sister Baiko was murdered.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:19",
    "jp": "うむ。一対になる人物の名前が\\nそのメモには書かれており、",
-   "en": "",
+   "en": "Quite so. The names on that note were arranged in pairs...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:20",
    "jp": "そして、殺された人が\\n赤インクで消されていましたな。",
-   "en": "",
+   "en": "And the ones who'd been killed were crossed out in red ink, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:21",
    "jp": "ええ、そうです。",
-   "en": "",
+   "en": "Yes, that's right.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:22",
    "jp": "落雷で折れた八つ墓明神の\\n双生児杉から順に書かれていました。",
-   "en": "",
+   "en": "The list began with the Twin Cedars at the Eight Graves Shrine. Lightning had split one of them.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:23",
    "jp": "まず、双児杉……\\nお竹様の杉、お梅様の杉。",
-   "en": "",
+   "en": "First, Twin Cedars... Otake-sama's cedar, Oume-sama's cedar.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:24",
    "jp": "博労……\\n片岡吉蔵、井川丑松。",
-   "en": "",
+   "en": "Cattle traders... Kichizo Kataoka, Ushimatsu Ikawa.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:25",
    "jp": "分限者……\\n西屋、野村荘吉、東屋、田治見久弥。",
-   "en": "",
+   "en": "Rich men... House of the West, Sokichi Nomura. House of the East, Hisaya Tajimi.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:26",
    "jp": "坊主……\\n蓮光寺の洪禅、麻呂尾寺の長英。",
-   "en": "",
+   "en": "Abbots... Kozen of Renko-ji, Choei of Maroo-ji.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:27",
    "jp": "尼……\\n姥ヶ市の尼、梅幸、濃茶の尼、妙蓮。",
-   "en": "",
+   "en": "Nuns... The Ubagaichi nun, Baiko. The Koicha nun, Myoren.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:30",
    "jp": "そして、その後どうしたわけか\\n濃茶の尼、妙蓮まで殺されました。",
-   "en": "",
+   "en": "And then, for some reason, Myoren, the Koicha nun, was killed as well.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:31",
    "jp": "片方の人物だけが殺される、\\nというメモの法則が、",
-   "en": "",
+   "en": "The pattern on the note was clear. Only one of each pair was killed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:32",
    "jp": "濃茶の尼殺害の件のみ、\\n守られなかったわけです。",
-   "en": "",
+   "en": "The murder of the Koicha nun is the one case where that rule was broken.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:33",
    "jp": "ふむ……\\nなにか理由があるんでしょうか？",
-   "en": "",
+   "en": "Hmm... You think there was some reason for it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:34",
    "jp": "理由があるから\\n法則を乱してまで殺害したんです。",
-   "en": "",
+   "en": "There must have been, for the killer to break the rule and murder her anyway.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:35",
    "jp": "真犯人にとっては予定外な\\nなにかがあったのかもしれません。",
-   "en": "",
+   "en": "Perhaps something happened that the real killer hadn't planned for.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:36",
    "jp": "予定外の、なにかか……",
-   "en": "",
+   "en": "Something that wasn't planned, eh...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:37",
    "jp": "メモに話を戻しましょう。",
-   "en": "",
+   "en": "Let's get back to the notes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:38",
    "jp": "尼のメモの次に\\n見つかったのは……",
-   "en": "",
+   "en": "After the one with the nuns, the next was found...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:39",
    "jp": "小梅様の殺害現場である\\n鍾乳洞の鬼火の淵です。",
-   "en": "",
+   "en": "at the Will-o'-the-Wisp Pool in the limestone cave, where Koume-sama was murdered.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:40",
    "jp": "双児（ふたご）……\\n小梅様、小竹様。",
-   "en": "",
+   "en": "Twins... Koume-sama, Kotake-sama.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:41",
    "jp": "これは、ごていねいに久野先生の\\n鳥打帽の中に入れてありました。",
-   "en": "",
+   "en": "This one had been tucked, very considerately, inside Dr. Kuno's flat cap.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:42",
    "jp": "そして、赤インクで消されていたのは\\n小竹様でしたが、",
-   "en": "",
+   "en": "The name crossed out in red ink was Kotake-sama's,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:43",
    "jp": "実際に殺されていたのは\\nなぜか小梅様です。",
-   "en": "",
+   "en": "but for some reason the one actually killed was Koume-sama.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:44",
    "jp": "ふたりは瓜二つでしたからな、\\n区別がつかなかったのでしょう。",
-   "en": "",
+   "en": "They were like two peas in a pod, those two. I dare say the killer couldn't tell them apart.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:45",
    "jp": "区別がつかなかったということは\\n洪禅さんのとき同様、",
-   "en": "",
+   "en": "If the killer couldn't tell them apart, then it's the same as with Kozen-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:46",
    "jp": "どちらでもかまわなかった、\\nということでもあるわけです。",
-   "en": "",
+   "en": "It also means that either one of them would do.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:47",
    "jp": "わたしには犯人の目的が\\nさっぱりわからんよ。",
-   "en": "",
+   "en": "I can't make head or tail of what this killer is after.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:48",
    "jp": "どっちでもいいということは\\nそれこそ無差別殺人じゃないか。",
-   "en": "",
+   "en": "If either one will do, why, that's nothing but indiscriminate murder!",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:49",
    "jp": "たしかに無差別殺人に見えます。",
-   "en": "",
+   "en": "It certainly looks like indiscriminate murder.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:50",
    "jp": "ただ、目的を隠すために\\nそうしているのかもしれません。",
-   "en": "",
+   "en": "But perhaps it's done that way to hide the true purpose.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:51",
    "jp": "目的はいったいなんなのか。\\nそれが事件を解く鍵になるでしょう。",
-   "en": "",
+   "en": "What on earth is that purpose? That will be the key to solving the case.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:52",
    "jp": "目的ねぇ……\\n本当にそんなものがあるのか……",
-   "en": "",
+   "en": "A purpose, eh... I wonder if there really is such a thing...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:53",
    "jp": "話を続けましょう。",
-   "en": "",
+   "en": "Let's go on.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:54",
    "jp": "最後に久野先生の遺体発見現場\\nに置かれていたメモは、",
-   "en": "",
+   "en": "Last of all, the note left where Dr. Kuno's body was found...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:55",
    "jp": "医者……\\n新居修平、久野恒実。",
-   "en": "",
+   "en": "Doctors... Shuhei Arai, Tsunemi Kuno.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:56",
    "jp": "と書かれていました。",
-   "en": "",
+   "en": "That's what it said.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:57",
    "jp": "メモはそれで全部でしたな。",
-   "en": "",
+   "en": "And that was the last of the notes, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:58",
    "jp": "ええ、そうです。\\nですが、事件は続きました。",
-   "en": "",
+   "en": "Yes, that's right. But the murders went on.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:61",
    "jp": "田治見春代さんの殺害です。",
-   "en": "",
+   "en": "Haruyo Tajimi-san was killed.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:62",
    "jp": "メモが現場にないというのは、\\n濃茶の尼に次いで二つ目ですな。",
-   "en": "",
+   "en": "That makes two murders with no note at the scene, the Koicha nun's being the first.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:63",
    "jp": "これも濃茶の尼のとき同様、\\n予定外の犯行なのでしょうか？",
-   "en": "",
+   "en": "Was this murder unplanned too, then, like the Koicha nun's?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:65",
    "jp": "……いえ、ぼくはそう思いません。",
-   "en": "",
+   "en": "...No, I don't think so.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:66",
    "jp": "なぜです？",
-   "en": "",
+   "en": "Why do you think so?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:67",
    "jp": "真犯人は元々、久野先生に\\n罪を押し付けるつもりでした。",
-   "en": "",
+   "en": "The real killer meant from the start to pin the crimes on Dr. Kuno.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:68",
    "jp": "ですが、われわれが久野先生の\\n遺体を発見したことにより、",
-   "en": "",
+   "en": "But then we found Dr. Kuno's body,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:69",
    "jp": "小梅様殺害が不可能であることが\\n証明されました。",
-   "en": "",
+   "en": "and that proved he couldn't possibly have murdered Koume-sama.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:70",
    "jp": "それがなにか関係あるんですか？",
-   "en": "",
+   "en": "Has that got something to do with it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:71",
    "jp": "ええ、大いにあります。",
-   "en": "",
+   "en": "Yes, a great deal.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:72",
    "jp": "これまで姿をくらまし、\\n密かに行動をしていた真犯人が、",
-   "en": "",
+   "en": "Up to then the real killer had kept out of sight and worked in secret.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:73",
    "jp": "このタイミングで春代さんを\\n殺害しているんです。",
-   "en": "",
+   "en": "And yet this was the moment chosen to murder Haruyo-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:74",
    "jp": "洞窟の捜索が行なわれているのに、\\nその洞窟で犯行に及んでいるんです。",
-   "en": "",
+   "en": "The cave was being searched, and the crime was committed in that very cave.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:75",
    "jp": "真犯人にとって、春代さんは\\n「目的」の殺人なんだと思います。",
-   "en": "",
+   "en": "I believe Haruyo-san was one of the killer's \"true targets\".",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:76",
    "jp": "目的ね……",
-   "en": "",
+   "en": "A true target, eh...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:77",
    "jp": "ではなぜメモがないんです？",
-   "en": "",
+   "en": "Then why was there no note?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:78",
    "jp": "それはわかりません。\\n焦っていたのか置く気がなかったのか。",
-   "en": "",
+   "en": "That I don't know. Perhaps the killer was in a hurry, or never meant to leave one.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:79",
    "jp": "ですが、おそらくメモには\\nこのように書く予定だったのでしょう。",
-   "en": "",
+   "en": "But I imagine the note was going to read something like this.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:80",
    "jp": "未亡人……\\n田治見春代、森美也子。",
-   "en": "",
+   "en": "Widows... Haruyo Tajimi, Miyako Mori.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:81",
    "jp": "なるほど、\\nない話ではなさそうですな。",
-   "en": "",
+   "en": "I see. Yes, that's not at all unlikely.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:82",
    "jp": "春代さんも美也子さんも\\n既婚者でしたからな。",
-   "en": "",
+   "en": "Haruyo-san and Miyako-san had both been married, after all.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:83",
    "jp": "ええ、厳密には春代さんは\\n夫と死別したわけではありませんが。",
-   "en": "",
+   "en": "Yes, though strictly speaking, Haruyo-san wasn't a widow. Her husband hadn't died.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:86",
    "jp": "しかし、お言葉を返すようだがね、\\n金田一さん。",
-   "en": "",
+   "en": "But if you'll forgive my contradicting you, Kindaichi-san...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:87",
    "jp": "なんでしょう？",
-   "en": "",
+   "en": "What is it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:88",
    "jp": "以前ご自身が仰っていましたが、",
-   "en": "",
+   "en": "You said this yourself a while ago.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:89",
    "jp": "久野先生が書いた\\nポケット日記のメモを、",
-   "en": "",
+   "en": "Dr. Kuno wrote that note in his pocket diary,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:90",
    "jp": "盗癖のある濃茶の尼が\\nカバンごと盗み、",
-   "en": "",
+   "en": "the light-fingered Koicha nun stole it, bag and all,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:91",
    "jp": "久野先生を犯人に仕立て上げようとした\\n真犯人に利用されたと、",
-   "en": "",
+   "en": "and the real killer made use of it to set Dr. Kuno up as the culprit.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:92",
    "jp": "そう推理されてましたよね？",
-   "en": "",
+   "en": "That was how you reasoned it out, wasn't it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:93",
    "jp": "ええ、その通りです。",
-   "en": "",
+   "en": "Yes, exactly so.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:94",
    "jp": "だとしたら、これらのメモは……",
-   "en": "",
+   "en": "In that case, these notes...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:95",
    "jp": "犯人が捜査をかく乱するために\\nわざと残していったものでしょう？",
-   "en": "",
+   "en": "Didn't the killer leave them there deliberately to throw us off the scent?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:96",
    "jp": "まさしくそうです。",
-   "en": "",
+   "en": "That's precisely it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:97",
    "jp": "このメモが見つかったおかげで、\\n動機無き殺人と思われた一連の事件に、",
-   "en": "",
+   "en": "This string of murders seemed to have no motive. But thanks to the notes turning up,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:98",
    "jp": "はじめて犯行の目的や、\\n動機らしきものが見えてきたのです。",
-   "en": "",
+   "en": "for the first time we could make out a purpose, something like a motive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:99",
    "jp": "これは犯人の巧妙な目くらまし、\\nカムフラージですよ。",
-   "en": "",
+   "en": "It's a clever smoke screen by the killer. Camouflage, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:100",
    "jp": "それではむしろ、\\n真犯人に踊らされているのでは？",
-   "en": "",
+   "en": "Then aren't we just dancing to the real killer's tune?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:101",
    "jp": "いえ、隠そうとするから、\\n逆に真意が見えるわけですよ。",
-   "en": "",
+   "en": "No. It's because the killer tries to hide the truth that we're able to see it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:102",
    "jp": "このメモの中に、犯人の本当の動機が\\n秘められていることがわかるのです。",
-   "en": "",
+   "en": "It tells us that the killer's real motive is hidden somewhere in these notes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:103",
    "jp": "本当の動機とは？",
-   "en": "",
+   "en": "The real motive? What's that?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:104",
    "jp": "つまり、博労の二人のうち\\n吉蔵より、井川老人を、",
-   "en": "",
+   "en": "In other words, of the two cattle traders, it was old Ikawa-san, rather than Kichizo,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:105",
    "jp": "野村荘吉より、田治見久弥を、\\n犯人は殺したかった、と。",
-   "en": "",
+   "en": "and Hisaya Tajimi, rather than Sokichi Nomura, that the killer wanted dead.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:106",
    "jp": "ふむ……",
-   "en": "",
+   "en": "Hmm...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:107",
    "jp": "しかし洪禅さんの場合は\\n五割の確率ですよ？",
-   "en": "",
+   "en": "But with Kozen-san it was a fifty-fifty chance, you know.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:108",
    "jp": "それもなんらかのトリックが\\nあるのですか？",
-   "en": "",
+   "en": "Was there some sort of trick to that one too?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:109",
    "jp": "洪禅さんについては、\\n不幸としかいいようがありません。",
-   "en": "",
+   "en": "As for Kozen-san, I can only call it terrible luck.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:110",
    "jp": "英泉さんとどちらが死ぬか\\nわからない状態で毒を盛っています。",
-   "en": "",
+   "en": "The poison was served with no way of knowing whether he or Eisen-san would die.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:111",
    "jp": "しかも英泉さんは長英さんの\\n代行なのですからね。",
-   "en": "",
+   "en": "And Eisen-san was only there in Choei-san's place, remember.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:112",
    "jp": "本当の動機を隠すためだけに\\n偶然、殺されたようなものです。",
-   "en": "",
+   "en": "Kozen-san was killed by pure chance, just to hide the real motive.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:114",
    "jp": "梅幸尼も同様でしょうね。\\nたまたま法要に出たがゆえに、",
-   "en": "",
+   "en": "I expect it was the same with Sister Baiko. She happened to attend the memorial service,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:115",
    "jp": "台所で毒を盛られた。",
-   "en": "",
+   "en": "and someone slipped poison into her food in the kitchen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:116",
    "jp": "犯行をやり易かったから、\\n狙われたと思われます。",
-   "en": "",
+   "en": "I think she was chosen simply because she was an easy victim.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:117",
    "jp": "ついで……ですか？",
-   "en": "",
+   "en": "While the killer was at it... you mean?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:118",
    "jp": "ええ。なぜなら、\\n犯人はその後、予定にはないはずの、",
-   "en": "",
+   "en": "Yes. You see, the killer then did something that can't have been planned,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:119",
    "jp": "濃茶の尼まで殺してます。",
-   "en": "",
+   "en": "and murdered the Koicha nun too.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:120",
    "jp": "手近な梅幸尼を殺してから、\\nなにかの不都合があって、",
-   "en": "",
+   "en": "Sister Baiko was close at hand, so she was killed. Then something went wrong,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:121",
    "jp": "濃茶の尼を殺さなければ\\nならなくなった。",
-   "en": "",
+   "en": "and the Koicha nun had to be killed as well.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:122",
    "jp": "それが金田一さんの言う\\n予定外の犯行というやつですな。",
-   "en": "",
+   "en": "And that's what you call the unplanned crime, eh, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:123",
    "jp": "少なくとも、あのメモを梅幸尼の\\n殺害現場に置いたときは、",
-   "en": "",
+   "en": "At least when that note was left at the scene of Sister Baiko's murder,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:124",
    "jp": "濃茶の尼を殺す気はなかったはずです。",
-   "en": "",
+   "en": "the killer can't have had any intention of killing the Koicha nun.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:125",
    "jp": "毒を盛ったのは、東屋の台所で、\\n犯人に慶勝院へ行く必要はありません。",
-   "en": "",
+   "en": "The poison was added in the kitchen of the House of the East. There was no need to go to Keisho-in.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:126",
    "jp": "それなのに、わざわざ現場までメモを\\n置きに行きました。",
-   "en": "",
+   "en": "And yet the killer went all the way there to leave the note.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:127",
    "jp": "そこまでしておきながら、\\nメモと整合性の取れない殺しをした。",
-   "en": "",
+   "en": "After taking all that trouble, the killer committed a murder that didn't fit the note.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:128",
    "jp": "真犯人と濃茶の尼の間に\\nいったいなにがあったんでしょう……",
-   "en": "",
+   "en": "What on earth can have happened between the real killer and the Koicha nun...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:129",
    "jp": "梅幸尼の死後、盗みに入った\\n濃茶の尼になにかを気づかれたか、",
-   "en": "",
+   "en": "After Sister Baiko died, the Koicha nun went in to steal. Perhaps she noticed something.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:130",
    "jp": "とにかく、口封じをしようとした。\\nそんなところでしょう。",
-   "en": "",
+   "en": "Anyway, the killer wanted to silence her. I imagine it was something like that.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:131",
    "jp": "小梅様や、久野医師はどうですか？",
-   "en": "",
+   "en": "What about Koume-sama and Dr. Kuno?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:132",
    "jp": "「目的」の殺害なのか、\\nそうでないのか。",
-   "en": "",
+   "en": "Were they \"true targets\" too, or weren't they?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:133",
    "jp": "小梅様の場合は、小竹様でも\\nかまわなかったのでしょう。",
-   "en": "",
+   "en": "In Koume-sama's case, I suppose Kotake-sama would have done just as well.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:134",
    "jp": "なんせ、メモに引かれた線が\\n間違えていますからね。",
-   "en": "",
+   "en": "After all, the line on the note was drawn through the wrong name.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:135",
    "jp": "ふむ。\\nそれで久野先生の場合は？",
-   "en": "",
+   "en": "Hmm. And what about Dr. Kuno?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:136",
    "jp": "逆に久野先生の場合は、\\nメモを書いた人物として",
-   "en": "",
+   "en": "Dr. Kuno's case is the opposite. He was the man who wrote the note,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:137",
    "jp": "犯人に仕立て上げる予定だったため、\\n新居先生ではダメです。",
-   "en": "",
+   "en": "so the plan was to set him up as the culprit. Dr. Arai wouldn't have done.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:138",
    "jp": "助けるふりをして近づき、\\n鍾乳洞の奥深く隠れるよう手引きして、",
-   "en": "",
+   "en": "The killer pretended to help him, showed him where to hide deep in the limestone cave,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:139",
    "jp": "食事に仕込まれた毒により\\n殺されたのでしょう。",
-   "en": "",
+   "en": "and then, I imagine, killed him with poison slipped into his food.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:140",
    "jp": "なるほど。",
-   "en": "",
+   "en": "I see.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:141",
    "jp": "真犯人にとって誤算だったのは、\\n予想以上に早く、",
-   "en": "",
+   "en": "Where the real killer miscalculated was that, much sooner than expected,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:142",
    "jp": "ぼくらによって\\n死体が発見されてしまったことです。",
-   "en": "",
+   "en": "we went and found the body.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:143",
    "jp": "解剖の結果、小梅様の\\n殺害が不可能になってしまった。",
-   "en": "",
+   "en": "The autopsy showed that he couldn't have murdered Koume-sama.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:144",
    "jp": "そうですね。これまで犯人は\\n久野だと思っていましたから。",
-   "en": "",
+   "en": "That's so. Up to then we'd taken Kuno for the killer.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:145",
    "jp": "真犯人がいるとは\\nまったく考えておりませんでしたよ。",
-   "en": "",
+   "en": "It never so much as crossed my mind that the real killer was someone else.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:146",
    "jp": "そう、われわれは、\\n「真犯人がいる」と気付いたのです。",
-   "en": "",
+   "en": "Yes, that was when we realized, \"The real killer is someone else.\"",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:147",
    "jp": "にもかかわらず、\\n春代さんは殺されてしまった……",
-   "en": "",
+   "en": "And in spite of that, Haruyo-san was murdered...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:148",
    "jp": "つまり春代さんは\\n犯人の目的の一人だったのでしょう。",
-   "en": "",
+   "en": "In other words, Haruyo-san must have been one of the killer's true targets.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:149",
    "jp": "うむ……",
-   "en": "",
+   "en": "Hmm...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:150",
    "jp": "以上のことをふまえると、\\n真犯人の目的はあきらかです。",
-   "en": "",
+   "en": "Put all of that together, and the real killer's purpose is clear.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:151",
    "jp": "なんなんです、それは？",
-   "en": "",
+   "en": "Well, what is it?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:152",
    "jp": "……東屋でしょう。",
-   "en": "",
+   "en": "...The House of the East, I should think.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_01_00:153",
    "jp": "東屋？",
-   "en": "",
+   "en": "The House of the East?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   }

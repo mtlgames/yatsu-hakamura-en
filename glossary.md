@@ -53,12 +53,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 鶴子 | Tsuruko | 19 | Tsuruko Ikawa, Tatsuya's mother | |
 | 亀井 / 亀井陽一 | Kamei | 19 | Yoichi Kamei, the village teacher, Tatsuya's real father | |
 | 久野 / 久野恒実 / 久野先生 / 久野医師 | Kuno | 19 | Tsunemi Kuno, man, the village doctor, a relative of the Tajimis | |
-| 新居 / 新居修平 / 新居先生 | Arai | 19 | Shuhei Arai, man, doctor evacuated from the city (reading あらい) | Nii |
+| 新居 / 新居修平 / 新居先生 | Arai / new home | 19 | Shuhei Arai, man, doctor evacuated from the city (reading あらい) | Nii |
 | 野村 / 野村荘吉 | Nomura | 19 | Sokichi Nomura, man, head of the House of the West | |
 | 荘吉 | Sokichi | 19 | | Shokichi |
 | 達雄 | Tatsuo | 19 | Miyako's dead husband | |
 | 妙蓮 | Myoren | 19 | the Koicha nun's name | |
 | 濃茶の尼 | Koicha nun | | "the Koicha nun": half-mad nun who steals | Koicha no Ama |
+| 梅幸様 | Sister Baiko | | | |
 | 梅幸 | Baiko | 19 | woman, nun, head of Keisho-in | |
 | 長英 | Choei | 19 | old man, head priest of Maroo-ji | |
 | 英泉 | Eisen | 19 | monk of Maroo-ji; in truth Yoichi Kamei | |
@@ -72,9 +73,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 八つ墓村 | Village of Eight Graves / Eight Graves | | "Eight Graves" or "the village of Eight Graves" in running text; the full form for the title | Yatsuhaka |
+| 八つ墓村 | Village of Eight Graves / Eight Graves / village cattle trader | | "Eight Graves" or "the village of Eight Graves" in running text; the full form for the title | Yatsuhaka |
 | 八つ墓明神 | Eight Graves Shrine / gods of the Eight Graves / god of the Eight Graves | | the place / the eight warriors as deities | |
-| 東屋 | House of the East | | | |
+| 東屋 / 東屋さん | House of the East | | | |
 | 西屋 | House of the West | | | |
 | バンカチ | Bankachi | | hamlet at the west end of the village | |
 | 双生児杉 | Twin Cedars | | two cedars; one was split by lightning | |
@@ -123,4 +124,66 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 洞窟狩り | cave hunt | | the villagers' search of the cave | |
 | 警告状 | warning letter | | | |
 
+| 守り袋 | amulet pouch | | Tatsuya's; holds the map | |
+| 御詠歌 | pilgrim's hymn | | the verses on the maps | |
+| 大伯母 / 大伯母さん / 大伯母さま / 大伯母様 | great-aunt | | | |
+| 本膳 | formal tray | | | |
+| 会席膳 | banquet tray | | | |
+| 石棺 | stone coffin | | | |
+| 鍾乳筍 | stalagmites | | | |
+| 典ちゃん | Nori-chan | | Tatsuya's later name for Noriko | |
+| 養父 | stepfather | | | |
+| 重要参考人 | material witness | | | |
+| 獄門島 | Gokumon Island | | an earlier case of Kindaichi | |
+| 天銀堂 | Tengindo | | earlier case | |
+| 報日新聞 | Honichi Shimbun | | national newspaper | |
+| 山陽日報 | Sanyo Nippo | | regional newspaper | |
+| 吉備新報 | Kibi Shimpo | | local newspaper | |
+| 昭日新聞 | Shonichi Shimbun | | | |
+| 元町 | Motomachi | | | |
+
+## Interface (the button pictures use the same words)
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| 重要語 | key phrase | | button "Key Phrases" | keyword |
+| 重要語録 | Key Quotes | | the list of phrases with who said them | |
+| 相関図 | relation chart | | button "Relations"; title "Relation Chart" | |
+| 新聞一覧 | Newspapers | | | |
+| 捜査記録 | Case Record | | flow chart | |
+| 捜査手帳 | casebook / Casebook | | the notebook that holds a save | |
+| 登場人物 | Characters | | | |
+| 推理 | Deduction / deduc / reason / infer / theor / suggest / detective | | button "Deduce" | |
+| 履歴 | Log / log / history | | the button | |
+| 保存 | Save / keep / kept / preserv / secur | | | |
+| 上下切替 | Swap Screens | | button | |
+| 上画面 | upper screen | | | top screen |
+| 下画面 | lower screen | | | bottom screen, touch screen |
+| 赤枠 | red frame | | | |
+| 戻る | Back / back / return / go | | button "Back" | |
+| 解答照合 | Check Answers | | puzzle button | |
+| ヨコカギ | Across | | | |
+| タテカギ | Down | | | |
+| 虫食ひ算 / 虫食い算 | worm-eaten arithmetic | | sums with missing digits | |
+| 覆面算 | masked arithmetic | | every digit replaced by a letter | |
+
+## Verses on the maps (word for word wherever they return)
+- みほとけの宝の山に入るひとは竜のあぎとの恐ろしさ知れ -> "You who enter the Buddha's mountain of treasure, know the terror of the Dragon's Jaws."
+- ぬば玉の闇より暗き百八つの狐の穴に踏み迷うなよ -> "Darker than darkest night, the hundred and eight holes of the Fox's Den: let not your steps go astray."
+- 掬うなよ鬼火の淵の鬼清水 -> "Scoop not the demon water of the Will-o'-the-Wisp Pool, though burning thirst drive you mad."
+- 六道の鬼と仏のわかれ路よ木霊の辻を心してゆけ -> "Where the paths of demons and Buddhas part, tread with care the Crossroads of Echoes."
+- あまかける天狗の鼻に憩いなば木霊の辻に耳傾けよ -> "If you rest on the Tengu's Nose that soars to heaven, lend your ear to the Crossroads of Echoes."
+- 麻の葉の乱れ乱れていくみちの一里塚こそ猿の腰掛 -> "Where the paths tangle like hemp leaves, tangle and tangle, your milestone is the Monkey's Seat."
+
+## Chapter titles
+1 尋ね人 Missing Person; 2 疑惑の人 Under Suspicion; 3 八つ墓明神 The Shrine of Eight Graves; 4 四番目の犠牲者 The Fourth Victim;
+5 鎧の中 Inside the Armor; 6 春代の激情 Haruyo's Passion; 7 木霊の辻の恐怖 Terror at the Crossroads of Echoes; 8 絶体絶命 No Way Out.
+
 ## Decisions from earlier batches
+- 北長狭通三丁目 -> 3-chome, Kitanagasa-dori. 尋ね人の時間 (radio programme) -> Missing Persons. へその緒書き -> birth record. 合トンビ -> Inverness cape. 大正×年 -> 192X, 昭和二十×年 -> 194X. 月山城 -> Gassan Castle, 冨田城主 -> lord of Toda.
+- 井川老人 -> old Ikawa-san (not "Mr. Ikawa"); 諏訪弁護士 -> Suwa-san the lawyer (inside the key phrase: Suwa the lawyer). 久野のおっさん (Hisaya) -> old man Kuno; 恒さん (the twins, of Dr. Kuno) -> Tsune-san; 慎さん -> Shin-san.
+- Newspaper pick-ups: Obtained a newspaper: "June 11, Sanyo Nippo - Man Poisoned to Death" (headline words from the list NewsPaperData).
+- お鶴さん (Kichizo) -> Otsuru-san. 濃茶婆あ -> the old Koicha hag. 若御寮人様 -> young mistress of the House of the West. マヤ先 -> "mayasaki" (regular customers; マヤ先をつく: poach). 丑の刻参り -> midnight cursing rite. 猟銃 -> hunting rifle, 脚絆 -> gaiters, 兵児帯 -> sash. 参謀本部 -> General Staff. The 32 dead of 1922 (大正の事件) -> tragedy.
+- 久野おじ / 久野のおじさん -> Uncle Kuno, 恒おじさん (Haruyo) -> Uncle Tsune. 久弥兄さん: Noriko "Cousin Hisaya", Tatsuya "my brother Hisaya". 奥様 (Oshima, of Haruyo) -> the mistress, "ma'am" to her face. 新家 -> the branch family. 濃茶の尼寺 in running text -> the Koicha nun's hermitage. 大判金貨 -> oban, the old gold coins. 上り / 下り列車 -> inbound / outbound train. 仁蔵 -> Nizo. 手くせ -> light fingers.
+- 山方 -> men who work our woods. 県立病院 -> prefectural hospital. 警察の嘱託医 -> police surgeon. 名主 -> headman. 土蔵 -> storehouse. 山陽線 / 伯備線 -> San'yo Line / Hakubi Line. 千屋牛 -> Chiya cattle. 鬼手仏心 (framed text over the door, 欄間の額) -> "Demon's Hand, Buddha's Heart".
+- The screen: 蘇東坡 / 黄魯直 / 仏印和尚 -> Su Dongpo / Huang Luzhi / the priest Foyin; 桃花酸 -> peach-blossom vinegar; 般若 -> hannya mask, 猩々 -> shojo mask, 白衣観音 -> White-Robed Kannon.
+- 八つ墓明神様 in Myoren's cries: "the gods of the Eight Graves" (say "Eight Graves-sama" only where the check insists).
