@@ -1,0 +1,61 @@
+{
+ "file": "Param/MiniGameList01.pzl",
+ "entries": [
+  {
+   "id": "MiniGameList01:0",
+   "jp": "虫食ひ足し算",
+   "en": "",
+   "speaker": "",
+   "box": "puzzle_kind"
+  },
+  {
+   "id": "MiniGameList01:1",
+   "jp": "虫食ひ引き算",
+   "en": "",
+   "speaker": "",
+   "box": "puzzle_kind"
+  },
+  {
+   "id": "MiniGameList01:2",
+   "jp": "虫食ひ掛け算",
+   "en": "",
+   "speaker": "",
+   "box": "puzzle_kind"
+  },
+  {
+   "id": "MiniGameList01:3",
+   "jp": "虫食ひ割り算",
+   "en": "",
+   "speaker": "",
+   "box": "puzzle_kind"
+  },
+  {
+   "id": "MiniGameList01:4",
+   "jp": "覆面掛け算",
+   "en": "",
+   "speaker": "",
+   "box": "puzzle_kind"
+  },
+  {
+   "id": "MiniGameList01:5",
+   "jp": "覆面足し算",
+   "en": "",
+   "speaker": "",
+   "box": "puzzle_kind"
+  },
+  {
+   "id": "MiniGameList01:6",
+   "jp": "覆面引き算",
+   "en": "",
+   "speaker": "",
+   "box": "puzzle_kind"
+  },
+  {
+   "id": "MiniGameList01:9",
+   "jp": "覆面割り算",
+   "en": "",
+   "speaker": "",
+   "box": "puzzle_kind"
+  }
+ ]
+}

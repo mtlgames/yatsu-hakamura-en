@@ -6,49 +6,49 @@
    "jp": "この大判はお兄さまが見つけたのだから\\nお兄さまのものよ。",
    "en": "",
    "speaker": "沢井",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_00_04:2",
    "jp": "アニメーションチェック\\n定数定義の上から順に表示します",
    "en": "",
    "speaker": "沢井",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_00_04:3",
    "jp": "アニメーションチェック\\n定義1",
    "en": "",
    "speaker": "沢井",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_00_04:4",
    "jp": "アニメーションチェック\\n定義2",
    "en": "",
    "speaker": "沢井",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_00_04:5",
    "jp": "アニメーションチェック\\n定義3",
    "en": "",
    "speaker": "沢井",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_00_04:6",
    "jp": "アニメーションチェック\\nリピート",
    "en": "",
    "speaker": "沢井",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_00_04:10",
    "jp": "アニメーションチェック\\n終了",
    "en": "",
    "speaker": "沢井",
-   "box": "dialog"
+   "box": "unused"
   }
  ]
 }

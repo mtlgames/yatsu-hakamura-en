@@ -6,140 +6,140 @@
    "jp": "スキ",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "answer"
   },
   {
    "id": "CWQ_00_03:1",
    "jp": "ギヨウズイ",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "answer"
   },
   {
    "id": "CWQ_00_03:2",
    "jp": "カンキン",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "answer"
   },
   {
    "id": "CWQ_00_03:3",
    "jp": "アクリヨウ",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "answer"
   },
   {
    "id": "CWQ_00_03:50",
    "jp": "スギ",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "answer"
   },
   {
    "id": "CWQ_00_03:51",
    "jp": "キヨカ",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "answer"
   },
   {
    "id": "CWQ_00_03:52",
    "jp": "アズキ",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "answer"
   },
   {
    "id": "CWQ_00_03:53",
    "jp": "ウンザリ",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "answer"
   },
   {
    "id": "CWQ_00_03:54",
    "jp": "インドウ",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "answer"
   },
   {
    "id": "CWQ_00_03:55",
    "jp": "ドア",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "answer"
   },
   {
    "id": "CWQ_00_03:100",
    "jp": "これを見せればつけこまれる",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "clue"
   },
   {
    "id": "CWQ_00_03:101",
    "jp": "冷たき水をタライに汲みて汗流す",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "clue"
   },
   {
    "id": "CWQ_00_03:102",
    "jp": "家財道具をすべてを金に換えん",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "clue"
   },
   {
    "id": "CWQ_00_03:103",
    "jp": "人に害悪をなす、この世にあらざりし者",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "clue"
   },
   {
    "id": "CWQ_00_03:150",
    "jp": "針葉樹の一種\\n桶や樽の材料に使わるること多し",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "clue"
   },
   {
    "id": "CWQ_00_03:151",
    "jp": "これのなき者の立ち入りを禁止する",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "clue"
   },
   {
    "id": "CWQ_00_03:152",
    "jp": "晴れの日に活躍するあんこの原材料",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "clue"
   },
   {
    "id": "CWQ_00_03:153",
    "jp": "「もう嫌だ」",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "clue"
   },
   {
    "id": "CWQ_00_03:154",
    "jp": "これを渡して終わらさん",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "clue"
   },
   {
    "id": "CWQ_00_03:155",
    "jp": "扉",
    "en": "",
    "speaker": "",
-   "box": "cwq"
+   "box": "clue"
   }
  ]
 }

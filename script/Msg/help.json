@@ -6,1134 +6,1134 @@
    "jp": "      ！！！警告！！！\\n「データを消す」をタッチすると\\n セーブした内容が失われます。\\n      元の画面に戻るには\\n「やめる」をタッチして下さい。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "notice"
   },
   {
    "id": "help:10",
    "jp": "下画面をスライドすると\\n新聞一覧がスクロールします。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "list_help"
   },
   {
    "id": "help:11",
    "jp": "新聞一覧の中から、\\n読みたい新聞を選びます。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "list_help"
   },
   {
    "id": "help:12",
    "jp": "新聞をタッチすれば、\\nその新聞を読むことができます。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "list_help"
   },
   {
    "id": "help:20",
    "jp": "下画面をスライドすると、",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:21",
    "jp": "新聞をスクロールすることができます。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:22",
    "jp": "「パヅルを解く」をタッチすると、",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:23",
    "jp": "パヅルで遊ぶことができます。　　　　",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:30",
    "jp": "下画面をスライドすると",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:31",
    "jp": "見たい場所へ移動できます。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:32",
    "jp": "人物をタッチすると、",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:33",
    "jp": "その人物の説明を表示します。　　",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:40",
    "jp": "「すすむ」をタッチすると、",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:41",
    "jp": "物語が進行します。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:42",
    "jp": "重要語録に戻るには、",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:43",
    "jp": "「戻る」をタッチして下さい。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:100",
    "jp": "下画面をスライドすると\\n重要語録がスクロールします。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "list_help"
   },
   {
    "id": "help:101",
    "jp": "重要語録の中から、\\n見たいものを選びます。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "list_help"
   },
   {
    "id": "help:102",
    "jp": "重要語をタッチすれば、\\nその場面を見ることができます。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "list_help"
   },
   {
    "id": "help:103",
    "jp": "下画面をスライドすると\\n重要語録がスクロールします。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "list_help"
   },
   {
    "id": "help:110",
    "jp": "章を選んでタッチして下さい。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "list_help"
   },
   {
    "id": "help:111",
    "jp": "章を選んでタッチして下さい。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "list_help"
   },
   {
    "id": "help:112",
    "jp": "章を選んでタッチして下さい。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "list_help"
   },
   {
    "id": "help:120",
    "jp": "下画面をスライドすると\\n捜査記録がスクロールします。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "list_help"
   },
   {
    "id": "help:121",
    "jp": "手帳に書かれた出来事をタッチすると、",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "list_help"
   },
   {
    "id": "help:122",
    "jp": "その場面から、\\n物語を開始することができます。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "list_help"
   },
   {
    "id": "help:200",
    "jp": "前回の中断データは上書きされます。\\nこのパヅルを開始してよろしいですか？",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:201",
    "jp": "正解していないマスがあります\\nパヅルを続けますか？",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:210",
    "jp": "下画面のマスをタッチで選び、",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:211",
    "jp": "下画面右側にある大きなワクに",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:212",
    "jp": "カタカナで文字を書き込めば、",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:213",
    "jp": "選んでいるマスの中に書いた文字を",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:214",
    "jp": "入力できます。パヅルを解き終えたら、",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:215",
    "jp": "下画面の右上にある「解答照合」を",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:216",
    "jp": "タッチして下さい。　　　　　",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:220",
    "jp": "下画面のマスをタッチで選び、",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:221",
    "jp": "下画面右側にある大きなワクに",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:222",
    "jp": "数字を書き込めば、",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:223",
    "jp": "選んでいるマスの中に書いた数字を",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:224",
    "jp": "入力できます。パヅルを解き終えたら、",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:225",
    "jp": "下画面の右上にある「解答照合」を",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:226",
    "jp": "タッチして下さい。　　　　　",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:300",
    "jp": " この物語はフィクションです。\\n実在する場所、人物、団体名など\\n  とは一切関係ありません。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "notice"
   },
   {
    "id": "help:301",
    "jp": "このゲームはタッチペンを使用します。\\n用意ができたらタッチして下さい。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "notice"
   },
   {
    "id": "help:310",
    "jp": "タッチペンで名前を入力して下さい。\\nＢボタンを押すか\\n｢戻る｣をタッチすると前の画面に戻ります。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "notice"
   },
   {
    "id": "help:311",
    "jp": "本作ではゲームの進行を\\n場面毎に自動で記録します。\\n再開する際には最後に\\n記録を行った場面から開始します。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "name_help"
   },
   {
    "id": "help:320",
    "jp": "時間",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "notice"
   },
   {
    "id": "help:321",
    "jp": "分",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "notice"
   },
   {
    "id": "help:322",
    "jp": "      ！！！警告！！！\\n「データを消す」をタッチすると\\n セーブした内容が失われます。\\n      元の画面に戻るには\\n「やめる」をタッチして下さい。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "notice"
   },
   {
    "id": "help:323",
    "jp": "使用する手帳を選んで下さい。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:324",
    "jp": "見たい項目を選んで下さい。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:325",
    "jp": "はじめたい章を選んで下さい。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "ticker"
   },
   {
    "id": "help:330",
    "jp": "発端",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "chapter"
   },
   {
    "id": "help:331",
    "jp": "尋ね人",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "chapter"
   },
   {
    "id": "help:332",
    "jp": "疑惑の人",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "chapter"
   },
   {
    "id": "help:333",
    "jp": "八つ墓明神",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "chapter"
   },
   {
    "id": "help:334",
    "jp": "四番目の犠牲者",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "chapter"
   },
   {
    "id": "help:335",
    "jp": "鎧の中",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "chapter"
   },
   {
    "id": "help:336",
    "jp": "春代の激情",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "chapter"
   },
   {
    "id": "help:337",
    "jp": "木霊の辻の恐怖",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "chapter"
   },
   {
    "id": "help:338",
    "jp": "絶体絶命",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "chapter"
   },
   {
    "id": "help:339",
    "jp": "大団円",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "chapter"
   },
   {
    "id": "help:351",
    "jp": "八つ墓村",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:352",
    "jp": "田治見家",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:353",
    "jp": "貯水池",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:354",
    "jp": "田治見家墓地",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:355",
    "jp": "村民墓地",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:356",
    "jp": "野村家",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:357",
    "jp": "野村家・離れ",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:358",
    "jp": "滝",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:359",
    "jp": "八つ墓村",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:360",
    "jp": "八つ墓村",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:361",
    "jp": "濃茶の尼寺",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:362",
    "jp": "駐在所",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:363",
    "jp": "駐在所",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:364",
    "jp": "里村家",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:365",
    "jp": "野村家・離れ",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:366",
    "jp": "濃茶の尼寺",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:367",
    "jp": "里村家",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:368",
    "jp": "濃茶の尼寺",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:370",
    "jp": "八つ墓村",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:371",
    "jp": "峠",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:372",
    "jp": "峠",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:373",
    "jp": "駐在所",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:374",
    "jp": "野村家_母屋",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:377",
    "jp": "石段",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:378",
    "jp": "拝殿",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:379",
    "jp": "八つ塚",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:380",
    "jp": "双児杉",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:381",
    "jp": "座敷",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:382",
    "jp": "座敷",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:383",
    "jp": "田治見家",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:384",
    "jp": "離れ",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:385",
    "jp": "廊下",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:386",
    "jp": "田治見家",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:388",
    "jp": "離れ",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:390",
    "jp": "離れ",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:391",
    "jp": "久弥の部屋",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:392",
    "jp": "別室",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:393",
    "jp": "勝手口",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:394",
    "jp": "台所",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:395",
    "jp": "座敷",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:396",
    "jp": "廊下",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:397",
    "jp": "小竹・小梅の部屋",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:398",
    "jp": "地下道",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:399",
    "jp": "地下道",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:400",
    "jp": "地下道",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:401",
    "jp": "納戸",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:402",
    "jp": "納戸",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:403",
    "jp": "地下道",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:405",
    "jp": "鍾乳洞",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:406",
    "jp": "猿の腰掛",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:407",
    "jp": "鍾乳洞",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:408",
    "jp": "天狗の鼻",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:409",
    "jp": "木霊の辻",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:410",
    "jp": "鬼火の淵",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:411",
    "jp": "鬼火の淵",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:412",
    "jp": "鬼火の淵",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:413",
    "jp": "鬼火の淵",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:414",
    "jp": "狐の穴",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:415",
    "jp": "鍾乳洞",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:416",
    "jp": "竜の顎",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:417",
    "jp": "鍾乳洞",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:418",
    "jp": "鍾乳洞",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:419",
    "jp": "鍾乳洞",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:422",
    "jp": "久野家・玄関",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:423",
    "jp": "久野家・診療室",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:424",
    "jp": "久野家・客間",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:425",
    "jp": "久野家・離れ",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:426",
    "jp": "久野家・外観",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:427",
    "jp": "久野家・外観",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:430",
    "jp": "慶勝院・玄関",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:432",
    "jp": "慶勝院・座敷",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:433",
    "jp": "慶勝院",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:436",
    "jp": "街頭",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:437",
    "jp": "警察署・取調室",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:438",
    "jp": "警察署",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:439",
    "jp": "警察署・廊下",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:440",
    "jp": "諏訪法律事務所",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:441",
    "jp": "諏訪法律事務所",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:443",
    "jp": "列車内",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:446",
    "jp": "三宮駅",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:447",
    "jp": "列車内",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:448",
    "jp": "三宮駅",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:449",
    "jp": "街頭",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "place"
   },
   {
    "id": "help:500",
    "jp": "ここまでの記録を\\n上書き保存します。\\nよろしいですか？",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:501",
    "jp": "ゲームを続けますか？",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:502",
    "jp": "パヅルの中断データを\\n保存しますか？",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:503",
    "jp": "クリアしたパヅルを\\n保存しますか？",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:504",
    "jp": "相関図に入れたチェックを\\n保存しますか？",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:505",
    "jp": "設定が変更されました。\\n保存しますか？",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:506",
    "jp": "データを読めません。\\n電源を切って、カードを\\n差し込み直して下さい。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:507",
    "jp": "データを保存できません。\\n電源を切って、カードを\\n差し込み直して下さい。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:508",
    "jp": "バックアップデータが\\n破壊されています。\\n対象データを初期化します。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:509",
    "jp": "ゲームを続けますか？",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:510",
    "jp": "この場面から\\n捜査を再開しますか？",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:511",
    "jp": "操作説明を終了しますか？",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:512",
    "jp": "メニューに捜査記録が\\n追加されました。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "confirm"
   },
   {
    "id": "help:5000",
    "jp": "ああ……。\\nややこしいことに\\nなってきたな……。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "thought"
   },
   {
    "id": "help:5001",
    "jp": "やれやれ……\\nどうしたものか。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "thought"
   },
   {
    "id": "help:5002",
    "jp": "まいったな……。",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "thought"
   },
   {
    "id": "help:5100",
    "jp": "未入手",
    "en": "",
    "speaker": "",
-   "box": "help"
+   "box": "headline"
   }
  ]
 }

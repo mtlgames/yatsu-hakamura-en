@@ -14,3 +14,10 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D6 | 2026-12-26 | Specs and plans | need approval, pre-approved | Pre-approved (owner's standing answer) |
 | D7 | 2026-12-26 | Review agent | any `agent:model:effort` | `antigravity:gemini-4-neon-high` through `review_agent.py` (harness setting) |
 | D8 | 2026-12-26 | English title | "Yatsuhaka Mura", "The Village of Eight Graves" | "The Village of Eight Graves", the novel's published English title, following D2; agent's default, owner may overrule |
+| D9 | 2026-12-26 | English lettering | fixed width, variable width | Variable width: the engine reads each letter's width from the font, so no renderer patch (agent's default) |
+| D10 | 2026-12-26 | Dialogue length | 2 lines as the original, 3 lines | 3 lines of 216 px; balloons are stretched to fit (agent's default) |
+| D11 | 2026-12-26 | Text speed | as the original, faster | Two letters per tick: English has about twice the letters, so a line takes the same time as in Japanese (agent's default) |
+| D12 | 2026-12-26 | Fonts | game's ASCII, other fonts | Game's own ASCII for dialogue and menus; Old Standard for newspapers, Patrick Hand for handwriting (`docs/fonts.md`; agent's default) |
+| D13 | 2026-12-26 | Newspapers | vertical columns, horizontal | Horizontal text boxes (`tools/newspaper.tsv`); page art is redrawn to match in phase 6 (agent's default) |
+| D14 | 2026-12-26 | Numbers | kanji numerals, digits | Digits: "Chapter 5", "6/25" (agent's default) |
+| D15 | 2026-12-26 | Crosswords | leave Japanese, English crosswords | New English crosswords, answers written in capital letters: the game's handwriting reader already knows them (agent's default) |

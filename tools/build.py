@@ -1,19 +1,34 @@
-"""build.py: rom/ dump -> build/yatsu-hakamura_en.nds. No edits yet, so the output is byte-identical to the dump."""
+"""build.py [--marker [STRETCH]] [--out FILE]: rom/ dump + script/ English + fonts + ARM9 patches -> build/yatsu-hakamura_en.nds.
+
+--marker replaces every untranslated string with "<id> The quick brown fox..." at STRETCH (2.2) times the Japanese
+length and writes build/marker.nds: a box without an id shows text that is not extracted.
+"""
+import argparse
+import json
+import re
 from pathlib import Path
 
 import ndspy.rom
 
 import check_rom
+import engine
+import fit
+import formats
+import latin
 import ndsrom
+import newspaper
 import pack
 
 ROOT = Path(__file__).resolve().parents[1]
 ROM = ROOT / "rom" / "Yatsu Hakamura.nds"
 OUT = ROOT / "build" / "yatsu-hakamura_en.nds"
+SCRIPT = ROOT / "script"
+FOX = "The quick brown fox jumps over the lazy dog while Kindaichi scratches his head and waits. "
+BOXES = ROOT / "docs" / "boxes.tsv"
 
 
-def build(edits=None):
-    """ROM bytes with `edits` {path in GameData.narc: bytes} applied (paths as in pack.repack)."""
+def build(edits=None, arm9=None):
+    """ROM bytes with `edits` {path in GameData.narc: bytes} and `arm9` (patch function) applied."""
     check_rom.check()
     orig = ROM.read_bytes()
     rom = ndspy.rom.NintendoDSRom(orig)
@@ -22,11 +37,85 @@ def build(edits=None):
     rom.files[gamedata] = pack.repack(bytes(rom.files[gamedata]), left)
     if left:
         raise ValueError(f"not in GameData.narc: {sorted(left)}")
+    if arm9:
+        rom.arm9 = arm9(rom.arm9)
     return ndsrom.save(rom, orig)
 
 
+def marker(entry, stretch):
+    """Stress text for one string: its id, then filler to `stretch` times the Japanese length."""
+    jp = fit.CODE.sub("", entry["jp"]).replace("\\n", "")
+    size = round(stretch * len(jp))
+    name = entry["id"].replace("_", ".")
+    text = (name + " " + FOX * (size // len(FOX) + 1))[:max(size, len(name))].rstrip()
+    word = re.search(r"\[x\d+\]", entry["jp"])  # a keyword to tap
+    return f"{word[0]}{name}[/x]{text[len(name):]}" if word else text
+
+
+def torture(n):
+    """Every character the script may use, double spaces and capitals side by side; string `n` starts further in."""
+    chars = [c for c in latin.CHARS if c not in "#[]\\ "]
+    groups = ["".join(chars[k:k + 9]) for k in range(0, len(chars), 9)] + [" WAVE", "ToTAVA.", "\"fjy\"", "ffi", "'Tis"]
+    n = n * 5 % len(groups)
+    return " ".join((groups[n:] + groups[:n]) * 9)
+
+
+def boxes():
+    """{text group: (font file, widest line in px, lines)} from docs/boxes.tsv."""
+    rows = [r.split("\t") for r in BOXES.read_text(encoding="utf-8").splitlines() if r and r[0] != "#"]
+    return {r[0]: (f"Font/{r[5]}.NFTR", int(r[2]), int(r[6])) for r in rows}
+
+
+def box_of(files, doc, entry, known, papers):
+    """(font file, px, lines) of the box an entry is drawn in."""
+    key = entry["id"].split(":", 1)[1]
+    if entry["box"] == "news":
+        letter, px, lines = papers[entry["id"].removeprefix("news_").split("_")[0], int(key)]
+        return f"Font/FontNews{letter}.NFTR", px, lines
+    font, px, lines = known[entry["box"]]
+    if entry["box"] == "flow":  # px = right edge of the notebook page; every note starts at its own x
+        return font, px - formats.flow_x(files[doc["file"]])[key], entry["jp"].count("\\n") + 1
+    return font, px, lines
+
+
+def text_edits(files, fonts, mark=0):
+    """{file: {key: English, wrapped}} for every container with English in script/ (`mark`: marker stretch, 0 = none)."""
+    out, known, papers = {}, boxes(), newspaper.limits()
+    advances = {name: font.advances() for name, font in fonts.items()}
+    for path in sorted(SCRIPT.rglob("*.json")):
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        for n, e in enumerate(doc["entries"]):
+            text = e["en"] or (torture(n) if mark < 0 else marker(e, mark) if mark else "")
+            if text and e["box"] != "unused":
+                font, px, lines = box_of(files, doc, e, known, papers)
+                text = fit.wrap(text, px, advances[font])
+                if mark < 0:
+                    text = "\\n".join(text.split("\\n")[:lines])
+                out.setdefault(doc["file"], {})[e["id"].split(":", 1)[1]] = text
+    return out
+
+
+def english(mark=0):
+    files = formats.gamedata(ROM)
+    fonts = latin.fonts(files)
+    text = text_edits(files, fonts, mark)
+    code = text.pop(formats.CODE_FILE, {})
+    edits = {name: formats.insert(name, bytes(files[name]), new) for name, new in text.items()}
+    edits.update({name: font.save() for name, font in fonts.items()})
+    edits.update(newspaper.edits(files))
+    return build(edits, lambda arm9: engine.patch(arm9, code))
+
+
 if __name__ == "__main__":
-    data = build()
-    OUT.parent.mkdir(exist_ok=True)
-    OUT.write_bytes(data)
-    print(f"wrote {OUT.relative_to(ROOT)} ({len(data)} bytes)")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--marker", nargs="?", type=float, const=2.2, default=0, metavar="STRETCH")
+    ap.add_argument("--out", type=Path)
+    ap.add_argument("--torture", dest="marker", action="store_const", const=-1, help=torture.__doc__)
+    a = ap.parse_args()
+    out = a.out or (OUT.with_name("marker.nds") if a.marker else OUT)
+    data = english(a.marker)
+    if a.marker >= 0 and len(data) > ROM.stat().st_size:
+        raise SystemExit(f"{len(data)} bytes: larger than the 32 MB cartridge")
+    out.parent.mkdir(exist_ok=True)
+    out.write_bytes(data)
+    print(f"wrote {out} ({len(data)} bytes)")

@@ -1,0 +1,117 @@
+{
+ "file": "arm9.bin",
+ "entries": [
+  {
+   "id": "arm9:20324bc",
+   "jp": "%s/%s部",
+   "en": "%s/%s papers",
+   "speaker": "",
+   "box": "news_count"
+  },
+  {
+   "id": "arm9:203377c",
+   "jp": "%2d月%2d日",
+   "en": "%d/%d",
+   "speaker": "",
+   "box": "news_date"
+  },
+  {
+   "id": "arm9:2033964",
+   "jp": "%2d月%2d日",
+   "en": "%d/%d",
+   "speaker": "",
+   "box": "news_date"
+  },
+  {
+   "id": "arm9:2033968",
+   "jp": "第%s問",
+   "en": "Puzzle %s",
+   "speaker": "",
+   "box": "puzzle_no"
+  },
+  {
+   "id": "arm9:203dd24",
+   "jp": "%s/%s問 解答",
+   "en": "%s/%s solved",
+   "speaker": "",
+   "box": "puzzle_count"
+  },
+  {
+   "id": "arm9:203edbc",
+   "jp": "第%s問",
+   "en": "Puzzle %s",
+   "speaker": "",
+   "box": "puzzle_no"
+  },
+  {
+   "id": "arm9:20457bc",
+   "jp": "終劇",
+   "en": "The End",
+   "speaker": "",
+   "box": "save_slot"
+  },
+  {
+   "id": "arm9:20457c0",
+   "jp": "第%s章",
+   "en": "Chapter %s",
+   "speaker": "",
+   "box": "save_slot"
+  },
+  {
+   "id": "arm9:20457c8",
+   "jp": "%2d時間%2d分",
+   "en": "%dh %02dm",
+   "speaker": "",
+   "box": "save_slot"
+  },
+  {
+   "id": "arm9:207fb70",
+   "jp": "第%s章",
+   "en": "Chapter %s",
+   "speaker": "",
+   "box": "quote_chapter"
+  },
+  {
+   "id": "arm9:207fb74",
+   "jp": "発言者 ",
+   "en": "  — ",
+   "speaker": "",
+   "box": "quote_speaker"
+  },
+  {
+   "id": "arm9:207fb6c",
+   "jp": "？？？？？？？？？",
+   "en": "?????????",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "arm9:2052400",
+   "jp": "「",
+   "en": "\"",
+   "speaker": "",
+   "box": "quote_mark"
+  },
+  {
+   "id": "arm9:2052404",
+   "jp": "」",
+   "en": "\"",
+   "speaker": "",
+   "box": "quote_mark"
+  },
+  {
+   "id": "arm9:2057664",
+   "jp": "「",
+   "en": "\"",
+   "speaker": "",
+   "box": "quote_mark"
+  },
+  {
+   "id": "arm9:2057668",
+   "jp": "」",
+   "en": "\"",
+   "speaker": "",
+   "box": "quote_mark"
+  }
+ ]
+}

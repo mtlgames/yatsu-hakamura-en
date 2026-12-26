@@ -18,15 +18,17 @@ Dump in `rom.sha1`: 32 MiB image, 32,321,088 bytes used, game code K8J? (`KK YAT
 | 16 | u32 | command offset (0x20) |
 | 20 | u32 | record table offset (= 0x20 + 4 * commands) |
 
-Record, 16 bytes: u16 speaker id, u16 (low byte expression, high byte flags), u32 (voice/box style: 0x0301 spoken, 0x1408 thought), u16 count, u16 flags, u32 **absolute file offset** of the string (0 = command record). Speaker: low byte is a 1-based index into NameData00's speaker table, 0 = narration (checked against line content: 2 = Tatsuya, 51 = shop clerk); high byte unknown (guess: portrait variant). Style meaning is a guess.
+Record, 16 bytes: byte 0 speaker (1-based index into NameData00's speaker table, 0 = narration; 2 = Tatsuya, 51 = shop clerk), 5 balloon position, 6 balloon style (0 = plain narration, no balloon), 8 balloon tail, 9 flags, u32 at 12 **absolute file offset** of the string (0 = command record). The other bytes are unknown.
 
 `tools/formats.py` `insert` cuts the file at every pointer target, swaps strings and moves the pointers and size field (verified: `tests/test_extract.py`, byte-exact when unchanged). Script markup: `[x9]`word`[/x]` = `#X[9]`, `[w30]` = `#W[30]`, `[r]` = CR, `\n` = line break.
 - Strings follow the table with no gaps to end of file; records may share one (22,470 records, 17,233 strings, about 12,100 distinct texts, 265k characters).
-- Strings with `_` (`野村家_離れ`) are internal scene names (guess: never shown).
+- Not for the player (group `unused`, never translated): the developer scripts and leftovers in `formats.UNUSED` and `formats.message_box`: animation checks, a background list (`野村家_離れ`), hints 1-140 and pages 21-23/99 of the previous game, `blank` outlines.
 
 ## FMG: messages (`Msg/*.fmg` 46, `Msg/News/*.fmg` 31; verified parse)
 `00 00 01 00`, u32 size, u32 1, u32 group count, u32 string count, u32 offset-table offset, u32 0; groups of (u32 first index, u32 first id, u32 last id) from 0x1C; u32 absolute string offsets (0 = empty).
-- `CWQ` crossword clues and answers (15.7k chars), `News` (17.7k), `Outline` (12.7k), `hmes` hints (9.6k), `help` (1.8k), `soukan` relationship chart (1.1k), `CWL`, `MMQ`, `Test` (debug, unused).
+- `CWQ` crossword clues and answers (15.7k chars), `News` (17.7k), `Outline` (12.7k), `hmes` hints (9.6k), `help` (1.8k), `soukan` relationship chart (1.1k), `CWL` (cell numbers, not text), `MMQ`.
+- `Test.fmg` is mostly debug text, but ids 20-22 are live: the boot disclaimer, "touch the screen" and "write your name".
+- `help.fmg` serves many boxes; `formats.HELP` splits it by id.
 
 ## Other containers
 | File | Holds | Pointers |
@@ -36,7 +38,8 @@ Record, 16 bytes: u16 speaker id, u16 (low byte expression, high byte flags), u3
 | `Param/NewsPaperData.nws` | headlines; u16 count at 10, 12-byte records from 0x10, text +8 | u32 absolute offsets (verified) |
 | `Param/OutlineData.olb` | ids only, no text | |
 | `Param/*.prm`, `SceneInfo/*.narc` | Shift-JIS developer labels; guess: never shown | |
-| `arm9.bin` | no Japanese sentences found by scan (only kana tables: name entry or sorting, guess) | |
+| `Param/MiniGameList0{0,1}.pzl` | puzzle kinds in the puzzle lists; u16 count at 10, 8-byte records from 0x10, text +4 | u32 absolute offsets (verified) |
+| `arm9.bin` | 16 short strings: cp932 printf formats (第%s章, %2d月%2d日...) and a few UTF-16 labels | literal pool; `formats.CODE_STRINGS` -> `script/arm9.json` |
 
 ## Archive layers (verified: `tests/test_build.py`, packer in `tools/pack.py`)
 - `GameData.narc` holds 83 nested `.narc` and 1026 `.blz` (plain LZ10, one NARC inside each).
@@ -45,7 +48,7 @@ Record, 16 bytes: u16 speaker id, u16 (low byte expression, high byte flags), u3
 - `Param/SceneList.prm` starts with 0x10 but is not compressed.
 
 ## Space
-NitroFS is rebuilt by the packer, so strings may grow; the ROM has 1.2 MiB free inside 32 MiB and the header allows 64 MiB. Guess: the game loads MTB/FMG into buffers of unknown size; phase 5 must test an oversized file. ARM9 room for hooks is not surveyed (phase 5, only if the renderer needs a VWF).
+NitroFS is rebuilt by the packer, so strings may grow; the ROM has 1.2 MiB free inside 32 MiB and the header allows 64 MiB. Larger files load: the marker build's biggest script (62,744 bytes; the dump's biggest has 40,712) and `Outline.fmg` at twice its size play normally. Room for ARM9 hooks: `docs/re/engine.md`.
 
 ## Fonts (`Font/*.NFTR`, verified header read; which screen uses which is not)
 | File | Cell | Glyphs | Note |
@@ -58,9 +61,9 @@ NitroFS is rebuilt by the packer, so strings may grow; the ROM has 1.2 MiB free 
 | FontTegaki | 16x16 | 459 | handwriting; no ASCII range |
 | Font5~5, 7~7, 9~9 | up to 26x31 | 96 | katakana; guess: crossword input |
 
-Whether the renderer honours proportional widths is unknown (phase 5). Fonts without Latin need glyphs added.
+The renderer honours proportional widths; `tools/latin.py` adds Latin glyphs to every font but the crossword ones (`docs/re/engine.md`, `docs/fonts.md`).
 
 ## Puzzles (engine risk, phases 5-6)
 - Crosswords: `Msg/CWQ_*.fmg` answers are Japanese words in katakana; grids are `Minigame/CWL_*.dat` (8x8, 12x12, 15x15 + header, guess). English needs new grids and clues, not a translation.
-- Input is handwriting recognition (guess: `Minigame/dltjdb.dat` is its dictionary, DS `tegaki` library). Latin letters must be recognisable.
+- Input is handwriting recognition; it reads capital letters too, and the build switches it to them (`docs/re/engine.md` §Crosswords).
 - Arithmetic puzzles (`MMQ_*`) are digits only: just the UI strings and graphics.

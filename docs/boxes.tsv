@@ -1,0 +1,29 @@
+# group	wrap	line_max (px)	shot	note	font	lines
+dialog	px	216	work/qa/shots/dialog.png	3 lines fill the balloon	FontBase	3
+clue	px	232	work/qa/shots/clue.png	panel is 250 px wide	FontBase	3
+answer	px	999	work/qa/shots/answer.png	one square per letter: the grid decides	FontBase	1
+hmes	px	120	work/qa/shots/hmes.png	cloud beside his head, text starts at x 110	FontBase	5
+outline	px	216	work/qa/shots/outline.png	-	FontBase	4
+flow	px	232	work/qa/shots/flow.png	right edge of the page; build.py takes off each note's x	FontTegaki	3
+keyword	px	145	work/qa/shots/keyword.png	strip of the key-phrase picker (list: 152); at most 29 characters	Font14px	1
+soukan	px	120	work/qa/shots/soukan.png	text starts at x 108, balloon ends at 232	FontBase	2
+place	px	118	work/qa/shots/place.png	also the second line of the save card	FontBase	1
+speaker	px	106	work/qa/shots/speaker.png	key-quote card, after the label; at most 19 characters	FontBold	1
+ticker	px	240	work/qa/shots/ticker.png	scrolls, so longer would work	FontBase	1
+headline	px	192	work/qa/shots/headline.png	-	FontBase	1
+confirm	px	220	work/qa/shots/confirm.png	Yes / No below	FontBase	3
+list_help	px	232	work/qa/shots/list_help.png	-	FontBase	2
+puzzle_kind	px	78	work/qa/shots/puzzle_kind.png	grade stamp follows	FontBase	1
+chapter	px	92	work/qa/shots/chapter.png	tags of the save slot's chapter list; also on the save card	FontBase	1
+quote_mark	px	12	work/qa/shots/quote_mark.png	exactly 1 character	FontBase	1
+notice	px	224	work/qa/shots/notice.png	Test:22 (name entry) has 3 lines	FontBase	6
+save_slot	px	88	work/qa/shots/save_slot.png	-	FontBase	1
+thought	px	120	work/qa/shots/thought.png	same cloud as hmes	FontBase	5
+news_date	px	64	work/qa/shots/news_date.png	-	FontBase	1
+puzzle_no	px	64	work/qa/shots/puzzle_no.png	-	FontBase	1
+name_help	px	200	work/qa/shots/name_help.png	text starts at x 40	FontBase	5
+news_count	px	112	work/qa/shots/news_count.png	-	FontBase	1
+puzzle_count	px	112	work/qa/shots/puzzle_count.png	-	FontBase	1
+quote_chapter	px	64	work/qa/shots/quote_chapter.png	-	FontBold	1
+quote_speaker	px	40	work/qa/shots/quote_speaker.png	exactly 4 characters	FontBold	1
+news	px	0	work/qa/shots/news.png	per box: tools/newspaper.tsv	FontNewsA	0

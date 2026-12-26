@@ -51,7 +51,8 @@ def test_longer_strings_read_back():
 
 def test_no_japanese_outside_the_extracted_strings():
     for path, d in (leaf for n, data in FILES.items() for leaf in leaves(n, data)):
-        if path == "Minigame/dltjdb.dat":  # handwriting-recognition dictionary, never drawn (guess)
+        # handwriting-recognition dictionary, never drawn (guess), and the program (its strings: formats.CODE_STRINGS)
+        if path in ("Minigame/dltjdb.dat", formats.CODE_FILE):
             continue
         covered = []
         if path in CONTAINERS:

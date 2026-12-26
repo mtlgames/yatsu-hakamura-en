@@ -1,5 +1,6 @@
 """Identity build (phase 3): unpack and repack every layer with no edits gives the dump back."""
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import ndspy.lz10
@@ -29,7 +30,10 @@ def test_build_is_identical():
 
 def test_every_narc_and_lz10_layer_repacks_identical():
     orig = gamedata(build.ROM.read_bytes())
-    assert pack.repack(orig, {}, full=True) == orig
+    data = pack.narc_parts(orig)[0]
+    jobs = zip(*[(name, d, {}, True) for name, d in zip(pack.names(orig, len(data)), data)])
+    with ProcessPoolExecutor(4) as pool:  # 90 s of LZ10 on one core
+        assert pack.narc_pack(orig, list(pool.map(pack.member, *jobs, chunksize=16))) == orig
 
 
 def test_edit_reaches_its_file_only():

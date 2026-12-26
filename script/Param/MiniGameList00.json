@@ -1,0 +1,26 @@
+{
+ "file": "Param/MiniGameList00.pzl",
+ "entries": [
+  {
+   "id": "MiniGameList00:0",
+   "jp": "５×５マス",
+   "en": "",
+   "speaker": "",
+   "box": "puzzle_kind"
+  },
+  {
+   "id": "MiniGameList00:3",
+   "jp": "７×７マス",
+   "en": "",
+   "speaker": "",
+   "box": "puzzle_kind"
+  },
+  {
+   "id": "MiniGameList00:10",
+   "jp": "９×９マス",
+   "en": "",
+   "speaker": "",
+   "box": "puzzle_kind"
+  }
+ ]
+}

@@ -11,10 +11,10 @@ import ndspy.rom
 
 
 def gamedata(rom_path):
-    """{path: bytes} of every file in GameData.narc."""
+    """{path: bytes} of every file in GameData.narc, and the ARM9 program as "arm9.bin"."""
     rom = ndspy.rom.NintendoDSRom.fromFile(rom_path)
     narc = ndspy.narc.NARC(rom.files[rom.filenames.idOf("GameData.narc")])
-    return dict(walk(narc, narc.filenames))
+    return {**dict(walk(narc, narc.filenames)), CODE_FILE: bytes(rom.arm9)}
 
 
 def walk(narc, folder, prefix=""):
@@ -66,7 +66,29 @@ def mtb(d):
     return out
 
 
-TEXT = (".mtb", ".fmg", ".nmb", ".srb", ".nws")
+TEXT = (".mtb", ".fmg", ".nmb", ".srb", ".nws", ".pzl")
+
+CODE_FILE = "arm9.bin"
+# literal-pool address of each string the code draws: (its encoding, text group). The cp932 ones are printf formats.
+CODE_STRINGS = {
+    0x20324BC: ("cp932", "news_count"), 0x203377C: ("cp932", "news_date"), 0x2033964: ("cp932", "news_date"),
+    0x2033968: ("cp932", "puzzle_no"), 0x203DD24: ("cp932", "puzzle_count"), 0x203EDBC: ("cp932", "puzzle_no"),
+    0x20457BC: ("cp932", "save_slot"), 0x20457C0: ("cp932", "save_slot"), 0x20457C8: ("cp932", "save_slot"),
+    0x207FB70: ("cp932", "quote_chapter"), 0x207FB74: ("utf-16le", "quote_speaker"),
+    0x207FB6C: ("utf-16le", "keyword"),
+    0x2052400: ("utf-16le", "quote_mark"), 0x2052404: ("utf-16le", "quote_mark"),
+    0x2057664: ("utf-16le", "quote_mark"), 0x2057668: ("utf-16le", "quote_mark"),
+}
+
+
+def code_strings(arm9):
+    """[(key, string, speaker number, text group)] of the strings in the program; the key is the literal's address."""
+    out = []
+    for at, (encoding, box) in CODE_STRINGS.items():
+        off = u32(arm9, at - 0x2000000) - 0x2000000
+        text = zstr(arm9, off)[0] if encoding == "utf-16le" else arm9[off:arm9.index(b"\0", off)].decode(encoding)
+        out.append((f"{at:x}", text, 0, box))
+    return out
 
 CODES = [(r"#X\[(\d+)\]", r"[x\1]"), (r"#x", "[/x]"), (r"#W\[(\d+)\]", r"[w\1]"), ("\r", "[r]"), ("\n", r"\\n")]
 UNCODES = [(r"\[x(\d+)\]", r"#X[\1]"), (r"\[/x\]", "#x"), (r"\[w(\d+)\]", r"#W[\1]"), (r"\[r\]", "\r"), (r"\\n", "\n")]
@@ -88,10 +110,36 @@ def unshow(s):
     return s
 
 
+# developer scripts (animation checks, background list, "event 1") and a flow chart left from the previous game
+UNUSED = ("s00_00_03", "s00_00_04", "s00_00_82", "s00_01_06", "s00_12_01", "s00_99_00", "ScenarioRecord10")
+HELP = [(1, "notice"), (10, "list_help"), (20, "ticker"), (100, "list_help"), (200, "confirm"), (210, "ticker"),
+        # 310, 320, 321 and 351-449 were never seen: no code asks for them by number; translated all the same
+        (300, "notice"), (311, "name_help"), (320, "notice"), (323, "ticker"), (330, "chapter"), (351, "place"), (500, "confirm"), (5000, "thought"), (5100, "headline")]
+
+
+def message_box(name, sid):
+    """Text group of one FMG message, by file and id (docs/boxes.tsv, docs/re/text.md)."""
+    stem = name.rsplit("/", 1)[-1].split(".")[0]
+    kind = stem.split("_")[0].rstrip("0123456789").lower()
+    if kind == "help":
+        return [box for first, box in HELP if first <= sid][-1]
+    if kind == "cwq":
+        return "answer" if sid < 100 else "clue"
+    if kind == "test" and sid >= 20:
+        return "notice"  # the disclaimer, "touch the screen" and "write your name"
+    if kind == "mmq":
+        return "ticker"  # never seen: the arithmetic puzzles show help 220.. instead
+    if (kind in ("test", "cwl") or kind == "news" and int(stem.split("_")[1]) > 20  # debug strings, cell numbers,
+            or kind == "hmes" and sid < 1000):  # pages whose pictures are not in the ROM, hints of the previous game
+        return "unused"
+    return kind
+
+
 def layout(name, d):
     """(slots, texts): `slots` {position of a u32 pointer: offset it points to} for every pointer into the data
     after the headers, `texts` [(key, offset, speaker, box)] for the strings the player can read."""
     slots, texts, seen = {}, [], set()
+    unused = name.rsplit("/", 1)[-1][:-4] in UNUSED
 
     def point(pos, key=None, speaker=0, box=""):
         off = u32(d, pos)
@@ -99,7 +147,8 @@ def layout(name, d):
             slots[pos] = off
             if key is not None and off not in seen:  # strings shared by several pointers are one entry
                 seen.add(off)
-                texts.append((key, off, speaker, box))
+                blank = d[off:off + 12] == "blank\0".encode("utf-16le")  # placeholder in Outline.fmg
+                texts.append((key, off, speaker, "unused" if unused or blank else box))
 
     ext = name[-4:]
     if ext == ".mtb":
@@ -111,14 +160,13 @@ def layout(name, d):
     elif ext == ".fmg":
         fmg(d)
         groups, table = u32(d, 12), u32(d, 20)
-        box = name.rsplit("/", 1)[-1].split("_")[0].split(".")[0].rstrip("0123456789").lower()
         positions = set()
         for g in range(groups):
             index, first, last = struct.unpack_from("<III", d, 28 + 12 * g)
             for sid in range(first, last + 1):
                 pos = table + 4 * (index + sid - first)
                 positions.add(pos)
-                point(pos, str(sid), box=box)
+                point(pos, str(sid), box=message_box(name, sid))
         if len(positions) != u32(d, 16):
             raise ValueError(f"{name}: offset table entries outside the groups")
     elif ext in (".srb", ".nws"):
@@ -131,6 +179,11 @@ def layout(name, d):
             point(rec + text, str(k), box="flow" if ext == ".srb" else "headline")
             if size == 20:
                 point(rec + 16)  # line-connection bytes stored after the strings
+    elif ext == ".pzl":
+        if d[:4] != b"PZL\0" or u32(d, 4) != len(d):
+            raise ValueError(f"{name}: not a PZL")
+        for k in range(struct.unpack_from("<H", d, 10)[0]):
+            point(0x10 + 8 * k + 4, str(k), box="puzzle_kind")
     elif ext == ".nmb":
         if d[:4] != b"NMB\0" or u32(d, 4) != len(d):
             raise ValueError(f"{name}: not an NMB")
@@ -144,6 +197,12 @@ def layout(name, d):
     return slots, texts
 
 
+def flow_x(d):
+    """{key: x of the text on the notebook page} of an .srb."""
+    size = 20 if d[8] == 2 else 12
+    return {str(k): d[0x10 + size * k + 7] for k in range(struct.unpack_from("<H", d, 10)[0])}
+
+
 def speakers(d):
     """Names by speaker number - 1, from Scenario/NameData00.nmb's third table."""
     start, end = u32(d, 0x1C), u32(d, 0x20)
@@ -152,6 +211,8 @@ def speakers(d):
 
 def strings(name, d):
     """[(key, script string, speaker number, box)] of one container."""
+    if name == CODE_FILE:
+        return code_strings(d)
     return [(key, show(zstr(d, off)[0]), speaker, box) for key, off, speaker, box in layout(name, d)[1]]
 
 

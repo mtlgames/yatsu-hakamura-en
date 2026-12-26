@@ -103,6 +103,7 @@ def cells(d, tiles, bpp, linear, shift, pal):
                                  max(y + im.height for _, y, im in objs) - y0))
         for x, y, im in reversed(objs):
             out.alpha_composite(im, (x - x0, y - y0))
+        out.info["origin"] = x0, y0  # top-left corner relative to where the game places the cell
         yield out
 
 

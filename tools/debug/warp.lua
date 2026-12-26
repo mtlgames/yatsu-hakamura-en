@@ -26,11 +26,28 @@ local TAPS = {
   puzzle_from_list = { "game_List", "t70,14" },
 }
 
-local name = SCENE ~= "" and SCENE or nil
-local tap = TAPS[name]
-local base = tap and tap[1] or name
+-- "s01_00_00~data_select": the first scene as usual, then 設定 (settings) in its menu opens the second one instead
+-- (save in the story, then look at the save slot).
+-- "data_select~data_select~s05_01_00": the story that starts in between is that script (so its chapter is saved).
+local first, second = SCENE:match("^(.-)~(.+)$")
+local story
+if second and second:find("~") then second, story = second:match("^(.-)~(.+)$") end
+local name = SCENE ~= "" and (first or SCENE) or nil
+local unlock = name and name:sub(-1) == "+" -- "keyword_List+": every quote, newspaper, puzzle... counts as found
+local half = name and name:sub(-1) == "%" -- "news_List%": every other one, to see how a missing one looks
+local plain = name and name:gsub("[+%%]$", "")
+local tap = TAPS[plain]
+local base = tap and tap[1] or plain
 local chapter, section, part = tostring(base):match("^s(%d+)_(%d+)_(%d+)$")
-local target = chapter and IDS.scenario or IDS[base]
+local paper, page = tostring(base):match("^news_(%d+)_(%d+)$") -- a newspaper, by its Msg/News file
+local record = tostring(base):match("^outline_(%d+)$") -- "the story so far", by its record number in OutlineData.olb
+if record then
+  base = "outline"
+  L.on_exec(0x204ab0c, function() memory.setregister("arm9.r1", tonumber(record)) end)
+end
+local start = chapter
+if story then chapter, section, part = story:match("^s(%d+)_(%d+)_(%d+)$") end
+local target = start and IDS.scenario or paper and IDS.newspaper or IDS[base]
 if name and not target then error("warp.lua: no scene " .. name) end
 local tapped = false
 local warped = target == nil
@@ -50,20 +67,52 @@ L.on_exec(CHANGE_SCENE, function()
     memory.setregister("arm9.r1", target)
     memory.setregister("arm9.r2", 0)
     warped = true
+    -- the save data's "is this one found/read" tests, turned into `return 1`
+    for _, test in ipairs((unlock or half) and { 0x2019940, 0x2019970, 0x20199a0, 0x20199d0, 0x2019a44, 0x2019a74, 0x2019aa4, 0x2019ad8 } or {}) do
+      memory.writedword(test, unlock and 0xe3a00001 or 0xe2010001) -- mov r0, #1 / and r0, r1, #1
+      memory.writedword(test + 4, 0xe12fff1e)
+    end
+    if unlock then -- the newspaper and quote lists' own test of flag (1, 0): show the totals
+      memory.writedword(0x2031dd4, 0xe3a05001) -- mov r5, #1
+      memory.writedword(0x207e2ec, 0xe3b04001) -- movs r4, #1
+    end
     L.log("SCENE_FAIL " .. name .. " (not loaded yet)")
     L.log("WARP " .. id .. " -> " .. target .. " frame " .. L.frame)
   else
+    if second and id == IDS.setting_01 then memory.setregister("arm9.r1", IDS[second]) end
     L.log("CHANGE " .. id .. " frame " .. L.frame)
   end
 end)
 
-L.on_exec(LOAD_LAYOUT, function()
+local function name_arg()
   local a, s = memory.getregister("arm9.r1"), ""
   while memory.readbyte(a) ~= 0 and #s < 40 do s = s .. string.char(memory.readbyte(a)); a = a + 1 end
+  return s
+end
+
+-- which message files a screen opens: loadMsg(obj, const char *name): /Msg/<name>.fmg
+L.on_exec(0x20210d4, function()
+  local s = name_arg()
+  L.log("MSG " .. s .. " frame " .. L.frame)
+  if paper and s:match("news_") then proven(L.frame) end
+end)
+
+-- the newspaper scene's first call; the global object's +1C/+1D pick the paper and page
+if paper then
+  L.on_exec(0x20295cc, function()
+    if memory.getregister("arm9.r14") ~= 0x202d618 then return end
+    local obj = memory.readdword(0x20b7ae4)
+    memory.writebyte(obj + 0x1c, tonumber(paper))
+    memory.writebyte(obj + 0x1d, tonumber(page))
+  end)
+end
+
+L.on_exec(LOAD_LAYOUT, function()
+  local s = name_arg()
   L.log("LOAD " .. s .. " frame " .. L.frame)
   if tap then
     if tapped and (not tap[3] or s == tap[3]) then proven(L.frame) end
-  elseif not chapter and s == name then
+  elseif not start and s == base then
     proven(L.frame)
   end
 end)
@@ -81,9 +130,31 @@ end
 
 -- A script name swaps the file the scenario scene opens (Scenario/sSS/sSS_CC_PP.mtb).
 -- (an exec hook on the call site itself never fired, so hook sprintf and filter on the return address)
-local SPRINTF, MTB_RETURN = 0x2020500, 0x205aef0
+local SPRINTF, MTB_RETURN, HMES_RETURN = 0x2020500, 0x205aef0, 0x20537d0
 local swapped = false
+-- 推理 (rub his head, one long stroke of 2000 px): with "+", a scene without a hint gets the chapter's first one
+if unlock then
+  L.on_exec(0x2059dac, function()
+    local hint = memory.getregister("arm9.r0") + 0x1f6
+    if memory.readword(hint) == 0 then memory.writeword(hint, tonumber(HINT or 1000)) end
+  end)
+end
+if unlock and not story then -- flag (1, 0x65), "story finished": the save card says "The End"
+  L.on_exec(0x20198fc, function()
+    local flags = memory.readdword(memory.readdword(0x20b7ae4) + 4) + 0x4c
+    memory.writedword(flags, bit.bor(memory.readdword(flags), 0x20))
+  end)
+end
+if story then -- the save card's chapter and place: a warp leaves both at 0, and 0 hides their lines
+  L.on_exec(0x20198fc, function()
+    if memory.getregister("arm9.r14") ~= 0x2044f44 then return end
+    memory.writebyte(memory.getregister("arm9.r13") + 0x54, tonumber(chapter))
+    memory.writebyte(memory.readdword(memory.getregister("arm9.r5") + 4) + 0x65c, 1)
+    memory.writeword(memory.getregister("arm9.r6") + 0xddc, 10)
+  end)
+end
 L.on_exec(SPRINTF, function()
+  if chapter and memory.getregister("arm9.r14") == HMES_RETURN then memory.setregister("arm9.r2", tonumber(chapter)) end
   if memory.getregister("arm9.r14") ~= MTB_RETURN then return end
   local sp = memory.getregister("arm9.r13")
   if chapter and not swapped then
@@ -96,5 +167,5 @@ L.on_exec(SPRINTF, function()
   local loaded = string.format("s%02d_%02d_%02d", memory.getregister("arm9.r2"), memory.readdword(sp),
     memory.readdword(sp + 4))
   L.log("MTB " .. loaded .. " frame " .. L.frame)
-  if not tap and loaded == name then proven(L.frame) end
+  if not tap and loaded == base then proven(L.frame) end
 end)

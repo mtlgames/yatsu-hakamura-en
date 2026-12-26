@@ -1,6 +1,7 @@
 """view.py ID.. [--rom BUILT] [--out DIR] [--frames N] : show any string in the game's own dialogue box.
 
-ID = FILE:KEY, FILE a GameData.narc path ending .mtb (KEY = message record number) or .fmg (KEY = string id).
+ID = FILE:KEY, FILE a GameData.narc path ending .mtb (KEY = message record number) or .fmg (KEY = string id),
+or text:ANY SCRIPT STRING (markup as in script/).
 Builds DIR/view.nds, a copy of the ROM whose HOST script has its spoken lines repointed at the requested strings
 (the host's speaker and box style stay), warps there and taps "next", shooting every step into DIR.
 """
@@ -25,6 +26,8 @@ HOST_FIRST = 15  # the record the host shows first
 
 
 def lookup(files, ref):
+    if ref.startswith("text:"):
+        return formats.unshow(ref[5:])
     path, _, key = ref.rpartition(":")
     if path not in files:
         raise SystemExit(f"view.py: no file {path!r} in GameData.narc")
@@ -51,7 +54,6 @@ def repoint(mtb, texts):
         raise SystemExit(f"view.py: {len(texts)} strings, the host script has {len(slots)} lines")
     for rec, text in zip(slots, texts):
         struct.pack_into("<I", out, rec + 12, len(out))
-        struct.pack_into("<H", out, rec + 8, len(text))  # guess: the record's count field is the length
         out += text.encode("utf-16le") + b"\0\0"
     struct.pack_into("<I", out, 4, len(out))
     return bytes(out)
@@ -80,10 +82,13 @@ def main():
     view.write_bytes(ndsrom.save(rom, orig))
     route = out / "route.txt"
     route.write_text("900 -\n6 t224,180\n" + "200 -\n6 t128,96\n" * (len(texts) + 3), encoding="utf-8")
-    frames = a.frames or 1100 + 206 * (len(texts) + 2)
+    # string k is fully drawn just before the tap that dismisses it
+    shots = [1100 + 206 * k for k in range(len(texts))]
+    frames = a.frames or shots[-1] + 60
     return subprocess.call([sys.executable, "-X", "utf8", str(TOOLS / "skill.py"), "emu.py", str(view), "--out", str(out),
                             "--script", str(TOOLS / "debug" / "warp.lua"), "--var", f"SCENE='{HOST}'",
-                            "--route", str(route), "--frames", str(frames), "--shot-every", "100"])
+                            "--route", str(route), "--frames", str(frames),
+                            "--shots", ",".join(map(str, shots))])
 
 
 if __name__ == "__main__":

@@ -6,77 +6,77 @@
    "jp": "アニメーションチェック\\n定数定義の上から順に表示します",
    "en": "",
    "speaker": "森美也子",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_12_01:2",
    "jp": "アニメーションチェック\\n定義1",
    "en": "",
    "speaker": "森美也子",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_12_01:3",
    "jp": "アニメーションチェック\\n定義2",
    "en": "",
    "speaker": "森美也子",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_12_01:4",
    "jp": "アニメーションチェック\\n定義3",
    "en": "",
    "speaker": "森美也子",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_12_01:5",
    "jp": "アニメーションチェック\\n定義4",
    "en": "",
    "speaker": "森美也子",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_12_01:6",
    "jp": "アニメーションチェック\\n定義5",
    "en": "",
    "speaker": "森美也子",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_12_01:7",
    "jp": "アニメーションチェック\\n定義6",
    "en": "",
    "speaker": "森美也子",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_12_01:8",
    "jp": "アニメーションチェック\\n定義7",
    "en": "",
    "speaker": "森美也子",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_12_01:9",
    "jp": "アニメーションチェック\\n定義8",
    "en": "",
    "speaker": "森美也子",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_12_01:10",
    "jp": "アニメーションチェック\\nリピート",
    "en": "",
    "speaker": "森美也子",
-   "box": "dialog"
+   "box": "unused"
   },
   {
    "id": "s00_12_01:40",
    "jp": "アニメーションチェック\\n終了",
    "en": "",
    "speaker": "森美也子",
-   "box": "dialog"
+   "box": "unused"
   }
  ]
 }

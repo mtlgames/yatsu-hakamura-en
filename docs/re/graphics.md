@@ -10,8 +10,7 @@ All files are under `GameData.narc` in the folder named by the prefix (`OBJ_*`/`
 | Movie/opening.mods | 原作 横溝正史 | credit in the intro movie (ffmpeg decodes it; no Mobiclip encoder yet) |
 | Movie/ending.mods | scrolling staff credits, 2m11s | ending movie; D3 says English: needs an encoder or a replacement screen |
 | Title/OBJ_10_00*.nsbmd, OBJ_10_01_l.nsbmd | 捜査手帳 (+ small author line), 目次 | 3D textures: title-screen notebook |
-| Title/OBJ_10_03.nsbmd | 未使用 | "unused" placeholder, not shown (guess) |
-| boot, before the title | disclaimer text seen in the phase-0 smoke run | source not yet matched (marker tour, phase 5) |
+| Title/OBJ_10_03.nsbmd | 未使用 | label on an empty save notebook ("Empty"), shown on the save-select screen |
 | Dungeon/*.ns* , Gion, Cut_0 | none | |
 
 ## Menus, title, puzzles, name plates
@@ -105,6 +104,7 @@ All files are under `GameData.narc` in the folder named by the prefix (`OBJ_*`/`
 | Sok_3_14_1 | さとむら しゅうじ 里村修二 | name plate |
 | Sok_3_15_1 | たつお 達雄 | name plate |
 | Sok_bg_00_01s | 人物相関図 | relation-chart seal header |
+| Sok_bg_01_00 .. _48 | 夫婦, 妾, 妻, 息子, 娘, 妹, 親戚, 子孫, 主治医... ; group names 田治見家, 久野家, 里村家... | **missed by the static sweep.** The big relation chart: 4bpp tiles and palette in _00 (1024 tiles, 631 used), and 49 tilemaps (`.NSCR`, header says 1144x904 px; the entry order is not row by row, unknown). The game merges the map of each link found into one (0x2077CD0: non-zero entries win) |
 
 Sheets read: 00_Title_00, 01_Menu_00 to 04, 02_Game_00, Sok_00 to 02, Font_00, test_00 (no Japanese in the last two or Sok_02). (?) and illegible = read at sheet scale only; open source PNGs to confirm.
 
@@ -286,3 +286,8 @@ Sheets read: 40_BG_00, 41_BG_00, 41_BG_01, 42_BG_00, 43_BG_00, 44_BG_00, 45_BG_0
 | Sfx_233 | 戻る; 解答照合; 読込(?); 文字を消す; 縦書き; 横書き; 正解していないマスがあります パズルを続けますか？; はい; いいえ | puzzle UI and dialog |
 
 Sheets read: Cut_1_00, Fukidashi_00 (no text found), News_00–07, Sfx_00–01; (?) marks low-confidence readings, especially small ad and thumbnail text, so verify those against zoomed crops before translating.
+
+## Notes from the marker tour (phase 5)
+- Newspapers now have horizontal text (`docs/re/engine.md`). Redraw the page art to match: rule lines and vertical ornaments cross the text on 01 (y ~490), 02 (y ~236), 03 (y ~283), 12 (y ~284), 13 (y ~236), and the ornamental frame at x 320-390, y 668-768 on every page. `python -X utf8 tools/newspaper.py 13` draws the text plan over a page.
+- Pictures with Japanese that text extraction can't reach, seen on screen: the tutorial's newspaper and crossword example (正真○○○○○), the small lists on the help panels of the quote, newspaper and record screens, "保存しています。電源を切らないで下さい..." (saving), 続ける / 終了 / はい / いいえ, chapter cards ("第一章 尋ね人"), place captions such as 列車内, name plates on the relationship chart (たじみ ようぞう / 田治見要蔵) and its link labels (夫婦, 妾, 息子, 娘, 妹, 親戚), この手帳を捨てる.
+- No string is drawn on screen that is neither in `script/` nor a picture, in the scenes toured.

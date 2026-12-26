@@ -71,20 +71,20 @@ def repack(d, edits, path="", full=False):
     """`d` (a NARC) with the files in `edits` {path: bytes} replaced; a path crosses containers with "/"
     ("40_BG/x.blz/y.NCGR"). Untouched containers are kept as they are, unless `full` rebuilds every one of them.
     Pops what it uses from `edits`, so leftovers are wrong paths."""
-    # shortcut: one core, about 90 s to compress all 1026 .blz; compress in a process pool if builds get slow
     files, _ = narc_parts(d)
-    out = []
-    for name, data in zip(names(d, len(files)), files):
-        key = path + name
-        if key in edits:
-            data = edits.pop(key)
-        elif full or any(k.startswith(key + "/") for k in edits):
-            if data[:4] == b"NARC":
-                data = repack(data, edits, key + "/", full)
-            elif name.endswith(".blz"):
-                plain = bytes(ndspy.lz10.decompress(data))
-                new = repack(plain, edits, key + "/", full)
-                if full or new != plain:
-                    data = compress(new)
-        out.append(data)
-    return narc_pack(d, out)
+    return narc_pack(d, [member(path + name, data, edits, full) for name, data in zip(names(d, len(files)), files)])
+
+
+def member(key, data, edits, full=False):
+    """One file of a NARC, repacked."""
+    if key in edits:
+        return edits.pop(key)
+    if full or any(k.startswith(key + "/") for k in edits):
+        if data[:4] == b"NARC":
+            return repack(data, edits, key + "/", full)
+        if key.endswith(".blz"):
+            plain = bytes(ndspy.lz10.decompress(data))
+            new = repack(plain, edits, key + "/", full)
+            if full or new != plain:
+                return compress(new)
+    return data

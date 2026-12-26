@@ -17,7 +17,7 @@ def docs(files):
     names = formats.speakers(files["Scenario/NameData00.nmb"])
     out = {}
     for name, data in files.items():
-        if not name.endswith(formats.TEXT):
+        if not name.endswith(formats.TEXT) and name != formats.CODE_FILE:
             continue
         stem = name.rsplit("/", 1)[-1][:-4]
         entries = [{"id": f"{stem}:{key}", "jp": jp, "en": "", "speaker": names[who - 1] if who else "", "box": box}
