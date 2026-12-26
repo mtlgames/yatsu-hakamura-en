@@ -102,5 +102,5 @@ Cut_1/Cut_1_30_05	0		The gods of the Eight Graves	42,48,162,13	hand	12	#000000	a
 Cut_1/Cut_1_30_05	0		are angry. If you come back,	50,61,158,13	hand	12	#000000	aa left
 Cut_1/Cut_1_30_05	0		oh, blood! Blood! Blood!	64,74,148,13	hand	12	#000000	aa left
 Cut_1/Cut_1_30_10	0	80,9,112,79=close:9						
-Cut_1/Cut_1_30_10	0		I am going into\nhiding for a while,\nbut I am absolutely\ninnocent, so please\ndo not worry...	82,12,100,72	hand	12	#101010	aa gap=0
+Cut_1/Cut_1_30_10	0		I am going into\nhiding for a while,\nbut I am absolutely\ninnocent, so please\ndo not worry...	80,14,96,72	hand	11	#101010	aa gap=0
 Cut_1/Cut_1_30_23	0	6,8,140,24=#000000	Eight Graves: Unsolved	6,7,140,26	serif	15	#f8f8f8	aa outline=#c00000:1

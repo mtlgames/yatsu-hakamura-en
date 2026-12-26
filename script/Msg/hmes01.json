@@ -4,177 +4,177 @@
   {
    "id": "hmes01:1",
    "jp": "下画面、重要語をタッチしてみるか",
-   "en": "",
+   "en": "Try touching a key phrase on the lower screen.",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:2",
    "jp": "「那須ホテル」を上にスライドすると、",
-   "en": "",
+   "en": "Slide \"Nasu Hotel\" upward, and",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:3",
    "jp": "目の前にいる人物に、",
-   "en": "",
+   "en": "you can ask the person before you",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:4",
    "jp": "その重要語について聞くことができます。",
-   "en": "",
+   "en": "about that key phrase.",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:5",
    "jp": "下画面の「推理」をタッチして、",
-   "en": "",
+   "en": "Touch \"Deduce\" on the lower screen",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:6",
    "jp": "頭をタッチペンでこすると",
-   "en": "",
+   "en": "and rub his head with the stylus,",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:7",
    "jp": "なにか思いつくかもしれない。",
-   "en": "",
+   "en": "and something may occur to him.",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:10",
    "jp": "メニューから新聞一覧をタッチ",
-   "en": "",
+   "en": "Touch Newspapers in the menu.",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:11",
    "jp": "「新聞一覧」をタッチすることで、",
-   "en": "",
+   "en": "By touching \"Newspapers\",",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:12",
    "jp": "手に入れた新聞を読むことができます。",
-   "en": "",
+   "en": "you can read the papers you've obtained.",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:20",
    "jp": "下画面の重要語を上にスライドしよう。",
-   "en": "",
+   "en": "Slide up a key phrase on the lower screen.",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:30",
    "jp": "若林について正直に言おうか。",
-   "en": "",
+   "en": "Shall I be honest about Wakabayashi?",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:40",
    "jp": "まずは犬神一族について調べようか。",
-   "en": "",
+   "en": "First, let's look into the Inugami family.",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:50",
    "jp": "なぜ「待ちかねている」のだろう？",
-   "en": "",
+   "en": "Why are they \"eagerly waiting\"?",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:60",
    "jp": "相続が問題なのか？",
-   "en": "",
+   "en": "Is the inheritance the trouble?",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:70",
    "jp": "ど、どうする！？",
-   "en": "",
+   "en": "Wh-what do I do!?",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:80",
    "jp": "本当に事故なのだろうか……",
-   "en": "",
+   "en": "Was it really an accident...?",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:90",
    "jp": "推理をタッチして頭をこすってみよう",
-   "en": "",
+   "en": "Touch Deduce and rub his head.",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:91",
    "jp": "金田一の頭をペンでこすると",
-   "en": "",
+   "en": "If you rub Kindaichi's head with the pen,",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:92",
    "jp": "何か思いつくかもしれません。",
-   "en": "",
+   "en": "something may occur to him.",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:100",
    "jp": "毒？あの死に顔はやはり……",
-   "en": "",
+   "en": "Poison? That dead face, then...",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:110",
    "jp": "煙草にどう毒が仕込まれたんだ？",
-   "en": "",
+   "en": "How was the cigarette poisoned?",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:120",
    "jp": "煙草が死因か。もっと聞き出すか。",
-   "en": "",
+   "en": "The cigarette killed him. Ask for more.",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:130",
    "jp": "顧問弁護士であることを聞いておこう。",
-   "en": "",
+   "en": "Ask about being the family's lawyer.",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:140",
    "jp": "手紙を見せてみるか……",
-   "en": "",
+   "en": "Perhaps I should show the letter...",
    "speaker": "",
-   "box": "unused"
+   "box": "ticker"
   },
   {
    "id": "hmes01:1000",

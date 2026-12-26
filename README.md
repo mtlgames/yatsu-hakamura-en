@@ -3,8 +3,8 @@
 Unofficial English fan translation of **Yatsuhaka Mura** (八つ墓村; Nintendo DS, FromSoftware, 2009): the source text
 and tools that build the patch.
 
-**In progress: no patch has been released yet.** This repository holds no game data you can play; you need your own
-dump of the Japanese game.
+**The translation is complete and in testing: no patch has been released yet.** This repository holds no game data you
+can play; you need your own dump of the Japanese game.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
@@ -13,10 +13,14 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus, items, system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
-| Voiced lines, credits roll | Not started |
+| Dialogue / story | English |
+| Menus, hints, newspapers, system messages | English |
+| Crossword puzzles | 29 new English puzzles |
+| Title screen, logos, graphics with text | English (a few decorative items kept Japanese) |
+| Movies, credits roll | English credits and title logo; original sound |
+
+Base ROM: `Yatsu Hakamura.nds` (game code CK8J), 33,554,432 bytes, CRC32 505561F6, MD5
+efd5cfdc2098e9380dc0a0e7bcc0704c, SHA-1 f055407afb8a190ccc7fd60486326eade8c752c1. Tested in DeSmuME.
 
 ## What's here
 

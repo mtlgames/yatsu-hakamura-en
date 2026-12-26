@@ -129,9 +129,10 @@ def message_box(name, sid):
         return "disclaimer" if sid == 20 else "notice"  # then "touch the screen" and "write your name"
     if kind == "mmq":
         return "ticker"  # never seen: the arithmetic puzzles show help 220.. instead
-    if (kind in ("test", "cwl") or kind == "news" and int(stem.split("_")[1]) > 20  # debug strings, cell numbers,
-            or kind == "hmes" and sid < 1000):  # pages whose pictures are not in the ROM, hints of the previous game
-        return "unused"
+    if kind == "hmes" and sid < 1000:
+        return "ticker"  # prompts left from the previous game, yet a tutorial shows hmes01:1 in the help bar
+    if kind in ("test", "cwl") or kind == "news" and int(stem.split("_")[1]) > 20:  # debug strings, cell numbers,
+        return "unused"  # pages whose pictures are not in the ROM
     return kind
 
 

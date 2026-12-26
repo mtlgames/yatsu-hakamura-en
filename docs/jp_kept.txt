@@ -1,0 +1,9 @@
+0x01998F random bytes that decode as Shift-JIS, not text (jp_left.py noise, unchanged from the dump)
+0x094DD2 same
+0x09735F same
+0x0B189F same
+0x0B1FC6 same
+0x0B21A6 same
+0x0B22A2 same
+0x0B2BA7 same
+0x0B2BF5 same

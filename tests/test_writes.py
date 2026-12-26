@@ -50,8 +50,10 @@ def plan_writes(orig, edits, code):
     write(0xBE, ndsrom.crc_fill(head, orig[0xC0:0x15E], struct.unpack_from("<H", orig, 0x15E)[0]), "header CRC filler")
     body = narc + b"\xff" * (moved - start - len(narc)) + bytes(rom.files[after[0]])
     write(start, body + b"\xff" * (max(end, U32.unpack_from(orig, 0x80)[0]) - end), "GameData and the file after it")
+    icon = U32.unpack_from(orig, 0x68)[0]
+    write(icon, build.banner(orig[icon:icon + 0x840]), "DS menu title")
     arm9 = U32.unpack_from(orig, 0x20)[0]
-    writes += [(arm9 + at, old, new, name) for at, old, new, name in engine.writes(rom.arm9, code)]
+    writes +=[(arm9 + at, old, new, name) for at, old, new, name in engine.writes(rom.arm9, code)]
     return writes
 
 

@@ -6,10 +6,12 @@ length and writes build/marker.nds: a box without an id shows text that is not e
 import argparse
 import json
 import re
+import struct
 import zlib
 from pathlib import Path
 
 import ndspy.rom
+from ndspy import _common
 
 import chart
 import check_rom
@@ -33,6 +35,7 @@ OUT = ROOT / "build" / "yatsu-hakamura_en.nds"
 SCRIPT = ROOT / "script"
 FOX = "The quick brown fox jumps over the lazy dog while Kindaichi scratches his head and waits. "
 BOXES = ROOT / "docs" / "boxes.tsv"
+TITLE = "The Village of\nEight Graves\nFROMSOFTWARE"
 
 
 def build(edits=None, arm9=None):
@@ -47,7 +50,17 @@ def build(edits=None, arm9=None):
         raise ValueError(f"not in GameData.narc: {sorted(left)}")
     if arm9:
         rom.arm9 = arm9(rom.arm9)
+    if edits:  # the identity build keeps the dump's
+        rom.iconBanner = banner(rom.iconBanner)
     return ndsrom.save(rom, orig)
+
+
+def banner(old):
+    """The DS menu's title, English in all six language slots (+0x240, 0x100 bytes each); CRC-16 of +0x20..+0x83F at +2."""
+    out = bytearray(old)
+    out[0x240:0x840] = TITLE.encode("utf-16le").ljust(0x100, b"\0") * 6
+    struct.pack_into("<H", out, 2, _common.crc16(out[0x20:0x840]))
+    return bytes(out)
 
 
 def marker(entry, stretch):

@@ -39,3 +39,7 @@
 - general: a scratch script named `nul.py` opens the NUL device on Windows: Python starts with empty input and prints `>>>`.
 - emulator-qa.md: qa_gate.py init sets "changed" to now: init before the review, not after it, or fresh verdicts count as old.
 - emulator-qa.md: look at a sample of every kind of tour sheet before sending hundreds to a reviewer: 353 of 770 of ours were black (the tool skipped the script's fade-in).
+- pipeline.md: a string group classed "unused" because it names another game can still be drawn (a shared tutorial prompt): only a played run showed it; marker builds should mark unused groups too.
+- emulator-qa.md: play.py drags need 1-frame steps to flick (`"tX,Y*20" "tX,..*1" .. --gap 0`); 6-frame steps snap back and look like a game bug.
+- pipeline.md: assets/release.py refuses existing release files, so a status.json check for phase 9 needs --force.
+- emulator-qa.md: ticking or waiving playtest reports needs the story review too: a "wrong" kin term was a plot clue.
