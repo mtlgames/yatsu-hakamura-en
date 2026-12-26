@@ -115,8 +115,43 @@ def test_every_file_is_the_dumps_or_an_intended_edit(built):
 
 
 def crossword_files():
-    """Clue files crossword.py writes anew (other string counts): the file test holds them to that edit."""
+    """Clue files crossword.py writes anew (other string counts): held to expected_clues instead."""
     return {f"Msg/CWQ_00_{n}.fmg" for n in crossword.puzzles()}
+
+
+def expected_clues(fonts):
+    """{file: {string id: text}} read off each English grid here, not taken from crossword.py's own output."""
+    wrap = build.clue_wrap(*build.boxes()["clue"], fonts)
+    out = {}
+    for number, (_, rows, clues) in crossword.puzzles().items():
+        across = [word for row in rows for word in re.findall("[^#]{2,}", row)]
+        columns = ["".join(column) for column in zip(*rows)]
+        down = sorted((m.start(), x, m[0]) for x, column in enumerate(columns) for m in re.finditer("[^#]{2,}", column))
+        texts = out[f"Msg/CWQ_00_{number}.fmg"] = {}
+        for base, words in (0, across), (50, [word for _, _, word in down]):
+            for i, word in enumerate(words):
+                texts[base + i], texts[base + 100 + i] = word, wrap(clues[word.lower()])
+    return out
+
+
+def damaged(name, old, new):
+    """Pointer positions whose data, up to the next target, is not the dump's. Of a text, only what follows it."""
+    slots = formats.layout(name, old)[0]
+    moved = formats.layout(name, new)[0]
+    text_at = {off for _, off, _, _ in formats.layout(name, old)[1]}
+    cuts = sorted(set(slots.values()))
+    at = {}
+    bad = [pos for pos, target in slots.items() if at.setdefault(target, moved[pos]) != moved[pos]]
+    if bad or cuts and at[cuts[0]] != cuts[0]:
+        return bad or list(slots)
+    ends = [at[c] for c in cuts[1:]] + [len(new)]
+    for a, b, end in zip(cuts, cuts[1:] + [len(old)], ends):
+        x, y = a, at[a]
+        if a in text_at:
+            x, y = formats.zstr(old, a)[1], formats.zstr(new, y)[1]
+        if old[x:b] != new[y:end]:
+            bad += [pos for pos, target in slots.items() if target == a]
+    return bad
 
 
 def test_text_records_keep_everything_but_text_pointers(built):
@@ -135,10 +170,32 @@ def test_text_records_keep_everything_but_text_pointers(built):
         pointers = set(range(4, 8)) | {p + i for p in slots for i in range(4)}
         changed = {i: new[i] for i in range(min(slots.values())) if old[i] != new[i] and i not in pointers}
         assert changed == speakers.get(name, {}), name
-        text_at = {off for _, off, _, _ in texts}
-        for pos, target in slots.items():
-            if target not in text_at:
-                assert new[moved[pos]:moved[pos] + 4] == old[target:target + 4], name
+        assert damaged(name, old, new) == [], name
+
+
+def test_damaged_file_name_is_caught(built):
+    name = "Scenario/NameData00.nmb"
+    new = bytes(built["new"][name])
+    assert b"BG_0_00_0" in new
+    assert damaged(name, built["old"][name], new.replace(b"BG_0_00_0", b"BG_0_09_0", 1))
+
+
+def test_every_clue_and_answer_is_in_its_file(built):
+    want = expected_clues(latin.fonts(built["old"]))
+    assert len(want) == 29
+    for name, texts in want.items():
+        assert formats.fmg(built["new"][name]) == texts, name
+
+
+@pytest.mark.parametrize("how", ["missing", "swapped"])
+def test_wrong_clue_is_caught(built, how):
+    name = "Msg/CWQ_00_00.fmg"
+    texts = formats.fmg(built["new"][name])
+    if how == "missing":
+        del texts[100]
+    else:
+        texts[100], texts[101] = texts[101], texts[100]
+    assert formats.fmg(crossword.fmg(texts)) != expected_clues(latin.fonts(built["old"]))[name]
 
 
 def test_every_live_string_is_the_english(built):
@@ -151,7 +208,7 @@ def test_every_live_string_is_the_english(built):
         new, english = built["new"][name], want.pop(name, {})
         if name == "Msg/CWQ_00_06.fmg":  # a puzzle without a grid: the game never shows it, it stays Japanese
             continue
-        if name in crossword_files():  # tests/test_crossword.py checks the words
+        if name in crossword_files():  # test_every_clue_and_answer_is_in_its_file checks the text
             bad += [f"{name}:{k}: {s!r}" for k, s, _, _ in formats.strings(name, new) if JAPANESE.search(s)]
             continue
         slots, texts = formats.layout(name, old)
@@ -169,7 +226,7 @@ def test_every_live_string_is_the_english(built):
             read.update(range(at, end))
             if box == "unused":  # never drawn (formats.UNUSED, formats.message_box): stays Japanese
                 continue
-            # crossword.py replaces the clues and answers (tests/test_crossword.py reads them back)
+            # answers and clues of the crosswords are checked by test_every_clue_and_answer_is_in_its_file
             expect = english.get(key, formats.show(formats.zstr(old, target)[0]))
             if at % 2 or JAPANESE.search(got) or box not in ("answer", "clue") and formats.show(got) != expect:
                 bad.append(f"{name}:{key} at {at:#x}: {got!r}, not {expect!r}")
