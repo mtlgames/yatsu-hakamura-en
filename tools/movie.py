@@ -14,6 +14,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import formats
+import gfx
 
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / "work" / "movie"
@@ -24,7 +25,8 @@ FONT = ROOT / "fonts" / "OldStandardTT" / "OldStandard-Bold.ttf"
 W, H = 256, 192
 FRAME = W * H * 3 // 2
 QUALITY = {"opening": 21, "ending": 24}  # x264 crf; the biggest frame must stay under the original opening's 5576 bytes
-OPENING_END = 795  # frames before the opening's second key frame: only these are encoded again
+OPENING_END = 795  # frames before the opening's second key frame: only these are encoded again,
+LOGO = 1623        # and those from the title logo's first frame to the end
 
 
 def run(tool, *args, **kw):
@@ -59,11 +61,26 @@ def video_sizes(path):
     return [int(line.strip(", ")) for line in raw.decode().split()]
 
 
-def splice(data, path, planes, crf):
-    """The .mods file with its first len(planes[0]) pictures encoded again."""
+# The encoder turns every picture from YCbCr into YCgCo; this player wants YCbCr as it is in the file. Measured on flat
+# patches (y, cb - 128, cr - 128 in; y - 16.5, u - 128, v - 128 out; error below 1): undone before encoding.
+ENCODER = np.linalg.inv([[0.8563, 0.1488, 0.1557], [0, -0.5711, -0.5792], [0, -0.7224, 0.5032]])
+
+
+def for_encoder(planes, i):
+    """Picture i as the bytes that come out of the encoder as they are in `planes`."""
+    y, u, v = (p[i].astype(np.float32) for p in planes)
+    u, v = u - 128, v - 128
+    light = ENCODER[0, 1] * u + ENCODER[0, 2] * v
+    out = (ENCODER[0, 0] * (y - 16.5) + light.repeat(2, axis=0).repeat(2, axis=1),
+           128 + ENCODER[1, 1] * u + ENCODER[1, 2] * v, 128 + ENCODER[2, 1] * u + ENCODER[2, 2] * v)
+    return b"".join(p.round().clip(0, 255).astype(np.uint8).tobytes() for p in out)
+
+
+def splice(data, path, planes, crf, first=0):
+    """The .mods file (data, also at path) with len(planes[0]) pictures from `first` on encoded again."""
     count = len(planes[0])
     tmp = path.with_suffix(".tmp.mods")
-    raw = b"".join(p[i].tobytes() for i in range(count) for p in planes)
+    raw = b"".join(for_encoder(planes, i) for i in range(count))
     rate = struct.unpack_from("<I", data, 20)[0]
     run("ffmpeg", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{W}x{H}", "-r", f"{rate}/{1 << 24}", "-i", "-",
         "-c:v", "mobiclip", "-mobiclip", "2", "-moflex", "0", "-crf", crf, "-g", "100000", "-sc_threshold", "0",
@@ -73,11 +90,15 @@ def splice(data, path, planes, crf):
     old = chunks(data)
     if len(video) != count or len(sizes) != len(old):
         raise ValueError(f"{path.name}: {len(video)} pictures encoded of {count}, {len(sizes)} sizes of {len(old)}")
+    room, = struct.unpack_from("<I", data, 0x20)  # what the player sets aside for one frame
+    large = max(len(body) + 4 + len(old[first + i][1]) - sizes[first + i] for i, body in enumerate(video))
+    if count < len(old) and large > room:
+        raise ValueError(f"{path.name}: a frame of {large} bytes, the player has room for {room}")
     start = struct.unpack_from("<I", data, struct.unpack_from("<I", data, 0x28)[0] + 4)[0]
     out, where = bytearray(data[:start]), []
     for i, (blocks, body) in enumerate(old):
-        if i < count:
-            body = video[i] + body[sizes[i]:]
+        if first <= i < first + count:
+            body = video[i - first] + body[sizes[i]:]
             body += bytes(-len(body) % 4)
         where.append(len(out))
         out += struct.pack("<I", len(body) << 14 | blocks) + body
@@ -134,7 +155,7 @@ def ending(planes):
     """19 still backdrops, 200 frames each, with 40-frame crossfades; the text is gone from their medians."""
     n = len(planes[0])
     luma = planes[0]
-    bases = [np.zeros((H, W), np.float32)]
+    bases = [np.full((H, W), 16, np.float32)]  # black
     for k in range(19):
         span = luma[92 + 200 * k:228 + 200 * k:3]
         # the letters are lighter than nearly everything behind them: a low percentile leaves no trace of them
@@ -179,6 +200,39 @@ def opening(planes):
         blend(planes, f, np.asarray(soft) * come * go, 250)
 
 
+def logo(planes):
+    """The opening's last picture with the English title of the title screen (gfx/misc.tsv), flying in as the original's."""
+    f = len(planes[0]) - 1
+    was = Image.merge("YCbCr", [Image.fromarray(planes[0][f]), *(Image.fromarray(p[f]).resize((W, H), Image.BILINEAR)
+                                                                  for p in planes[1:])]).convert("RGBA")
+    im = was.copy()
+    gfx.clean(im, "28,52,202,82=soft@#000000,#100000,#d00000,#e00000,#900000,#600000,#ff8080,#ffb0b0:44+5", None)
+    touched = (np.asarray(im) != np.asarray(was)).any(axis=2)
+    grey = np.asarray(im.convert("L"), np.float32)
+    two = 82 + 152 / (1 + np.exp((150 - grey) / 9))  # the drawing has two tones: harden what the fill left in between
+    y, x = np.mgrid[:H, :W]
+    two[(y > 70) & (y < 130) & (x > 175 + (y - 75) * 0.36)] = 234  # paper, right of her shoulder
+    im = Image.fromarray(np.where(touched, two, grey).astype(np.uint8)).convert("RGBA")
+    for text, box, size, ink in (("The Village of", "42,56,130,28", 20, "#d00000"), ("The Village of", "41,55,130,28", 20, "#181818"),
+                                 ("Eight Graves", "18,82,224,60", 46, "#d00000"), ("Eight Graves", "16,80,224,60", 46, "#181818")):
+        gfx.letter(im, text, box, "brush", size, ink, "aa")
+    still = np.asarray(im.convert("RGB").convert("YCbCr"), np.float32)
+    paper = np.array([234, 128, 128], np.float32)
+    for f in range(LOGO, len(planes[0])):
+        left = max(LOGO + 11 - f, 0) / 11
+        frame = still
+        if left:  # rays out of the middle, and out of the white the scene before ends on
+            zooms = [1 + left * k / 6 for k in range(13)]
+            frame = np.mean([np.asarray(Image.fromarray(still.astype(np.uint8)).transform(
+                (W, H), Image.AFFINE, (1 / z, 0, 128 * (1 - 1 / z), 0, 1 / z, 96 * (1 - 1 / z)), Image.BILINEAR), np.float32)
+                for z in zooms], axis=0)
+            frame = frame * (1 - left ** 2) + paper * left ** 2
+        frame[:14], frame[178:] = still[:14], still[178:]  # the black bars stand still
+        planes[0][f] = frame[..., 0]
+        for p, c in zip(planes[1:], (1, 2)):
+            p[f] = frame[..., c].reshape(H // 2, 2, W // 2, 2).mean(axis=(1, 3))
+
+
 def edits(files=None):
     """{path in GameData.narc: new bytes}, from work/movie/ when it is up to date."""
     files = files or formats.gamedata(ROOT / "rom" / "Yatsu Hakamura.nds")
@@ -194,8 +248,17 @@ def edits(files=None):
             planes = decode(source)
             draw(planes)
             if name == "opening":
-                planes = [p[:OPENING_END] for p in planes]
-            done.write_bytes(splice(data, source, planes, QUALITY[name]))
+                logo(planes)
+                done.write_bytes(splice(data, source, [p[:OPENING_END] for p in planes], QUALITY[name]))
+                part = splice(done.read_bytes(), done, [p[LOGO:] for p in planes], QUALITY[name], LOGO)
+            else:
+                part = splice(data, source, planes, QUALITY[name])
+            done.write_bytes(part)
+            back = decode(done)
+            for f in range(0, len(back[0]), 50):  # levels and colours came through the encoder
+                off = max(np.abs(b[f].astype(int) - p[f]).mean() for b, p in zip(back, planes))
+                if off > 9:  # compression alone costs up to 6, wrong colours 11
+                    raise ValueError(f"{name}: picture {f} is off by {off:.1f} on average")
             stamp.write_text(key)
         out[f"Movie/{name}.mods"] = done.read_bytes()
     return out
@@ -207,7 +270,7 @@ def main():
         name = Path(path).stem
         luma = decode(WORK / f"{name}_en.mods")[0]
         print(f"{path}: {len(luma)} frames, {len(data)} bytes, largest frame {max(sizes)}")
-        frames = range(150, 330, 9) if name == "opening" else range(0, len(luma), len(luma) // 24)
+        frames = [*range(150, 330, 18), *range(LOGO - 2, LOGO + 13)] if name == "opening" else range(0, len(luma), len(luma) // 24)
         sheet = Image.new("L", (W * 5, H * 5))
         for i, f in enumerate(frames):
             sheet.paste(Image.fromarray(luma[f]), (i % 5 * W, i // 5 * H))

@@ -7,7 +7,8 @@ All files are under `GameData.narc` in the folder named by the prefix (`OBJ_*`/`
 ## Outside the sweep sheets
 | source | Japanese | what |
 |---|---|---|
-| Movie/opening.mods | 原作 横溝正史 | credit in the intro movie (ffmpeg decodes it; no Mobiclip encoder yet) | done: tools/movie.py |
+| Movie/opening.mods | 原作 横溝正史 | credit in the intro movie, frames 156 to 304 | done: tools/movie.py |
+| Movie/opening.mods | 八つ墓村 | title logo flying in, frame 1623 to the end (missed by the survey, found by phase-8 QA) | done: tools/movie.py |
 | Movie/ending.mods | scrolling staff credits, 2m11s | ending movie; D3 says English: needs an encoder or a replacement screen | done: tools/movie.py, script/credits.txt |
 | Title/OBJ_10_00*.nsbmd, OBJ_10_01_l.nsbmd | 捜査手帳 (+ small author line), 目次 | 3D textures: title-screen notebook | done: gfx/textures.tsv |
 | Title/OBJ_10_03.nsbmd | 未使用 | label on an empty save notebook ("Empty"), shown on the save-select screen | done: gfx/textures.tsv |
@@ -145,7 +146,7 @@ Sheets read: 00_Title_00, 01_Menu_00 to 04, 02_Game_00, Sok_00 to 02, Font_00, t
 | Event_8_15_0 | 医者, two doctors' names including 新居修平 (approx.) | list strip between two men |
 | Event_8_18_0 | 坊主, two names (approx.) | list strip between two priests |
 | Event_l_021, Event_l_021u, Event_l_021d | 阪急電車のりば, 大阪…電車のりば vertical signs, 大阪… top sign (partly illegible; u/d are halves) | in-world Osaka station building signs |
-| Event_l_060u, Event_l_062d | 新聞, 6月6日, 第19152号, 報日新聞, 新聞定価 1ヶ月45円 1部売り1円50銭, 繊維業界, 生糸、綿製品の…, article body; 062d adds 上下切替, パズルを解く, 戻る | newspaper close-up with buttons |
+| Event_l_060u, Event_l_062d | 新聞, 6月6日, 第19152号, 報日新聞, 新聞定価 1ヶ月45円 1部売り1円50銭, 繊維業界, 生糸、綿製品の…, article body (060u goes on for 232 px below its map, drawn from the tiles after the map's, and seen when the page scrolls); 062d adds 上下切替, パズルを解く, 戻る | newspaper close-up with buttons |
 | Event_l_060d, Event_l_061d, Event_l_080d | newspaper page headlines (生糸、綿製品の苦戦続く etc.); 上下切替, パズルを解く, 戻る | newspaper view with buttons |
 | Event_l_062u | same newspaper headlines | newspaper view, no buttons |
 | Event_l_061u | クロスワードパズル; 言葉を埋めて下さい。数字が付けられたマスを順番に読めば、パズルの答えが判明します。 | newspaper puzzle box |

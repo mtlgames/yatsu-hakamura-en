@@ -45,6 +45,8 @@ def base_glyphs(font):
                 if v == "#":
                     rows[first - up][x] = top
         out[c] = rows
+    # straight: the game's own mark leans like a closing quote, and English opens with it too; same width
+    out['"'] = [[top, top, 0, top, top] if y < 3 else [] for y in range(font.h)]
     dash = next(y for y, r in enumerate(out["-"]) if any(r))
     out["—"] = [[top] * 9 if y == dash else [] for y in range(font.h)]
     return out

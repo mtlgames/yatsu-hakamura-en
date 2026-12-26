@@ -109,7 +109,7 @@
   {
    "id": "s02_01_00:15",
    "jp": "早く八つ墓村へ行かなくても\\nよいのでしょうか？",
-   "en": "Shouldn't we be going to the Village of Eight Graves soon?",
+   "en": "Shouldn't we be going to the village of Eight Graves soon?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -298,7 +298,7 @@
   {
    "id": "s02_01_00:44",
    "jp": "おそらく犯人は遠く八つ墓村で、",
-   "en": "Most likely the killer was far away in the Village of Eight Graves,",
+   "en": "Most likely the killer was far away in the village of Eight Graves,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -417,14 +417,14 @@
   {
    "id": "s02_01_00:63",
    "jp": "ああいう活発で知的な女性もいるから\\n八つ墓村も馬鹿にはならないでしょう？",
-   "en": "With a lively, clever woman like that in it, you can't look down on the Village of Eight Graves, can you?",
+   "en": "With a lively, clever woman like that in it, you can't look down on the village of Eight Graves, can you?",
    "speaker": "諏訪",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:64",
    "jp": "もっとも彼女は東京へ行っていて\\n八つ墓村に来たのは終戦の年だから",
-   "en": "Mind you, she used to be in Tokyo. She only came to the Village of Eight Graves the year the war ended,",
+   "en": "Mind you, she used to be in Tokyo. She only came to the village of Eight Graves the year the war ended,",
    "speaker": "諏訪",
    "box": "dialog"
   },
@@ -585,7 +585,7 @@
   {
    "id": "s02_01_00:121",
    "jp": "ええ、八つ墓村までお供しましょう。",
-   "en": "Yes, I'll go with you to the Village of Eight Graves.",
+   "en": "Yes, I'll go with you to the village of Eight Graves.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -599,14 +599,14 @@
   {
    "id": "s02_01_00:123",
    "jp": "また老人を殺した犯人が\\n八つ墓村にいるかも知れない。",
-   "en": "And the one who killed the old man may be in the Village of Eight Graves.",
+   "en": "And the one who killed the old man may be in the village of Eight Graves.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_01_00:124",
    "jp": "そんな状況で、あなただけ\\n八つ墓村に行かせるわけには……",
-   "en": "With things as they are, I can't very well let you go to the Village of Eight Graves alone...",
+   "en": "With things as they are, I can't very well let you go to the village of Eight Graves alone...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

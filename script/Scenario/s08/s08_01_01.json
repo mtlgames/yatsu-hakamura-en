@@ -879,7 +879,7 @@
   {
    "id": "s08_01_01:144",
    "jp": "和尚の洪禅が殺されて、坊主は……\\nこの場合、[x9]長英か英泉[/x]なのか。",
-   "en": "Abbot Kozen was killed. So which monk does that leave us, [x9]Choei or Eisen[/x]?",
+   "en": "Abbot Kozen was killed. So which priest does that leave us, [x9]Choei or Eisen[/x]?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -1068,7 +1068,7 @@
   {
    "id": "s08_01_01:247",
    "jp": "若い頃、要蔵に妻を殺された恨みで\\n東屋にはいい感情を抱いてません。",
-   "en": "Yozo murdered his wife when he was young. He's had no love for the House of the East since.",
+   "en": "When Kichizo was young, Yozo murdered his wife. He's had no love for the House of the East since.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },

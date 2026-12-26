@@ -31,7 +31,12 @@ L.on_exec(0x20254fc, function()
   local object, at = memory.getregister("arm9.r0"), memory.getregister("arm9.r1")
   local before = expected[object]
   expected[object] = at
-  if at == 0 or before and at > before and at - before <= 24 then return end -- the same string goes on (a code is long)
+  if at == 0 then return end
+  if before and at > before and at - before <= 24 then -- the same string goes on (a code is long), or the next one in memory
+    local ends = false
+    for k = before, at - 2, 2 do ends = ends or memory.readword(k) == 0 end
+    if not ends then return end
+  end
   local out = {}
   for k = 0, 1023 do
     local c = memory.readword(at + 2 * k)

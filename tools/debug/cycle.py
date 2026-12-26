@@ -41,7 +41,7 @@ def play(job, a):
     out = a.out / "cover" / f"{name}_{part}"
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)
-    hint = name.startswith("hmes")
+    hint = name != "soukan_01"
     route = (hints if hint else notes)(len(ids) + 3)
     (out / "route.txt").write_text("\n".join(route) + "\n", encoding="utf-8")
     skill = [sys.executable, "-X", "utf8", str(TOOLS / "skill.py")]
@@ -49,7 +49,10 @@ def play(job, a):
     with (out / "run.log").open("w", encoding="utf-8") as log:
         rc = subprocess.call(skill + ["emu.py", str(a.rom), "--out", str(out), *scripts, "--debugger",
                                       "--var", "SCENE='s01_03_10+'" if hint else "SCENE='soukan_01+'",
-                                      *(["--var", f"HMES={int(name[4:])}"] if hint else []), "--var", f"FILE='{name}'",
+                                      *(["--var", f"HMES={int(name[4:])}"] if name.startswith("hmes") else []),
+                                      # help 5000 to 5002: his thought when the chapter has no hint (never found)
+                                      *(["--script", str(TOOLS / "debug" / "swap.lua"), "--var", "SWAP='2059df0:e3a02000'"]
+                                        if name == "help" else []), "--var", f"FILE='{name}'",
                                       "--var", f"ITEMS='{','.join(map(str, ids))}'", "--route", str(out / "route.txt"),
                                       "--shot-every", "600"], stdout=log, stderr=log)
     text = (out / "log.txt").read_text(encoding="utf-8", errors="replace") if (out / "log.txt").exists() else ""
@@ -67,7 +70,7 @@ def play(job, a):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("files", nargs="*", default=[f"hmes{n:02d}" for n in range(1, 10)] + ["soukan_01"])
+    ap.add_argument("files", nargs="*", default=[f"hmes{n:02d}" for n in range(1, 10)] + ["soukan_01", "help"])
     ap.add_argument("--limit", type=int, help="only the first N strings of each file")
     ap.add_argument("--rom", type=Path, default=ROOT / "build" / "yatsu-hakamura_en.nds")
     ap.add_argument("--out", type=Path, default=ROOT / "work" / "qa")
@@ -76,7 +79,7 @@ def main():
     jobs = []
     for name in a.files:
         doc = json.loads((ROOT / "script" / "Msg" / f"{name}.json").read_text(encoding="utf-8"))
-        ids = [int(e["id"].split(":")[1]) for e in doc["entries"] if e["box"] != "unused"][:a.limit]
+        ids = [int(e["id"].split(":")[1]) for e in doc["entries"] if e["box"] in ("hmes", "soukan", "thought")][:a.limit]
         jobs += [(name, k // PART, ids[k:k + PART]) for k in range(0, len(ids), PART)]
     with ThreadPoolExecutor(a.jobs) as pool:
         return max(pool.map(lambda j: play(j, a), jobs))

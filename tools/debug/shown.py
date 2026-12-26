@@ -19,6 +19,7 @@ sys.path.insert(0, str(TOOLS))
 sys.path.insert(0, str(TOOLS / "debug"))
 import build  # noqa: E402
 import fit  # noqa: E402
+import formats  # noqa: E402
 import pictures  # noqa: E402
 import skill  # noqa: E402
 
@@ -55,11 +56,19 @@ def read(log, known):
     lines = log.read_text(encoding="utf-8", errors="replace").splitlines()
     if not any(line.startswith(("DRAW ", "FETCH ")) for line in lines):
         return set()  # lines.py wrote its own
+    run = log.with_name("run.log")
+    if run.exists() and "exit " not in run.read_text(encoding="utf-8", errors="replace"):
+        print(f"still running, left alone: {log.parent.name}")  # writing to its log now would lose lines
+        return set()
     ids = set()
     for line in lines:
         kind, _, rest = line.partition(" ")
         if kind == "DRAW":
             text = plain(bytes.fromhex(rest)[: len(rest) // 4 * 2].decode("utf-16be", "replace").replace("\n", " "))
+            if text.startswith("\u2014 "):  # a quote card draws its label and the speaker's name as one string
+                ids |= {"arm9:207fb74"} | by_text.get(text[2:], set())
+            if len(text) > 2 and text[0] == text[-1] == '"' and text[1:-1] in by_text:  # a key phrase thrown at someone
+                ids |= {"arm9:2057664", "arm9:2057668"} if log.parent.name != "throw_log" else {"arm9:2052400", "arm9:2052404"}
             ids |= by_text.get(text, set()) | {i for pattern, i in formats if pattern.fullmatch(text)}
         elif kind == "FETCH":
             ids.add(by_number.get(tuple(rest.split())))
@@ -67,6 +76,20 @@ def read(log, known):
     kept = [line for line in lines if not line.startswith("TEXT ")]
     log.write_text("\n".join(kept + [f"TEXT {n:08x}" for n in numbers.values()]) + "\n", encoding="utf-8", newline="\n")
     return {re.sub(r"^(ARC:)?/|\.\w+$", "", line.split()[1]) for line in lines if line.startswith("FILE ")}
+
+
+def speakers():
+    """Name plates: one with every line lines.py showed. Writes work/qa/cover/speakers/log.txt."""
+    files, seen = formats.gamedata(build.OUT), set()
+    scripts = {Path(p).stem: p for p in files if p.endswith(".mtb")}
+    for run in COVER.glob("s[0-9]*/[0-9]*/log.txt"):
+        records = formats.mtb(files[scripts[run.parts[-3]]])
+        seen |= {records[int(k)][0][0] for k in re.findall(r"^SHOW (\d+)", run.read_text(encoding="utf-8", errors="replace"), re.M)}
+    out = COVER / "speakers" / "log.txt"
+    out.parent.mkdir(exist_ok=True)
+    known = {e["id"] for e in json.loads((ROOT / "script/Scenario/NameData00.json").read_text(encoding="utf-8"))["entries"]}
+    numbers = build.string_ids(sorted({f"NameData00:2.{n - 1}" for n in seen if n} & known))
+    out.write_text("".join(f"TEXT {n:08x}\n" for n in numbers.values()), encoding="utf-8", newline="\n")
 
 
 def centred():
@@ -85,6 +108,7 @@ def centred():
 def main():
     off = centred()
     print(f"{len(off)} centred labels off their middle: {'; '.join(off)}")
+    speakers()
     known, opened, broken = strings(), set(), []
     for log in COVER.rglob("log.txt"):
         opened |= read(log, known)

@@ -1,1 +1,37 @@
 # Strings no QA run can show: id<TAB>why. Read by tools/debug/shown.py (the skill's textcover.py --waive).
+help:1	an unused copy of help:322, which the tour save_discard shows
+help:301	the code never asks for it: the start screen shows Test:20 to 22
+help:310	the code never asks for it: the name screen shows Test's own lines
+help:320	the code never asks for it: play time is drawn as "0h 00m" (arm9)
+help:321	the code never asks for it: play time is drawn as "0h 00m" (arm9)
+help:5100	asked for (0x2033748) only when a quote or newspaper is not found, and the lists leave those out
+arm9:207fb6c	name of a quote or newspaper not found yet: the lists leave those out
+MMQ_00_00:200	the arithmetic screen asks for help:220 to 227 instead
+MMQ_00_00:201	the arithmetic screen asks for help:220 to 227 instead
+MMQ_00_00:202	the arithmetic screen asks for help:220 to 227 instead
+MMQ_00_00:203	the arithmetic screen asks for help:220 to 227 instead
+help:351	no run looks up help 340-499: place tags come from NameData00, and the program holds no such number
+help:359	no run looks up help 340-499: place tags come from NameData00, and the program holds no such number
+help:360	no run looks up help 340-499: place tags come from NameData00, and the program holds no such number
+help:370	no run looks up help 340-499: place tags come from NameData00, and the program holds no such number
+help:423	no run looks up help 340-499: place tags come from NameData00, and the program holds no such number
+help:426	no run looks up help 340-499: place tags come from NameData00, and the program holds no such number
+help:427	no run looks up help 340-499: place tags come from NameData00, and the program holds no such number
+NameData00:2.57	speaks once, the "..." of s02_06_00:85, whose text another record shows; short name, plate checked by width
+NameData00:2.31	no record of any script has this speaker
+NameData00:2.35	no record of any script has this speaker
+NameData00:2.36	no record of any script has this speaker
+NameData00:2.54	no record of any script has this speaker
+NameData01:2.1	no record of the tutorials (s91_*), the only scripts on this table, has this speaker
+Outline:822	not in Param/OutlineData.olb, the only list of outline numbers
+Outline:842	not in Param/OutlineData.olb, the only list of outline numbers
+Outline:844	not in Param/OutlineData.olb, the only list of outline numbers
+news_13_04:110	paper 13_04 is not one of the 16 in Param/NewsPaperData.nws
+news_13_04:111	paper 13_04 is not one of the 16 in Param/NewsPaperData.nws
+news_13_04:112	paper 13_04 is not one of the 16 in Param/NewsPaperData.nws
+news_13_04:113	paper 13_04 is not one of the 16 in Param/NewsPaperData.nws
+news_13_04:114	paper 13_04 is not one of the 16 in Param/NewsPaperData.nws
+news_13_04:115	paper 13_04 is not one of the 16 in Param/NewsPaperData.nws
+news_13_04:116	paper 13_04 is not one of the 16 in Param/NewsPaperData.nws
+news_13_04:117	paper 13_04 is not one of the 16 in Param/NewsPaperData.nws
+news_13_04:119	paper 13_04 is not one of the 16 in Param/NewsPaperData.nws

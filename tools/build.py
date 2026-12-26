@@ -121,9 +121,12 @@ def clue_wrap(font, px, lines, fonts):
 def string_ids(entries=None):
     """{string id: number} for textcover.py, which wants a hex number per string: CRC-32 of the id.
 
-    Without the crosswords' answers: the game compares them with the squares and never draws them."""
+    Without the crosswords' answers (the game compares them with the squares and never draws them) and the Japanese
+    clues that the English puzzles have no word for."""
+    clues = {f"CWQ_00_{n}:{k}" for n, puzzle in crossword.puzzles().items() for k in crossword.build(*puzzle)[1]}
     ids = entries or [e["id"] for path in sorted(SCRIPT.rglob("*.json"))
-                      for e in json.loads(path.read_text(encoding="utf-8"))["entries"] if e["box"] not in ("unused", "answer")]
+                      for e in json.loads(path.read_text(encoding="utf-8"))["entries"]
+                      if e["box"] not in ("unused", "answer") and (not e["id"].startswith("CWQ_") or e["id"] in clues)]
     out = {i: zlib.crc32(i.encode()) for i in ids}
     if len(set(out.values())) != len(ids):
         raise ValueError("two strings share a number")

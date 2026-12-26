@@ -29,3 +29,13 @@
 - emulator-qa.md: a register set by a hook on a function's first instruction can be overwritten by that function (`mov r3, r1`): make every run prove it opened the file it was meant to (all crossword runs had shown puzzle 0).
 - emulator-qa.md: DeSmuME exec hooks miss calls under the JIT; `--debugger` is reliable and about 4 times slower. Polling RAM once a frame works under the JIT.
 - graphics.md: animated name cards take their place on the screen from the script's record: show them with the script's own values, or a card half off the screen looks like an art bug.
+- platform-nds.md: a tall 8bpp picture can hold more tiles than its 32x32 map shows; the game draws the rest straight from the tiles when the page scrolls. A renderer that stops at the map hides Japanese there: compare the tile count with the map (`hidden_rows` in `tools/gfx_sheet.py`).
+- emulator-qa.md: "no run opens this file" is not "the game never does": two scenes shared one name (`game_List`, ids 106 and 107), so a warp by name never reached the second list. Before waiving a string, look for the code that builds its file name or asks for its number.
+- platform-nds.md: mobipeg 5.0's `mobiclip` encoder always converts YCbCr to YCgCo at reduced range; a `.mods` player that reads YCbCr then shows green for blue and grey for black. ffmpeg's decoder doesn't convert back, so a look at the decoded frames misses it: compare with the original film in the emulator. Fix: feed it inverted colours (`for_encoder` in `tools/movie.py`).
+- graphics.md: survey a film to its last frame: the title logo at the end of the opening was missed until QA.
+- emulator-qa.md: a draw hook that takes "address a little higher than last time" for the same string going on misses short strings lying side by side in memory (names, places): look for a terminator between the two addresses.
+- emulator-qa.md: a coverage script that rewrites `log.txt` must skip runs still going: the emulator keeps its write position, so the log gets a hole of zero bytes and lines are lost.
+- emulator-qa.md: a debug tool that puts pictures in a script's records after the script starts can hang the game, which fetches some of them beforehand: write them right after the script file is loaded.
+- general: a scratch script named `nul.py` opens the NUL device on Windows: Python starts with empty input and prints `>>>`.
+- emulator-qa.md: qa_gate.py init sets "changed" to now: init before the review, not after it, or fresh verdicts count as old.
+- emulator-qa.md: look at a sample of every kind of tour sheet before sending hundreds to a reviewer: 353 of 770 of ours were black (the tool skipped the script's fade-in).

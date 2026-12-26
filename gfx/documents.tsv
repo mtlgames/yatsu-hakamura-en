@@ -1,9 +1,9 @@
 file	image	clear	text	box	font	size	ink	opts
 Event_4/Event_4_04_0	0	24,17,190,38=close:9;26,55,194,35=close:9;30,90,200,40=close:9;42,130,194,49=close:9						
 Event_4/Event_4_04_0	0		Twin\nCedars	22,24,44,26	hand	12	#101010	aa gap=0
-Event_4/Event_4_04_0	0		Koume's\nCedar	68,24,80,26	hand	12	#101010	aa gap=0
-Event_4/Event_4_04_0	0		Kotake's\nCedar	150,24,80,26	hand	12	#101010	aa gap=0
-Event_4/Event_4_04_0	0	164,31,52,1=#900808;164,44,52,1=#900808						
+Event_4/Event_4_04_0	0		Oume-sama's\nCedar	68,24,80,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0		Otake-sama's\nCedar	150,24,80,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_04_0	0	160,31,61,1=#900808;164,44,52,1=#900808						
 Event_4/Event_4_04_0	0		Cattle\nTraders	27,53,44,26	hand	12	#101010	aa gap=0
 Event_4/Event_4_04_0	0		Ushimatsu\nIkawa	73,53,80,26	hand	12	#101010	aa gap=0
 Event_4/Event_4_04_0	0		Kichizo\nKataoka	155,53,80,26	hand	12	#101010	aa gap=0
@@ -22,8 +22,8 @@ Event_4/Event_4_04_0	0		Baiko of\nUbagaichi	170,140,80,26	hand	12	#101010	aa gap
 Event_4/Event_4_04_0	0	184,147,52,1=#900808;184,160,52,1=#900808						
 Event_4/Event_4_27_0	0	100,46,44,34=close:9:40;100,80,52,58=close:9:40						
 Event_4/Event_4_27_0	0		Twin\nCedars	89,53,54,26	hand	12	#101010	aa gap=0
-Event_4/Event_4_27_0	0		Koume's\nCedar	96,83,54,26	hand	12	#101010	aa gap=0
-Event_4/Event_4_27_0	0		Kotake's\nCedar	102,113,54,26	hand	12	#101010	aa gap=0
+Event_4/Event_4_27_0	0		Oume-sama's\nCedar	98,83,56,26	hand	11	#101010	aa gap=0
+Event_4/Event_4_27_0	0		Otake-sama's\nCedar	103,113,56,26	hand	11	#101010	aa gap=0
 Event_4/Event_4_28_0	0	98,46,54,92=close:9:40						
 Event_4/Event_4_28_0	0		Cattle\nTraders	89,53,54,26	hand	12	#101010	aa gap=0
 Event_4/Event_4_28_0	0		Ushimatsu\nIkawa	96,83,54,26	hand	12	#101010	aa gap=0
@@ -64,8 +64,8 @@ Cut_1/Cut_1_30_16	0		Shuhei\nArai	100,59,48,24	hand	12	#101010	aa gap=0
 Cut_1/Cut_1_30_16	0	118,38,40,1=#900808;126,50,24,1=#900808						
 Cut_1/Cut_1_30_17	0	28,8,222,79=close:9						
 Cut_1/Cut_1_30_17	0		Twin Cedars	32,11,50,13	hand	11	#101010	aa gap=0
-Cut_1/Cut_1_30_17	0		Koume's Cedar	84,11,72,13	hand	11	#101010	aa gap=0
-Cut_1/Cut_1_30_17	0		Kotake's Cedar	158,11,72,13	hand	11	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0		Oume-sama's Cedar	83,11,73,13	hand	10	#101010	aa gap=0
+Cut_1/Cut_1_30_17	0		Otake-sama's Cedar	158,11,73,13	hand	10	#101010	aa gap=0
 Cut_1/Cut_1_30_17	0	162,18,64,1=#900808						
 Cut_1/Cut_1_30_17	0		Cattle Traders	34,26,50,13	hand	11	#101010	aa gap=0
 Cut_1/Cut_1_30_17	0		Ushimatsu Ikawa	86,26,72,13	hand	11	#101010	aa gap=0

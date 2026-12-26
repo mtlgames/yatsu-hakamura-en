@@ -123,9 +123,12 @@ News/News_2_03_s	0	59,11,17,80=#d8d8c8	Was Victim's\nBrother Involved?	59,11,17,
 News/News_11_01_s	0	34,3,45,9=#a0a090	Honichi Shimbun	34,2,45,11	sans	7	#202020	aa
 News/News_11_01_s	0	94,18,13,68=#a0a090	Great Quake in Fukui	94,18,13,68	serif	8	#202020	aa rotate outline=#d8d8c8:1
 News/News_11_01_s	0	75,18,17,70=#d8d8c8	Many Dead and Hurt\nin Tragic Scenes	75,18,17,70	sans	8	#202020	aa rotate gap=0
+News/News_11_01_s	0	73,113,31,9=#d8d8c8	BAGUSAN	72,112,33,11	sans	7	#707068	aa
 News/News_11_02_s	0	34,3,45,9=#a0a090	Honichi Shimbun	34,2,45,11	sans	7	#202020	aa
 News/News_11_02_s	0	94,18,13,68=#a0a090	Fukui Quake: Deep Scars	94,18,13,68	serif	8	#202020	aa rotate outline=#d8d8c8:1
 News/News_11_02_s	0	75,18,17,70=#d8d8c8	Damage Spreads,\nFloods Feared	75,18,17,70	sans	8	#202020	aa rotate gap=0
+News/News_11_02_s	0	75,97,25,9=#d8d8c8	Ache?	75,96,25,10	sans	7	#707068	aa
+News/News_11_02_s	0	73,111,32,11=#d8d8c8	Relief!	72,111,33,11	sans	9	#707068	aa
 News/News_11_03_s	0	28,2,54,10=#d8d8c8	Nasu Times	28,2,54,10	serif	10	#383030	aa
 News/News_11_03_s	0	94,18,13,68=#a0a090	Sahei Inugami Dies	94,18,13,68	serif	8	#202020	aa rotate outline=#d8d8c8:1
 News/News_11_03_s	0	75,18,17,70=#d8d8c8	Founder of the\nInugami Combine	75,18,17,70	sans	8	#202020	aa rotate gap=0

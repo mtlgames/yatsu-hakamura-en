@@ -10,7 +10,8 @@ local PATH = 0x2020500    -- sprintf that builds the .mtb's path; r6 = script ob
 local object, table_at, last, settle, shown, shown_op, shown_at, done, tap_at
 -- hooks at the loader's and the message routine's own code can miss under JIT, so on_frame watches the script object
 
-local function nop(op) return op >= 0x20 and op <= 0x2f end -- jumps; the fades have to stay, or the screen is black
+-- jumps, and 0x58, which hands a cave over to the player; the fades have to stay, or the screen is black
+local function nop(op) return op >= 0x20 and op <= 0x2f or op == 0x58 end
 
 L.on_exec(PATH, function()
   if memory.getregister("arm9.r14") == 0x205aef0 and not object then object = memory.getregister("arm9.r6") end
@@ -40,6 +41,8 @@ local function rewrite(d, next_op)
     if text ~= 0 and not again and k >= FROM then
       -- no portrait: the commands that put people to the sides are gone, and one in the middle covers the balloon
       for b = 2, 4 do memory.writebyte(table_at + 16 * k + b, 0) end
+      local flags = memory.readbyte(table_at + 16 * k + 9)
+      if flags % 4 >= 2 then memory.writebyte(table_at + 16 * k + 9, flags - 2) end -- bit 1: goes on by itself, before the shot
       memory.writedword(ops + 4 * at, 0x80 + k * 0x10000)
       at, last = at + 1, k
     end

@@ -10,7 +10,7 @@ local LOAD_LAYOUT = 0x20277b0  -- loadSceneInfo(obj, const char *name): /SceneIn
 local IDS = {
   title_01 = 0, title_02 = 1, title_03 = 2, title_04 = 3, movie1 = 4, movie2 = 5, movie3 = 6,
   data_select = 10, name_input = 11, name_input2 = 12, outline = 20, menu_01 = 100, menu_02 = 101,
-  keyword_List = 102, news_List = 105, game_List = 106, soukan_01 = 110, event_List = 116, setting_01 = 120,
+  keyword_List = 102, news_List = 105, game_List = 106, sums_List = 107, soukan_01 = 110, event_List = 116, setting_01 = 120,
   tutorial = 150, skip = 160, game_00 = 200, game_01 = 201, game_02 = 202, game_03 = 203, game_11 = 211,
   minigameselect = 299, save_dialog = 300, save_error = 310, confirm_dialog = 320, cave_01 = 400, trial = 500,
   end_save = 600, scenario = 50000, scenarioselect = 50001, newspaper = 50010, news_select = 50011,
@@ -68,7 +68,8 @@ L.on_exec(CHANGE_SCENE, function()
   if not warped then
     memory.setregister("arm9.r1", target)
     L.log("FLAG " .. memory.getregister("arm9.r2"))
-    memory.setregister("arm9.r2", tonumber(film) or 0)
+    memory.setregister("arm9.r2", 0)
+    if film then memory.writebyte(memory.readdword(0x20b7ae4) + 0x11, tonumber(film)) end
     warped = true
     -- the save data's "is this one found/read" tests, turned into `return 1`
     for _, test in ipairs((unlock or half) and { 0x2019940, 0x2019970, 0x20199a0, 0x20199d0, 0x2019a44, 0x2019a74, 0x2019aa4, 0x2019ad8 } or {}) do
@@ -115,7 +116,7 @@ L.on_exec(LOAD_LAYOUT, function()
   L.log("LOAD " .. s .. " frame " .. L.frame)
   if tap then
     if tapped and (not tap[3] or s == tap[3]) then proven(L.frame) end
-  elseif not start and s == base then
+  elseif not start and s == (base == "sums_List" and "game_List" or base) then -- the game gives both puzzle lists one name
     proven(L.frame)
   end
 end)

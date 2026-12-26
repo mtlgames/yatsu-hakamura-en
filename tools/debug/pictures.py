@@ -38,6 +38,8 @@ def tables(files):
             name = data[off:data.index(b"\0", off)].decode("ascii") if off else ""
             if name:
                 out.setdefault(name, f"{op} {effects.get(k, 28) if op == 'fe' else 0} {k}")
+    papers = {a[2] for name in files if name.endswith(".mtb") for a, text in formats.mtb(files[name]) if a[0] == 56}
+    out.update({f"Cut_1/Cut_1_30_{n:02d}": f"fd 0 {n}" for n in papers})
     return out
 
 

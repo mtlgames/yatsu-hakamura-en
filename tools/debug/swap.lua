@@ -1,5 +1,12 @@
 -- Strings a tour cannot reach (error messages, branches), in the box the game would use: SWAP="500=502" makes every
--- look-up of message 500 in Msg/help.fmg return 502. Needs --debugger; load it before drawlog.lua, which logs the result.
+-- look-up of message 500 in Msg/help.fmg return 502; SWAP="2059df0:e3a02000" (more with commas) writes that word over the game's code.
+-- Needs --debugger; load it before drawlog.lua, which logs the result.
+if SWAP:find(":") then
+  L.on_frame(function()
+    for at, word in SWAP:gmatch("(%x+):(%x+)") do memory.writedword(tonumber(at, 16), tonumber(word, 16)) end
+  end)
+  return
+end
 local from, to = SWAP:match("^(%d+)=(%d+)$")
 from, to = tonumber(from), tonumber(to)
 local name, help

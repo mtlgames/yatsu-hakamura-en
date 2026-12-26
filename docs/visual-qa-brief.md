@@ -57,10 +57,33 @@ Standing non-bugs, `ok`:
   dialog and lists in the instructions at the top. The big words on them must still be right;
 - the hint line between the screens scrolls: words cut at both ends of the screen;
 - the relation chart is larger than the screen: labels cut at its edge;
+- `ending_movie`: names torn or doubled at one height: the game draws the film straight to the screen, and the original
+  tears the same way;
+- `cave_map_...`: the map fades into dots away from the red arrow, and the four arrow buttons lie over it; one place
+  name on each must be readable;
 - `case_9`: six endings of the last chapter lie on one spot, because the debug tool unlocks them all;
-- the case record's list says "Terror at Crossroads of Echoes", without "the": decided, the full name does not fit;
+- the case record's list says "Terror at Crossroads of Echoes" and one quote "Began at House of West", without "the":
+  decided, the full name does not fit;
 - the last line of a balloon may be one word when the text needs the line (a second line of "interest?");
-- hyphenated words may break at their hyphen (place cards, small advertisements).
+- the "Check Answers" button: its last s is small and close to the edge, but it is there;
+- "Suwa the lawyer" in `outline_...` and `paper_...`: the Japanese has no honorific there either;
+- `ask_...`: a debug tool shows every question and error message in one of two dialogs;
+- `sNN_...` sheets: grey letters of the line before, under a thought cloud (the viewer doesn't clear it; real play does),
+  and white narration over a bright picture. The glossary lists terms, not every phrasing: "a secret way out", "the
+  little finger of the left hand", "your Tsuru" in her old letter and the like are fine when they mean the same;
+- "Oume-sama's cedar" and "Otake-sama's cedar" are the trees' names, not the twins Koume and Kotake;
+- hyphenated words may break at their hyphen (place cards, small advertisements);
+- "the nun Baiko", "the priest Kozen" in `outline_...` and `paper_...`: narration without honorifics, like the Japanese;
+- `paper_01_04`, `paper_03_04`, `paper_11_03`, `paper_13_03`, `paper_13_04`: unfinished leftovers no player can open
+  (white, blank areas, another paper's thumbnail): only check that no readable Japanese is left;
+- `paper_...`: "Solve Puzzle" opens crossword 1 from every paper (a debug tool), so its grid is not the printed one;
+- Kindaichi's balloon over the "Crossword Puzzle" heading, and the "Next" and "End" buttons over the left column of the
+  tutorials and examples (a page, Suwa's name, squares of a crossword): the game's own places;
+- short names on tabs and saves that differ from the long ones: "Eight Graves Shrine", "Echo Crossroads"; empty chapter
+  rows of a new save; the hint line over the closed casebook;
+- lines that say more than the glossary's term because the Japanese does: "old man Ikawa", "Chief of the Okayama
+  Prefectural Police" (in a note the two imagine), "That's Ubagaichi" (explaining the word Bankachi), "a "kundo", a
+  schoolteacher", "buried treasure" for the legend, "Worm-Eaten Arithmetic" as the newspaper's name for the puzzle.
 
 ## Verdicts
 One line per id: `id<TAB>ok|issue<TAB>what and where` (for an issue: tile number, the text, what is wrong).

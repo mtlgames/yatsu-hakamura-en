@@ -1,0 +1,20 @@
+# Redrawn pictures no run can open (tools/debug/shown.py): file<TAB>why. "Named" = in the program, a script, a menu or a table.
+01_Menu/OBJ_01_07	named only in a menu file whose own name has a full-width t, which the program never asks for
+01_Menu/OBJ_10_13	named nowhere
+01_Menu/OBJ_10_19	named only in the ending film's menu; films run without the file log (black with it): sheet ending_movie
+Event_l/Event_l_021d	the scripts name Event_l_021 without a letter; this half is named nowhere
+Event_l/Event_l_021u	the scripts name Event_l_021 without a letter; this half is named nowhere
+Event_l/Event_l_071d	entry 22 of NameData01's pictures, which no script shows
+Event_l/Event_l_071u	entry 22 of NameData01's pictures, which no script shows
+Event_l/Event_l_080d	entry 27 of NameData01's pictures, which no script shows
+Event_l/Event_l_080u	entry 27 of NameData01's pictures, which no script shows
+Sfx/Sfx_208	entry 12 of NameData01's effect pictures, which no script shows
+News/Copy_15	named nowhere
+News/News_1_04	paper 01_04 is not one of the 16 in Param/NewsPaperData.nws
+News/News_21_01	paper 21 is not one of the 16 in Param/NewsPaperData.nws
+News/News_22_01	paper 22 is not one of the 16 in Param/NewsPaperData.nws
+News/News_23_01	paper 23 is not one of the 16 in Param/NewsPaperData.nws
+News/News_3_04_2	paper 03_04 is not one of the 16 in Param/NewsPaperData.nws
+News/News_3_04_3	paper 03_04 is not one of the 16 in Param/NewsPaperData.nws
+News/News_3_04_s	paper 03_04 is not one of the 16 in Param/NewsPaperData.nws
+Title/OBJ_10_01_l.nsbmd	the program names OBJ_10_01_lr only

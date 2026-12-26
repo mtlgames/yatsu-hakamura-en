@@ -144,7 +144,7 @@
   {
    "id": "s07_03_00:27",
    "jp": "怒り狂った村人たちをなだめるには\\n真犯人を挙げる以外、ありませんな。",
-   "en": "the only thing that'll calm that raging lot is arresting the real culprit.",
+   "en": "the only thing that'll calm that raging lot is arresting the real killer.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -333,7 +333,7 @@
   {
    "id": "s07_03_00:54",
    "jp": "しかし、逆に考えると\\n真犯人という人間は、",
-   "en": "But if you turn that around, the real culprit is a person",
+   "en": "But if you turn that around, the real killer is a person",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -410,7 +410,7 @@
   {
    "id": "s07_03_00:65",
    "jp": "それも久野先生を犯人にするために\\n真犯人が置いていったのでしょう。",
-   "en": "The real culprit must have left that there too, to make Dr. Kuno look guilty.",
+   "en": "The real killer must have left that there too, to make Dr. Kuno look guilty.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
