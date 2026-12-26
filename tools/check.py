@@ -9,7 +9,9 @@ PY = [sys.executable, "-X", "utf8"]
 
 
 def run(cmd):
-    return subprocess.run(PY + cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    # stdin=DEVNULL: a harness with an invalid stdin handle makes Popen raise WinError 6 on inherit
+    return subprocess.run(PY + cmd, cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True,
+                          encoding="utf-8", errors="replace")
 
 
 if __name__ == "__main__":
