@@ -163,7 +163,7 @@ yes: What the suitor hopes to hear
 DIE#WEB/I#F#I#I/DEFINED/##E#N##/TICKETS/R#T#R#P/YES#SEA
 die: One of a gambler's pair
 web: What a spider weaves in an empty house
-defined: Gave the meaning, as a dictionary has
+defined: Explained the meaning of
 tickets: The conductor punches them
 yes: The answer that is not no
 sea: The Inland one is dotted with islands
@@ -183,7 +183,7 @@ cat: Natsume Soseki's narrator is one
 ham: Pink meat for a sandwich
 records: They go round and round on the gramophone
 officer: He gives the orders, the private obeys
-genetic: Passed down with grandfather's nose
+genetic: Hereditary, like the family nose
 neither: Not the one, nor the other
 columns: They hold up the temple, or fill the newspaper
 
@@ -295,7 +295,7 @@ agreement: Both parties sign it
 may: The month after the cherry blossoms
 tea: The kettle is boiling for this
 out: Not at home
-small: The size of a mouse
+small: Like a mouse beside an elephant
 
 34 MEDAL
 BELOW#LED/A#E#A#O#E/DRAFT#WEB/##S#E###U/MAT#R#LET/E###S#E##/TEN#HEARD/A#E#E#R#I/LAW#DANCE
@@ -313,7 +313,7 @@ bad: Not good
 metal: Iron or copper
 least: Last but not ____
 new: Like the moon that cannot be seen
-watershed: A ridge that parts two rivers
+watershed: A ridge dividing two river basins
 low: Like the tide when we gather clams
 learn: What pupils do at school
 debut: An actress's first appearance
@@ -335,7 +335,7 @@ yet: So far
 super: Splendid!
 vineyards: Where grapes are grown for wine
 ski: Slide down the slopes of Hokkaido
-treat: Sweets on a Sunday
+treat: A special pleasure on Sunday
 actor: Kabuki player
 too: As well
 gives: Hands over freely
@@ -392,7 +392,7 @@ one: The number before two
 set: Like cement gone hard
 different: Not at all alike
 right: Opposite of left, and of wrong
-eye: A potato has more than two
+eye: One of several on a potato
 gem: A diamond, for instance
 three: A haiku has this many lines
 president: Mr. Truman's title
@@ -441,7 +441,7 @@ professor: He lectures at the university
 kit: The soldier's pack
 range: It cooks the dinner
 autos: Motorcars
-stone: Its lantern stands in the garden
+stone: What a garden lantern is carved from
 eat: Put away three bowls of noodles
 yet: Up to now
 

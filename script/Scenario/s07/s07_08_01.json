@@ -571,7 +571,7 @@
   {
    "id": "s07_08_01:94",
    "jp": "あんな殺人鬼の息子は\\n殺人鬼に決まってる！",
-   "en": "The son of a killer like that is bound to be a killer too!",
+   "en": "A murdering fiend like that! His boy's bound to be a murdering fiend too!",
    "speaker": "村人",
    "box": "dialog"
   },
@@ -802,14 +802,14 @@
   {
    "id": "s07_08_01:132",
    "jp": "見つからんときには洞窟狩りでも\\nなんでもして、",
-   "en": "If he does not, you may hold another cave hunt or do whatever else you please,",
+   "en": "If he does not, you may hold another cave hunt or do whatever else you must,",
    "speaker": "長英",
    "box": "dialog"
   },
   {
    "id": "s07_08_01:133",
    "jp": "辰弥くんを探し出せばよかろう。",
-   "en": "and search out Tatsuya-kun.",
+   "en": "and search for Tatsuya-kun then.",
    "speaker": "長英",
    "box": "dialog"
   },

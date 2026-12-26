@@ -172,14 +172,14 @@
   {
    "id": "s07_03_00:31",
    "jp": "犯人の殺人動機か……\\nあの久野医師のメモは？",
-   "en": "The culprit's motive for murder, eh...? What about those notes of Dr. Kuno's?",
+   "en": "The culprit's motive for murder, eh...? What about that note of Dr. Kuno's?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s07_03_00:32",
    "jp": "あれは目くらましだと思います。",
-   "en": "I think those are a smokescreen.",
+   "en": "I think it's a smokescreen.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -305,14 +305,14 @@
   {
    "id": "s07_03_00:50",
    "jp": "金田一さんは、あのメモも\\n目くらましだというのだろう？",
-   "en": "And you say those notes are a smokescreen too, Kindaichi-san?",
+   "en": "And you say that note is a smokescreen too, Kindaichi-san?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
   {
    "id": "s07_03_00:51",
    "jp": "あれは久野先生を犯人だと\\n思わせるための犯人の工作ですよ。",
-   "en": "The culprit planted those to make us think that Dr. Kuno did it.",
+   "en": "The culprit planted it to make us think Dr. Kuno did it.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

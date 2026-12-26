@@ -39,7 +39,7 @@
   {
    "id": "NameData00:0.5",
    "jp": "母の連れ子",
-   "en": "Mother's child",
+   "en": "Torazo's stepson",
    "speaker": "",
    "box": "keyword"
   },
@@ -67,7 +67,7 @@
   {
    "id": "NameData00:0.9",
    "jp": "依頼人",
-   "en": "My client",
+   "en": "My clients",
    "speaker": "",
    "box": "keyword"
   },
@@ -172,14 +172,14 @@
   {
    "id": "NameData00:0.24",
    "jp": "異様な風体をした要蔵",
-   "en": "Yozo, a dreadful sight",
+   "en": "Yozo's strange attire",
    "speaker": "",
    "box": "keyword"
   },
   {
    "id": "NameData00:0.25",
    "jp": "要蔵さんが生きていた",
-   "en": "Yozo-san was alive",
+   "en": "Yozo-san survived",
    "speaker": "",
    "box": "keyword"
   },

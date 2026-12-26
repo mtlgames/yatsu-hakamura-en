@@ -1075,7 +1075,7 @@
   {
    "id": "s02_02_00:208",
    "jp": "二十数年前のある春の夜でした。\\n[x9]異様な風体をした要蔵[/x]さんは……",
-   "en": "It was a spring night, twenty-odd years ago. In that strange attire, [x9]Yozo-san was a dreadful sight[/x]...",
+   "en": "It was a spring night, twenty-odd years ago. [x9]Yozo-san, in his strange attire[/x]...",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -1208,7 +1208,7 @@
   {
    "id": "s02_02_00:231",
    "jp": "それが、[x9]要蔵さんが生きていた[/x]という\\n証拠がない訳じゃないのよ、それに……",
-   "en": "Well, it isn't as if there's no evidence that [x9]Yozo-san was alive[/x], you know. And besides...",
+   "en": "Well, there is some evidence that [x9]Yozo-san survived[/x], you know. And besides...",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -1397,7 +1397,7 @@
   {
    "id": "s02_02_00:267",
    "jp": "憎んでいるだなんて、そんな\\n大げさにお考えにならないで。",
-   "en": "Hate you? Oh, please, you mustn't make so much of it.",
+   "en": "Hate you? Oh, please don't think it's as bad as that.",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -1558,7 +1558,7 @@
   {
    "id": "s02_02_00:293",
    "jp": "美也子さん、要蔵さんが生きていた\\nとは一体どういうことなのです？",
-   "en": "Miyako-san, what did you mean when you said Yozo-san was alive?",
+   "en": "Miyako-san, what did you mean when you said Yozo-san survived?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1789,7 +1789,7 @@
   {
    "id": "s02_02_00:334",
    "jp": "手を合わせたまま死んでいる\\n若い嫁の姿勢が、駆けつけてきた\\n係官の涙をしぼった。",
-   "en": "The young bride had died with her palms still pressed together. The sight moved the officers who came running to tears.",
+   "en": "The young bride had died with her palms still pressed together. The officers who rushed to the scene wept at the sight.",
    "speaker": "",
    "box": "dialog"
   },
@@ -2916,7 +2916,7 @@
   {
    "id": "s02_02_00:560",
    "jp": "美也子さん、要蔵さんが生きていた証拠\\nとは一体何なのです？",
-   "en": "Miyako-san, what exactly is this evidence that Yozo-san was alive?",
+   "en": "Miyako-san, what exactly is this evidence that Yozo-san survived?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

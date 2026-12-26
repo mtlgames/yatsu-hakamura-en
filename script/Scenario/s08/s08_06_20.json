@@ -172,7 +172,7 @@
   {
    "id": "s08_06_20:30",
    "jp": "思っていた、ということは\\nいまはちがうということですな。",
-   "en": "You had been thinking so, you say. Meaning that you no longer do.",
+   "en": "\"Used to think,\" you say? Then you've changed your mind.",
    "speaker": "野村荘吉",
    "box": "dialog"
   },
@@ -207,7 +207,7 @@
   {
    "id": "s08_06_20:35",
    "jp": "春代さんの最後の言葉によると、\\n犯人は[x9]左の小指を噛まれ[/x]ています。",
-   "en": "According to Haruyo-san's last words, the killer has a [x9]bitten left little finger[/x].",
+   "en": "According to Haruyo-san's last words, the killer was [x9]bitten on the left little finger[/x].",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

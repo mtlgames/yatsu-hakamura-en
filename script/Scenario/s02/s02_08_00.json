@@ -515,7 +515,7 @@
   {
    "id": "s02_08_00:100",
    "jp": "要蔵さんが生きていた証拠があると\\nいう噂があるのです。",
-   "en": "There's a rumor that there was evidence Yozo-san was alive.",
+   "en": "Rumor has it there's evidence that Yozo-san survived.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1964,7 +1964,7 @@
   {
    "id": "s02_08_00:415",
    "jp": "なぜなら、丑松さんも久弥さんも\\n複数ある薬に毒物を混入されている。",
-   "en": "You see, Ushimatsu-san and Hisaya-san each had many doses, and only one of them was poisoned.",
+   "en": "You see, Ushimatsu-san and Hisaya-san both had many doses of medicine, but in each case only one dose was poisoned.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -2545,7 +2545,7 @@
   {
    "id": "s02_08_00:728",
    "jp": "要蔵さんが生きていた証拠があると\\nいう話ですね。",
-   "en": "I hear there's evidence that Yozo-san was alive.",
+   "en": "I hear there's evidence that Yozo-san survived.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -2559,7 +2559,7 @@
   {
    "id": "s02_08_00:732",
    "jp": "要蔵さんが生きていた証拠があると\\nいってましたね。",
-   "en": "She said there was proof that Yozo-san was alive, didn't she?",
+   "en": "She said there was evidence that Yozo-san survived, didn't she?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

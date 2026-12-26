@@ -14,7 +14,7 @@ def run(cmd):
 
 if __name__ == "__main__":
     # the test files share nothing, so they run side by side
-    jobs = [["tools/widths.py"]] + [["-m", "pytest", "-q", str(p)] for p in sorted((ROOT / "tests").glob("test_*.py"))]
+    jobs = [["tools/widths.py"], ["tools/batches.py", "lint"]] +[["-m", "pytest", "-q", str(p)] for p in sorted((ROOT / "tests").glob("test_*.py"))]
     with ThreadPoolExecutor(4) as pool:
         done = list(zip(jobs, pool.map(run, jobs)))
     for cmd, r in done:

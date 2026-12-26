@@ -22,7 +22,7 @@ Event_0/Event_0_00_0	0		Eight Graves	16,80,224,60	brush	46	#181818	aa
 01_Menu/OBJ_10_01	8	13,8,78,17=#c0b0e0	Honichi Shimbun	14,8,76,17	serif	12	#302890	aa
 01_Menu/OBJ_10_01	19	20,18,170,28=near@#302890,#5048a0,#6058a8,#7060b0,#8070b8:45+1	Crossword Collection	10,18,188,28	marker	22	#302890	aa
 01_Menu/OBJ_10_01	23	20,18,170,28=near@#302890,#5048a0,#6058a8,#7060b0,#8070b8:45+1	Worm-Eaten Arithmetic	10,18,188,28	marker	22	#302890	aa
-01_Menu/OBJ_10_01	27	22,33,156,22=near@#881080,#983898,#a060b0,#b080c8,#c0a0d8,#c8b8e8:40+2	Resume Puzzle	24,33,152,22	marker	20	#881080	aa outline=#c8b8e8:1
+01_Menu/OBJ_10_01	27	22,33,156,22=h	Resume Puzzle	24,33,152,22	marker	20	#881080	aa outline=#c8b8e8:1
 01_Menu/OBJ_10_01	39:0,43:0	16,1,64,32=none						
 01_Menu/OBJ_10_01	39:0		Crossword\nCollection	17,1,62,22	marker	12	#302890	aa left
 01_Menu/OBJ_10_01	43:0		Worm-Eaten\nArithmetic	17,1,62,22	marker	12	#302890	aa left
