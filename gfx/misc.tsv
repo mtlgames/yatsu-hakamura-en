@@ -41,17 +41,26 @@ Sfx/Sfx_204	1	29,8,35,41=none;80,8,4,41=none	A	28,5,38,46	serif	40	#b02020	aa ou
 Sfx/Sfx_204	2	29,12,35,46=none;80,12,4,46=none;34,56,12,4=none	B	28,9,38,46	serif	38	#b02020	aa outline=#f8f8f8:2
 02_Game/OBJ_02_05	0	9,4,15,17=none	A	9,5,15,15	serif	17	#8850b0	aa outline=#d8d8d0:1
 02_Game/OBJ_02_06	0	9,9,15,16=none	B	9,9,15,15	serif	17	#8850b0	aa outline=#d8d8d0:1
+# keyword list tutorial (the panels are shared by every frame)
+01_Menu/OBJ_15_02	0	4,34,70,9=#d8d0d0	Nitto Building	6,34,72,9	sans-thin	9	#504848	left
+01_Menu/OBJ_15_02	0	4,45,74,9=#d8d0d0	Chapter 1: Kindaichi	4,45,74,9	sans-thin	8	#504848	left
+01_Menu/OBJ_15_02	0	10,58,70,9=#d8d0d0	Tatsuya Terada	12,58,72,9	sans-thin	9	#504848	left
+01_Menu/OBJ_15_02	0	10,69,74,9=#d8d0d0	Chapter 1: Shop Clerk	10,69,74,9	sans-thin	8	#504848	left
+01_Menu/OBJ_15_02	0	16,82,70,9=#d8d0d0	Suwa Law Office	18,82,72,9	sans-thin	9	#504848	left
+01_Menu/OBJ_15_02	0	16,93,74,9=#d8d0d0	Chapter 1: Kindaichi	16,93,74,9	sans-thin	8	#504848	left
+# the fourth panel, seen once the list has scrolled
+01_Menu/OBJ_15_02	4	16,58,70,9=#d8d0d0	Sokichi Nomura	18,58,72,9	sans-thin	9	#504848	left
+01_Menu/OBJ_15_02	4	16,69,74,9=#d8d0d0	Chapter 1: Suwa	16,69,74,9	sans-thin	8	#504848	left
+# the half panels while it scrolls
+01_Menu/OBJ_15_02	3:15+16+17	4,18,74,9=#d8d0d0	Chapter 1: Kindaichi	4,18,74,9	sans-thin	8	#504848	left
+01_Menu/OBJ_15_02	3:12+13+14	22,79,70,9=#d8d0d0	Sokichi Nomura	24,79,72,9	sans-thin	9	#504848	left
+# the panel under the pen, highlighted
+01_Menu/OBJ_15_02	14:20+21+22+23+24+25	10,49,70,9=#f0e8d0	Tatsuya Terada	12,49,72,9	sans-thin	9	#a08850	left
+01_Menu/OBJ_15_02	14:20+21+22+23+24+25	10,60,74,9=#f0e8d0	Chapter 1: Shop Clerk	10,60,74,9	sans-thin	8	#a08850	left
 Sfx/Sfx_205	0	9,4,15,17=none	A	9,5,15,15	serif	17	#c02800	aa outline=#d8d8d0:1
 Sfx/Sfx_205	1	9,9,15,16=none	B	9,9,15,15	serif	17	#c02800	aa outline=#d8d8d0:1
 News/Clear_01	0	11,8,26,25=none	A	11,7,26,24	serif	27	#c80000	aa outline=#c8c8c8:1
 News/Clear_01	1	12,12,24,24=none	B	11,11,26,24	serif	27	#c80000	aa outline=#c8c8c8:1
-# keyword list tutorial (the panels are shared by every frame)
-01_Menu/OBJ_15_02	0	4,34,72,9=#d8d0d0;4,45,74,9=#d8d0d0	Nitto Building	10,34,66,9	sans-thin	9	#504848	aa left
-01_Menu/OBJ_15_02	0		Chapter 1: Kosuke Kindaichi	4,45,74,9	sans-thin	8	#504848	aa
-01_Menu/OBJ_15_02	0	10,58,70,9=#d8d0d0;10,69,74,9=#d8d0d0	Tatsuya Terada	16,58,64,9	sans-thin	9	#504848	aa left
-01_Menu/OBJ_15_02	0		Chapter 1: Shop Clerk	10,69,74,9	sans-thin	8	#504848	aa
-01_Menu/OBJ_15_02	0	16,82,70,9=#d8d0d0;16,93,74,9=#d8d0d0	Suwa Law Office	22,82,66,9	sans-thin	9	#504848	aa left
-01_Menu/OBJ_15_02	0		Chapter 1: Kosuke Kindaichi	16,93,74,9	sans-thin	8	#504848	aa
 # tutorial memo and buttons
 Sfx/Sfx_224	6	34,15,116,28=#000000	A lawyer in Kobe\nhires Kindaichi	34,14,120,30	sans	11	#f8f8f8	aa
 Sfx/Sfx_224	2,4	34,4,36,17=near@#00c8c0,#009090,#005050,#002828:30+0	Check	34,4,38,17	marker	14	#00c8b8	aa
@@ -60,9 +69,6 @@ Sfx/Sfx_224	31	2,2,60,28=near@#00c8c0,#009090,#005050,#002828:24+0	Swap\nScreens
 Sfx/Sfx_225	0	2,2,60,28=near@#00c8c0,#009090,#005050,#002828:24+0	Swap\nScreens	8,4,48,26	marker	12	#00c8b8	aa
 Sfx/Sfx_225	4	2,2,60,28=near@#00c8c0,#009090,#005050,#002828:24+0	Back	8,6,48,22	marker	15	#00c8b8	aa
 Sfx/Sfx_225	12	4,4,88,24=near@#00c8c0,#009090,#005050,#002828:24+0	Solve Puzzle	6,6,84,20	marker	14	#00c8b8	aa
-# keyword list: the fourth panel, seen once the list has scrolled
-01_Menu/OBJ_15_02	4	16,58,70,9=#d8d0d0;16,69,74,9=#d8d0d0	Sokichi Nomura	22,58,64,9	sans-thin	9	#504848	aa left
-01_Menu/OBJ_15_02	4		Chapter 1: Suwa	16,69,74,9	sans-thin	8	#504848	aa
 # crossword pictures on the newspaper pages: black and numbered squares of script/crosswords.txt, digits for kanji
 News/game_11_1	0	34,0,17,17=34,69;41,8,8,6=3,3;51,69,18,17=34,69;59,77,8,6=3,3;17,103,17,17=34,69;24,111,8,6=3,3;103,0,17,17=0,0;17,17,17,17=51,0;51,17,18,17=51,0;69,17,17,17=0,0;86,17,17,17=51,0;17,34,17,17=0,0;69,34,17,17=0,0;86,34,17,17=0,0;17,51,17,18=51,0;34,51,17,18=51,0;69,51,17,18=51,0;86,51,17,18=51,0;0,69,17,17=0,0;69,69,17,17=0,0;103,69,17,17=0,0;17,86,17,17=51,0;34,86,17,17=0,0;51,86,18,17=51,0;86,86,17,17=51,0;0,103,17,17=0,0;51,103,18,17=51,0;86,103,17,17=0,0;41,77,8,6=3,3
 News/game_11_1	0		1	42,7,7,8	sans	8	#282020

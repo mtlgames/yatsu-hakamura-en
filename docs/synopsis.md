@@ -99,4 +99,5 @@ Newspaper pages of June to August 1948: the murders, real events of that summer,
 
 ## Interface: crosswords
 scripts: Msg/CW*.json
-New English puzzles (docs/decisions.md D15), not translations.
+New English puzzles (docs/decisions.md D15), not translations: the chapter file lists the four lines of instructions, then each puzzle of `script/crosswords.txt` as number, keyword (what its numbered squares spell), the grid's rows (`#` is black) and its clues. Newspaper pages introduce them: "Follow the clues and fill in the white squares, across and down, with words. Read the numbered squares in order to find the puzzle's answer."
+Judge: every clue fits its answer (meaning, part of speech, number, tense), no clue contains its answer, no two clues in a grid give the same hint, nothing gives the story away, and the wording suits a 1948 newspaper (no modern things or slang).

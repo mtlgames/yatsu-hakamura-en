@@ -55,7 +55,7 @@ All files are under `GameData.narc` in the folder named by the prefix (`OBJ_*`/`
 | Menu OBJ_10_20 | 優 ; 良 | grade marks on list rows |
 | Menu OBJ_11_01 | チェック | checkbox button |
 | Menu OBJ_15_01 | この場面を閉じる | button |
-| Menu OBJ_15_02 | 日東ビル ; 寺田鉄苑 (?) ; 諏訪法律事務所 ; 野村荘吉 (?) ; 第一章 ; 発言者 金田一耕助 ; 発言者 店員 ; 発言者 諏訪 | keyword-list tutorial miniatures (small; verify at zoom) |
+| Menu OBJ_15_02 | 日東ビル ; 寺田辰弥 ; 諏訪法律事務所 ; 野村荘吉 ; 第一章 ; 発言者 金田一耕助 ; 発言者 店員 ; 発言者 諏訪 | keyword-list tutorial miniatures; tiles of their own: the panels, two half panels while it scrolls (images 3, 5, 10, 12), the highlighted panel under the pen (14) |
 | Menu OBJ_20_01 | 明るさ ; 音量 (?) ; 効果音 (?) ; 文字速度 (?) ; ステレオ ; モノラル ; 初期状態に戻す | settings labels, black silhouettes (verify at zoom) | done: gfx/settings.tsv |
 | Menu OBJ_30_02 | この場面から履歴を再開しますか？ (?) ; はい/いいえ (?) ; tiny headers (illegible) | log-screen tutorial miniatures | kept: the dialog is under the pen in every frame, headers illegible |
 | **02_Game** BG_02_01 | クロスワードパズル | header |
@@ -237,7 +237,7 @@ Sheets read: 40_BG_00, 41_BG_00, 41_BG_01, 42_BG_00, 43_BG_00, 44_BG_00, 45_BG_0
 | News_13_02_3 | 値上げ前、混雑が予想される上野行き列車 | photo caption |
 | News_13_02_s | side headline unreadable | page thumbnail |
 | News_1_01, News_2_01, News_3_01 | 山陽日報; 新聞定価1ヶ月45円 1部売り(朝刊)1円50銭; 昭和23年; 出来事 (column title, partly hidden); パズル通信; 虫食い算; News_3_01 also 全国ニュース | newspaper page templates |
-| News_1_01_2 | 医師が事件に関与か; 7月15日 第20070号; rotated stylised lettering, unreadable | headline, date, decorative title |
+| News_1_01_2 | 医師が事件に関与か; 7月15日 第20070号; image 2: halftone photo of stylised lettering, unreadable at 4x too, stays | headline, date, decorative title |
 | News_1_01_3 | 捜査が続く妙蓮さんの尼寺 | photo caption |
 | News_1_01_s | 不安高まる八つ墓村住民 | page thumbnail |
 | News_1_02_2 | 久野の足取り掴めず; 7月19日 第20083号 | headline, date |

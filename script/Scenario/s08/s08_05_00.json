@@ -599,7 +599,7 @@
   {
    "id": "s08_05_00:104",
    "jp": "[x9]森美也子が真犯人[/x]……",
-   "en": "Miyako Mori... [x9]Miyako is the killer[/x]...",
+   "en": "[x9]Miyako Mori is the killer[/x]...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -1222,7 +1222,7 @@
   {
    "id": "s08_05_00:217",
    "jp": "なんでも……\\n姉さんは噛んで抵抗した、とか。",
-   "en": "Something like... \"Sister fought back. She bit the killer...\"",
+   "en": "Something like... \"Sister fought back... She bit...\"",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },

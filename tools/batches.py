@@ -35,6 +35,7 @@ from collections import Counter
 from pathlib import Path
 
 import build
+import crossword
 import fit as pixels
 import formats
 import latin
@@ -56,7 +57,10 @@ FREE = {"[r]"}  # layout codes the English may place freely; one ending in ":" f
 VARIABLE = r"%\d*[sd]"  # a number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {"さん": "-san", "くん": "-kun", "様": "-sama", "さま": "-sama"}  # glossary.md, Style rules
-SHORT = {"keyword", "place", "chapter"}  # labels too narrow for the glossary's full terms and honorifics
+# labels too narrow for the glossary's full terms: {entry: the glossary terms its English may shorten}
+SHORT = {"NameData00:0.26": {"八つ墓明神"}, "NameData00:0.90": {"木霊の辻"}, "NameData00:0.124": {"西屋"},
+         "NameData00:1.47": {"小竹", "小梅"}, "help:397": {"小竹", "小梅"}, "help:337": {"木霊の辻"},
+         "soukan_01:331": {"八つ墓村"}, "soukan_01:400": {"八つ墓村"}}
 NOT_SPLIT = {"answer", "clue"}  # crosswords: new English puzzles, not translations (docs/decisions.md D15)
 NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
@@ -246,6 +250,8 @@ def kind(char):
 def has_term(jp, term):
     """term occurs as a whole kana or kanji run: ミン isn't in タイミング, くも isn't in ぼくも."""
     jp = jp.replace(" / ", "")
+    if term not in jp:  # almost every pair: skips the regex
+        return False
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
         if (a == 0 or kind(jp[a - 1]) != kind(term[0])) and (b == len(jp) or kind(jp[b]) != kind(term[-1])):
@@ -280,8 +286,6 @@ def glossary():
 def problems(entry, en, terms):
     """Every rule, on one line of English."""
     jp = entry["jp"]
-    if entry.get("box") in SHORT:
-        terms = [t for t in terms if not t[0]]
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
     out = []
@@ -311,9 +315,12 @@ def problems(entry, en, terms):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
+    short = SHORT.get(entry.get("id"), set())
+    # a glossary row for the whole line outranks the terms inside it: 第三章　八つ墓明神 is a title, not the place
+    whole = any(jp_plain in jps for jps, _, _ in terms)
     for jps, ens, avoid in terms:
-        hit = any(has_term(jp_plain, j) for j in jps)
-        if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
+        hit = jp_plain in jps if whole else any(has_term(jp_plain, j) for j in jps)
+        if hit and short.isdisjoint(jps) and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         # only where the JP names the term: "Gang" the English word is no misspelt Gangr (gloria-union-en)
         if not jps:  # a Phrasing rule from play: any case, phrases that start or end in punctuation too
@@ -325,7 +332,7 @@ def problems(entry, en, terms):
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
     names = [j for jps, _, _ in terms for j in jps]
     for jp_form, en_form in HONORIFICS.items():
-        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
+        if jp_form in jp_plain and any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
@@ -483,6 +490,9 @@ def check_all(entries, terms, strict):
         bad += [f"keep_jp.txt: {r[0]}: no reason" for r in rows if len(r) == 1 and not r[0].startswith("#")]
         bad += [f"{i}: no English (if meant, add `{i} <reason>` to script/keep_jp.txt)" for i, e in entries.items()
                 if needs_english(e) and i not in keep and e["id"] not in keep]
+    elif (manifest := ROOT / "work/qa/story/manifest.tsv").exists():  # not in lint: a commit may come before the review
+        bad += [f"{n}: the story pass has not seen this text (chapters, qa_gate.py init, review)"
+                for n in unreviewed(manifest, ROOT / "docs/synopsis.md")]
     print(f"{len(entries)} entries, {len(bad)} problems")
     print("\n".join(bad[:200]))
     return 1 if bad else 0
@@ -551,17 +561,44 @@ def pairs(names, out, lang2=None):
     return 0
 
 
-def chapters(synopsis, out):
-    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
-    out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
+def puzzles(entries):
+    """The crossword chapter: what the script still translates there, then the puzzles the build puts in (D15)."""
+    rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e['en']}\n" for e in entries if e.get("en")]
+    for number, (keyword, grid, clues) in sorted(crossword.puzzles().items()):
+        rows.append(f">> crossword {number} | keyword {keyword} | {' '.join(grid)}\n"
+                    + "".join(f"   {word.upper()}: {clue}\n" for word, clue in clues.items()))
+    return rows
+
+
+def chapter_texts(synopsis):
+    """({file name: text} of the story pass, `>> id | speaker | JP` / EN in story order (story() maps them), ids placed)"""
+    placed, texts = set(), {}
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
-        path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
+        if slug == "interface_crosswords":
+            rows = puzzles(entries)
+        else:
+            rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
+        if not rows:  # a heading of the synopsis that is background only
+            continue
+        texts[f"{n:02d}_{slug}.txt"] = "".join(rows) + f"## END - {len(rows)} entries\n"
         placed |= {entry_key(e) for e in entries}
-        written.add(path.name)
+    return texts, placed
+
+
+def unreviewed(manifest, synopsis):
+    """Chapters whose current text isn't the one in the story-pass manifest, and manifest rows with no chapter."""
+    want = {name[:-4]: hashlib.sha1(text.encode("utf-8")).hexdigest() for name, text in chapter_texts(synopsis)[0].items()}
+    have = {r[0]: r[2] for r in read_tsv(manifest)}
+    return sorted(n for n in want.keys() | have.keys() if want.get(n) != have.get(n))
+
+
+def chapters(synopsis, out):
+    """Write the chapter files."""
+    out.mkdir(parents=True, exist_ok=True)
+    written, placed = chapter_texts(synopsis)
+    for name, text in written.items():
+        (out / name).write_text(text, encoding="utf-8", newline="\n")
     lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")

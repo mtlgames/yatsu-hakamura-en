@@ -151,7 +151,7 @@
   {
    "id": "s02_05_00:40",
    "jp": "辰弥さん、こちらがあなたのお姉さまの\\n春代さんですよ。",
-   "en": "Tatsuya-san, this is your sister, Haruyo-san.",
+   "en": "Tatsuya-san, this is your older sister, Haruyo-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -361,14 +361,14 @@
   {
    "id": "s02_05_00:74",
    "jp": "濃茶の尼は諏訪さんも\\n見つけられなかった辰弥さんの居所を",
-   "en": "then the Koicha nun, when even Suwa-san couldn't find where Tatsuya-san was living,",
+   "en": "then the Koicha nun tracked down where Tatsuya-san was living, when even Suwa-san couldn't.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:75",
    "jp": "つきとめた、ということになります。",
-   "en": "somehow managed to track it down.",
+   "en": "That's what it comes to.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -382,7 +382,7 @@
   {
    "id": "s02_05_00:77",
    "jp": "ぼくの中で警告状を書いた人物像と\\n濃茶の尼の印象がつながらないのです。",
-   "en": "In my mind, the sort of person who wrote the warning letter and the Koicha nun just don't fit together.",
+   "en": "The Koicha nun simply doesn't fit my picture of the person who wrote the warning letter.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -585,7 +585,7 @@
   {
    "id": "s02_05_00:127",
    "jp": "このスタイルを崩したくない。\\nこのまま放っておいてください。",
-   "en": "I don't want to spoil the style. Please, just leave me the way I am.",
+   "en": "I'd hate to ruin the effect. Please, just leave me as I am.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -641,7 +641,7 @@
   {
    "id": "s02_05_00:135",
    "jp": "はあ、まあ生前は田治見の牛も\\n世話してもらってました。",
-   "en": "Oh, yes, well... When he was alive, he looked after the Tajimi cattle for us, too.",
+   "en": "Oh, yes... He used to handle cattle sales for the Tajimi family, too.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -711,7 +711,7 @@
   {
    "id": "s02_05_00:145",
    "jp": "……そう。",
-   "en": "...Did she.",
+   "en": "...Oh, I see.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -844,7 +844,7 @@
   {
    "id": "s02_05_00:167",
    "jp": "き、金田一さん！\\n何をいきなり……",
-   "en": "K-Kindaichi-san! What are you saying, out of the blue...",
+   "en": "K-Kindaichi-san! Why bring that up all of a sudden...?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },

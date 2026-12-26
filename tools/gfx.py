@@ -7,7 +7,8 @@
 A row is one step on one picture; rows of the same picture apply in order. Tab-separated columns:
   file    path in GameData.narc without .blz, or a 3D model with its .nsbmd (image = texture number)
   image   cell number in the file, 0 for a background; "0,4-6" repeats the step; "0:1" is only
-          object 1 (0 = topmost) of cell 0, for lettering that lies over art other pictures use too
+          object 1 (0 = topmost) of cell 0, for lettering that lies over art other pictures use too, or under
+          another object; "0:1+2" is objects 1 and 2 together
   clear   rectangles to clean, "x,y,w,h=FILL;..": FILL is #rrggbb, none (transparent), h or v (blend between the pixels
           left and right / above and below the rectangle), X,Y (copy the art from there) or dark:FILE+FILE (the darkest
           of this and the same spot of other backgrounds: removes bright text over shared art); empty = nothing.
@@ -89,11 +90,11 @@ class Picture:
         self.original = {}
 
     def place(self, i):
-        """Image `i`: a number, or (number, object) for one object of a cell alone."""
+        """Image `i`: a number, or (number, object, ..) for some objects of a cell alone."""
         if isinstance(i, int):
             return self.places[i]
         w, h, objs = self.places[i[0]]
-        return w, h, [objs[i[1]]]
+        return w, h, [objs[k] for k in i[1:]]
 
     def image(self, i):
         """Image `i` as it was before any write."""
@@ -474,7 +475,7 @@ def rows(group):
 def numbers(spec):
     for part in spec.split(","):
         if ":" in part:
-            yield tuple(map(int, part.split(":")))
+            yield tuple(map(int, re.split("[:+]", part)))
             continue
         a, _, b = part.partition("-")
         yield from range(int(a), int(b or a) + 1)

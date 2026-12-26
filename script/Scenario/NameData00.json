@@ -424,7 +424,7 @@
   {
    "id": "NameData00:0.60",
    "jp": "春代さんの様子を見る",
-   "en": "Look in on Haruyo",
+   "en": "Look in on Haruyo-san",
    "speaker": "",
    "box": "keyword"
   },
@@ -452,7 +452,7 @@
   {
    "id": "NameData00:0.64",
    "jp": "濃茶の尼の言う通り",
-   "en": "The nun is right",
+   "en": "The Koicha nun is right",
    "speaker": "",
    "box": "keyword"
   },
@@ -494,7 +494,7 @@
   {
    "id": "NameData00:0.70",
    "jp": "抜け孔を探す",
-   "en": "Look for the passage",
+   "en": "Find the secret passage",
    "speaker": "",
    "box": "keyword"
   },
@@ -599,7 +599,7 @@
   {
    "id": "NameData00:0.85",
    "jp": "小梅様がさらわれた",
-   "en": "Koume was taken",
+   "en": "Koume-sama was taken",
    "speaker": "",
    "box": "keyword"
   },
@@ -648,7 +648,7 @@
   {
    "id": "NameData00:0.92",
    "jp": "英泉さんが洞窟に",
-   "en": "Eisen in the cave",
+   "en": "Eisen-san in the cave",
    "speaker": "",
    "box": "keyword"
   },
@@ -669,7 +669,7 @@
   {
    "id": "NameData00:0.95",
    "jp": "濃茶の尼が殺された晩",
-   "en": "Night the nun died",
+   "en": "Night the Koicha nun died",
    "speaker": "",
    "box": "keyword"
   },
@@ -781,7 +781,7 @@
   {
    "id": "NameData00:0.111",
    "jp": "慎太郎さんを調べる",
-   "en": "Look into Shintaro",
+   "en": "Look into Shintaro-san",
    "speaker": "",
    "box": "keyword"
   },
@@ -823,7 +823,7 @@
   {
    "id": "NameData00:0.117",
    "jp": "濃茶の尼の件",
-   "en": "The nun's murder",
+   "en": "The Koicha nun's murder",
    "speaker": "",
    "box": "keyword"
   },
@@ -865,7 +865,7 @@
   {
    "id": "NameData00:0.123",
    "jp": "博労の吉蔵",
-   "en": "Trader Kichizo",
+   "en": "Cattle trader Kichizo",
    "speaker": "",
    "box": "keyword"
   },
@@ -914,7 +914,7 @@
   {
    "id": "NameData00:0.130",
    "jp": "森美也子が真犯人",
-   "en": "Miyako is the killer",
+   "en": "Miyako Mori is the killer",
    "speaker": "",
    "box": "keyword"
   },

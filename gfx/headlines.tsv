@@ -50,6 +50,7 @@ News/News_12_03_2	2	0,0,64,32=#d8d8c8@#282020,#404038,#585050,#707068,#888880,#a
 News/News_13_01_2	3	0,0,64,32=#d8d8c8@#282020,#404038,#585050,#707068,#888880,#a0a090,#b0b0a0:18	June 6, 1948\nNo. 19152	0,1,64,30	serif	11	#282020	aa gap=4
 News/News_13_02_2	3	0,0,64,32=#d8d8c8@#282020,#404038,#585050,#707068,#888880,#a0a090,#b0b0a0:18	July 2, 1948\nNo. 19190	0,1,64,30	serif	11	#282020	aa gap=4
 News/News_1_04_2	1	6,0,60,32=#d8d8c8@#282020,#404038,#585050,#707068,#888880,#a0a090,#b0b0a0:18	October 9-12\nSpecial Edition	7,1,58,30	serif	10	#282020	aa gap=4
+News/News_1_04_2	2	57,43,14,35=#d0d0c0	Fuwamaru	57,43,14,35	marker	11	#282020	aa rotate
 News/News_11_01_2	2	7,8,57,44=#d8d8c8;68,24,58,28=#d8d8c8						
 News/News_11_01_2	2		New Branches\nFebruary 17\nHonichi Bank	7,8,57,44	serif-thin	10	#404038	aa
 News/News_11_01_2	2		Kogure\nSewing\nMachines	68,23,58,29	serif	10	#404038	aa
@@ -78,6 +79,11 @@ News/News_13_01_4	0	254,18,30,136=near@#282020,#404038,#585050:25+2	Handy Notes	
 News/News_1_01_3	0	154,0,22,128=#d8d8c8	Myoren's nunnery, where\nthe inquiry goes on	154,0,22,128	sans-thin	10	#282020	aa rotate
 News/News_1_02_3	0	154,0,22,128=#d8d8c8	Police still search\nthe limestone cave	154,0,22,128	sans-thin	10	#282020	aa rotate
 News/News_1_03_3	0	154,0,22,128=#d8d8c8	The late Dr. Kuno (lower right)\nand the memo found at the scene	154,0,22,128	sans-thin	10	#282020	aa rotate
+News/News_1_03_3	0	38,10,24,28=near@#282020,#404038,#585050,#707068:12+1;39,50,22,30=near@#282020,#404038,#585050,#707068:12+1;48,82,20,34=near@#282020,#404038,#585050,#707068:12+1;61,43,28,64=near@#282020,#404038,#585050,#707068:12+1
+News/News_1_03_3	0		Doctors	32,12,44,13	hand	12	#282020	aa gap=0
+News/News_1_03_3	0		Tsunemi\nKuno	38,46,46,24	hand	12	#282020	aa gap=0
+News/News_1_03_3	0		Shuhei\nArai	46,82,46,24	hand	12	#282020	aa gap=0
+News/News_1_03_3	0	40,53,42,1=#282020;49,62,24,1=#282020
 News/News_1_04_3	0	164,0,12,128=#d8d8c8	The will, now made public	164,0,12,128	sans-thin	10	#282020	aa rotate
 News/News_11_01_3	0	170,0,14,96=#d8d8c8	The disaster area	170,0,14,96	sans-thin	10	#282020	aa rotate
 News/News_11_03_3	0	168,0,15,128=#d8d8c8	The late Mr. Sahei Inugami	168,0,15,128	sans-thin	10	#282020	aa rotate

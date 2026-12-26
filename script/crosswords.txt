@@ -4,7 +4,7 @@
 
 00 DOCTOR
 STORE/P#R#N/AUDIT/C#E#E/ERROR
-store: A shop, or what a squirrel does with its nuts
+store: A shop, or to put away for winter
 audit: The accountant's visit, dreaded by the careless clerk
 error: To make one is human
 space: What lies between the stars
@@ -120,7 +120,7 @@ how: Who did it, why, and ____?
 owl: A wise bird that sits up all night
 telling: Giving away a secret
 stories: Grandmother knows a hundred of them
-eye: The needle has one, but cannot see
+eye: The needle has one for the thread
 now: Not later!
 hot: A bath should be this
 welcome: Word on the door mat
@@ -198,7 +198,7 @@ tea: Sen no Rikyu made an art of serving it
 rob: Hold up a bank
 pub: Where an Englishman drinks his beer
 dollars: American money
-prevent: What fire wardens hope to do
+prevent: Keep from happening, as a fire
 doe: The stag's lady
 sea: Rivers all run to it
 
@@ -232,7 +232,7 @@ can: Sardines come home in one
 extra: The special edition the newsboy shouts about
 mac: A Londoner's raincoat, for short
 age: How many candles are on the cake
-three: Tricycle wheels
+three: How many wheels has a tricycle?
 night: When the owl goes to work
 cycle: Go by pedal power
 act: Tread the boards
@@ -244,7 +244,7 @@ CASES#BAY/A#T#A#E#E/READY#GAS/E#T###I#T/FREELANCE/U#M###N#R/LIE#BUILD/L#N#A#N#A/
 cases: A detective solves them, a porter carries them
 bay: Calm water for ships at anchor
 ready: ____, set, go!
-gas: Balloons float on it
+gas: It fills a balloon
 freelance: Working for any editor who will pay
 lie: The truth it is not
 build: Put up a house
@@ -315,7 +315,7 @@ least: Last but not ____
 new: Like the moon that cannot be seen
 watershed: A ridge that parts two rivers
 low: Like the tide when we gather clams
-learn: Go to school for this
+learn: What pupils do at school
 debut: An actress's first appearance
 die: Draw one's last breath
 
@@ -365,7 +365,7 @@ prior: Earlier
 SAW#CHEAP/E#A#O#N#A/ALTER#DOG/##E#P###A/WAR#O#MAN/A###R#A##/SAT#ASKED/T#E#T#E#A/ERASE#SAY
 saw: Was an eyewitness to
 cheap: Not dear
-alter: What a tailor does to a suit that does not fit
+alter: Take in or let out, as a suit
 dog: Its nose helps the police
 war: Tolstoy wrote of it, and of peace
 man: A grown-up boy
@@ -407,7 +407,7 @@ tie: Worn at the neck by the office worker
 OPENS#CUP/F#A#P#U#I/FORGOTTEN/E#L#N####/RAY#S#COW/####O#H#A/IMPORTANT/N#A#E#I#E/KEY#DONOR
 opens: What a flower does in the morning
 cup: The champion's silver prize
-forgotten: Slipped the mind completely
+forgotten: No longer remembered
 ray: X marks this one in the hospital
 cow: She gives us milk
 important: Like a clue the detective must not miss
@@ -421,7 +421,7 @@ pin: It holds the hem until it is sewn
 chain: The dog is tied by it
 water: Seven tenths of the globe
 ink: The calligrapher grinds it from a stick
-pay: The envelope at the end of the month
+pay: What comes in the envelope at month's end
 
 40 RATIONS
 ATE#POKER/I#X#R#I#A/RAT#OFTEN/##R#F###G/SEA#E#AGE/T###S#U##/OPENS#TOY/N#A#O#O#E/ENTER#SIT

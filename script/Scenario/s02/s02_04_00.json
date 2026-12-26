@@ -214,7 +214,7 @@
   {
    "id": "s02_04_00:53",
    "jp": "ちゃんとしていらっしゃい。",
-   "en": "so stand up straight and be yourself.",
+   "en": "so hold your head high.",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -228,7 +228,7 @@
   {
    "id": "s02_04_00:55",
    "jp": "いま濃茶の尼が口走った言葉と\\n辰弥さんに来た不気味な警告状の文句、",
-   "en": "what the Koicha nun was raving just now, and the wording of that eerie warning letter to Tatsuya-san...",
+   "en": "the Koicha nun's ravings just now and the wording of that eerie warning letter to Tatsuya-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -424,7 +424,7 @@
   {
    "id": "s02_04_00:83",
    "jp": "ぼくの中で警告状を書いた人物像と\\n濃茶の尼の印象がつながらないのです。",
-   "en": "In my mind, the sort of person who wrote the warning letter and the Koicha nun just don't fit together.",
+   "en": "The Koicha nun simply doesn't fit my picture of the person who wrote the warning letter.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -480,7 +480,7 @@
   {
    "id": "s02_04_00:91",
    "jp": "そうよ、あの人に毒殺なんて事[r]\\nできっこないもの。",
-   "en": "Exactly. That man could never manage a thing like poisoning someone.",
+   "en": "Precisely. Why, that man could never poison anyone!",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -557,7 +557,7 @@
   {
    "id": "s02_04_00:103",
    "jp": "一つの考えにとらわれてしまい、\\n周りが見えなくなっているのでしょう。",
-   "en": "She must be in the grip of a single idea, and can't see anything around her anymore.",
+   "en": "I suppose she's so taken up with that one idea that she's lost sight of everything else.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1222,7 +1222,7 @@
   {
    "id": "s02_04_00:233",
    "jp": "小さな世界ですから。",
-   "en": "It's a small world, you see.",
+   "en": "Well, it's a very small community, you see.",
    "speaker": "森美也子",
    "box": "dialog"
   },

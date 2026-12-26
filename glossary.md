@@ -97,6 +97,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 八つ墓村 (title) | The Village of Eight Graves | | published English title of the novel; D8 | |
+| 第三章　八つ墓明神 | The Shrine of Eight Graves | | the chapter title, not the place (see Chapter titles) | |
 | 祟り | curse / haunt | | 祟る: "curse", "bring down a curse" | |
 | 落人 / 落武者 | fugitive / warrior | | the eight "fugitive warriors" of 1566 | |
 | 博労 | cattle trader | | | horse trader, cattle dealer |

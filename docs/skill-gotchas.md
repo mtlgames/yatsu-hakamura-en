@@ -21,4 +21,7 @@
 - platform-nds.md: NSCR maps whose width is no multiple of 256 store cut-short 32x32 blocks at the right and bottom edge; a viewer that assumes full blocks shows a scrambled picture that looks "nearly right" at the top.
 - platform-nds.md: From Software / Mobiclip `.mods` movies can be re-encoded with mobipeg (`-c:v mobiclip -mobiclip 2 -moflex 0`), and the original sound spliced back in: the split point per frame comes from its ffprobe packet sizes.
 - translation.md: `batches.py fix` copies a fix to every identical Japanese line; short replies (はい……, それは……) then answer the wrong question ("Yes, it was..."). List such lines with their own text, or keep them out of the once-only batching.
+- graphics.md: "the file is in a redraw TSV" doesn't mean every state is English: pressed buttons, scrolled and highlighted list rows have tiles of their own. List the OAM pieces no row changes and look at them once (`tools/survey.py --look`).
+- translation.md: exempting a whole box group from the glossary also switches off its honorific check; name the exempt entries one by one.
+- translation.md: `qa_gate.py check` only knows chapters already in the manifest: a chapter the exporter adds later stays unseen until the exporter's set is compared with the manifest.
 - graphics.md: an all-black palette in the file is filled at run time: show the palette numbers as greys and redraw by number.
