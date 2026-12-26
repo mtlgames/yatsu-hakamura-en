@@ -6,7 +6,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 - Build:    `python -X utf8 tools/build.py`  -> build/yatsu-hakamura_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/yatsu-hakamura_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     built in phase 2 (`tools/debug/`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/yatsu-hakamura_en.nds --warp tools/debug/warp.lua --out work/states --jobs 4`; one scene / any string: `docs/re/debug.md` (never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (added in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - New clone: `git config core.hooksPath tools/hooks`; `python -X utf8 tools/skill.py fetch_emu.py desmume --dest tools`; `pip install ndspy pytest`
