@@ -36,6 +36,12 @@ Record, 16 bytes: u16 speaker id, u16 (low byte expression, high byte flags), u3
 | `Param/*.prm`, `SceneInfo/*.narc` | Shift-JIS developer labels; guess: never shown | |
 | `arm9.bin` | no Japanese sentences found by scan (only kana tables: name entry or sorting, guess) | |
 
+## Archive layers (verified: `tests/test_build.py`, packer in `tools/pack.py`)
+- `GameData.narc` holds 83 nested `.narc` and 1026 `.blz` (plain LZ10, one NARC inside each).
+- NARC: files 4-aligned, padded 0xFF (ndspy pads 00); name table mixes files and folders in an order ndspy does not keep, so it is copied verbatim.
+- LZ10: greedy longest match, farthest among equals, distance >= 2, no end padding; matches all 1026 blocks.
+- `Param/SceneList.prm` starts with 0x10 but is not compressed.
+
 ## Space
 NitroFS is rebuilt by the packer, so strings may grow; the ROM has 1.2 MiB free inside 32 MiB and the header allows 64 MiB. Guess: the game loads MTB/FMG into buffers of unknown size; phase 5 must test an oversized file. ARM9 room for hooks is not surveyed (phase 5, only if the renderer needs a VWF).
 
