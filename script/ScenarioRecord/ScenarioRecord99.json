@@ -1,0 +1,75 @@
+{
+ "file": "ScenarioRecord/ScenarioRecord99.srb",
+ "entries": [
+  {
+   "id": "ScenarioRecord99:0",
+   "jp": "発端",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord99:1",
+   "jp": "第一章　尋ね人",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord99:2",
+   "jp": "第二章　疑惑の人",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord99:3",
+   "jp": "第三章　八つ墓明神",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord99:4",
+   "jp": "第四章　四番目の犠牲者",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord99:5",
+   "jp": "第五章　鎧の中",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord99:6",
+   "jp": "第六章　春代の激情",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord99:7",
+   "jp": "第七章　木霊の辻の恐怖",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord99:8",
+   "jp": "第八章　絶体絶命",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord99:9",
+   "jp": "大団円",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  }
+ ]
+}

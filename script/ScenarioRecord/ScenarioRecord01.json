@@ -1,0 +1,131 @@
+{
+ "file": "ScenarioRecord/ScenarioRecord01.srb",
+ "entries": [
+  {
+   "id": "ScenarioRecord01:0",
+   "jp": "六月六日",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:1",
+   "jp": "神戸・三宮駅に訪れる",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:3",
+   "jp": "諏訪弁護士の依頼で\\n辰弥と対面す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:5",
+   "jp": "諏訪より、田治見家に\\nついて話を聞く",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:7",
+   "jp": "辰弥、祖父の丑松と対面",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:8",
+   "jp": "同席する",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:9",
+   "jp": "退席する",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:11",
+   "jp": "丑松、急死す\\n事務所にて\\n取調べを受ける",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:13",
+   "jp": "信頼を得られず\\n神戸を去る",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:15",
+   "jp": "辰弥を迎えに\\n美也子、来訪",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:17",
+   "jp": "丑松、急死す\\n警察署にて\\n取調べを受ける",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:19",
+   "jp": "自分の嫌疑を\\n晴らせず\\n一人、神戸を去る",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:21",
+   "jp": "嫌疑を晴らすため\\n刑事に矛盾点を指摘",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:23",
+   "jp": "辰弥の嫌疑を\\n晴らせず\\n一人、神戸を去る",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:25",
+   "jp": "成功",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:26",
+   "jp": "辰弥の嫌疑を晴らし\\n諏訪の事務所へと戻る",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:27",
+   "jp": "失敗",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord01:28",
+   "jp": "美也子の助けで\\n取調べより開放される",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  }
+ ]
+}

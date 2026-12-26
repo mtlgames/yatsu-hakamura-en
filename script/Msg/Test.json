@@ -1,0 +1,103 @@
+{
+ "file": "Msg/Test.fmg",
+ "entries": [
+  {
+   "id": "Test:0",
+   "jp": "テスト",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  },
+  {
+   "id": "Test:1",
+   "jp": "half space\\n全角　スペース",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  },
+  {
+   "id": "Test:2",
+   "jp": "あいうえおかきくけこさしすせそたちつてとあいうえおかきくけこさしすせそたちつてとあいうえおかきくけこさしすせそたちつてと",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  },
+  {
+   "id": "Test:3",
+   "jp": "アイウエオカキクケコサシスセソタチツテト",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  },
+  {
+   "id": "Test:4",
+   "jp": "九九/九九",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  },
+  {
+   "id": "Test:5",
+   "jp": "九月九日",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  },
+  {
+   "id": "Test:6",
+   "jp": "九九/九九部",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  },
+  {
+   "id": "Test:7",
+   "jp": "九九/九九問　解答",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  },
+  {
+   "id": "Test:8",
+   "jp": "第九九問",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  },
+  {
+   "id": "Test:9",
+   "jp": "九九時間九九分",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  },
+  {
+   "id": "Test:10",
+   "jp": "第九章",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  },
+  {
+   "id": "Test:20",
+   "jp": " この物語はフィクションです。\\n実在する場所、人物、団体名など\\n  とは一切関係ありません。",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  },
+  {
+   "id": "Test:21",
+   "jp": "このゲームではタッチペンを使用します。\\n用意ができたら画面をタッチして下さい。",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  },
+  {
+   "id": "Test:22",
+   "jp": "タッチペンで名前を入力して下さい。\\n｢戻る｣をタッチすると前の画面に戻ります。",
+   "en": "",
+   "speaker": "",
+   "box": "test"
+  }
+ ]
+}

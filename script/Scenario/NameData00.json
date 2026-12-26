@@ -1,0 +1,1489 @@
+{
+ "file": "Scenario/NameData00.nmb",
+ "entries": [
+  {
+   "id": "NameData00:0.0",
+   "jp": "日東ビル",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.1",
+   "jp": "寺田辰弥",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.2",
+   "jp": "諏訪法律事務所",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.3",
+   "jp": "野村荘吉",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.4",
+   "jp": "寺田虎造",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.5",
+   "jp": "母の連れ子",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.6",
+   "jp": "発作",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.7",
+   "jp": "田治見",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.8",
+   "jp": "要蔵",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.9",
+   "jp": "依頼人",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.10",
+   "jp": "行方不明",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.11",
+   "jp": "同席",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.12",
+   "jp": "喘息",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.13",
+   "jp": "中毒死",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.14",
+   "jp": "野村荘吉さんの依頼",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.15",
+   "jp": "諏訪弁護士",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.16",
+   "jp": "服装",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.17",
+   "jp": "八つ墓村",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.18",
+   "jp": "辰弥さんの父親",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.19",
+   "jp": "博労",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.20",
+   "jp": "井川鶴子",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.21",
+   "jp": "辰弥",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.22",
+   "jp": "亀井陽一",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.23",
+   "jp": "事件の始まり",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.24",
+   "jp": "異様な風体をした要蔵",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.25",
+   "jp": "要蔵さんが生きていた",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.26",
+   "jp": "八つ墓明神の祟り",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.27",
+   "jp": "無関係な人を殺した",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.28",
+   "jp": "心当たり",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.29",
+   "jp": "慎太郎",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.30",
+   "jp": "亡くなった主人",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.31",
+   "jp": "慎太郎さんと交際",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.32",
+   "jp": "典子",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.33",
+   "jp": "濃茶の尼",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.34",
+   "jp": "別の人物",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.35",
+   "jp": "六曲の屏風",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.36",
+   "jp": "掛け軸",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.37",
+   "jp": "三酸図屏風",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.38",
+   "jp": "妙なこと",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.39",
+   "jp": "抜け出したのは一人",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.40",
+   "jp": "変な紙片",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.41",
+   "jp": "死期を早めた",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.42",
+   "jp": "老人の死と関係がある",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.43",
+   "jp": "毒はどこに",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.44",
+   "jp": "全ての薬に毒",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.45",
+   "jp": "肺壊疽の薬とは",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.46",
+   "jp": "現場",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.47",
+   "jp": "居合わせた人物",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.48",
+   "jp": "殺害方法",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.49",
+   "jp": "薬局",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.50",
+   "jp": "薬を飲ませた人物",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.51",
+   "jp": "八つ墓明神",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.52",
+   "jp": "双生児杉",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.53",
+   "jp": "毒殺事件",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.54",
+   "jp": "蓮光寺",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.55",
+   "jp": "麻呂尾寺",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.56",
+   "jp": "長英",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.57",
+   "jp": "英泉",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.58",
+   "jp": "洪禅",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.59",
+   "jp": "自分の席に着く",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.60",
+   "jp": "春代さんの様子を見る",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.61",
+   "jp": "典子さんと話す",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.62",
+   "jp": "大きな風呂敷包み",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.63",
+   "jp": "尻切れ草履",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.64",
+   "jp": "濃茶の尼の言う通り",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.65",
+   "jp": "辰弥さんをかばう",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.66",
+   "jp": "すべての発端",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.67",
+   "jp": "二人のうち一人",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.68",
+   "jp": "久野が犯人",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.69",
+   "jp": "二人きりの話",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.70",
+   "jp": "抜け孔を探す",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.71",
+   "jp": "久野医師宅へ",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.72",
+   "jp": "濃茶の尼寺へ",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.73",
+   "jp": "蔵書",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.74",
+   "jp": "布団",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.75",
+   "jp": "文机",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.76",
+   "jp": "ポケット日記",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.77",
+   "jp": "盗まれたカバン",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.78",
+   "jp": "手ぬぐい",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.79",
+   "jp": "盗品",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.80",
+   "jp": "中折れカバン",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.81",
+   "jp": "伯母さまがお父さまを",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.82",
+   "jp": "山へ逃げこむ",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.83",
+   "jp": "川を下る",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.84",
+   "jp": "仏が生きて動き出した",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.85",
+   "jp": "小梅様がさらわれた",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.86",
+   "jp": "鎧武者",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.87",
+   "jp": "猿の腰掛",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.88",
+   "jp": "天狗の鼻",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.89",
+   "jp": "木霊の辻",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.90",
+   "jp": "木霊の辻を探す",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.91",
+   "jp": "耳をすます",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.92",
+   "jp": "英泉さんが洞窟に",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.93",
+   "jp": "慎太郎の鳥打帽",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.94",
+   "jp": "格子縞の鳥打帽",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.95",
+   "jp": "濃茶の尼が殺された晩",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.96",
+   "jp": "地下道として使えば",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.97",
+   "jp": "終戦後",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.98",
+   "jp": "田治見家の離れへ",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.99",
+   "jp": "逃げ出す人影",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.100",
+   "jp": "要蔵さんと同じ",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.101",
+   "jp": "探偵小説の影響",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.102",
+   "jp": "久野先生が犯人",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.103",
+   "jp": "奇抜な発想",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.104",
+   "jp": "奥さんの思い込み",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.105",
+   "jp": "久野先生の死因",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.106",
+   "jp": "死亡推定時刻",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.107",
+   "jp": "有力者の調停",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.108",
+   "jp": "犯人の目的",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.109",
+   "jp": "今度の騒ぎは西屋発",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.110",
+   "jp": "高僧の説得",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.111",
+   "jp": "慎太郎さんを調べる",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.112",
+   "jp": "荒らされた離れ",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.113",
+   "jp": "根拠",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.114",
+   "jp": "どうするつもり",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.115",
+   "jp": "信用ならねえ",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.116",
+   "jp": "二十六年前の恨み",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.117",
+   "jp": "濃茶の尼の件",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.118",
+   "jp": "嘘だという訳ではない",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.119",
+   "jp": "辰弥さんだけではない",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.120",
+   "jp": "犯人は慎太郎",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.121",
+   "jp": "他に容疑者はいない",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.122",
+   "jp": "辰弥さんの保護",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.123",
+   "jp": "博労の吉蔵",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.124",
+   "jp": "西屋の野村荘吉",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.125",
+   "jp": "長英か英泉",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.126",
+   "jp": "新居修平",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.127",
+   "jp": "森美也子",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.128",
+   "jp": "左の小指を噛まれ",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.129",
+   "jp": "犯人は美也子",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.130",
+   "jp": "森美也子が真犯人",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.131",
+   "jp": "左の小指を怪我",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.132",
+   "jp": "久野先生のメモ",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.133",
+   "jp": "東屋",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:0.134",
+   "jp": "里村慎太郎",
+   "en": "",
+   "speaker": "",
+   "box": "keyword"
+  },
+  {
+   "id": "NameData00:1.3",
+   "jp": "貯水池",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.4",
+   "jp": "田治見家墓地",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.5",
+   "jp": "村民墓地",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.6",
+   "jp": "野村家",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.7",
+   "jp": "野村家・離れ",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.8",
+   "jp": "滝",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.9",
+   "jp": "竹やぶ",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.11",
+   "jp": "濃茶の尼寺",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.12",
+   "jp": "駐在所",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.14",
+   "jp": "里村家",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.21",
+   "jp": "峠",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.24",
+   "jp": "野村家・母屋",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.27",
+   "jp": "石段",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.28",
+   "jp": "拝殿",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.29",
+   "jp": "八つ塚",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.31",
+   "jp": "座敷",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.33",
+   "jp": "田治見家",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.34",
+   "jp": "離れ",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.35",
+   "jp": "廊下",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.41",
+   "jp": "久弥の部屋",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.42",
+   "jp": "別室",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.43",
+   "jp": "勝手口",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.44",
+   "jp": "台所",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.47",
+   "jp": "小竹・小梅の部屋",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.48",
+   "jp": "地下道",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.51",
+   "jp": "納戸",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.55",
+   "jp": "鍾乳洞",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.60",
+   "jp": "鬼火の淵",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.64",
+   "jp": "狐の穴",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.66",
+   "jp": "竜のあぎと",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.72",
+   "jp": "久野家・玄関",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.74",
+   "jp": "久野家・客間",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.75",
+   "jp": "久野家・離れ",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.76",
+   "jp": "久野家",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.80",
+   "jp": "慶勝院・玄関",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.82",
+   "jp": "慶勝院・座敷",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.83",
+   "jp": "慶勝院",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.86",
+   "jp": "たばこ屋",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.87",
+   "jp": "警察署・取調室",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.88",
+   "jp": "警察署",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.89",
+   "jp": "警察署・廊下",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.93",
+   "jp": "列車内",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.96",
+   "jp": "三宮駅",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:1.171",
+   "jp": "街頭",
+   "en": "",
+   "speaker": "",
+   "box": "place"
+  },
+  {
+   "id": "NameData00:2.0",
+   "jp": "金田一耕助",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.2",
+   "jp": "磯川常次郎",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.3",
+   "jp": "沢井",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.4",
+   "jp": "川瀬",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.5",
+   "jp": "田治見小竹・小梅",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.6",
+   "jp": "田治見小梅",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.7",
+   "jp": "田治見久弥",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.8",
+   "jp": "田治見春代",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.9",
+   "jp": "久野恒実",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.11",
+   "jp": "里村典子",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.12",
+   "jp": "お島",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.13",
+   "jp": "井川丑松",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.14",
+   "jp": "久野の妻",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.17",
+   "jp": "片岡吉蔵",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.18",
+   "jp": "諏訪",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.19",
+   "jp": "周",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.20",
+   "jp": "鉄",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.21",
+   "jp": "村人",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.22",
+   "jp": "妙蓮",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.23",
+   "jp": "梅幸",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.28",
+   "jp": "田治見小竹",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.29",
+   "jp": "庄左衛門",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.30",
+   "jp": "田治見要蔵",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.31",
+   "jp": "田治見おきさ",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.35",
+   "jp": "里村修二",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.36",
+   "jp": "達雄",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.50",
+   "jp": "店員",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.52",
+   "jp": "落人",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.53",
+   "jp": "ラジオ",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.54",
+   "jp": "電話",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.57",
+   "jp": "一同",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.58",
+   "jp": "係官",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData00:2.59",
+   "jp": "経師屋",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  }
+ ]
+}

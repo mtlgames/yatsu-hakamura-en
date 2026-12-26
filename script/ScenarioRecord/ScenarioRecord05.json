@@ -1,0 +1,173 @@
+{
+ "file": "ScenarioRecord/ScenarioRecord05.srb",
+ "entries": [
+  {
+   "id": "ScenarioRecord05:0",
+   "jp": "七月四日",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:1",
+   "jp": "川瀬刑事、来訪\\n捜査協力を依頼される",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:2",
+   "jp": "久野宅を捜査",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:3",
+   "jp": "久野、失踪す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:4",
+   "jp": "濃茶の尼寺を捜査",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:5",
+   "jp": "濃茶の尼\\n遺体で発見される",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:7",
+   "jp": "同日、夜",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:8",
+   "jp": "川瀬より、久野が列車で\\n逃亡したとの連絡入る",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:10",
+   "jp": "同日、深夜",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:11",
+   "jp": "辰弥の姿が見当たらず\\n鍾乳洞へ捜しに向かう",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:13",
+   "jp": "二股の左",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:14",
+   "jp": "謎の人影を目撃す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:15",
+   "jp": "二股の右",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:16",
+   "jp": "辰弥と典子を目撃す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:18",
+   "jp": "横穴",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:19",
+   "jp": "猿の腰掛",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:20",
+   "jp": "春代と遭遇\\n同行することに",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:22",
+   "jp": "辰弥たちに合流\\n謎の鎧武者を発見す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:25",
+   "jp": "鎧武者の正体\\n要蔵の屍蝋と判明す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:29",
+   "jp": "七月五日",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:30",
+   "jp": "辰弥、屏風の中から\\n鶴子の恋文を発見す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:33",
+   "jp": "七月十五日",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:34",
+   "jp": "久野の目撃証言\\n人違いと判明す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord05:36",
+   "jp": "双児に呼ばれ\\nお茶を勧められる",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  }
+ ]
+}

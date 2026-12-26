@@ -1,0 +1,117 @@
+{
+ "file": "ScenarioRecord/ScenarioRecord07.srb",
+ "entries": [
+  {
+   "id": "ScenarioRecord07:0",
+   "jp": "田治見家に駆けつけるも\\n辰弥の姿、見当たらず",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:2",
+   "jp": "天狗の鼻",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:3",
+   "jp": "吉蔵たちと会話\\n暴動が西屋発と判明す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:5",
+   "jp": "磯川来訪\\n今後の対応を協議す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:6",
+   "jp": "村人を説得",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:7",
+   "jp": "長英に依頼",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:8",
+   "jp": "荘吉に依頼",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:10",
+   "jp": "木霊の辻にて\\n春代、殺害される",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:11",
+   "jp": "犯人を探す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:13",
+   "jp": "慎太郎より話を聞き\\n典子を捜し鍾乳洞へ",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:15",
+   "jp": "辰弥と典子を発見\\n春代の悲鳴を聞く",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:17",
+   "jp": "春代の最期を看取る",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:18",
+   "jp": "辰弥と典子\\n密会す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:21",
+   "jp": "翌朝",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:22",
+   "jp": "お島より、長英\\n来訪との報を受ける",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord07:26",
+   "jp": "長英と共に\\n村人を説得す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  }
+ ]
+}

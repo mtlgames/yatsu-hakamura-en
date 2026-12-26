@@ -1,0 +1,68 @@
+{
+ "file": "ScenarioRecord/ScenarioRecord10.srb",
+ "entries": [
+  {
+   "id": "ScenarioRecord10:0",
+   "jp": "十月十八日\\n金田一到着\\n絶世の美人・珠世",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord10:2",
+   "jp": "十月十八日\\n那須湖上にて\\n珠世のボート沈没",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord10:4",
+   "jp": "十月十八日\\n珠世・猿蔵と会話\\n寝室の蝮",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord10:6",
+   "jp": "十月十八日\\n若林が毒殺される",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord10:8",
+   "jp": "十月十八日\\n警察の取調べ",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord10:10",
+   "jp": "十月十九日\\n古舘弁護士と会話",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord10:12",
+   "jp": "十月三一日\\n佐清帰る",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord10:14",
+   "jp": "十月一日\\n古舘弁護士と会話",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord10:16",
+   "jp": "殺害現場に残された\\nブローチ",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  }
+ ]
+}

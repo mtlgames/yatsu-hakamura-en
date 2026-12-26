@@ -18,7 +18,9 @@ Dump in `rom.sha1`: 32 MiB image, 32,321,088 bytes used, game code K8J? (`KK YAT
 | 16 | u32 | command offset (0x20) |
 | 20 | u32 | record table offset (= 0x20 + 4 * commands) |
 
-Record, 16 bytes: u16 speaker id, u16 (low byte expression, high byte flags), u32 (voice/box style: 0x0301 spoken, 0x1408 thought), u16 count, u16 flags, u32 **absolute file offset** of the string (0 = command record). Speaker/style meanings are guesses from content: speaker 1 = Kindaichi.
+Record, 16 bytes: u16 speaker id, u16 (low byte expression, high byte flags), u32 (voice/box style: 0x0301 spoken, 0x1408 thought), u16 count, u16 flags, u32 **absolute file offset** of the string (0 = command record). Speaker: low byte is a 1-based index into NameData00's speaker table, 0 = narration (checked against line content: 2 = Tatsuya, 51 = shop clerk); high byte unknown (guess: portrait variant). Style meaning is a guess.
+
+`tools/formats.py` `insert` cuts the file at every pointer target, swaps strings and moves the pointers and size field (verified: `tests/test_extract.py`, byte-exact when unchanged). Script markup: `[x9]`word`[/x]` = `#X[9]`, `[w30]` = `#W[30]`, `[r]` = CR, `\n` = line break.
 - Strings follow the table with no gaps to end of file; records may share one (22,470 records, 17,233 strings, about 12,100 distinct texts, 265k characters).
 - Strings with `_` (`野村家_離れ`) are internal scene names (guess: never shown).
 
@@ -29,9 +31,9 @@ Record, 16 bytes: u16 speaker id, u16 (low byte expression, high byte flags), u3
 ## Other containers
 | File | Holds | Pointers |
 |---|---|---|
-| `Scenario/NameData0{0,1}.nmb` | speaker/keyword names (UTF-16LE) mixed with ASCII-in-UTF-16 sprite paths | u32 absolute offsets (verified for every full string; layout of the records not decoded) |
-| `ScenarioRecord/*.srb` | investigation-record flowchart text | u32 absolute offsets (verified: every real string is referenced) |
-| `Param/NewsPaperData.nws` | headlines | u32 absolute offsets (verified) |
+| `Scenario/NameData0{0,1}.nmb` | 12 table offsets at 0x14: tables 0 keywords, 1 places, 2 speakers (UTF-16LE), 3-6 sprite/sound paths (ASCII), 7-11 not text | u32 absolute offsets; every string referenced (verified) |
+| `ScenarioRecord/*.srb` | investigation-record flowchart; u16 version at 8, u16 count at 10, records from 0x10. v2 (20 bytes): text pointer +12, +16 pointer to line bytes after the strings. v1 (12 bytes, only `ScenarioRecord10`, looks like a leftover of the Inugami game, guess): text +8 | u32 absolute offsets (verified) |
+| `Param/NewsPaperData.nws` | headlines; u16 count at 10, 12-byte records from 0x10, text +8 | u32 absolute offsets (verified) |
 | `Param/OutlineData.olb` | ids only, no text | |
 | `Param/*.prm`, `SceneInfo/*.narc` | Shift-JIS developer labels; guess: never shown | |
 | `arm9.bin` | no Japanese sentences found by scan (only kana tables: name entry or sorting, guess) | |

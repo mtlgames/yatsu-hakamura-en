@@ -1,0 +1,131 @@
+{
+ "file": "ScenarioRecord/ScenarioRecord02.srb",
+ "entries": [
+  {
+   "id": "ScenarioRecord02:0",
+   "jp": "八つ墓村への旅仕度",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:2",
+   "jp": "六月二十五日",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:3",
+   "jp": "三宮駅より\\n八つ墓村へと向かう",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:5",
+   "jp": "列車内にて、美也子から\\n辰弥の生い立ちを聞く",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:7",
+   "jp": "村へと向かう峠にて\\n博労の吉蔵より話を聞く",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:9",
+   "jp": "濃茶の尼と遭遇\\n祟りの話を知る",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:11",
+   "jp": "田治見家に到着\\n田治見一族と対面す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:13",
+   "jp": "春代より、屏風から\\n抜け出た坊主の話を聞く",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:15",
+   "jp": "六月二十六日",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:16",
+   "jp": "辰弥、兄の久弥と対面す",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:18",
+   "jp": "久弥、急死す\\n主治医の久野に話を聞く",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:20",
+   "jp": "辰弥に信頼されず\\n八つ墓村を去る",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:22",
+   "jp": "六月二十七日",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:23",
+   "jp": "久弥と丑松の葬儀\\n執り行われる",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:25",
+   "jp": "美也子より\\n荘吉を紹介される",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:27",
+   "jp": "数日後",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:28",
+   "jp": "旧友の磯川警部が\\n事件の捜査に訪れる",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  },
+  {
+   "id": "ScenarioRecord02:30",
+   "jp": "久弥の死因について\\n新居医師より話を聞く",
+   "en": "",
+   "speaker": "",
+   "box": "flow"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "file": "Scenario/s00/s00_99_00.mtb",
+ "entries": [
+  {
+   "id": "s00_99_00:0",
+   "jp": "イベント１",
+   "en": "",
+   "speaker": "",
+   "box": "dialog"
+  },
+  {
+   "id": "s00_99_00:1",
+   "jp": "イベント２",
+   "en": "",
+   "speaker": "",
+   "box": "dialog"
+  }
+ ]
+}

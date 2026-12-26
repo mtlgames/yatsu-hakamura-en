@@ -1,0 +1,19 @@
+{
+ "file": "Scenario/NameData01.nmb",
+ "entries": [
+  {
+   "id": "NameData01:2.0",
+   "jp": "金田一耕助",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  },
+  {
+   "id": "NameData01:2.1",
+   "jp": "一同",
+   "en": "",
+   "speaker": "",
+   "box": "speaker"
+  }
+ ]
+}

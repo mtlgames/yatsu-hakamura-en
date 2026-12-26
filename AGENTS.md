@@ -5,6 +5,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`  -> build/yatsu-hakamura_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Extract:  `python -X utf8 tools/extract.py`  -> script/**.json (keeps existing `en`)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/yatsu-hakamura_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/yatsu-hakamura_en.nds --warp tools/debug/warp.lua --out work/states --jobs 4`; one scene / any string: `docs/re/debug.md` (never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (added in phase 9; never publish without the user)
