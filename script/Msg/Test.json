@@ -81,9 +81,9 @@
   {
    "id": "Test:20",
    "jp": " この物語はフィクションです。\\n実在する場所、人物、団体名など\\n  とは一切関係ありません。",
-   "en": " This story is a work of fiction.\\nIt has no connection with any real place,\\nperson or organization.",
+   "en": "This story is a work of fiction.\\nIt has no connection with any\\nreal place, person or organization.",
    "speaker": "",
-   "box": "notice"
+   "box": "disclaimer"
   },
   {
    "id": "Test:21",

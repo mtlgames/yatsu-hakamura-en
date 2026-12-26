@@ -1,14 +1,14 @@
 file	image	clear	text	box	font	size	ink	opts
 01_Menu/OBJ_01_02	0	2,4,46,22=near@#00c8b8:130+1	Menu	4,4,42,20	marker	15	#00c8b8	aa
 01_Menu/OBJ_01_02	14	6,4,42,22=near@#00c8b8:130+1	Key\nPhrases	4,2,46,26	marker	13	#00c8b8	aa
-01_Menu/OBJ_01_02	18	2,1,44,30=near@#00c8c0,#009090,#005050,#002828:24+0	Characters	2,5,41,22	marker	13	#00c8b8	aa
+01_Menu/OBJ_01_02	18	2,1,44,30=near@#00c8c0,#009090,#005050,#002828:24+0	Characters	4,5,36,22	marker	12	#00c8b8	aa
 01_Menu/OBJ_01_02	22	4,4,40,24=near@#00c8c0,#009090,#005050,#002828:24+0	Log	4,4,40,24	marker	15	#00c8b8	aa
 01_Menu/OBJ_01_02	33	2,1,44,30=near@#00c8c0,#009090,#005050,#002828:24+0	Key\nQuotes	3,2,42,27	marker	13	#00c8b8	aa
 01_Menu/OBJ_01_02	37	2,4,44,24=near@#00c8c0,#009090,#005050,#002828:24+0	Relations	2,4,44,24	marker	13	#00c8b8	aa
-01_Menu/OBJ_01_02	41	2,1,44,30=near@#00c8c0,#009090,#005050,#002828:24+0	Newspapers	2,5,43,22	marker	13	#00c8b8	aa
+01_Menu/OBJ_01_02	41	2,1,44,30=near@#00c8c0,#009090,#005050,#002828:24+0	Newspapers	3,5,39,22	marker	12	#00c8b8	aa
 01_Menu/OBJ_01_02	45	2,1,44,30=near@#00c8c0,#009090,#005050,#002828:24+0	Case\nRecord	3,2,42,27	marker	13	#00c8b8	aa
 01_Menu/OBJ_01_02	49	2,3,36,26=near@#00c8c0,#009090,#005050,#002828:24+0	Settings	3,4,34,24	marker	12	#00c8b8	aa
-01_Menu/OBJ_01_02	57	12,6,42,24=near@#00c8c0,#009090,#005050,#002828:24+0	Deduce	13,8,42,20	marker	14	#00c8b8	aa
+01_Menu/OBJ_01_02	57	12,6,42,24=near@#00c8c0,#009090,#005050,#002828:24+0	Deduce	18,8,30,20	marker	13	#00c8b8	aa
 01_Menu/OBJ_01_02	90	3,3,42,26=near@#00c8c0,#009090,#005050,#002828:24+0	Save	4,4,40,24	marker	15	#00c8b8	aa
 01_Menu/OBJ_01_02	85	0,6,33,22=near@#00c8b8,#004840:60+1	Next	0,6,33,22	marker	15	#00c8b8	aa outline=#003830
 01_Menu/OBJ_01_03	0	0,0,64,16=#000000	Asking	0,0,64,16	marker	15	#f8f8f8	aa

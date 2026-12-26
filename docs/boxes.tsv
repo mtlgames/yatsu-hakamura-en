@@ -17,6 +17,7 @@ puzzle_kind	px	78	work/qa/shots/puzzle_kind.png	grade stamp follows	FontBase	1
 chapter	px	96	work/qa/shots/chapter.png	tags (x 28 to 124) of the save slot's chapter list; also on the save card	FontBase	1
 quote_mark	px	12	work/qa/shots/quote_mark.png	exactly 1 character	FontBase	1
 notice	px	224	work/qa/shots/notice.png	Test:22 (name entry) has 3 lines	FontBase	6
+disclaimer	px	184	work/qa/shots/disclaimer.png	first screen after power-on; the game itself breaks a longer line in mid-word	FontBase	4
 save_slot	px	88	work/qa/shots/save_slot.png	-	FontBase	1
 thought	px	120	work/qa/shots/thought.png	same cloud as hmes	FontBase	5
 news_date	px	64	work/qa/shots/news_date.png	-	FontBase	1

@@ -59,6 +59,11 @@ two_letters_a_tick:             @ r5 = text box -> r0 = ticks until its next let
     movne r0, #0
     bx    lr
 
+line_limit:                     @ r9 = text box -> r1 = where its lines must break
+    ldrsh r1, [r9, #0x36]       @ the game kept 4 px of the box free for kanji and broke a longer line in mid-word;
+    add   r1, r1, #4            @ the value itself stays, because centred lines are placed by it
+    bx    lr
+
 number:                         @ r0 = buffer, r1 = 0..999: writes "12" where the original wrote kanji digits
     mov   r2, #0x2f
 hundreds:
@@ -96,6 +101,7 @@ SITES = {
     0x2056C10: (0xE3A01A01, "balloon_height"),
     0x2056BC0: (0xE1C013B0, "keep_on_screen"),
     0x2056BC4: (0xE1DD23FA, 0xE1A00000),  # nop
+    0x2024F20: (0xE1D913F6, "line_limit"),
 }
 
 

@@ -1,8 +1,8 @@
 """newspaper.py: horizontal text boxes for the newspaper pages (docs/re/engine.md, "Newspapers").
 
 `layout.tsv` columns: paper, string id, x, y (page pixels), w, h (tiles), font (A body, B headline), gap (px between lines).
-All pages of a paper (news_XX_01..04) share one layout. Run directly with paper numbers it draws each page's background
-with its boxes to work/tmp/paper_XX.png.
+All pages of a paper (news_XX_01..04) share one layout. `newspaper.py BUILT.nds 01_01 03_02 ..` draws those pages of a
+build, with the boxes of layout.tsv and the English in them, to work/tmp/paper_XX_YY.png.
 """
 import struct
 from pathlib import Path
@@ -30,7 +30,7 @@ def layout():
 
 def limits():
     """{(paper, string id): (font letter, width in px, lines)} of each text box."""
-    return {k: (f, 8 * w, (8 * h + gap) // (LINE[f] + gap)) for k, (_, _, w, h, f, gap) in layout().items()}
+    return {k: (f, 8 * w,(8 * h + gap) // (LINE[f] + gap)) for k, (_, _, w, h, f, gap) in layout().items()}
 
 
 def edits(files):
@@ -48,7 +48,7 @@ def edits(files):
             raise ValueError(f"news_{paper}: {sid} is not a text box")
         struct.pack_into("<hh", psi, at + 4, x, y)
         box = rows(psc)[psi[at + 1]]
-        psc[box + 2:box + 9] = bytes((w, h, 0, 0, 0, gap, 0))
+        psc[box + 2:box + 9] = bytes((w, h, 0, 0, 0, gap & 255, 0))
         psc[box + 9] = FONTS[font]
     # letter spacing meant for kanji: +2 in the notebook's flow chart, -1 and -2 on the save card and its chapter list
     for name in ("event_List", "data_select"):
@@ -56,6 +56,13 @@ def edits(files):
         out[path] = bytearray(member(files, path))
         for box in rows(out[path]).values():
             out[path][box + 6] = 0
+    # the chapter list: 12 tiles (96 px) of the tag for a name instead of 11, from 1 px further left
+    path = "SceneInfo/data_select.narc/data_select"
+    out[path + ".psc"][rows(out[path + ".psc"])[16] + 2] = 12
+    psi = out[path + ".psi"] = bytearray(member(files, path + ".psi"))
+    for sid in range(180, 190):
+        at = rows(psi)[sid] + 4
+        struct.pack_into("<h", psi, at, struct.unpack_from("<h", psi, at)[0] - 1)
     return {k: bytes(v) for k, v in out.items()}
 
 
@@ -72,10 +79,14 @@ if __name__ == "__main__":
 
     import formats
     import gfx_sheet
-    files = formats.gamedata(ROOT / "rom" / "Yatsu Hakamura.nds")
+    import nftr
+    files = formats.gamedata(Path(sys.argv[1]))
     art = {k.lower(): v for k, v in files.items() if k.startswith("News/")}
-    for paper in sys.argv[1:]:
-        pictures = member(files, f"SceneInfo/news_{paper}_01.narc/news_{paper}_01.psd")
+    letters = {k: nftr.Font(files[f"Font/FontNews{k}.NFTR"]) for k in "AB"}
+    for name in sys.argv[2:]:
+        paper, key = name[:2], f"Msg/News/news_{name}.fmg"
+        text = {int(k): s for k, s, *_ in formats.strings(key, files[key])}
+        pictures = member(files, f"SceneInfo/news_{name}.narc/news_{name}.psd")
         pictures = {i: pictures[o:].split(b"\0", 1)[0].decode().removesuffix("_s").lower() + ".blz"
                     for i, o in rows(pictures).items()}
         page = pictures.pop(20).replace("_s.", ".").replace("news/news_0", "news/news_")
@@ -88,8 +99,19 @@ if __name__ == "__main__":
                 dx, dy = cell.info["origin"]
                 im.paste(cell, (x + dx, y + dy), cell)
         draw = ImageDraw.Draw(im)
-        for (p, sid), (x, y, w, h, font, _) in layout().items():
-            if p == paper:
-                draw.rectangle((x, y, x + 8 * w, y + 8 * h), outline="red")
-                draw.text((x + 2, y + 2), f"{sid} {font}", fill="blue")
-        im.save(ROOT / f"work/tmp/paper_{paper}.png")
+        for (p, sid), (x, y, w, h, font, gap) in layout().items():
+            if p != paper or sid not in text:
+                continue
+            draw.rectangle((x, y, x + 8 * w, y + 8 * h), outline="red")
+            draw.text((x - 18, y), str(sid), fill="blue")
+            for n, line in enumerate(text[sid].split("\\n")):
+                at = x
+                for c in line:
+                    glyph = letters[font].cmap[ord(c)]
+                    left, _, advance = letters[font].widths[glyph]
+                    for dy, row in enumerate(letters[font].pixels(glyph)):
+                        for dx, v in enumerate(row):
+                            if v:
+                                draw.point((at + left + dx, y + n * (LINE[font] + gap) + dy), (40, 40, 40))
+                    at += advance
+        im.save(ROOT / f"work/tmp/paper_{name}.png")

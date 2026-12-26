@@ -47,6 +47,8 @@ def test_wrap():
     assert fit.wrap("aaa bbb ccc", 42, widths) == "aaa bbb\\nccc"
     assert fit.wrap("a [x9]bb[/x] c\\nd", 36, widths) == "a [x9]bb[/x] c\\nd"
     assert fit.wrap("  a  ", 42, widths) == "  a  "
+    assert fit.wrap("aa bb cc dd ee f", 90, widths) == "aa bb cc\\ndd ee f"  # even lines, no lone last word
+    assert fit.wrap("abcdef " * 9 + "a", 90, widths) == "\\n".join(["abcdef abcdef"] * 4 + ["abcdef a"])
     with pytest.raises(KeyError):
         fit.wrap("aé b", 42, widths)
 

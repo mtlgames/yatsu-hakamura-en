@@ -6,6 +6,7 @@ length and writes build/marker.nds: a box without an id shows text that is not e
 import argparse
 import json
 import re
+import zlib
 from pathlib import Path
 
 import ndspy.rom
@@ -81,7 +82,7 @@ def box_of(files, doc, entry, known, papers):
         return f"Font/FontNews{letter}.NFTR", px, lines
     font, px, lines = known[entry["box"]]
     if entry["box"] == "flow":  # px = right edge of the notebook page; every note starts at its own x
-        return font, px - formats.flow_x(files[doc["file"]])[key], entry["jp"].count("\\n") + 1
+        return font, formats.flow_room(files[doc["file"]], px)[key], entry["jp"].count("\\n") + 1
     if entry["box"] == "dialog":  # narration cards have the screen to themselves and hold as many lines as the Japanese
         lines = max(lines, entry["jp"].count("\\n") + 1)
     return font, px, lines
@@ -98,6 +99,8 @@ def text_edits(files, fonts, mark=0):
             if text and e["box"] != "unused":
                 font, px, lines = box_of(files, doc, e, known, papers)
                 text = fit.wrap(text, px, advances[font])
+                if e["box"] == "ticker" and not text.endswith(" "):
+                    text += " "  # the hints scroll by one after another
                 if mark < 0:
                     text = "\\n".join(text.split("\\n")[:lines])
                 out.setdefault(doc["file"], {})[e["id"].split(":", 1)[1]] = text
@@ -113,6 +116,18 @@ def clue_wrap(font, px, lines, fonts):
             raise ValueError(f"crossword clue too long: {text}")
         return "\n".join(out)
     return wrap
+
+
+def string_ids(entries=None):
+    """{string id: number} for textcover.py, which wants a hex number per string: CRC-32 of the id.
+
+    Without the crosswords' answers: the game compares them with the squares and never draws them."""
+    ids = entries or [e["id"] for path in sorted(SCRIPT.rglob("*.json"))
+                      for e in json.loads(path.read_text(encoding="utf-8"))["entries"] if e["box"] not in ("unused", "answer")]
+    out = {i: zlib.crc32(i.encode()) for i in ids}
+    if len(set(out.values())) != len(ids):
+        raise ValueError("two strings share a number")
+    return out
 
 
 def english(mark=0):
@@ -153,4 +168,7 @@ if __name__ == "__main__":
         raise SystemExit(f"{len(data)} bytes: larger than the 32 MB cartridge")
     out.parent.mkdir(exist_ok=True)
     out.write_bytes(data)
+    if not a.marker:
+        rows = [f"{i}\t{n:08x}\n" for i, n in string_ids().items()]
+        out.with_name("strings.tsv").write_text("".join(rows), encoding="utf-8", newline="\n")
     print(f"wrote {out} ({len(data)} bytes)")

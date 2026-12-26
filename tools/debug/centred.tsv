@@ -1,0 +1,12 @@
+# Labels that stand in the middle of a box (shown.py): run<TAB>shot<TAB>x,y,w,h<TAB>ink<TAB>tolerance<TAB>label.
+# Dialog text: the original stands 4 to 5 px right of the middle, 9 px between its margins.
+puzzle_end	2	20,250,220,20	248,248,248	9	End the instructions?
+puzzle_end	2	51,308,60,26	206,16,0	3	Yes
+puzzle_end	2	147,308,60,26	206,16,0	3	No
+save_used	8	20,250,220,20	248,248,248	9	Continue the game?
+save_used	8	52,308,60,26	206,16,0	3	Continue
+save_used	8	147,308,60,26	206,16,0	3	End
+story_buttons	3	3,196,120,16	248,248,248	3	place tag
+story_buttons	3	134,360,38,24	206,16,0	3	Save
+story_buttons	3	173,360,38,24	206,16,0	3	Log
+pictures_places_2	7	3,196,120,16	248,248,248	3	place tag

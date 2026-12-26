@@ -131,8 +131,12 @@ class Picture:
         o = d.find(b"NRCS")
         w, h, _, size = struct.unpack_from("<HHII", d, o + 8)
         self.map_at = o + 20
-        return w, h, [(x, y, 8, 8, (e & 1023) * 8 * self.bpp, e >> 12, bool(e & 0x400), bool(e & 0x800))
-                      for (x, y), e in zip(gfx_sheet.map_order(w, h), struct.unpack_from("<%dH" % (size // 2), d, o + 20))]
+        objs = [(x, y, 8, 8, (e & 1023) * 8 * self.bpp, e >> 12, bool(e & 0x400), bool(e & 0x800))
+                for (x, y), e in zip(gfx_sheet.map_order(w, h), struct.unpack_from("<%dH" % (size // 2), d, o + 20))]
+        below = gfx_sheet.hidden_rows(w, h, len(self.tiles) // (8 * self.bpp))
+        self.mapped = len(objs)
+        return w, h + 8 * below, objs + [(t % 32 * 8, t // 32 * 8, 8, 8, t * 8 * self.bpp, 0, False, False)
+                                         for t in range(1024, 1024 + 32 * below)]
 
     def at(self, obj, x, y):
         """(byte offset, nibble) of the pixel x, y of an object."""
@@ -225,9 +229,13 @@ class Picture:
                 values = [a | b << 4 for a, b in zip(values[::2], values[1::2])]
             entries.append(bytes(values))
         used = {obj[4] // size for obj, e in zip(self.places[0][2], entries) if e is None}
+        for obj, tile in list(zip(self.places[0][2], entries))[self.mapped:]:  # under the map: each tile has its place
+            used.add(obj[4] // size)
+            if tile is not None:
+                self.tiles[obj[4]:obj[4] + size] = tile
         free = [t for t in range(len(self.tiles) // size) if t not in used]
         index = {(x, y): n for n, (x, y) in self.map_positions().items()}
-        for obj, tile in zip(self.places[0][2], entries):
+        for obj, tile in zip(self.places[0][2][:self.mapped], entries):
             if tile is None:
                 continue
             if tile not in fresh:

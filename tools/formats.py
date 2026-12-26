@@ -114,7 +114,7 @@ def unshow(s):
 UNUSED = ("s00_00_03", "s00_00_04", "s00_00_82", "s00_01_06", "s00_12_01", "s00_99_00", "ScenarioRecord10")
 HELP = [(1, "notice"), (10, "list_help"), (20, "ticker"), (100, "list_help"), (200, "confirm"), (210, "ticker"),
         # 310, 320, 321 and 351-449 were never seen: no code asks for them by number; translated all the same
-        (300, "notice"), (311, "name_help"), (320, "notice"), (323, "ticker"), (330, "chapter"), (351, "place"), (500, "confirm"), (5000, "thought"), (5100, "headline")]
+        (300, "disclaimer"), (301, "notice"), (311, "name_help"), (320, "notice"), (323, "ticker"), (330, "chapter"), (351, "place"), (500, "confirm"), (5000, "thought"), (5100, "headline")]
 
 
 def message_box(name, sid):
@@ -126,7 +126,7 @@ def message_box(name, sid):
     if kind == "cwq":
         return "answer" if sid < 100 else "clue"
     if kind == "test" and sid >= 20:
-        return "notice"  # the disclaimer, "touch the screen" and "write your name"
+        return "disclaimer" if sid == 20 else "notice"  # then "touch the screen" and "write your name"
     if kind == "mmq":
         return "ticker"  # never seen: the arithmetic puzzles show help 220.. instead
     if (kind in ("test", "cwl") or kind == "news" and int(stem.split("_")[1]) > 20  # debug strings, cell numbers,
@@ -197,10 +197,18 @@ def layout(name, d):
     return slots, texts
 
 
-def flow_x(d):
-    """{key: x of the text on the notebook page} of an .srb."""
-    size = 20 if d[8] == 2 else 12
-    return {str(k): d[0x10 + size * k + 7] for k in range(struct.unpack_from("<H", d, 10)[0])}
+def flow_room(d, edge):
+    """{key: px from a note's start to the page's `edge`, or to 6 px before the note beside it} of an .srb."""
+    size, text = (20, 12) if d[8] == 2 else (12, 8)
+    notes = {}
+    for k in range(struct.unpack_from("<H", d, 10)[0]):
+        rec = 0x10 + size * k
+        words = zstr(d, u32(d, rec + text))[0] if u32(d, rec + text) else ""
+        top = struct.unpack_from("<H", d, rec + 8)[0] if size == 20 else 1000 * k  # version 1 keeps no height there
+        notes[str(k)] = d[rec + 7], top, top + 16 * (words.count("\n") + 1), bool(words)
+    return {key: min([edge] + [x2 - 6 for x2, top2, end2, words in notes.values()
+                               if words and x2 > x and top2 < end and top < end2]) - x
+            for key, (x, top, end, _) in notes.items()}
 
 
 def speakers(d):

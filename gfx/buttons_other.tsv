@@ -1,7 +1,7 @@
 file	image	clear	text	box	font	size	ink	opts
 01_Menu/OBJ_10_10	2	2,4,82,24=near@#00c8c0,#009090,#005050,#002828:24+0	Solve Puzzle	4,4,78,24	marker	15	#00c8b8	aa
 01_Menu/OBJ_10_11	0	2,2,60,28=near@#00c8c0,#009090,#005050,#002828:24+0	Back	8,6,48,22	marker	15	#00c8b8	aa
-01_Menu/OBJ_10_12	0	2,2,60,28=near@#00c8c0,#009090,#005050,#002828:24+0	Swap\nScreens	8,2,48,26	marker	12	#00c8b8	aa
+01_Menu/OBJ_10_12	0	2,2,60,28=near@#00c8c0,#009090,#005050,#002828:24+0	Swap\nScreens	8,4,46,22	marker	11	#00c8b8	aa gap=-2
 01_Menu/OBJ_10_13	0	2,4,82,24=near@#00c8c0,#009090,#005050,#002828:24+0	Solve Puzzle	4,4,78,24	marker	15	#00c8b8	aa
 01_Menu/OBJ_10_14	0	2,2,60,28=near@#00c8c0,#009090,#005050,#002828:24+0	Yes	4,4,56,22	marker	15	#00c8b8	aa
 01_Menu/OBJ_10_14	2	2,2,60,28=near@#00c8c0,#009090,#005050,#002828:24+0	No	4,4,56,22	marker	15	#00c8b8	aa

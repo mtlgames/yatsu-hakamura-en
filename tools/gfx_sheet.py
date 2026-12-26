@@ -113,12 +113,21 @@ def map_order(w, h):
             for y in range(by, min(by + 256, h), 8) for x in range(bx, min(bx + 256, w), 8)]
 
 
+def hidden_rows(w, h, tiles):
+    """Rows of tiles under a 256x256 map: a map entry can only number 1024, so the game draws the rest of a tall picture
+    from the tiles in order (the scrolling Event_l pictures)."""
+    return (tiles - 1024) // 32 if (w, h) == (256, 256) and tiles > 1024 else 0
+
+
 def screen(d, tiles, bpp, linear, pal):
     o = d.find(b"NRCS")
     w, h, _, size = struct.unpack_from("<HHII", d, o + 8)
     entries = struct.unpack_from("<%dH" % (size // 2), d, o + 20)
-    out = Image.new("RGBA", (w, h))
     tb = 8 * bpp
+    below = hidden_rows(w, h, len(tiles) // tb)
+    out = Image.new("RGBA", (w, h + 8 * below))
+    if below:
+        out.paste(colour(block(tiles, bpp, linear, 1024 * tb, w, 8 * below), pal, 0, bpp), (0, h))
     for (x, y), e in zip(map_order(w, h), entries):
         im = colour(block(tiles, bpp, linear, (e & 1023) * tb, 8, 8), pal, e >> 12, bpp)
         if e & 0x400:

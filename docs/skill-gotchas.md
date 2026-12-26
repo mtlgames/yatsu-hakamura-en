@@ -25,3 +25,7 @@
 - translation.md: exempting a whole box group from the glossary also switches off its honorific check; name the exempt entries one by one.
 - translation.md: `qa_gate.py check` only knows chapters already in the manifest: a chapter the exporter adds later stays unseen until the exporter's set is compared with the manifest.
 - graphics.md: an all-black palette in the file is filled at run time: show the palette numbers as greys and redraw by number.
+- platform-nds.md: take a text box's width from the game's own right-limit test, not from the canvas: this engine keeps 4 px back and breaks a longer line in mid-word. A Lua hook on that branch (`BREAK` in `tools/debug/drawlog.lua`) turns every such break into a failed run.
+- emulator-qa.md: a register set by a hook on a function's first instruction can be overwritten by that function (`mov r3, r1`): make every run prove it opened the file it was meant to (all crossword runs had shown puzzle 0).
+- emulator-qa.md: DeSmuME exec hooks miss calls under the JIT; `--debugger` is reliable and about 4 times slower. Polling RAM once a frame works under the JIT.
+- graphics.md: animated name cards take their place on the screen from the script's record: show them with the script's own values, or a card half off the screen looks like an art bug.

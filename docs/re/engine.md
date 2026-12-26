@@ -20,6 +20,7 @@ Horizontal scale = text width / 160. The original never scales vertically: 1 lin
 | 0x207FA9C, 0x207FAAC | "Chapter N" of a key quote gets a 48-byte buffer (was 16) |
 | 0x2027580 | two letters per typewriter tick; English has about twice the letters |
 | 0x2056880, 0x2056C10, 0x2056BC0, 0x2056BC4 | 3-line balloons |
+| 0x2024F20 (`line_limit`) | a line may fill its box's whole width (8 px a tile). The box keeps width - 4 at +0x36, also used to centre lines, so only the break test adds the 4 back. The game breaks a line, in mid-word, when a letter's edge reaches the limit; every Latin letter ends 1 px before its advance, so a line as wide as its box just fits. Before this, newspaper lines of 197-400 px lost their last letter to the next line |
 
 Hooks and the program's own strings (`formats.CODE_STRINGS`, `script/arm9.json`) live at 0x2017B94..0x2018440, the C++ exception unwinder. Only a `throw` reaches it (checked statically: no other caller, pointer or jump table).
 

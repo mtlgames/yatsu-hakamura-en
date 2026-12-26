@@ -49,6 +49,11 @@ def test_longer_strings_read_back():
                 assert out[moved[pos]:moved[pos] + 4] == d[target:target + 4], name
 
 
+def test_a_note_ends_before_the_note_beside_it():
+    room = formats.flow_room(CONTAINERS["ScenarioRecord/ScenarioRecord01.srb"], 232)
+    assert (room["7"], room["8"], room["9"]) == (212, 96, 110)  # 8 and 9 are the two choices on one line
+
+
 def test_no_japanese_outside_the_extracted_strings():
     for path, d in (leaf for n, data in FILES.items() for leaf in leaves(n, data)):
         # handwriting-recognition dictionary, never drawn (guess), and the program (its strings: formats.CODE_STRINGS)

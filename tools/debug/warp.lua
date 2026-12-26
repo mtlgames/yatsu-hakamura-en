@@ -45,9 +45,11 @@ if record then
   base = "outline"
   L.on_exec(0x204ab0c, function() memory.setregister("arm9.r1", tonumber(record)) end)
 end
+local film = tostring(base):match("^movie(%d)$") -- 1 = opening, 2 = ending: the number the movie scene plays
 local start = chapter
 if story then chapter, section, part = story:match("^s(%d+)_(%d+)_(%d+)$") end
-local target = start and IDS.scenario or paper and IDS.newspaper or IDS[base]
+-- FROM: lines.lua plays the tutorials (chapter 91) as plain story
+local target = start and (start == "91" and not FROM and IDS.tutorial_base or IDS.scenario) or paper and IDS.newspaper or film and IDS.movie or IDS[base]
 if name and not target then error("warp.lua: no scene " .. name) end
 local tapped = false
 local warped = target == nil
@@ -65,7 +67,8 @@ L.on_exec(CHANGE_SCENE, function()
   local id = memory.getregister("arm9.r1")
   if not warped then
     memory.setregister("arm9.r1", target)
-    memory.setregister("arm9.r2", 0)
+    L.log("FLAG " .. memory.getregister("arm9.r2"))
+    memory.setregister("arm9.r2", tonumber(film) or 0)
     warped = true
     -- the save data's "is this one found/read" tests, turned into `return 1`
     for _, test in ipairs((unlock or half) and { 0x2019940, 0x2019970, 0x20199a0, 0x20199d0, 0x2019a44, 0x2019a74, 0x2019aa4, 0x2019ad8 } or {}) do
