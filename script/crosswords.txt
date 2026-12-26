@@ -50,7 +50,7 @@ spray: Mist from an atomizer
 05 STALL
 GLASS/R#G#T/EARLY/A#E#L/THEME
 glass: A window pane is made of it
-early: The bird that catches the worm
+early: Like the bird that catches the worm
 theme: The tune that returns throughout the film
 great: More than merely good
 agree: See eye to eye
@@ -68,7 +68,7 @@ village: Smaller than a town, and everybody knows your business
 new: Straight from the shop
 red: Color of a ripe persimmon, near enough, and of a stop signal
 age: A lady never tells hers
-ice: The iceman delivers it by the block
+ice: Frozen water, sold by the block
 respect: What the young owe their elders
 
 11 AMULET
@@ -221,7 +221,7 @@ eve: The night before New Year's Day
 CREAM#ART/A#X#A#G#H/NUT#CLEAR/##R#####E/CHALLENGE/Y#####I##/CHART#GAS/L#C#O#H#E/EAT#OCTET
 cream: It rises to the top of the milk
 art: Hokusai's calling
-nut: A chestnut, for one
+nut: An almond, for one
 clear: Like a sky without a cloud
 challenge: A glove thrown down
 chart: The sailor's map
@@ -317,7 +317,7 @@ watershed: A ridge that parts two rivers
 low: Like the tide when we gather clams
 learn: Go to school for this
 debut: An actress's first appearance
-die: Old soldiers never do, they say
+die: Draw one's last breath
 
 35 SOCIETY
 YES#VISIT/E#U#I#K#R/TOP#NOISE/##E#E###A/AIR#Y#GOT/C###A#I##/TUTOR#VAT/O#O#D#E#R/ROOTS#SAY
@@ -368,7 +368,7 @@ cheap: Not dear
 alter: What a tailor does to a suit that does not fit
 dog: Its nose helps the police
 war: Tolstoy wrote of it, and of peace
-man: Woman's companion
+man: A grown-up boy
 sat: Was in session, as a court
 asked: Put the question
 erase: Rub out a mistake
@@ -388,7 +388,7 @@ GET#POSTS/E#H#R#K#I/MARKETING/##E#S###H/ONE#I#SET/L###D#C##/DIFFERENT/E#O#N#N#I/
 get: Obtain
 posts: A fence stands on them
 marketing: The housewife's errand, basket on arm
-one: The loneliest number
+one: The number before two
 set: Like cement gone hard
 different: Not at all alike
 right: Opposite of left, and of wrong
@@ -451,7 +451,7 @@ court: Where the judge presides
 did: Performed
 tis: A poet's way to say that it is
 above: Overhead
-discovery: Dr. Yukawa made one with his meson
+discovery: What a detective makes on finding a hidden passage
 charm: It wards off evil, or wins over a lady
 spa: Beppu is a famous one
 try: Attempt

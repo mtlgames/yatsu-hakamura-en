@@ -277,7 +277,7 @@
   {
    "id": "s02_05_03:43",
    "jp": "特になにもありませんよ。\\n小さな狭い村ですもの。",
-   "en": "Nothing in particular, I'm afraid. It is such a small, narrow village.",
+   "en": "Nothing in particular, I'm afraid. It's such a little, out-of-the-way village.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -298,7 +298,7 @@
   {
    "id": "s02_05_03:46",
    "jp": "むつかしいことは言えませんけど。",
-   "en": "so I cannot speak of anything very difficult.",
+   "en": "so I am hardly one to judge.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -767,7 +767,7 @@
   {
    "id": "s02_05_03:154",
    "jp": "その屏風の中の人間が\\n抜け出したというんですよ。",
-   "en": "but they say that one of the people in that screen slipped out of it.",
+   "en": "but they say someone slipped right out of the picture on that screen.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -844,7 +844,7 @@
   {
    "id": "s02_05_03:165",
    "jp": "つまり、その……真夜中ごろに\\n屏風の絵が抜け出したというんです。",
-   "en": "Well, um... he said that around midnight the figures stepped out of the screen.",
+   "en": "Well, um... he said that around midnight the picture stepped right out of the screen.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -956,7 +956,7 @@
   {
    "id": "s02_05_03:188",
    "jp": "ところで春代さん、ここへ来る間に\\n美也子さんから聞いたのですが",
-   "en": "By the way, Haruyo-san, on our way here Miyako-san was telling us",
+   "en": "By the way, Haruyo-san, there's something Miyako-san told us on our way here...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1012,7 +1012,7 @@
   {
    "id": "s02_05_03:199",
    "jp": "例の事件の際、異様な風体の\\n要蔵さんが暴れ回ったと。",
-   "en": "that at the time of that tragedy, Yozo-san went on a rampage in a weird outfit.",
+   "en": "that Yozo-san was dressed most strangely when he went on his rampage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

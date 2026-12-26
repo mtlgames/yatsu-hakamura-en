@@ -291,7 +291,7 @@
   {
    "id": "s08_02_10:47",
    "jp": "それは……",
-   "en": "Because...",
+   "en": "I was...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
@@ -319,7 +319,7 @@
   {
    "id": "s08_02_10:52",
    "jp": "私じゃない……私じゃ……",
-   "en": "Not me... It was not...",
+   "en": "It wasn't me... It wasn't me...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
@@ -340,7 +340,7 @@
   {
    "id": "s08_02_10:58",
    "jp": "その後、犯人は動機を悟られないのを\\nいいことに、小梅様、久野先生を殺し、",
-   "en": "After that, with the motive still safely hidden, the killer murdered Koume-sama and Dr. Kuno,",
+   "en": "After that, with the motive still safely hidden, the killer murdered Dr. Kuno and Koume-sama,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1047,14 +1047,14 @@
   {
    "id": "s08_02_10:178",
    "jp": "探偵さん……お願いです。\\n美也子を、美也子を……",
-   "en": "Detective... I beg you. Miyako... You must...",
+   "en": "Detective... I beg you. Miyako... Miyako...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
   {
    "id": "s08_02_10:179",
    "jp": "……止めてください。",
-   "en": "...Stop her.",
+   "en": "...Please stop her.",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
@@ -1180,7 +1180,7 @@
   {
    "id": "s08_02_10:203",
    "jp": "お願いです。\\n美也子を美也子を……",
-   "en": "I beg you. You must stop Miyako... Please...",
+   "en": "I beg you. Miyako... Miyako...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },

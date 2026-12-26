@@ -235,7 +235,7 @@
   {
    "id": "s02_03_00:46",
    "jp": "ちかごろじゃ新居先生、\\nだいぶ患者がへったということですよ。",
-   "en": "I hear he's lost a good few of his patients lately, Dr. Arai has.",
+   "en": "Folks have been keepin' away from Dr. Arai lately, so I hear.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
@@ -347,14 +347,14 @@
   {
    "id": "s02_03_00:62",
    "jp": "新居さんが疎開してくると、\\n一番にかかって以来、",
-   "en": "When Arai-san got evacuated here, he was the first to go to him, and ever since then",
+   "en": "When Arai-san got evacuated here, old man Ikawa was the first to go see him,",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
   {
    "id": "s02_03_00:63",
    "jp": "新居さんの薬はよく効く、と\\n村中に宣伝して歩いたんですからね。",
-   "en": "he went round tellin' the whole village how good Arai-san's medicine works.",
+   "en": "and ever since, he'd been tellin' the whole village how well Arai-san's medicine worked.",
    "speaker": "片岡吉蔵",
    "box": "dialog"
   },
@@ -683,7 +683,7 @@
   {
    "id": "s02_03_00:134",
    "jp": "吉蔵さんも、亡くなった丑松さんも\\n博労仲間なんですね？",
-   "en": "So you and the late Ushimatsu-san were both cattle traders, Kichizo-san?",
+   "en": "So Kichizo-san and the late Ushimatsu-san were both cattle traders?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -697,7 +697,7 @@
   {
    "id": "s02_03_00:137",
    "jp": "まさか金田一さん、村に二人しかいない\\n商売敵だから疑ってらっしゃるの？",
-   "en": "Kindaichi-san, surely you don't suspect him just because they were the village's only two rivals?",
+   "en": "Kindaichi-san, surely you don't suspect him just because he and Ushimatsu-san were the village's only two cattle traders?",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -802,14 +802,14 @@
   {
    "id": "s02_03_00:175",
    "jp": "美也子さん、ちょっと伺いたいのですが\\n汽車で事件の話をしていただいた際",
-   "en": "Miyako-san, there's something I'd like to ask you. When you told us about the tragedy on the train...",
+   "en": "Miyako-san, there's something I'd like to ask you. On the train, when you told us about the tragedy...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_03_00:177",
    "jp": "異様な風体の要蔵さんがと\\nおっしゃってましたね。",
-   "en": "you mentioned Yozo-san in a weird outfit, didn't you?",
+   "en": "you mentioned how strangely Yozo-san was dressed, didn't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -886,7 +886,7 @@
   {
    "id": "s02_03_00:190",
    "jp": "た、確かに異様な風体ですね。\\n格好に何か意味があったのでしょうか？",
-   "en": "Th-That certainly is a weird outfit. Was there some meaning to it, I wonder?",
+   "en": "Th-That must have been a dreadful sight. Was there some meaning to it, I wonder?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

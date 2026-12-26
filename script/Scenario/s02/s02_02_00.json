@@ -788,14 +788,14 @@
   {
    "id": "s02_02_00:150",
    "jp": "村の小学校の訓導をしていた、\\n[x9]亀井陽一[/x]（かめいよういち）さん。",
-   "en": "[x9]Yoichi Kamei[/x]-san, a schoolteacher at the village elementary school.",
+   "en": "[x9]Yoichi Kamei[/x]-san, a \"kundo\", a schoolteacher, at the village elementary school.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_00:151",
    "jp": "戦争が終わった今じゃ訓導じゃなくて、\\nみんな先生と呼ぶらしいですがね。",
-   "en": "Since the war, I hear everyone calls a schoolteacher \"sensei\" instead of \"kundo\".",
+   "en": "I hear they call schoolteachers \"sensei\" now instead of \"kundo\", since the war.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1075,7 +1075,7 @@
   {
    "id": "s02_02_00:208",
    "jp": "二十数年前のある春の夜でした。\\n[x9]異様な風体をした要蔵[/x]さんは……",
-   "en": "It was a spring night, twenty-odd years ago. [x9]Yozo-san in his weird outfit[/x]...",
+   "en": "It was a spring night, twenty-odd years ago. In that strange attire, [x9]Yozo-san was a dreadful sight[/x]...",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -1117,7 +1117,7 @@
   {
    "id": "s02_02_00:215",
    "jp": "一刀のもとに正妻おきさを斬って捨て、\\n罪もない村の人たちを、当たるを幸いと\\n斬り捨て、猟銃で狙撃して回った。",
-   "en": "He cut down his wife Okisa in one stroke, then slashed villagers and shot them with his hunting rifle.",
+   "en": "He cut down his wife Okisa in one stroke, then struck down every innocent villager in his path with sword and hunting rifle.",
    "speaker": "",
    "box": "dialog"
   },
@@ -1460,7 +1460,7 @@
   {
    "id": "s02_02_00:276",
    "jp": "異様な風体の要蔵さんがと\\nおっしゃってましたね。",
-   "en": "you mentioned Yozo-san in a weird outfit, didn't you?",
+   "en": "you mentioned how strangely Yozo-san was dressed, didn't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1537,7 +1537,7 @@
   {
    "id": "s02_02_00:290",
    "jp": "た、確かに異様な風体ですね。\\n格好に何か意味があったのでしょうか？",
-   "en": "Th-That certainly is a weird outfit. Was there some meaning to it, I wonder?",
+   "en": "Th-That must have been a dreadful sight. Was there some meaning to it, I wonder?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -2454,14 +2454,14 @@
   {
    "id": "s02_02_00:444",
    "jp": "じゃ、言いますけど、\\n典子さんが産まれたのはあの騒ぎ……",
-   "en": "Then I'll tell you. Noriko-san was born during that uproar...",
+   "en": "Then I'll tell you. Noriko-san was born that night...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_00:449",
    "jp": "辰弥さんのお父様の\\nあの騒ぎがあったときですの。",
-   "en": "That uproar with your father, Tatsuya-san.",
+   "en": "The night of that dreadful business with your father, Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -2503,7 +2503,7 @@
   {
    "id": "s02_02_00:458",
    "jp": "あの騒ぎのときに産まれたのだから、\\n辰弥さんと一つちがいなのですけど、",
-   "en": "She was born during that uproar, so she's only one year apart from you, Tatsuya-san,",
+   "en": "She was born that very night, so she's only one year apart from you, Tatsuya-san,",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -2538,7 +2538,7 @@
   {
    "id": "s02_02_00:464",
    "jp": "私だけが被害者のつもりでいたら\\n大きなまちがいのようですね。",
-   "en": "It seems I was quite wrong to think that I was the only victim.",
+   "en": "I suppose I'd be quite wrong to think that I was the only victim.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },

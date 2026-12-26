@@ -1,0 +1,7 @@
+file	image	clear	text	box	font	size	ink	opts
+Title/OBJ_10_00.nsbmd	0	26,90,78,20=26,54;40,113,50,13=40,71;40,150,50,8=40,134	Casebook	14,88,92,24	brush	20	#a8a098	aa
+Title/OBJ_10_00.nsbmd	1	50,9,32,15=82,9	Contents	38,9,56,15	marker	14	#383030	aa
+Title/OBJ_10_00_s.nsbmd	1	50,9,32,15=82,9	Contents	38,9,56,15	marker	14	#383030	aa
+Title/OBJ_10_01_l.nsbmd	0	50,9,32,15=82,9	Contents	38,9,56,15	marker	14	#383030	aa
+Title/OBJ_10_01_lr.nsbmd	0	50,9,32,15=82,9	Contents	38,9,56,15	marker	14	#383030	aa
+Title/OBJ_10_03.nsbmd	0	0,0,128,32=none	Empty	18,4,90,24	marker	22	#000000	left

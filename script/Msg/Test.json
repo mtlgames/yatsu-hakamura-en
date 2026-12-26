@@ -81,7 +81,7 @@
   {
    "id": "Test:20",
    "jp": " この物語はフィクションです。\\n実在する場所、人物、団体名など\\n  とは一切関係ありません。",
-   "en": " This story is a work of fiction.\\n It has no connection whatsoever with any real place, person or organization.",
+   "en": " This story is a work of fiction.\\nIt has no connection with any real place,\\nperson or organization.",
    "speaker": "",
    "box": "notice"
   },
@@ -95,7 +95,7 @@
   {
    "id": "Test:22",
    "jp": "タッチペンで名前を入力して下さい。\\n｢戻る｣をタッチすると前の画面に戻ります。",
-   "en": "Write your name with the stylus.\\nTouch \"Back\" to return to the previous screen.",
+   "en": "Write your name with the stylus.\\nTouch \"Back\" to go back one screen.",
    "speaker": "",
    "box": "notice"
   }

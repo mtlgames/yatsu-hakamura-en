@@ -18,7 +18,7 @@
   {
    "id": "s99_01_09:5",
    "jp": "久弥（ひさや）さんに\\n春代（はるよ）さんと言って、",
-   "en": "Their names are Hisaya-san and Haruyo-san,",
+   "en": "Their names are Hisaya-san and Haruyo-san.",
    "speaker": "諏訪",
    "box": "dialog"
   },
@@ -60,7 +60,7 @@
   {
    "id": "s99_01_09:11",
    "jp": "それを心配した私の[x9]依頼人[/x]が\\n辰弥くんを探すことにしたワケです。",
-   "en": "That worried [x9]my client[/x], who decided to look for Tatsuya-kun.",
+   "en": "That worried [x9]my clients[/x], who decided to look for Tatsuya-kun.",
    "speaker": "諏訪",
    "box": "dialog"
   }

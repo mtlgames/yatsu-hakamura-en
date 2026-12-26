@@ -39,7 +39,7 @@ Hooks and the program's own strings (`formats.CODE_STRINGS`, `script/arm9.json`)
 - Recogniser: library at 0x205E000..0x2077000, dictionary `Minigame/dltjdb.dat`. 0x2060298 recognises; the character kinds are a bit mask at +4 of its second argument: 0x20000 katakana (original crosswords), 4 digits (arithmetic puzzles), 2 capital letters (tried: a drawn "L" and "I" came back as L and I). 0x206116C adds extra shapes to a character; the crossword added 11 katakana ones, now off.
 - 0x203C048 puts the result into the square; nothing after it checks for kana. All 26 letters still need a test with real strokes (phase 8).
 - Squares are drawn with Font5~5, 7~7 and 9~9; the build adds A-Z to them.
-- Answers are `Msg/CWQ_*.fmg` ids below 100, the grid (`Minigame/CWL_*.dat`) holds the squares: English needs new words, grids and clues (phase 6). The pre-drawn example in the tutorial (正真○○○○○) is a picture.
+- Answers are `Msg/CWQ_*.fmg` ids below 100, the grid (`Minigame/CWL_*.dat`) holds the squares: the English words, grids and clues are in `script/crosswords.txt`, written by `tools/crossword.py`. The pre-drawn example in the tutorial (正真○○○○○) is a picture (`gfx/tutorial.tsv`).
 
 ## Kindaichi's thoughts (推理)
 0x204E854. A script sets a hint id (story object +0x1F6; 0 = no hint, then help 5000-5002 at random). After 2000 px of rubbing in one touch the text of `hmesNN` (NN = chapter) appears in a cloud whose picture is scaled to the text, at most 108 x 60 px.

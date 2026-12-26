@@ -187,3 +187,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - 山方 -> men who work our woods. 県立病院 -> prefectural hospital. 警察の嘱託医 -> police surgeon. 名主 -> headman. 土蔵 -> storehouse. 山陽線 / 伯備線 -> San'yo Line / Hakubi Line. 千屋牛 -> Chiya cattle. 鬼手仏心 (framed text over the door, 欄間の額) -> "Demon's Hand, Buddha's Heart".
 - The screen: 蘇東坡 / 黄魯直 / 仏印和尚 -> Su Dongpo / Huang Luzhi / the priest Foyin; 桃花酸 -> peach-blossom vinegar; 般若 -> hannya mask, 猩々 -> shojo mask, 白衣観音 -> White-Robed Kannon.
 - 八つ墓明神様 in Myoren's cries: "the gods of the Eight Graves" (say "Eight Graves-sama" only where the check insists).
+- 姥ヶ市 -> Ubagaichi in writing and on the murder list; バンカチ -> Bankachi in speech. 駐在 -> police post / constable. 青年団 -> young men's association. 岡山県警 -> Okayama Prefectural Police (tight boxes: "Okayama inspector").
+- 菩提寺 -> family temple. 檀家 -> parishioners. 住職 -> head priest. 坊主 as a pair on the murder list -> priests (never abbots: Eisen is only a monk). 拝殿 -> worship hall (place label: Hall of Worship).
+- 真犯人 -> the real killer; plain "killer" where nobody else stands accused. 殺人鬼 -> murdering fiend for Yozo, murderer elsewhere. 殺人計画 -> murder plan. 埋蔵金 -> buried gold. 落盤 -> cave-in.
+- 左手の小指 -> left little finger (never "pinky"). 三十五日 -> thirty-fifth-day memorial service. 異様な風体 -> strange attire. タッチペン -> stylus.
+- 発端 / 大団円 (chapter names) -> The Beginning / Grand Finale. 田治見家当主 (headline, name card) -> Head of Tajimi Family. 那須タイムス -> Nasu Times.

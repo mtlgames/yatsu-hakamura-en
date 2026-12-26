@@ -7,11 +7,11 @@ All files are under `GameData.narc` in the folder named by the prefix (`OBJ_*`/`
 ## Outside the sweep sheets
 | source | Japanese | what |
 |---|---|---|
-| Movie/opening.mods | 原作 横溝正史 | credit in the intro movie (ffmpeg decodes it; no Mobiclip encoder yet) |
-| Movie/ending.mods | scrolling staff credits, 2m11s | ending movie; D3 says English: needs an encoder or a replacement screen |
-| Title/OBJ_10_00*.nsbmd, OBJ_10_01_l.nsbmd | 捜査手帳 (+ small author line), 目次 | 3D textures: title-screen notebook |
-| Title/OBJ_10_03.nsbmd | 未使用 | label on an empty save notebook ("Empty"), shown on the save-select screen |
-| Dungeon/*.ns* , Gion, Cut_0 | none | |
+| Movie/opening.mods | 原作 横溝正史 | credit in the intro movie (ffmpeg decodes it; no Mobiclip encoder yet) | done: tools/movie.py |
+| Movie/ending.mods | scrolling staff credits, 2m11s | ending movie; D3 says English: needs an encoder or a replacement screen | done: tools/movie.py, script/credits.txt |
+| Title/OBJ_10_00*.nsbmd, OBJ_10_01_l.nsbmd | 捜査手帳 (+ small author line), 目次 | 3D textures: title-screen notebook | done: gfx/textures.tsv |
+| Title/OBJ_10_03.nsbmd | 未使用 | label on an empty save notebook ("Empty"), shown on the save-select screen | done: gfx/textures.tsv |
+| Dungeon/*.ns* , Gion, Cut_0 | none | kept: no text |
 
 ## Menus, title, puzzles, name plates
 
@@ -56,8 +56,8 @@ All files are under `GameData.narc` in the folder named by the prefix (`OBJ_*`/`
 | Menu OBJ_11_01 | チェック | checkbox button |
 | Menu OBJ_15_01 | この場面を閉じる | button |
 | Menu OBJ_15_02 | 日東ビル ; 寺田鉄苑 (?) ; 諏訪法律事務所 ; 野村荘吉 (?) ; 第一章 ; 発言者 金田一耕助 ; 発言者 店員 ; 発言者 諏訪 | keyword-list tutorial miniatures (small; verify at zoom) |
-| Menu OBJ_20_01 | 明るさ ; 音量 (?) ; 効果音 (?) ; 文字速度 (?) ; ステレオ ; モノラル ; 初期状態に戻す | settings labels, black silhouettes (verify at zoom) |
-| Menu OBJ_30_02 | この場面から履歴を再開しますか？ (?) ; はい/いいえ (?) ; tiny headers (illegible) | log-screen tutorial miniatures |
+| Menu OBJ_20_01 | 明るさ ; 音量 (?) ; 効果音 (?) ; 文字速度 (?) ; ステレオ ; モノラル ; 初期状態に戻す | settings labels, black silhouettes (verify at zoom) | done: gfx/settings.tsv |
+| Menu OBJ_30_02 | この場面から履歴を再開しますか？ (?) ; はい/いいえ (?) ; tiny headers (illegible) | log-screen tutorial miniatures | kept: the dialog is under the pen in every frame, headers illegible |
 | **02_Game** BG_02_01 | クロスワードパズル | header |
 | Game BG_12_01 | 虫食い算 | header |
 | Game OBJ_02_01 | ヨコカギ ; タテカギ ; tiny numerals in tiles (一 to 九, partly legible) | clue panel headers, grid numbers |
@@ -104,7 +104,7 @@ All files are under `GameData.narc` in the folder named by the prefix (`OBJ_*`/`
 | Sok_3_14_1 | さとむら しゅうじ 里村修二 | name plate |
 | Sok_3_15_1 | たつお 達雄 | name plate |
 | Sok_bg_00_01s | 人物相関図 | relation-chart seal header |
-| Sok_bg_01_00 .. _48 | 夫婦, 妾, 妻, 息子, 娘, 妹, 親戚, 子孫, 主治医... ; group names 田治見家, 久野家, 里村家... | **missed by the static sweep.** The big relation chart: 4bpp tiles and palette in _00 (1024 tiles, 631 used), and 49 tilemaps (`.NSCR`, header says 1144x904 px; the entry order is not row by row, unknown). The game merges the map of each link found into one (0x2077CD0: non-zero entries win) |
+| Sok_bg_01_00 .. _48 | 夫婦, 妾, 妻, 息子, 娘, 妹, 親戚, 子孫, 主治医... ; group names 田治見家, 久野家, 里村家... | **missed by the static sweep.** The big relation chart: 4bpp tiles and palette in _00 (1024 tiles, 631 used), and 49 tilemaps (`.NSCR`, header says 1144x904 px; the entry order is not row by row, unknown). The game merges the map of each link found into one (0x2077CD0: non-zero entries win) | done: tools/chart.py, gfx/chart/labels.tsv |
 
 Sheets read: 00_Title_00, 01_Menu_00 to 04, 02_Game_00, Sok_00 to 02, Font_00, test_00 (no Japanese in the last two or Sok_02). (?) and illegible = read at sheet scale only; open source PNGs to confirm.
 
@@ -112,12 +112,12 @@ Sheets read: 00_Title_00, 01_Menu_00 to 04, 02_Game_00, Sok_00 to 02, Font_00, t
 
 | file | Japanese text | what it is |
 |---|---|---|
-| BG_0_11_0 | none legible | not counted: household clutter, no readable text |
-| BG_0_19_0 | small writing on sack and tub, illegible | in-world labels |
-| BG_0_20_0 | 3 large brush characters, possibly 不点画 (uncertain) | in-world hanging scroll |
-| BG_3_03_0 | horizontal brush characters, illegible at this size | in-world framed plaque over room |
-| BG_3_21_0 | same plaque, tilted, illegible | in-world plaque, ransacked room |
-| BG_3_12_0 | 無量寿 (reading uncertain, right to left) | in-world framed plaque |
+| BG_0_11_0 | none legible | not counted: household clutter, no readable text | kept: no readable text |
+| BG_0_19_0 | small writing on sack and tub, illegible | in-world labels | kept: illegible marks on sack and tub |
+| BG_0_20_0 | 3 large brush characters, possibly 不点画 (uncertain) | in-world hanging scroll | kept: calligraphy on a scroll |
+| BG_3_03_0 | horizontal brush characters, illegible at this size | in-world framed plaque over room | kept: calligraphy on a plaque |
+| BG_3_21_0 | same plaque, tilted, illegible | in-world plaque, ransacked room | kept: calligraphy on a plaque |
+| BG_3_12_0 | 無量寿 (reading uncertain, right to left) | in-world framed plaque | kept: calligraphy on a plaque |
 | BG_7_01_0 | コーリ, plus other small sign lettering | in-world shop signs |
 | BG_8_02_0 | 諏訪法律事務所 | in-world sign on building (Suwa law office) |
 | Event_0_00_0 | 八つ墓村 | title logo |
@@ -129,18 +129,18 @@ Sheets read: 00_Title_00, 01_Menu_00 to 04, 02_Game_00, Sok_00 to 02, Font_00, t
 | Event_6_00_0 | 第六章 春代の激情 | chapter card |
 | Event_7_00_0 | 第七章 木霊(こだま)の辻の恐怖 | chapter card with furigana |
 | Event_8_00_0 | 第八章 絶体絶命 | chapter card |
-| Event_1_11_0, Event_1_11_s | vertical handwriting, illegible at this size | letter (_s is a darkened thumbnail) |
-| Event_1_13_0 | small labels and notes, illegible | hand-drawn cave map/document |
-| Event_2_14_0 | same labels, illegible | same map, faded flashback |
-| Event_2_15_0 | small street signs, illegible | in-world signs behind couple |
-| Event_4_04_0, Event_4_04_s | paired list: 双児杉, 博労, 分限者, 坊主, 尼, each with two names, some struck in red (names need full-res check) | murder list document |
+| Event_1_11_0, Event_1_11_s | vertical handwriting, illegible at this size | letter (_s is a darkened thumbnail) | done: gfx/documents.tsv; the dark thumbnail _s is unreadable and stays |
+| Event_1_13_0 | small labels and notes, illegible | hand-drawn cave map/document | kept: illegible map notes |
+| Event_2_14_0 | same labels, illegible | same map, faded flashback | kept: illegible map notes |
+| Event_2_15_0 | small street signs, illegible | in-world signs behind couple | kept: illegible street signs |
+| Event_4_04_0, Event_4_04_s | paired list: 双児杉, 博労, 分限者, 坊主, 尼, each with two names, some struck in red (names need full-res check) | murder list document | done: gfx/documents.tsv; the dark thumbnail _s is unreadable and stays |
 | Event_4_27_0 | 双児杉, two tree names | list excerpt over two cedars |
 | Event_4_28_0 | 博労, 井川丑松, 片岡吉蔵 (approx.) | list excerpt with two portraits |
 | Event_4_29_0 | 分限者, two names including 野村荘吉 (approx.) | list excerpt with two portraits |
-| Event_4_30_0, Event_4_30_s | 坊主, two temple priests' names (approx.) | list excerpt with two portraits |
+| Event_4_30_0, Event_4_30_s | 坊主, two temple priests' names (approx.) | list excerpt with two portraits | done: gfx/documents.tsv; the dark thumbnail _s is unreadable and stays |
 | Event_4_31_0 | 尼, two nuns' names including 濃茶の尼 (approx.) | list excerpt with two portraits |
-| Event_8_08_0 | dense vertical handwriting, illegible | written pages/manuscript |
-| Event_8_13_0 | small writing on paper slip, illegible | tag on an object |
+| Event_8_08_0 | dense vertical handwriting, illegible | written pages/manuscript | kept: illegible handwriting |
+| Event_8_13_0 | small writing on paper slip, illegible | tag on an object | kept: illegible handwriting |
 | Event_8_14_0 | 双児, 小梅様, 小竹様 (approx.) | list strip between twins |
 | Event_8_15_0 | 医者, two doctors' names including 新居修平 (approx.) | list strip between two men |
 | Event_8_18_0 | 坊主, two names (approx.) | list strip between two priests |
@@ -170,19 +170,19 @@ Sheets read: 40_BG_00, 41_BG_00, 41_BG_01, 42_BG_00, 43_BG_00, 44_BG_00, 45_BG_0
 
 | file | Japanese text | what it is |
 |---|---|---|
-| Cut_1_30_01 | unreadable | printed slip or envelope |
-| Cut_1_30_02 | unreadable embroidered characters | amulet pouch |
-| Cut_1_30_03, _11 | small map labels, unreadable | cave maze map |
+| Cut_1_30_01 | unreadable | printed slip or envelope | kept: illegible |
+| Cut_1_30_02 | unreadable embroidered characters | amulet pouch | kept: embroidery on an amulet |
+| Cut_1_30_03, _11 | small map labels, unreadable | cave maze map | kept: illegible map notes |
 | Cut_1_30_05 | handwritten letter, mostly unreadable (「二十六年」「八つ墓村」(?)) | letter |
-| Cut_1_30_06 | faint vertical writing behind face, unreadable | possible background writing |
+| Cut_1_30_06 | faint vertical writing behind face, unreadable | possible background writing | kept: illegible |
 | Cut_1_30_10 | handwritten body paragraph, mostly unreadable | letter |
 | Cut_1_30_13 | 双児 / 小竹様(?) / 小梅様 | torn memo, one name struck in red |
-| Cut_1_30_14 | handwritten body, unreadable; 岡山 (?) | letters |
+| Cut_1_30_14 | handwritten body, unreadable; 岡山 (?) | letters | kept: handwriting as texture |
 | Cut_1_30_16 | 医者 / 久野恒実(?) / 新居修平 | torn memo |
 | Cut_1_30_17 | 杉 (小梅様の杉 / 小竹様の杉(?)), 博労 (井川丑松 / 片岡吉蔵), 分限者, 坊主, 尼 (濃茶の尼…); partly unreadable | paired-name victim list |
 | Cut_1_30_23 | 八つ墓村 未解決 | red-on-black label |
 | Clear_01 | 優 / 良 | grade stamps |
-| Clear_05 | unreadable fragment | stamp fragment |
+| Clear_05 | unreadable fragment | stamp fragment | kept: 8x8 fragment of a stamp |
 | Copy_04, _17, _20, _21, _23, _25, _38, _39, _40 | 天気予報 [朝][昼][晩] 晴/曇 | weather forecast boxes |
 | Copy_06 | ゲーム用品の会; 青木屋; small body | ad |
 | Copy_09 | ドリームカー; バラの花香油; small body | ad |
@@ -286,6 +286,13 @@ Sheets read: 40_BG_00, 41_BG_00, 41_BG_01, 42_BG_00, 43_BG_00, 44_BG_00, 45_BG_0
 | Sfx_233 | 戻る; 解答照合; 読込(?); 文字を消す; 縦書き; 横書き; 正解していないマスがあります パズルを続けますか？; はい; いいえ | puzzle UI and dialog |
 
 Sheets read: Cut_1_00, Fukidashi_00 (no text found), News_00–07, Sfx_00–01; (?) marks low-confidence readings, especially small ad and thumbnail text, so verify those against zoomed crops before translating.
+
+## Formats (verified: `tests/test_gfx.py`, redraws seen in the emulator)
+- **Tile maps (NSCR)** are stored in blocks of 32x32 tiles; at the right and bottom edges of a picture whose size is no multiple of 256 the blocks are cut short (`gfx_sheet.map_order`). Newspaper pages are 66x98 tiles, the relation chart 143x113.
+- **Relation chart** (`Sok_bg_01_00..48`): tiles (from byte 48 of the NCGR) and palette sit in `_00`; 49 maps lie over each other and entry 0 means "nothing here". `tools/chart.py` draws `gfx/chart/labels.tsv`.
+- **Palettes that are all black in the file** (settings screen, `01_Menu/OBJ_20_01`) are set by the game: `gfx.py` shows the colour numbers as greys, 0 = white, and the redraw keeps the numbers.
+- **3D models** (`Title/*.nsbmd`): `gfx.py` takes the file name with its extension; the image number is the texture's.
+- **Movies** (`Movie/*.mods`, MODSN3, Mobiclip video + SX codebook sound, 256x192, 29.97 fps; layout from mobipeg's `libavformat/mods.c`): header with frame count at 8, largest chunk at 0x20, sound codebook offset 0x24, key frame table 0x28 (frame, offset) and its length 0x2C. Each chunk is `u32 size << 14 | sound blocks`, then the video, then the sound; where the video ends is known only by decoding it (`ffprobe` of mobipeg reports it). `tools/movie.py` encodes new video with mobipeg v5.0 and keeps every sound byte. The key frames must stay where they are: the sound restarts there.
 
 ## Notes from the marker tour (phase 5)
 - Newspapers now have horizontal text (`docs/re/engine.md`). Redraw the page art to match: rule lines and vertical ornaments cross the text on 01 (y ~490), 02 (y ~236), 03 (y ~283), 12 (y ~284), 13 (y ~236), and the ornamental frame at x 320-390, y 668-768 on every page. `python -X utf8 tools/newspaper.py 13` draws the text plan over a page.

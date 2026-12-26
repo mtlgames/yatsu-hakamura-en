@@ -18,12 +18,16 @@ import crossword
 import formats
 import gfx
 import latin
+import movie
 import ndsrom
 import newspaper
 import pack
 
 ROOT = Path(__file__).resolve().parents[1]
 ROM = ROOT / "rom" / "Yatsu Hakamura.nds"
+# (script file, records, speaker number): the original gives these villagers of 1566 to a shop clerk of 1948;
+# the same scene on the other route (s02_02_00:71-73) has it right
+SPEAKERS = [("Scenario/s02/s02_02_11.mtb", (63, 64, 65), 0x16)]
 OUT = ROOT / "build" / "yatsu-hakamura_en.nds"
 SCRIPT = ROOT / "script"
 FOX = "The quick brown fox jumps over the lazy dog while Kindaichi scratches his head and waits. "
@@ -117,12 +121,17 @@ def english(mark=0):
     text = text_edits(files, fonts, mark)
     code = text.pop(formats.CODE_FILE, {})
     edits = {name: formats.insert(name, bytes(files[name]), new) for name, new in text.items()}
+    for name, records, speaker in SPEAKERS:
+        d = edits[name] = bytearray(edits.get(name, files[name]))
+        for k in records:
+            d[formats.u32(d, 20) + 16 * k] = speaker
     edits.update({name: font.save() for name, font in fonts.items()})
     edits.update(newspaper.edits(files))
     font, px, lines = boxes()["clue"]
     edits.update(crossword.edits(files, clue_wrap(font, px, lines, fonts)))
     edits.update(gfx.edits(files))
     edits.update(chart.edits(files))
+    edits.update(movie.edits(files))
     return build(edits, lambda arm9: engine.patch(arm9, code))
 
 

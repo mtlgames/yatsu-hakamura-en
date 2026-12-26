@@ -417,14 +417,14 @@
   {
    "id": "s02_05_00:82",
    "jp": "美也子さん、ちょっと伺いたいのですが\\n汽車で事件の話をしていただいた際",
-   "en": "Miyako-san, there's something I'd like to ask you. When you told us about the tragedy on the train...",
+   "en": "Miyako-san, there's something I'd like to ask you. On the train, when you told us about the tragedy...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:84",
    "jp": "異様な風体の要蔵さんがと\\nおっしゃってましたね。",
-   "en": "you mentioned Yozo-san in a weird outfit, didn't you?",
+   "en": "you mentioned how strangely Yozo-san was dressed, didn't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -606,7 +606,7 @@
   {
    "id": "s02_05_00:130",
    "jp": "特になにもありませんよ。\\n小さな狭い村ですもの。",
-   "en": "Nothing in particular, I'm afraid. It is such a small, narrow village.",
+   "en": "Nothing in particular, I'm afraid. It's such a little, out-of-the-way village.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -627,7 +627,7 @@
   {
    "id": "s02_05_00:133",
    "jp": "むつかしいことは言えませんけど。",
-   "en": "so I cannot speak of anything very difficult.",
+   "en": "so I am hardly one to judge.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -823,14 +823,14 @@
   {
    "id": "s02_05_00:162",
    "jp": "ところで春代さん、ここへ来る間に\\n美也子さんから聞いたのですが",
-   "en": "By the way, Haruyo-san, on our way here Miyako-san was telling us",
+   "en": "By the way, Haruyo-san, there's something Miyako-san told us on our way here...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_05_00:164",
    "jp": "例の事件の際、異様な風体の\\n要蔵さんが暴れ回ったと。",
-   "en": "that at the time of that tragedy, Yozo-san went on a rampage in a weird outfit.",
+   "en": "that Yozo-san was dressed most strangely when he went on his rampage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

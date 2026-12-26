@@ -704,7 +704,7 @@
   {
    "id": "s06_04_30:128",
    "jp": "[x9]奥さんの思い込み[/x]に影響されすぎて\\n冷静さを失っているだけかもしれない。",
-   "en": "But perhaps I've let [x9]his wife's delusion[/x] sway me too much, and I'm just not thinking calmly.",
+   "en": "But perhaps I've let [x9]his wife's conviction[/x] sway me too much to think clearly.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -781,7 +781,7 @@
   {
    "id": "s06_04_30:140",
    "jp": "ご主人の事は、やはり奥さんの思い込み\\nだとしか言い様がありませんよ。",
-   "en": "As for your husband, ma'am, I'm afraid I can only call it a delusion on your part.",
+   "en": "I'm afraid you've convinced yourself of that about your husband, ma'am.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -886,7 +886,7 @@
   {
    "id": "s06_04_30:185",
    "jp": "自分の夫が殺人犯だったという\\n事実から逃げようとしている。",
-   "en": "she's trying to run from the fact that the man she married is a murderer.",
+   "en": "she's trying to escape what she takes to be the awful truth, that her own husband is a murderer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

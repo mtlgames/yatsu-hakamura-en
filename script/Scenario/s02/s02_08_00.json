@@ -494,7 +494,7 @@
   {
    "id": "s02_08_00:96",
    "jp": "例の事件の際、異様な風体の\\n要蔵さんが暴れ回ったと。",
-   "en": "that at the time of that tragedy, Yozo-san went on a rampage in a weird outfit.",
+   "en": "that Yozo-san was dressed most strangely when he went on his rampage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -536,7 +536,7 @@
   {
    "id": "s02_08_00:105",
    "jp": "わしは知りませんが、なにせ山深い\\n田舎の事ですからなぁ",
-   "en": "Can't say I do, but then this is the country, way up in the mountains, eh?",
+   "en": "Can't say I know the particulars, but then this is the country, way up in the mountains, eh?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -1019,7 +1019,7 @@
   {
    "id": "s02_08_00:190",
    "jp": "しかし、件の毒は舌を刺す様な代物で\\n老人殺害の際もカプセルに入れてあった",
-   "en": "But that poison stings the tongue. When the old man was murdered, too, it was in a capsule.",
+   "en": "But that poison stings the tongue. In old Ikawa-san's case, it was hidden in a capsule.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1145,14 +1145,14 @@
   {
    "id": "s02_08_00:224",
    "jp": "久野先生が処方された薬包紙は\\nすべて警察に押収されたのですが、",
-   "en": "The police seized every one of the paper packets of medicine Dr. Kuno had prescribed,",
+   "en": "The police seized all the remaining packets of medicine Dr. Kuno had prescribed,",
    "speaker": "新居修平",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:225",
    "jp": "久弥さんの遺体から検出された毒と\\n同じものは見つからなかったそうです。",
-   "en": "but I'm told that none held the same poison that was found in Hisaya-san's body.",
+   "en": "but I'm told that none contained the poison found in Hisaya-san's body.",
    "speaker": "新居修平",
    "box": "dialog"
   },
@@ -1866,7 +1866,7 @@
   {
    "id": "s02_08_00:400",
    "jp": "辰弥さん。薬を手渡した人物は\\n誰でしたか？",
-   "en": "Tatsuya-san, who was it that handed him the medicine?",
+   "en": "Tatsuya-san, who handed you the medicine?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -1915,7 +1915,7 @@
   {
    "id": "s02_08_00:407",
    "jp": "兄の咳がひどかったので、\\n手近なものを急いで飲ませてました。",
-   "en": "My brother was coughing terribly, so she hurried to give him whichever one was nearest.",
+   "en": "My brother was coughing so badly that she hurriedly took out the first packet within reach.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -1936,7 +1936,7 @@
   {
    "id": "s02_08_00:410",
    "jp": "辰弥くん、きみの存在だけなんだ。",
-   "en": "you, Tatsuya-kun. The fact that you were there, and nothing else.",
+   "en": "you, Tatsuya-kun. You alone.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -1964,14 +1964,14 @@
   {
    "id": "s02_08_00:415",
    "jp": "なぜなら、丑松さんも久弥さんも\\n複数ある薬に毒物を混入されている。",
-   "en": "You see, both Ushimatsu-san and Hisaya-san had many doses, with the poison mixed in among them.",
+   "en": "You see, Ushimatsu-san and Hisaya-san each had many doses, and only one of them was poisoned.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_08_00:416",
    "jp": "おそらく犯人さえも、いつ殺せるか\\nわからなかったはずです。",
-   "en": "Most likely even the killer couldn't have known when they would die.",
+   "en": "Even the killer could hardly have known when either man would die.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -2286,7 +2286,7 @@
   {
    "id": "s02_08_00:508",
    "jp": "はい……",
-   "en": "Yes, it was...",
+   "en": "Yes...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -2461,7 +2461,7 @@
   {
    "id": "s02_08_00:684",
    "jp": "毒については直接調べた新居先生に\\n聞くといいでしょう。",
-   "en": "As for the poison, you'd better ask Dr. Arai. He's the one who examined it himself.",
+   "en": "As for the poison, you'd better ask Dr. Arai. He was there when it was examined.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -2496,7 +2496,7 @@
   {
    "id": "s02_08_00:693",
    "jp": "不名誉な事実です。",
-   "en": "which is a rather disgraceful fact.",
+   "en": "A rather unfortunate distinction for the two of us.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

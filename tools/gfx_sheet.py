@@ -107,18 +107,19 @@ def cells(d, tiles, bpp, linear, shift, pal):
         yield out
 
 
+def map_order(w, h):
+    """Pixel position of each map entry: blocks of 32x32 tiles, the ones at the right and bottom edges cut short."""
+    return [(x, y) for by in range(0, h, 256) for bx in range(0, w, 256)
+            for y in range(by, min(by + 256, h), 8) for x in range(bx, min(bx + 256, w), 8)]
+
+
 def screen(d, tiles, bpp, linear, pal):
     o = d.find(b"NRCS")
     w, h, _, size = struct.unpack_from("<HHII", d, o + 8)
     entries = struct.unpack_from("<%dH" % (size // 2), d, o + 20)
     out = Image.new("RGBA", (w, h))
     tb = 8 * bpp
-    for i, e in enumerate(entries):
-        # DS text backgrounds store the map as 32x32-tile screen blocks
-        blk, r = divmod(i, 1024)
-        per_row = max(1, w // 256)
-        x = (blk % per_row) * 256 + (r % 32) * 8 if w > 256 else (i % (w // 8)) * 8
-        y = (blk // per_row) * 256 + (r // 32) * 8 if w > 256 else (i // (w // 8)) * 8
+    for (x, y), e in zip(map_order(w, h), entries):
         im = colour(block(tiles, bpp, linear, (e & 1023) * tb, 8, 8), pal, e >> 12, bpp)
         if e & 0x400:
             im = im.transpose(Image.Transpose.FLIP_LEFT_RIGHT)

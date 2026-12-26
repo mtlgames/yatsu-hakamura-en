@@ -74,7 +74,7 @@
   {
    "id": "s03_07_00:15",
    "jp": "はい……",
-   "en": "Yes, it was...",
+   "en": "Yes...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -382,7 +382,7 @@
   {
    "id": "s03_07_00:71",
    "jp": "山伝いに行ったら、たいへんじゃ。\\n抜け道を使えればええんじゃが。",
-   "en": "It's a hard road over the mountain. If only one could use the hidden way, now...",
+   "en": "It's a hard road over the mountain. If only we could take a shortcut, eh?",
    "speaker": "田治見小竹・小梅",
    "box": "dialog"
   },
@@ -459,7 +459,7 @@
   {
    "id": "s03_07_00:91",
    "jp": "洪禅さんが和尚をしている\\n蓮光寺のことを教えてください。",
-   "en": "Please tell me about Renko-ji, where Kozen-san is abbot.",
+   "en": "Please tell me about Renko-ji, where Kozen-san was abbot.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -480,7 +480,7 @@
   {
    "id": "s03_07_00:94",
    "jp": "和尚なんぞ、代わりはいくらでも\\nおるからなぁ。",
-   "en": "As for abbots, there's always plenty more to take his place, eh?",
+   "en": "As for priests, there's always plenty more to take his place, eh?",
    "speaker": "田治見小竹・小梅",
    "box": "dialog"
   },

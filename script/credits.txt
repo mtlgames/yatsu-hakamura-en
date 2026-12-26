@@ -1,0 +1,120 @@
+# Staff roll of Movie/ending.mods (tools/movie.py). "> " = job or company line, blank line = gap; the last block stays
+# on screen at the end. Name readings are the usual ones; no official romanization was found (docs/decisions.md D3).
+> Executive Producer
+Dai Takemura
+
+> Scenario
+Isamu Okano
+> Sol Entertainment
+Retsu Iwakata
+
+> Character Design
+Yasuhiko Watanabe
+Yuka Kishi
+
+> Planning
+Yuki Tanaka
+Nozomi Umezawa
+
+> Graphics
+Kenji Ide
+Yuka Kishi
+Miho Ono
+Ryo Fujimaki
+
+> Programming
+Masaaki Sakamoto
+Xi Junjie
+
+> Movies
+Hirokazu Akino
+Daisuke Satake
+
+> Music
+Tsuyoshi Kaneko
+Isao Higuchi
+
+> Sound
+Hideyuki Eto
+
+> Opening Theme
+"Clock of Return"
+> Composed and Arranged by
+Yoshikazu Takayama
+
+> Ending Theme
+"Queen of the Night"
+> Lyrics by
+Mami Kingetsu
+> Composed by
+Junko Hirotani
+> Arranged by
+Motoyoshi Iwasaki
+> Performed by
+Mami Kingetsu
+
+> Title Lettering and Image Visuals
+Hidekichi Shigemoto
+
+> Design Layout
+Hiroyuki Kani
+Tsuyoshi Arai
+
+> QA Staff
+Hiroshi Hagiwara
+Seiji Maruyama
+Tomohiro Ito
+Yoshinaga Iizuka
+Hiroyasu Itakura
+Takuro Seguchi
+Kiyotaka Sato
+Kazumi Kawada
+Kei Sato
+Tatsuo Inoue
+Sho Okazaki
+Yuji Takei
+Naoki Okajima
+
+> Support Staff
+Toshiya Kimura
+Yuri Suzuki
+
+> Manual Production
+> U-Craft Co., Ltd.
+Kaya Yamazaki
+Toru Nakagawa
+
+> Publicity
+Yasuyuki Ogura
+Hiroyuki Yauchi
+Ryo Kogawa
+
+> Sales
+Yoshinori Komatsu
+Jun Kawachi
+Shohei Matsumoto
+
+> Management Staff
+Eiichi Nakajima
+
+> Production Cooperation
+Ryoichi Yokomizo
+> Kadokawa Shoten
+Hajime Takanezawa
+> Kadokawa Production
+Nobuyuki Jitsukawa
+> Most Company
+Takashi Tateishi
+
+> Produced by
+Naotoshi Zin
+Toshifumi Nabeshima
+
+> Production and Copyright
+FromSoftware, Inc.
+
+> Director
+Nozomu Iwai
+
+> Original Story
+Seishi Yokomizo

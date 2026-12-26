@@ -12,11 +12,11 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 - Warp:     `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/yatsu-hakamura_en.nds --warp tools/debug/warp.lua --out work/states --jobs 4`; one scene / any string: `docs/re/debug.md` (never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (added in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
-- New clone: `git config core.hooksPath tools/hooks`; `python -X utf8 tools/skill.py fetch_emu.py desmume --dest tools`; `pip install ndspy pytest pillow keystone-engine unicorn`
+- New clone: `git config core.hooksPath tools/hooks`; `python -X utf8 tools/skill.py fetch_emu.py desmume --dest tools`; `pip install ndspy pytest pillow numpy keystone-engine unicorn`; mobipeg v5.0 (movies) unpacked into `tools/mobipeg/`, URL in `tools/movie.py`
 
 ## Paths
 - Original ROM: `rom/Yatsu Hakamura.nds` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: DeSmuME QA fork `qa-6` in `tools/desmume/` (gitignored; URL in its `SOURCE.txt`). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/` (crosswords `script/crosswords.txt`, staff roll `script/credits.txt`). Text in pictures: `gfx/*.tsv`, drawn by `tools/gfx.py GROUP` (sheets in `work/gfx/`), survey check `tools/survey.py`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

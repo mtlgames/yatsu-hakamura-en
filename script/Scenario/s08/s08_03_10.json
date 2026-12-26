@@ -151,7 +151,7 @@
   {
    "id": "s08_03_10:35",
    "jp": "それより、金田一さん、\\nあれを見てください。",
-   "en": "Never mind that, Kindaichi-san. Please look at that.",
+   "en": "But Kindaichi-san, please look over there.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -326,7 +326,7 @@
   {
    "id": "s08_03_10:77",
    "jp": "ここに迷い込んだときに\\n偶然見つけたのです。",
-   "en": "We came across it by chance when we lost our way and ended up here.",
+   "en": "I happened upon it when I lost my way and ended up here.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -403,7 +403,7 @@
   {
    "id": "s08_03_10:109",
    "jp": "周と二人で、追いかけて……\\n殺そうとして……",
-   "en": "He and Shu came after us... They tried to kill us, and...",
+   "en": "He and Shu came after me... They meant to kill me, and...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -417,7 +417,7 @@
   {
    "id": "s08_03_10:111",
    "jp": "そうだったのですか。",
-   "en": "Oh, so that's what it was.",
+   "en": "I see... So that's what happened.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

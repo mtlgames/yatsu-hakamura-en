@@ -1,0 +1,6 @@
+file	image	clear	text	box	font	size	ink	opts
+Event_l/Event_l_021	0	135,111,47,24=#b8b8b8	Osaka	134,111,49,24	sans	14	#202020	aa
+Event_l/Event_l_021	0	206,176,7,122=#a0a0a0	Osaka Hankyu Line	204,176,12,122	sans	9	#181818	aa rotate
+Event_l/Event_l_021	0	244,177,9,124=#a8a8a8	Osaka Hankyu Line	242,177,13,122	sans	10	#181818	aa rotate
+Event_l/Event_l_021	0	25,268,16,7=#383838;43,266,18,7=#383838;61,264,18,7=#383838;79,262,19,7=#383838;98,260,18,7=#383838;116,258,14,7=#383838;129,256,14,7=#383838	Hankyu	28,262,48,14	sans	10	#d8d8d8	aa
+Event_l/Event_l_021	0		Line	84,257,40,14	sans	10	#d8d8d8	aa

@@ -46,7 +46,7 @@
   {
    "id": "s08_06_10:9",
    "jp": "それで……犯人の方は\\n見つかりましたか？",
-   "en": "And... the killer? Have you found him?",
+   "en": "And... have you found the killer?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
@@ -305,7 +305,7 @@
   {
    "id": "s08_06_10:47",
    "jp": "それは……",
-   "en": "Because...",
+   "en": "I was...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
@@ -333,7 +333,7 @@
   {
    "id": "s08_06_10:52",
    "jp": "私じゃない……私じゃ……",
-   "en": "Not me... It was not...",
+   "en": "It wasn't me... It wasn't me...",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
@@ -354,7 +354,7 @@
   {
    "id": "s08_06_10:58",
    "jp": "その後、犯人は動機を悟られないのを\\nいいことに、小梅様、久野先生を殺し、",
-   "en": "After that, with the motive still safely hidden, the killer murdered Koume-sama and Dr. Kuno,",
+   "en": "After that, with the motive still safely hidden, the killer murdered Dr. Kuno and Koume-sama,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -438,7 +438,7 @@
   {
    "id": "s08_06_10:73",
    "jp": "犯人は左の小指を怪我している\\nという証言もあるのですが……",
-   "en": "There is testimony that the killer has a hurt left pinky, but...",
+   "en": "There is testimony that the killer has a hurt left little finger, but...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

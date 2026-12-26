@@ -21,3 +21,11 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D13 | 2026-12-26 | Newspapers | vertical columns, horizontal | Horizontal text boxes (`tools/newspaper.tsv`); page art is redrawn to match in phase 6 (agent's default) |
 | D14 | 2026-12-26 | Numbers | kanji numerals, digits | Digits: "Chapter 5", "6/25" (agent's default) |
 | D15 | 2026-12-26 | Crosswords | leave Japanese, English crosswords | New English crosswords, answers written in capital letters: the game's handwriting reader already knows them (agent's default) |
+| D16 | 2026-12-26 | Review agent | same model, codex | codex (the harness's setting) for batch reviews and both story passes |
+| D17 | 2026-12-26 | Family names of houses | "Tajimi house", "House of the East/West" | 東屋/西屋 = House of the East / House of the West; 田治見家 = Tajimi family (agent's default) |
+| D18 | 2026-12-26 | "Oniisama" | translate, keep | Kept for Noriko to Tatsuya (it is a plot point who calls whom what); other kin terms are English (agent's default) |
+| D19 | 2026-12-26 | Place read two ways | one name, both | 姥ヶ市 = Ubagaichi in writing and on the murder list, バンカチ = Bankachi in speech, as in the Japanese (agent's default) |
+| D20 | 2026-12-26 | Chapter names in narrow lists | widen, shorten | Full titles on the chapter cards; the help list and case record use short forms where 96 px is the limit ("Echo Crossroads"), non-blocking: tell us if you want the list redrawn wider |
+| D21 | 2026-12-26 | Movies | leave Japanese, subtitles, re-encode | Both movies re-encoded with mobipeg (`tools/movie.py`): author's credit in the intro, an English staff roll over the same backdrops. No official romanization of the staff was found: names use the usual readings (`script/credits.txt`), please correct any you know |
+| D22 | 2026-12-26 | Text in pictures | all, only what informs | Everything readable is English; calligraphy on scrolls and plaques and illegible handwriting stay (`kept:` rows in `docs/re/graphics.md`). Vertical signs and column titles read top to bottom |
+| D23 | 2026-12-26 | 1566 flashback names three villagers "shop clerk" in one route (error in the original) | fix the data, leave | Fixed to "Villager" (`SPEAKERS` in `tools/build.py`); the other route has it right (agent's default) |

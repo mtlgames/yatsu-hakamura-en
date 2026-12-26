@@ -508,7 +508,7 @@
   {
    "id": "s06_02_00:132",
    "jp": "急いで、次の目印の\\n[x9]木霊の辻を探す[/x]べきか、",
-   "en": "Should we hurry on and find the [x9]Crossroads of Echoes[/x] in the verse, our next landmark?",
+   "en": "Should we hurry on and [x9]find the Crossroads of Echoes[/x] in the verse, our next landmark?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -550,7 +550,7 @@
   {
    "id": "s06_02_00:138",
    "jp": "この地図によると\\n猿の腰掛が一里塚なんです。",
-   "en": "According to this map, the Monkey's Seat is only the first milestone.",
+   "en": "According to this map, the Monkey's Seat is our first milestone.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

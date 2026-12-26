@@ -4,7 +4,7 @@
   {
    "id": "Outline:100",
    "jp": "「八つ墓村」\\n鳥取県と岡山県の県境にある\\n山中の一寒村。",
-   "en": "The village of Eight Graves: a poor mountain hamlet on the border of Tottori and Okayama prefectures.",
+   "en": "The village of Eight Graves: a remote mountain hamlet on the border of Tottori and Okayama prefectures.",
    "speaker": "",
    "box": "outline"
   },
@@ -431,7 +431,7 @@
   {
    "id": "Outline:243",
    "jp": "要蔵が起こした惨劇を\\n八つ墓明神の祟りと信じる村人たち。\\nそして、辰弥が村にかえれば、\\n再び惨劇が起きると書かれた警告状。",
-   "en": "To the villagers, Yozo's massacre was a curse of the gods of the Eight Graves. The warning letter said there would be another if Tatsuya came home.",
+   "en": "To the villagers, Yozo's massacre was a curse of the gods of the Eight Graves. The warning letter foretold another massacre if Tatsuya came home.",
    "speaker": "",
    "box": "outline"
   },
@@ -1173,7 +1173,7 @@
   {
    "id": "Outline:520",
    "jp": "殺害現場には双生児杉、博労、分限者、\\n僧、尼と書かれたメモが残されており、\\n殺害された四人の名前には\\n赤いインキで印がつけられていた。",
-   "en": "At the scene lay a note: Twin Cedars, cattle traders, rich men, abbots, nuns. The names of the four dead were marked in red ink.",
+   "en": "At the scene lay a note: Twin Cedars, cattle traders, rich men, priests, nuns. The names of the four dead were marked in red ink.",
    "speaker": "",
    "box": "outline"
   },
@@ -1334,7 +1334,7 @@
   {
    "id": "Outline:563",
    "jp": "しかし、濃茶の尼が住む\\n庵室を訪れた金田一が見たものは、\\n何者かに絞殺された\\n濃茶の尼の無残な姿であった。",
-   "en": "But what Kindaichi saw when he came to the Koicha nun's hermitage was her pitiful body, strangled by someone unknown.",
+   "en": "But a dreadful sight awaited Kindaichi at the Koicha nun's hermitage: her body, strangled by someone unknown.",
    "speaker": "",
    "box": "outline"
   },
@@ -1775,14 +1775,14 @@
   {
    "id": "Outline:741",
    "jp": "急ぎ田治見家へと駆けつけるが\\nすでに荒らされ回った後であった。\\n金田一はお島から事情を聞き、\\n辰弥の居る離れへと向かう。",
-   "en": "Kindaichi rushed to the Tajimi house, but it had already been ransacked. Oshima told him what had happened, and he went to the annex, to Tatsuya.",
+   "en": "Kindaichi rushed to the Tajimi house, but it had already been ransacked. Oshima told him what had happened, and he made for the annex to look for Tatsuya.",
    "speaker": "",
    "box": "outline"
   },
   {
    "id": "Outline:742",
    "jp": "しかし、天狗の鼻には吉蔵らが\\n辰弥を待ち伏せし、道を塞いでいた。\\n金田一は説得を試みるが、吉蔵は\\n辰弥を犯人と決めつけ聞く耳を持たない。",
-   "en": "But Kichizo and his men lay in wait for Tatsuya, blocking the way at the Tengu's Nose. Kichizo, sure of his guilt, would not listen to Kindaichi.",
+   "en": "But Kichizo and his men lay in wait for Tatsuya at the Tengu's Nose. Convinced Tatsuya was guilty, Kichizo would not listen to Kindaichi.",
    "speaker": "",
    "box": "outline"
   },
@@ -1901,7 +1901,7 @@
   {
    "id": "Outline:769",
    "jp": "春代まで犠牲となったことに\\n責任を感じる金田一。\\nそして、辰弥の安否もわからぬまま、\\n一夜が明けるのであった。",
-   "en": "Kindaichi blamed himself that even Haruyo had become a victim. And the night passed without his knowing if Tatsuya was safe.",
+   "en": "Even Haruyo had become a victim, and Kindaichi held himself responsible. And the night passed without his knowing if Tatsuya was safe.",
    "speaker": "",
    "box": "outline"
   },
@@ -2146,7 +2146,7 @@
   {
    "id": "Outline:866",
    "jp": "明かりをつけて確認すると落盤により、\\n鍾乳洞に閉じ込められたことが分かる。\\n金田一は絶望する辰弥を励ましながら、\\n磯川の救援を待つのであった。",
-   "en": "A light showed that a cave-in had shut them in the limestone cave. Kindaichi cheered the despairing Tatsuya and waited for Isokawa to rescue them.",
+   "en": "A light showed that a cave-in had shut them in the limestone cave. Kindaichi tried to hearten the despairing Tatsuya as they waited for Isokawa's rescue.",
    "speaker": "",
    "box": "outline"
   },
@@ -2223,7 +2223,7 @@
   {
    "id": "Outline:961",
    "jp": "そして、今回の金田一の来訪こそ、\\n弟が美也子に毒殺されたのではとの\\n疑念から荘吉が捜査を依頼したことに\\n端を発したことが明かされるのだった。",
-   "en": "And it came out why Kindaichi had come at all: Sokichi, suspecting that Miyako had poisoned his younger brother, had hired him to investigate.",
+   "en": "And it came out what had brought Kindaichi there at all: Sokichi, suspecting that Miyako had poisoned his younger brother, had asked him to investigate.",
    "speaker": "",
    "box": "outline"
   }

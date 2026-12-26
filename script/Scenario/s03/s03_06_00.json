@@ -494,14 +494,14 @@
   {
    "id": "s03_06_00:97",
    "jp": "この事件で辰弥さんが疑われるのは\\n他に怪しい人物がいないからです。",
-   "en": "You're suspected in this case, Tatsuya-san, only because no one else looks suspicious.",
+   "en": "People suspect you, Tatsuya-san, because they have no better lead to go on.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:98",
    "jp": "別にあなただけが\\n疑われているわけじゃない。",
-   "en": "It isn't as if you're the only one under suspicion.",
+   "en": "That doesn't mean you're the only one under suspicion.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -543,7 +543,7 @@
   {
    "id": "s03_06_00:104",
    "jp": "はい……",
-   "en": "Yes, it was...",
+   "en": "I won't, Sister...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -1026,14 +1026,14 @@
   {
    "id": "s03_06_00:217",
    "jp": "ほんとうにもう、どうして\\n辰弥さんとうちの周りばっかり……",
-   "en": "Oh, really, why must it always be around Tatsuya-san and our house...",
+   "en": "Oh, why must it always be people close to Tatsuya-san and our family...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
   {
    "id": "s03_06_00:218",
    "jp": "姉さん、この家の周りじゃなく、\\n私が初めて会った人ばかりだよ。",
-   "en": "Sister, it isn't around this house. It's always people I've just met for the first time.",
+   "en": "It isn't the family, Sister. It's always people I've only just met.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -1145,7 +1145,7 @@
   {
    "id": "s03_06_00:238",
    "jp": "洪禅さんが和尚をしている\\n蓮光寺とはどういったご関係で？",
-   "en": "What are your ties with Renko-ji, where Kozen-san is the abbot?",
+   "en": "What are your ties with Renko-ji, where Kozen-san was the abbot?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

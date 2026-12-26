@@ -515,7 +515,7 @@
   {
    "id": "s08_04_80:101",
    "jp": "たしかにそう言いました。\\n犯人は[x9]左の小指を噛まれ[/x]ています。",
-   "en": "Yes, that's what I said. The killer has a [x9]bitten left pinky[/x].",
+   "en": "Yes, that's what she said. She [x9]bit the killer's left little finger[/x].",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -669,7 +669,7 @@
   {
    "id": "s08_04_80:127",
    "jp": "……そうだ！",
-   "en": "...That's right!",
+   "en": "...Oh! That reminds me!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -746,7 +746,7 @@
   {
    "id": "s08_04_80:138",
    "jp": "[x9]左の小指を噛まれ[/x]た犯人を！",
-   "en": "The killer with the [x9]bitten left pinky[/x]!",
+   "en": "The one whose [x9]left little finger she bit[/x]!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -837,7 +837,7 @@
   {
    "id": "s08_04_80:152",
    "jp": "[x9]左の小指を噛まれ[/x]ている人を\\n探してください。",
-   "en": "Please look for someone with a [x9]bitten left pinky[/x].",
+   "en": "Please look for someone with a [x9]bitten left little finger[/x].",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },

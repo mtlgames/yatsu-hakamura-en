@@ -151,7 +151,7 @@
   {
    "id": "s01_01_02:25",
    "jp": "ぼ、ぼくは、その……\\nて、寺田辰弥さんをですね。",
-   "en": "I-I'm, um... T-Tatsuya Terada-san, you see...",
+   "en": "I-It's about, um... T-Tatsuya Terada-san, you see...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -186,7 +186,7 @@
   {
    "id": "s01_01_02:30",
    "jp": "ぼくは寺田辰弥さんを探しに……",
-   "en": "I'm searching for Tatsuya Terada-san...",
+   "en": "I've come about the search for Tatsuya Terada-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -389,7 +389,7 @@
   {
    "id": "s01_01_02:72",
    "jp": "ご、誤解です。そうじゃなくて……\\nぼくは寺田辰弥さんを探しに……",
-   "en": "Y-You've got it wrong. That's not it... I'm searching for Tatsuya Terada-san...",
+   "en": "Y-You've got it wrong. That's not it... I've come about the search for Tatsuya Terada-san...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

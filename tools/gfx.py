@@ -5,7 +5,7 @@
     python -X utf8 tools/gfx.py --dump FILE ..    the original pictures of these files to work/gfx/jp/ (FILE: "Sfx/Sfx_100")
 
 A row is one step on one picture; rows of the same picture apply in order. Tab-separated columns:
-  file    path in GameData.narc without .blz
+  file    path in GameData.narc without .blz, or a 3D model with its .nsbmd (image = texture number)
   image   cell number in the file, 0 for a background; "0,4-6" repeats the step; "0:1" is only
           object 1 (0 = topmost) of cell 0, for lettering that lies over art other pictures use too
   clear   rectangles to clean, "x,y,w,h=FILL;..": FILL is #rrggbb, none (transparent), h or v (blend between the pixels
@@ -25,7 +25,10 @@ A row is one step on one picture; rows of the same picture apply in order. Tab-s
 Pictures that share tiles change together; two steps that want different pixels in one tile are an error.
 """
 import argparse
+import concurrent.futures
+import hashlib
 import itertools
+import pickle
 import random
 import re
 import struct
@@ -54,6 +57,10 @@ def rgb(s):
     if not re.fullmatch(r"#[0-9a-fA-F]{6}", s):
         raise ValueError(f"not a colour: {s!r}")
     return tuple(int(s[i:i + 2], 16) for i in (1, 3, 5))
+
+
+# {picture: {palette bank: bank to draw with}}: the game loads other colours into the first than the file holds
+RECOLOURED = {"Sok/Sok_bg_00_01": {2: 0}}
 
 
 class Picture:
@@ -122,16 +129,9 @@ class Picture:
         d = self.files[self.map_file]
         o = d.find(b"NRCS")
         w, h, _, size = struct.unpack_from("<HHII", d, o + 8)
-        self.map_at, objs = o + 20, []
-        for i, e in enumerate(struct.unpack_from("<%dH" % (size // 2), d, o + 20)):
-            block, r = divmod(i, 1024)
-            if w > 256:
-                x, y = block % (w // 256) * 256 + r % 32 * 8, block // (w // 256) * 256 + r // 32 * 8
-            else:
-                x, y = i % (w // 8) * 8, i // (w // 8) * 8
-            if x < w and y < h:
-                objs.append((x, y, 8, 8, (e & 1023) * 8 * self.bpp, e >> 12, bool(e & 0x400), bool(e & 0x800)))
-        return w, h, objs
+        self.map_at = o + 20
+        return w, h, [(x, y, 8, 8, (e & 1023) * 8 * self.bpp, e >> 12, bool(e & 0x400), bool(e & 0x800))
+                      for (x, y), e in zip(gfx_sheet.map_order(w, h), struct.unpack_from("<%dH" % (size // 2), d, o + 20))]
 
     def at(self, obj, x, y):
         """(byte offset, nibble) of the pixel x, y of an object."""
@@ -147,7 +147,10 @@ class Picture:
 
     def bank(self, obj):
         base = obj[5] * 16 if self.bpp == 4 else 0
-        return (self.colours[base:base + (1 << self.bpp)] or self.colours[:1 << self.bpp])
+        colours = self.colours[base:base + (1 << self.bpp)] or self.colours[:1 << self.bpp]
+        if len(set(colours[1:])) == 1:  # the game sets the colours itself: show the numbers as greys, 0 = white
+            return [(255 - 255 * i // (len(colours) - 1),) * 3 for i in range(len(colours))]
+        return colours
 
     def render(self, place):
         w, h, objs = place
@@ -213,7 +216,9 @@ class Picture:
             if all(old[x0 + x, y0 + y] == now[x0 + x, y0 + y] for x, y in spots):
                 entries.append(None)
                 continue
-            values = [self.get(obj, x, y) if old[x0 + x, y0 + y] == now[x0 + x, y0 + y]
+            obj = (*obj[:5], RECOLOURED.get(self.name, {}).get(obj[5], obj[5]), *obj[6:])
+            moved = obj[5] != self.places[0][2][k][5]
+            values = [self.get(obj, x, y) if old[x0 + x, y0 + y] == now[x0 + x, y0 + y] and not moved
                       else self.nearest(obj, now[x0 + x, y0 + y], near) for x, y in spots]
             if self.bpp == 4:
                 values = [a | b << 4 for a, b in zip(values[::2], values[1::2])]
@@ -232,19 +237,15 @@ class Picture:
                 self.tiles[fresh[tile] * size:(fresh[tile] + 1) * size] = tile
             if fresh[tile] > 1023:
                 raise ValueError(f"{self.name}: more than 1024 different tiles")
-            struct.pack_into("<H", d, self.map_at + 2 * index[obj[0], obj[1]], fresh[tile] | obj[5] << 12)
+            bank = RECOLOURED.get(self.name, {}).get(obj[5], obj[5])
+            struct.pack_into("<H", d, self.map_at + 2 * index[obj[0], obj[1]], fresh[tile] | bank << 12)
         self.changed |= {self.tile_file, self.map_file}
 
     def map_positions(self):
         """{map entry number: (x, y)}, the order `screen` reads."""
         w, h = self.places[0][:2]
         size = struct.unpack_from("<I", self.files[self.map_file], self.map_at - 4)[0] // 2
-        out = {}
-        for i in range(size):
-            block, r = divmod(i, 1024)
-            out[i] = ((block % (w // 256) * 256 + r % 32 * 8, block // (w // 256) * 256 + r // 32 * 8) if w > 256
-                      else (i % (w // 8) * 8, i // (w // 8) * 8))
-        return out
+        return dict(enumerate(gfx_sheet.map_order(w, h)[:size]))
 
     def edits(self):
         """{path in GameData.narc: bytes} of the changed files."""
@@ -265,6 +266,45 @@ class Picture:
                 struct.pack_into("<I", d, 8, struct.unpack_from("<I", d, 8)[0] + grown)
             d[o + 8 + off:o + 8 + off + size] = self.tiles
         return {f"{self.name}.blz/{n}": bytes(self.files[n]) for n in self.changed}
+
+
+class Texture(Picture):
+    """A 3D model file (.nsbmd): image i is its texture i. 16- and 256-colour textures only."""
+
+    def __init__(self, name, data):
+        self.name = self.tile_file = name
+        self.map_file, self.linear, self.tiles = None, True, bytearray(data)
+        self.written, self.changed, self.original, self.places, self.banks = {}, set(), {}, [], []
+        t = data.find(b"TEX0")
+        tex, pal = (t + struct.unpack_from("<I", data, t + o)[0] for o in (0x14, 0x38))
+        pals = [struct.unpack_from("<H", e)[0] << 3 for e, _ in gfx_sheet.names(data, t + struct.unpack_from("<H", data, t + 0x34)[0])]
+        for i, (entry, _) in enumerate(gfx_sheet.names(data, t + struct.unpack_from("<H", data, t + 0x0E)[0])):
+            p = struct.unpack_from("<I", entry)[0]
+            w, h, kind = 8 << (p >> 20 & 7), 8 << (p >> 23 & 7), p >> 26 & 7
+            if kind not in (3, 4):
+                raise ValueError(f"{name}: texture {i} is of kind {kind}")
+            at = pal + pals[min(i, len(pals) - 1)]
+            many = min({3: 16, 4: 256}[kind], (len(data) - at) // 2)
+            self.banks.append([tuple((c >> s & 31) * 255 // 31 for s in (0, 5, 10)) for c in struct.unpack_from(f"<{many}H", data, at)])
+            self.places.append((w, h, [(0, 0, w, h, tex + ((p & 0xFFFF) << 3), i, False, False)]))
+            self.small = getattr(self, "small", set()) | ({i} if kind == 3 else set())
+
+    def bank(self, obj):
+        return self.banks[obj[5]]
+
+    def at(self, obj, x, y):
+        n = y * obj[2] + x
+        return (obj[4] + n // 2, n & 1) if obj[5] in self.small else (obj[4] + n, None)
+
+    def touched(self):
+        return sorted({i for _, i in self.written.values()})
+
+    def edits(self):
+        return {self.name: bytes(self.tiles)} if self.changed else {}
+
+
+def picture_of(files, name):
+    return Texture(name, bytes(files[name])) if name.endswith(".nsbmd") else Picture(name, files[f"{name}.blz"])
 
 
 def inked(im, rect, only):
@@ -308,8 +348,10 @@ def clean(im, spec, files):
     if only:
         mask = inked(im, (x, y, w, h), only)
         done = im.copy()
-        if fill == "near":
+        if fill in ("near", "soft"):
             nearest_clean(done, (x, y, w, h), mask)
+            for _ in range(400 if fill == "soft" else 0):  # the surroundings flow into the hole, no hard edges
+                done.paste(done.filter(ImageFilter.BoxBlur(1)), (0, 0), mask)
         else:
             clean(done, f"{rect}={fill}", files)
         im.paste(done, (0, 0), mask)
@@ -445,7 +487,7 @@ def draw(files, group):
         try:
             name = r["file"]
             if name not in pictures:
-                pictures[name] = Picture(name, files[f"{name}.blz"])
+                pictures[name] = picture_of(files, name)
             for i in numbers(r["image"]):
                 if (name, i) not in images:
                     images[name, i] = pictures[name].image(i).copy()
@@ -464,18 +506,33 @@ def draw(files, group):
     return pictures, images, bad
 
 
+def group_edits(files, path):
+    """{path in GameData.narc: bytes} of one group."""
+    pictures, _, bad = draw(files, path.stem)
+    if bad:
+        raise ValueError("\n".join(bad))
+    return {name: bytes(data) for picture in pictures.values() for name, data in picture.edits().items()}
+
+
 def edits(files):
     """{path in GameData.narc: bytes} for every group."""
-    out = {}
-    for path in sorted(GFX.glob("*.tsv")):
-        pictures, _, bad = draw(files, path.stem)
-        if bad:
-            raise ValueError("\n".join(bad))
-        for picture in pictures.values():
-            new = picture.edits()
-            if clash := new.keys() & out.keys():
-                raise ValueError(f"{path.name}: {sorted(clash)} is drawn by two groups")
-            out.update(new)
+    out, paths = {}, sorted(GFX.glob("*.tsv"))
+    code = b"".join((ROOT / "tools" / n).read_bytes() for n in ("gfx.py", "gfx_sheet.py"))
+    # a group is drawn again only when its rows or the code change (`files` always come from the one checked dump)
+    caches = {p: WORK / "cache" / f"{p.stem}.{hashlib.sha1(code + p.read_bytes()).hexdigest()}" for p in paths}
+    todo = [p for p in paths if not caches[p].exists()]
+    if todo:
+        (WORK / "cache").mkdir(parents=True, exist_ok=True)
+        with concurrent.futures.ProcessPoolExecutor(min(4, len(todo))) as pool:
+            for path, new in zip(todo, pool.map(group_edits, [files] * len(todo), todo)):
+                for old in caches[path].parent.glob(f"{path.stem}.*"):
+                    old.unlink()
+                caches[path].write_bytes(pickle.dumps(new))
+    for path in paths:
+        new = pickle.loads(caches[path].read_bytes())
+        if clash := new.keys() & out.keys():
+            raise ValueError(f"{path.name}: {sorted(clash)} is drawn by two groups")
+        out.update(new)
     return out
 
 
@@ -518,7 +575,7 @@ if __name__ == "__main__":
     data = gfx_sheet.gamedata()
     if a.dump:
         for name in a.names:
-            picture = Picture(name, data[f"{name}.blz"])
+            picture = picture_of(data, name)
             for i in range(len(picture.places)):
                 im = picture.image(i)
                 save(im, WORK / "jp" / f"{name.replace('/', '-')}_{i}.png")

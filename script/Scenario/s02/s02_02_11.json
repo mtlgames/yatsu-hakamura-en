@@ -529,7 +529,7 @@
   {
    "id": "s02_02_11:87",
    "jp": "そこで人々は八人の霊を鎮めるため、\\n犬猫同然に埋めた死骸を丁重に埋葬し、\\n八つの墓を建て、明神と崇め奉った。",
-   "en": "They reburied the eight with honor, raised eight graves and worshiped them as gods to appease them.",
+   "en": "They had buried the eight like dogs. Now they reburied them with honor, raised eight graves and worshiped them as gods.",
    "speaker": "",
    "box": "dialog"
   },
@@ -879,14 +879,14 @@
   {
    "id": "s02_02_11:163",
    "jp": "村の小学校の訓導で\\n[x9]亀井陽一[/x]さんという青年。",
-   "en": "A young man named [x9]Yoichi Kamei[/x]-san, a schoolteacher at the village elementary school.",
+   "en": "A young man named [x9]Yoichi Kamei[/x]-san, a \"kundo\", a schoolteacher, at the village school.",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:164",
    "jp": "戦争が終わった今じゃ訓導じゃなくて、\\nみんな先生と呼ぶらしいですがね。",
-   "en": "Since the war, I hear everyone calls a schoolteacher \"sensei\" instead of \"kundo\".",
+   "en": "I hear they call schoolteachers \"sensei\" now instead of \"kundo\", since the war.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1201,7 +1201,7 @@
   {
    "id": "s02_02_11:229",
    "jp": "一刀のもとに妻・おさきを斬って捨て\\n罪もない村の人たちを、当たるを幸いと\\n斬り捨て、猟銃で狙撃して回った。",
-   "en": "He cut down his wife Okisa in one stroke, then slashed villagers and shot them with his hunting rifle.",
+   "en": "He cut down his wife Okisa in one stroke, then struck down every innocent villager in his path with sword and hunting rifle.",
    "speaker": "",
    "box": "dialog"
   },
@@ -2174,14 +2174,14 @@
   {
    "id": "s02_02_11:384",
    "jp": "じゃ、言いますけど、\\n典子さんが生まれたのはあの騒ぎ……",
-   "en": "Then I'll tell you. Noriko-san was born during that uproar...",
+   "en": "Then I'll tell you. Noriko-san was born that night...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_02_11:389",
    "jp": "辰弥さんのお父様の\\nあの騒ぎがあったときですの。",
-   "en": "That uproar with your father, Tatsuya-san.",
+   "en": "The night of that dreadful business with your father, Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -2223,7 +2223,7 @@
   {
    "id": "s02_02_11:398",
    "jp": "あの騒ぎのときに生まれたのだから、\\n辰弥さんと一つちがいなのですけど、",
-   "en": "She was born during that uproar, so she's only one year apart from you, Tatsuya-san,",
+   "en": "She was born that very night, so she's only one year apart from you, Tatsuya-san,",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -2258,7 +2258,7 @@
   {
    "id": "s02_02_11:404",
    "jp": "私だけが被害者のつもりでいたら\\n大きなまちがいのようですね。",
-   "en": "It seems I was quite wrong to think that I was the only victim.",
+   "en": "I suppose I'd be quite wrong to think that I was the only victim.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },

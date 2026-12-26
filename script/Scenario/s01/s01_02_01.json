@@ -53,14 +53,14 @@
   {
    "id": "s01_02_01:16",
    "jp": "この場に[x9]同席[/x]できれば、辰弥さんの\\n真贋を見極める手がかりを",
-   "en": "Perhaps by [x9]sitting in[/x] on Tatsuya-san's meeting I could find some clue",
+   "en": "Perhaps by [x9]sitting in[/x] on Tatsuya-san's meeting, I might find some clue...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s01_02_01:17",
    "jp": "見つけられるかも知れない…",
-   "en": "as to whether he really is who he says he is...",
+   "en": "...as to whether he really is who he says he is.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -417,7 +417,7 @@
   {
    "id": "s01_02_01:143",
    "jp": "血のつながりはありませんが、\\n私にはよくしてくれました。",
-   "en": "We weren't related by blood, but he was good to me.",
+   "en": "We're no blood relation, but he was good to me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },

@@ -249,7 +249,7 @@
   {
    "id": "s08_05_21:38",
    "jp": "美也子さん、あなたは\\n左の小指を怪我してますね？",
-   "en": "Miyako-san, you have an injury to your left pinky, don't you?",
+   "en": "Miyako-san, you have an injury to your left little finger, don't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -277,7 +277,7 @@
   {
    "id": "s08_05_21:42",
    "jp": "死ぬ間際、春代さんは犯人の\\n小指を噛んだそうですが……",
-   "en": "Just before she died, Haruyo-san bit the killer's pinky, it seems...",
+   "en": "Just before she died, Haruyo-san bit the killer's little finger, it seems...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -655,7 +655,7 @@
   {
    "id": "s08_05_21:114",
    "jp": "この一連の殺人を犯す、\\n目的を持っているのはあなただけです。",
-   "en": "You're the only one who had something to gain by committing this string of murders.",
+   "en": "You're the only one who had a reason to commit this string of murders.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -753,7 +753,7 @@
   {
    "id": "s08_05_21:128",
    "jp": "ははははは、あの先生に\\nそんな度胸はありませんよ。",
-   "en": "Ha ha ha ha! That doctor hasn't got the nerve.",
+   "en": "Ha ha ha ha! Dr. Kuno would never have had the nerve.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1635,7 +1635,7 @@
   {
    "id": "s08_05_21:281",
    "jp": "何年待っても、何年待っても……",
-   "en": "However many years I waited... However many years...",
+   "en": "I waited year after year... Year after year...",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -1712,7 +1712,7 @@
   {
    "id": "s08_05_21:292",
    "jp": "機会を見て。",
-   "en": "I'd have waited for my chance...",
+   "en": "I'd have seen to him when I had the chance.",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -1859,7 +1859,7 @@
   {
    "id": "s08_05_21:313",
    "jp": "あなたが慎太郎さんと親しくなった\\n直後に、亡くなっておられますね。",
-   "en": "He passed away just after you and Shintaro-san became close, didn't he?",
+   "en": "He passed away just after you and Shintaro-san struck up a friendship, didn't he?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

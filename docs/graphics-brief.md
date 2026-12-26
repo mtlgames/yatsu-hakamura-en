@@ -118,8 +118,7 @@ stroke by stroke in the same number of steps. 遠縁 "Distant Kin", 依頼 "Hire
 ### newspages
 The page art of the newspapers. The English body text is horizontal and is drawn by the game into the boxes of `tools/newspaper.tsv`;
 `python -X utf8 tools/newspaper.py 01 02 ..` draws the boxes over each page to `work/tmp/paper_XX.png`.
-1. Pages `News/News_1_01, 1_04, 2_01, 3_01, 11_01, 12_01, 13_01, 21_01, 22_01, 23_01` (528x784; scattered blocks at the bottom or in odd places
-   are tiles of other parts, leave them): masthead, date ("July 15, 1948" with "No. 20070"), price line ("48 yen a month, 1.50 yen a
+1. Pages `News/News_1_01, 1_04, 2_01, 3_01, 11_01, 12_01, 13_01, 21_01, 22_01, 23_01` (528x784): masthead, date ("July 15, 1948" with "No. 20070"), price line ("48 yen a month, 1.50 yen a
    copy": use the real figures), weather box ("Weather" / "Morning" "Noon" "Evening"), "Today's Events" (出来事), "Puzzle Corner" (パズル通信), "Worm-Eaten
    Arithmetic", "Crossword Puzzle" and so on. Take mastheads and weather wording from `gfx/headlines.tsv` and `gfx/ads.tsv`, which already
    drew the same words. Paper names (`glossary.md`): 報日新聞 Honichi Shimbun, 山陽日報 Sanyo Nippo, 吉備新報 Kibi Shimpo, 昭日新聞 Shonichi Shimbun.

@@ -256,7 +256,7 @@
   {
    "id": "s01_02_00:45",
    "jp": "私の依頼人は寺田辰弥くんに、莫大な\\n遺産を継がせようとしているのです。",
-   "en": "My client means to have Tatsuya Terada-kun inherit an enormous fortune.",
+   "en": "My clients mean to have Tatsuya Terada-kun inherit an enormous fortune.",
    "speaker": "諏訪",
    "box": "dialog"
   },
@@ -515,7 +515,7 @@
   {
    "id": "s01_02_00:92",
    "jp": "血のつながりはありませんが、\\n私にはよくしてくれました。",
-   "en": "We weren't related by blood, but he was good to me.",
+   "en": "We're no blood relation, but he was good to me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -571,7 +571,7 @@
   {
    "id": "s01_02_00:101",
    "jp": "お母さんの連れ子と言うことですが、\\nあなたの本当のお父さんについては？",
-   "en": "You were born before your mother married Torazo-san. What do you know of your real father?",
+   "en": "You were born before your mother married Torazo-san. Do you know anything about your real father?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -774,7 +774,7 @@
   {
    "id": "s01_02_00:140",
    "jp": "まちがいありません。\\n依頼人の話と一致します。",
-   "en": "There's no mistake. It matches what my client told me.",
+   "en": "There's no mistake. It matches what my clients told me.",
    "speaker": "諏訪",
    "box": "dialog"
   },
@@ -1586,7 +1586,7 @@
   {
    "id": "s01_02_00:283",
    "jp": "父とは血のつながりはありませんが、\\n私にはよくしてくれました。",
-   "en": "My father and I weren't related by blood, but he was good to me.",
+   "en": "My father and I are no blood relation, but he was good to me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -1628,7 +1628,7 @@
   {
    "id": "s01_02_00:295",
    "jp": "久弥（ひさや）さんに\\n春代（はるよ）さんと言って、",
-   "en": "Their names are Hisaya-san and Haruyo-san,",
+   "en": "Their names are Hisaya-san and Haruyo-san.",
    "speaker": "諏訪",
    "box": "dialog"
   },
@@ -1670,7 +1670,7 @@
   {
    "id": "s01_02_00:301",
    "jp": "それを心配した私の[x9]依頼人[/x]が\\n辰弥くんを探すことにしたワケです。",
-   "en": "That worried [x9]my client[/x], who decided to look for Tatsuya-kun.",
+   "en": "That worried [x9]my clients[/x], who decided to look for Tatsuya-kun.",
    "speaker": "諏訪",
    "box": "dialog"
   },
@@ -1726,7 +1726,7 @@
   {
    "id": "s01_02_00:310",
    "jp": "辰弥さんを探している依頼人は\\n田治見家の誰なのですか？",
-   "en": "Who in the Tajimi family is the client looking for Tatsuya-san?",
+   "en": "Who in the Tajimi family asked you to find Tatsuya-san?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1852,7 +1852,7 @@
   {
    "id": "s01_02_00:329",
    "jp": "今年、二十七になります。",
-   "en": "I'll be 27 this year.",
+   "en": "By the old reckoning, I'm 27 this year.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -2496,7 +2496,7 @@
   {
    "id": "s01_02_00:466",
    "jp": "私の依頼人は[x9]寺田辰弥[/x]くんに、莫大な\\n遺産を継がせようとしているのです。",
-   "en": "My client means to have [x9]Tatsuya Terada[/x]-kun inherit an enormous fortune.",
+   "en": "My clients mean to have [x9]Tatsuya Terada[/x]-kun inherit an enormous fortune.",
    "speaker": "諏訪",
    "box": "dialog"
   },

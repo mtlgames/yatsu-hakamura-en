@@ -4,7 +4,7 @@
   {
    "id": "s01_03_20:0",
    "jp": "ヒッ！",
-   "en": "Eek!",
+   "en": "Ah!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -326,7 +326,7 @@
   {
    "id": "s01_03_20:78",
    "jp": "はい……",
-   "en": "Yes, it was...",
+   "en": "No, I didn't...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },

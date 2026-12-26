@@ -305,7 +305,7 @@
   {
    "id": "s08_06_21:53",
    "jp": "美也子さん、あなたは\\n左の小指を怪我してますね？",
-   "en": "Miyako-san, you have an injury to your left pinky, don't you?",
+   "en": "Miyako-san, you have an injury to your left little finger, don't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -333,7 +333,7 @@
   {
    "id": "s08_06_21:57",
    "jp": "死ぬ間際、春代さんは犯人の\\n小指を噛んだそうですが……",
-   "en": "Just before she died, Haruyo-san bit the killer's pinky, it seems...",
+   "en": "Just before she died, Haruyo-san bit the killer's little finger, it seems...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -879,14 +879,14 @@
   {
    "id": "s08_06_21:142",
    "jp": "目的完遂のために、\\n濃茶の尼を殺害したのです。",
-   "en": "You murdered the Koicha nun to make sure your plan succeeded.",
+   "en": "You murdered the Koicha nun to achieve your real purpose.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_21:143",
    "jp": "計画表からはずれても\\n目的の方が大事だったんでしょう。",
-   "en": "Even if it meant departing from the plan, your purpose mattered more.",
+   "en": "That mattered more to you than following the murder list, didn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -984,14 +984,14 @@
   {
    "id": "s08_06_21:157",
    "jp": "……慎太郎さんが\\n目撃しているんですよ、美也子さん。",
-   "en": "...Shintaro-san saw you, Miyako-san.",
+   "en": "...Shintaro-san was an eyewitness, Miyako-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_06_21:158",
    "jp": "男装で濃茶の尼寺から\\n出てくるあなたを。",
-   "en": "Dressed as a man, coming out of the Koicha nun's hermitage.",
+   "en": "He saw you coming out of the Koicha nun's hermitage, dressed as a man.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1117,7 +1117,7 @@
   {
    "id": "s08_06_21:180",
    "jp": "あなたが殺したかったのは……。",
-   "en": "The ones you wanted to kill were...",
+   "en": "Who was it you really wanted dead...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1523,14 +1523,14 @@
   {
    "id": "s08_06_21:377",
    "jp": "私が慎太郎さんを殺したいのと\\nこの事件の犯人なのと、",
-   "en": "Suppose I do want to kill Shintaro-san. What does that have to do...",
+   "en": "Suppose I do want to kill Shintaro-san. How does that prove...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s08_06_21:378",
    "jp": "なんの関係があるというのです？",
-   "en": "...with my being the killer in this case?",
+   "en": "...that I committed these murders?",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -1558,14 +1558,14 @@
   {
    "id": "s08_06_21:384",
    "jp": "連続殺人事件の犯人だの、\\n次は誰を殺すだの、",
-   "en": "then you call me a serial killer and even tell me whom I mean to kill next...",
+   "en": "then you accuse me of all these murders and even tell me whom I mean to kill next...",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s08_06_21:385",
    "jp": "非常に不愉快です。",
-   "en": "It's extremely unpleasant.",
+   "en": "I find that exceedingly offensive.",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -1586,7 +1586,7 @@
   {
    "id": "s08_06_21:399",
    "jp": "あなたが殺したかった者、",
-   "en": "The one you wanted to kill,",
+   "en": "Who was it you really wanted dead...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1775,7 +1775,7 @@
   {
    "id": "s08_06_21:543",
    "jp": "あの人もそう……\\n戦争が終わるとふぬけのようになって、",
-   "en": "He was the same... When the war ended, it was as if the life had gone out of him.",
+   "en": "And him, too... When the war ended, he went all to pieces.",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -1789,7 +1789,7 @@
   {
    "id": "s08_06_21:545",
    "jp": "何年待っても、何年待っても……",
-   "en": "However many years I waited... However many years...",
+   "en": "I waited year after year... Year after year...",
    "speaker": "森美也子",
    "box": "dialog"
   },

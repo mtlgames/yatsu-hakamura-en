@@ -46,7 +46,7 @@
   {
    "id": "s07_04_31:8",
    "jp": "なんだか拍子抜けだなあ。",
-   "en": "Well, that was a bit of a letdown.",
+   "en": "Well, that was almost too easy.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -396,7 +396,7 @@
   {
    "id": "s07_04_31:73",
    "jp": "……辰弥さん、助けてぇーーっ",
-   "en": "...Tatsuya-san, help meee!",
+   "en": "...Tatsuya-san, help me!",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -438,7 +438,7 @@
   {
    "id": "s07_04_31:85",
    "jp": "助けて、辰弥さん……\\nわたし、殺される……",
-   "en": "Help me, Tatsuya-san... I'm going to be killed...",
+   "en": "Help me, Tatsuya-san... Someone's trying to kill me...",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -473,7 +473,7 @@
   {
    "id": "s07_04_31:90",
    "jp": "これは……木霊の辻だ！",
-   "en": "This is... the Crossroads of Echoes!",
+   "en": "That echo... She's at the Crossroads of Echoes!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },

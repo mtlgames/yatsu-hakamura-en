@@ -151,7 +151,7 @@
   {
    "id": "s04_02_00:40",
    "jp": "おまえの行くさきざきに\\n血の雨が降る。",
-   "en": "Wherever you go, wherever you go, it rains blood!",
+   "en": "Wherever you go, wherever you go, it will rain blood!",
    "speaker": "妙蓮",
    "box": "dialog"
   },
@@ -634,7 +634,7 @@
   {
    "id": "s04_02_00:142",
    "jp": "フフッ、いいのよ。",
-   "en": "Oh, don't give it another thought.",
+   "en": "Oh, ho ho! Don't give it another thought.",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -655,7 +655,7 @@
   {
    "id": "s04_02_00:145",
    "jp": "それはまた、どうして？",
-   "en": "Now, why would you do that?",
+   "en": "Oh? Whatever for?",
    "speaker": "森美也子",
    "box": "dialog"
   },

@@ -46,7 +46,7 @@
   {
    "id": "s08_05_10:8",
    "jp": "それで……犯人の方は\\n見つかりましたか？",
-   "en": "And... the killer? Have you found him?",
+   "en": "And... have you found the killer?",
    "speaker": "里村慎太郎",
    "box": "dialog"
   },
@@ -193,14 +193,14 @@
   {
    "id": "s08_05_10:29",
    "jp": "そういえば……あなたのお母さんは、\\n典子さんがお腹の中にいるときに、",
-   "en": "Come to think of it... your mother, while she was carrying Noriko-san,",
+   "en": "Come to think of it... your mother was carrying Noriko-san",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_05_10:30",
    "jp": "要蔵に撃たれて\\n亡くなったそうですね。",
-   "en": "was shot by Yozo and died, wasn't she?",
+   "en": "at the time of Yozo's rampage, and it cost her her life, didn't it?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -214,7 +214,7 @@
   {
    "id": "s08_05_10:32",
    "jp": "親子二代にわたって本家にうとまれ、\\n母親を殺されて、妹は早産……",
-   "en": "Shunned by the main family for two generations, your mother murdered, your sister born too soon...",
+   "en": "Shunned by the main family for two generations, your mother dead because of Yozo, your sister born too soon...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -277,7 +277,7 @@
   {
    "id": "s08_05_10:42",
    "jp": "その後も犯人は、動機を悟られないのを\\nいいことに、小梅様、久野先生を殺し、",
-   "en": "With the motive still a mystery, the killer went on to murder Koume-sama and Dr. Kuno,",
+   "en": "With the motive still a mystery, the killer went on to murder Dr. Kuno and Koume-sama,",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

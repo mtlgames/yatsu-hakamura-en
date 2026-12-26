@@ -137,7 +137,7 @@
   {
    "id": "s08_04_00:30",
    "jp": "それに……",
-   "en": "and besides...",
+   "en": "And what's this...?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -732,7 +732,7 @@
   {
    "id": "s08_04_00:144",
    "jp": "……そうだ！",
-   "en": "...That's right!",
+   "en": "...Oh! That reminds me!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -865,7 +865,7 @@
   {
    "id": "s08_04_00:167",
    "jp": "[x9]左の小指を噛まれ[/x]た犯人を！",
-   "en": "The killer with the [x9]bitten left pinky[/x]!",
+   "en": "The one whose [x9]left little finger she bit[/x]!",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -1467,7 +1467,7 @@
   {
    "id": "s08_04_00:272",
    "jp": "たしかにそう言いました。\\n犯人は[x9]左の小指を噛まれ[/x]ています。",
-   "en": "Yes, that's what I said. The killer has a [x9]bitten left pinky[/x].",
+   "en": "Yes, that's what she said. She [x9]bit the killer's left little finger[/x].",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -1537,7 +1537,7 @@
   {
    "id": "s08_04_00:301",
    "jp": "犯人は[x9]左の小指を噛まれ[/x]てると、\\n春代さんが言ったんですね？",
-   "en": "Haruyo-san said the killer has a [x9]bitten left pinky[/x], didn't she?",
+   "en": "Haruyo-san said the killer has a [x9]bitten left little finger[/x], didn't she?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

@@ -15,4 +15,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [debug.md](debug.md) | scene warps, string viewer, what warps can't reach | verified by `scene_states.py regen` on `tools/debug/scenes.tsv` |
 | [text.md](text.md) | encoding, containers, pointers, control codes, fonts, space, puzzles | containers verified by `tests/test_recon.py`; fonts per screen in `docs/boxes.tsv` |
 | [engine.md](engine.md) | text drawing, balloons, code patches, text boxes, newspapers, handwriting, "found" flags | patches verified in the marker build |
-| [graphics.md](graphics.md) | every Japanese element drawn as graphics, plus movies | static sweep done; marker tour still to do (phase 5) |
+| [graphics.md](graphics.md) | every Japanese element drawn as graphics, plus movies | every row redrawn or marked kept (`tools/survey.py`); formats verified |

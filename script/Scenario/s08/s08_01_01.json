@@ -60,7 +60,7 @@
   {
    "id": "s08_01_01:10",
    "jp": "いまぼくが話したことはすべて推論、\\n想像の話でしかありません。",
-   "en": "Everything I've just told you is mere conjecture, I'm afraid.",
+   "en": "Everything I've just told you is mere conjecture.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -193,7 +193,7 @@
   {
    "id": "s08_01_01:29",
    "jp": "みっつめとして、たしか慎太郎の母親は\\n要蔵に殺されているはずです。",
-   "en": "And three: Shintaro's mother, if I remember rightly, was murdered by Yozo.",
+   "en": "And three: if I remember rightly, Yozo was responsible for Shintaro's mother's death.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -921,7 +921,7 @@
   {
    "id": "s08_01_01:158",
    "jp": "もうひとり忘れてますよ。\\n春代さんのときの未亡人。",
-   "en": "You're forgetting one more. The widows, in Haruyo-san's case.",
+   "en": "You're forgetting one more. The widow paired with Haruyo-san.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1600,7 +1600,7 @@
   {
    "id": "s08_01_01:331",
    "jp": "そして彼女の夫の死後、\\n二人は親密になったと聞いています。",
-   "en": "And I've heard that after her husband died, the two of them grew close.",
+   "en": "And I've heard that after her husband died, the two of them grew much closer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

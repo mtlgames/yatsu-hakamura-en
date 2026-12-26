@@ -1,0 +1,24 @@
+file	image	clear	text	box	font	size	ink	opts
+01_Menu/OBJ_20_01	0	0,0,64,32=none	Brightness	0,4,64,24	marker	14	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	1	0,0,64,32=none	Brightness	0,4,64,24	marker	14	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	10	4,5,56,21=close:9:64	Brightness	2,4,60,24	marker	14	#000000	aa
+01_Menu/OBJ_20_01	2	0,0,64,32=none	Sound	0,4,64,24	marker	14	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	3	0,0,64,32=none	Sound	0,4,64,24	marker	14	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	11	4,5,56,21=close:9:64	Sound	2,4,60,24	marker	14	#000000	aa
+01_Menu/OBJ_20_01	4	0,0,64,32=none	Music	0,4,64,24	marker	14	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	5	0,0,64,32=none	Music	0,4,64,24	marker	14	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	12	4,5,56,21=close:9:64	Music	2,4,60,24	marker	14	#000000	aa
+01_Menu/OBJ_20_01	6	0,0,64,32=none	Effects	0,4,64,24	marker	14	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	7	0,0,64,32=none	Effects	0,4,64,24	marker	14	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	13	4,5,56,21=close:9:64	Effects	2,4,60,24	marker	14	#000000	aa
+01_Menu/OBJ_20_01	8	0,0,64,32=none	Text Speed	0,4,64,24	marker	14	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	9	0,0,64,32=none	Text Speed	0,4,64,24	marker	14	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	14	4,5,56,21=close:9:64	Text Speed	2,4,60,24	marker	14	#000000	aa
+01_Menu/OBJ_20_01	15	0,0,64,32=none	Stereo	0,4,64,24	marker	14	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	17	4,5,56,21=close:9:75	Stereo	2,4,60,24	marker	14	#000000	aa
+01_Menu/OBJ_20_01	16	0,0,64,32=none	Mono	0,4,64,24	marker	14	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	18	4,5,56,21=close:9:75	Mono	2,4,60,24	marker	14	#000000	aa
+01_Menu/OBJ_20_01	25	0,0,112,32=none	Restore Defaults	0,4,112,24	marker	15	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	26	0,0,112,32=none	Restore Defaults	0,4,112,24	marker	15	#111111	outline=#dddddd:1 aa
+01_Menu/OBJ_20_01	27	6,5,116,22=close:9:90	Restore Defaults	4,4,120,24	marker	15	#000000	aa
+Sok/Sok_bg_00_01	0	1064,88,32,176=#e0d8d0	Relation Chart	1064,92,30,164	serif	22	#201818	aa rotate

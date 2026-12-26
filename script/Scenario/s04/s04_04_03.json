@@ -25,7 +25,7 @@
   {
    "id": "s04_04_03:3",
    "jp": "坊主……\\n蓮光寺の洪禅、麻呂尾寺の長英。",
-   "en": "Abbots... Kozen of Renko-ji, Choei of Maroo-ji.",
+   "en": "Priests... Kozen of Renko-ji, Choei of Maroo-ji.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -305,7 +305,7 @@
   {
    "id": "s04_04_03:49",
    "jp": "博労、分限者、坊主、尼……\\n職業や境遇の同じ者が並べてある。",
-   "en": "Cattle traders, rich men, abbots, nuns... People with the same trade or position, set side by side.",
+   "en": "Cattle traders, rich men, priests, nuns... People with the same trade or position, set side by side.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -354,7 +354,7 @@
   {
    "id": "s04_04_03:57",
    "jp": "博労、分限者、坊主、尼……\\nいずれも八つ墓村を動かす人たちです。",
-   "en": "Cattle traders, rich men, abbots, nuns... They're all people who run the village of Eight Graves.",
+   "en": "Cattle traders, rich men, priests, nuns... They're all people who run the village of Eight Graves.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -403,7 +403,7 @@
   {
    "id": "s04_04_03:64",
    "jp": "このメモは、最初の双生児杉を除くと\\n博労、分限者、坊主、尼……",
-   "en": "Leave out the Twin Cedars at the top, and this note has cattle traders, rich men, abbots, nuns...",
+   "en": "Leave out the Twin Cedars at the top, and this note has cattle traders, rich men, priests, nuns...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -634,7 +634,7 @@
   {
    "id": "s04_04_03:97",
    "jp": "なにか引っかかるのです。",
-   "en": "something keeps nagging at me.",
+   "en": "Something keeps nagging at me.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -865,7 +865,7 @@
   {
    "id": "s04_04_03:130",
    "jp": "四つの殺人事件に居合わせ、\\nそのすべての第一発見者だ。",
-   "en": "He was there at all four murders, and he was the first to find every one of the bodies.",
+   "en": "He's been on the scene in all four cases, and every time he's been the first to find the victim.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -1166,7 +1166,7 @@
   {
    "id": "s04_04_03:185",
    "jp": "たしかにそう言ったのです。\\nまるで予言です。",
-   "en": "That's exactly what she said. It's like a prophecy.",
+   "en": "That's what she said. It's almost a prophecy.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

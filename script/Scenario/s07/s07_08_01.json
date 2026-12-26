@@ -585,7 +585,7 @@
   {
    "id": "s07_08_01:96",
    "jp": "それを言い出したら要蔵の子は\\n[x9]辰弥さんだけではない[/x]だろうに……",
-   "en": "If it comes to that, it's [x9]not just Tatsuya-san[/x] who is Yozo's child, though...",
+   "en": "By their own reckoning, Yozo had other children, [x9]not just Tatsuya-san[/x]...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -858,7 +858,7 @@
   {
    "id": "s07_08_01:143",
    "jp": "これで村の方もなんとか\\n落ち着くかと思います。",
-   "en": "I think the village will manage to calm down now.",
+   "en": "Thanks to you, I think the village will settle down now.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -914,7 +914,7 @@
   {
    "id": "s07_08_01:151",
    "jp": "そうですね……",
-   "en": "Let me see...",
+   "en": "Yes, you're right...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

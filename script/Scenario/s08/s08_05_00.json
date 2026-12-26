@@ -382,7 +382,7 @@
   {
    "id": "s08_05_00:60",
    "jp": "そうですね……",
-   "en": "Let me see...",
+   "en": "That's true...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -487,14 +487,14 @@
   {
    "id": "s08_05_00:85",
    "jp": "警部、八つ墓村で最近、\\n左の小指を噛まれた人はいますか？",
-   "en": "Inspector, has anyone in the village of Eight Graves had their left pinky bitten lately?",
+   "en": "Inspector, has anyone in the village of Eight Graves had their left little finger bitten lately?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_05_00:86",
    "jp": "小指？",
-   "en": "Their pinky?",
+   "en": "Their little finger?",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -515,7 +515,7 @@
   {
    "id": "s08_05_00:90",
    "jp": "……春代さんが真犯人の\\n小指に怪我を負わせたのです。",
-   "en": "...Haruyo-san injured the real killer's pinky.",
+   "en": "...Haruyo-san injured the real killer's little finger.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -634,7 +634,7 @@
   {
    "id": "s08_05_00:111",
    "jp": "春代さんが襲われた際に、\\n犯人の小指を噛んだらしいのです。",
-   "en": "When Haruyo-san was attacked, it seems she bit the killer's pinky.",
+   "en": "When Haruyo-san was attacked, it seems she bit the killer's little finger.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -648,7 +648,7 @@
   {
    "id": "s08_05_00:113",
    "jp": "こ、小指、ですか……",
-   "en": "H-Her pinky, you say...",
+   "en": "H-Her little finger, you say...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -676,7 +676,7 @@
   {
    "id": "s08_05_00:117",
    "jp": "美也子くんは小指を怪我して、\\nそこからばい菌が入り、",
-   "en": "Miyako-kun hurt her pinky and the wound became infected,",
+   "en": "Miyako-kun hurt her little finger and the wound became infected,",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -1061,7 +1061,7 @@
   {
    "id": "s08_05_00:188",
    "jp": "これだけ状況証拠があると、\\nやはり、あの人が……",
-   "en": "With all this circumstantial evidence, it does look as though we were right after all...",
+   "en": "With all this circumstantial evidence, it does look as though that person...",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -1243,14 +1243,14 @@
   {
    "id": "s08_05_00:221",
    "jp": "春代さんが、犯人の\\n左の小指を噛んだ、と。",
-   "en": "He said that Haruyo-san bit the killer's left pinky.",
+   "en": "He said that Haruyo-san bit the killer's left little finger.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_05_00:222",
    "jp": "そのため、犯人は左の小指に\\n怪我を負っていると。",
-   "en": "And so the killer has an injury to the left pinky.",
+   "en": "And so the killer has an injury to the left little finger.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1271,7 +1271,7 @@
   {
    "id": "s08_05_00:226",
    "jp": "[x9]左の小指を怪我[/x]している、\\nと繰り返しているそうだ。",
-   "en": "He keeps on repeating it, they say. \"A [x9]hurt left pinky[/x]...\"",
+   "en": "He keeps on repeating it, they say. \"An [x9]injured left little finger[/x]...\"",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -1292,7 +1292,7 @@
   {
    "id": "s08_05_00:229",
    "jp": "左の小指を怪我している\\n可能性が高い！",
-   "en": "The killer very likely has a hurt left pinky!",
+   "en": "The killer very likely has a hurt left little finger!",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1313,7 +1313,7 @@
   {
    "id": "s08_05_00:232",
    "jp": "春代さんが犯人を噛んだと。\\n左の小指を怪我していると。",
-   "en": "That Haruyo-san bit the killer. That the killer's left pinky is hurt.",
+   "en": "That Haruyo-san bit the killer. That the killer's left little finger is hurt.",
    "speaker": "磯川常次郎",
    "box": "dialog"
   },
@@ -1334,14 +1334,14 @@
   {
    "id": "s08_05_00:235",
    "jp": "左の小指かぁ……。",
-   "en": "The left pinky, hmm...",
+   "en": "The left little finger, hmm...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s08_05_00:258",
    "jp": "警部、八つ墓村で最近、\\n左の小指を怪我した人はいますか？",
-   "en": "Inspector, has anyone in the village of Eight Graves hurt their left pinky lately?",
+   "en": "Inspector, has anyone in the village of Eight Graves hurt their left little finger lately?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1355,7 +1355,7 @@
   {
    "id": "s08_05_00:280",
    "jp": "誰なんです、警部。\\n左の小指を怪我してるのは。",
-   "en": "Who is it, Inspector? Who has a hurt left pinky?",
+   "en": "Who is it, Inspector? Who has a hurt left little finger?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1964,7 +1964,7 @@
   {
    "id": "s08_05_00:447",
    "jp": "そして彼女の夫の死後、\\n二人は親密になったと聞いています。",
-   "en": "And I've heard that after her husband died, the two of them grew close.",
+   "en": "And I've heard that after her husband died, the two of them grew much closer.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

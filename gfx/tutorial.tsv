@@ -1,0 +1,217 @@
+file	image	clear	text	box	font	size	ink	opts
+Event_l/Event_l_070u	0	0,0,100,16=150,0;100,0,46,16=200,0	Crossword Puzzle	6,0,136,17	brush	14	#d0d0c8	left aa outline=#504030:1
+Event_l/Event_l_070u	0	96,21,20,21=#b0a8a0	1	97,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_070u	0	118,21,20,21=#b0a8a0	2	119,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_070u	0	140,21,20,21=#b0a8a0	3	141,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_070u	0	113,68,54,14=#e0e0d8	Down	113,68,54,14	marker	13	#101010	aa
+Event_l/Event_l_070u	0	113,123,54,14=#e0e0d8	Across	113,123,54,14	marker	13	#101010	aa
+Event_l/Event_l_070u	0	95,84,152,33=near@#000000,#202020:70+0	What a lady's stockings\nare made of	96,89,154,29	sans-thin	11	#000000	left top
+Event_l/Event_l_071u	0	0,0,100,16=150,0;100,0,46,16=200,0	Crossword Puzzle	6,0,136,17	brush	14	#d0d0c8	left aa outline=#504030:1
+Event_l/Event_l_071u	0	96,21,20,21=#b0a8a0	1	97,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_071u	0	118,21,20,21=#b0a8a0	2	119,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_071u	0	140,21,20,21=#b0a8a0	3	141,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_071u	0	113,68,54,14=#e0e0d8	Down	113,68,54,14	marker	13	#101010	aa
+Event_l/Event_l_071u	0	113,123,54,14=#e0e0d8	Across	113,123,54,14	marker	13	#101010	aa
+Event_l/Event_l_071u	0	95,84,152,33=near@#000000,#202020:70+0	What a lady's stockings\nare made of	96,89,154,29	sans-thin	11	#000000	left top
+Event_l/Event_l_072u	0	0,0,100,16=150,0;100,0,46,16=200,0	Crossword Puzzle	6,0,136,17	brush	14	#d0d0c8	left aa outline=#504030:1
+Event_l/Event_l_072u	0	96,21,20,21=#b0a8a0	1	97,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_072u	0	118,21,20,21=#b0a8a0	2	119,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_072u	0	140,21,20,21=#b0a8a0	3	141,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_072u	0	113,68,54,14=#e0e0d8	Down	113,68,54,14	marker	13	#101010	aa
+Event_l/Event_l_072u	0	113,123,54,14=#e0e0d8	Across	113,123,54,14	marker	13	#101010	aa
+Event_l/Event_l_072u	0	95,84,152,33=near@#000000,#202020:70+0	What a lady's stockings\nare made of	96,89,154,29	sans-thin	11	#000000	left top
+Event_l/Event_l_073u	0	0,0,100,16=150,0;100,0,46,16=200,0	Crossword Puzzle	6,0,136,17	brush	14	#d0d0c8	left aa outline=#504030:1
+Event_l/Event_l_073u	0	96,21,20,21=#b0a8a0	1	97,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_073u	0	118,21,20,21=#b0a8a0	2	119,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_073u	0	140,21,20,21=#b0a8a0	3	141,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_073u	0	113,68,54,14=#e0e0d8	Down	113,68,54,14	marker	13	#101010	aa
+Event_l/Event_l_073u	0	113,123,54,14=#e0e0d8	Across	113,123,54,14	marker	13	#101010	aa
+Event_l/Event_l_073u	0	95,84,152,33=near@#000000,#202020:70+0	What a lady's stockings\nare made of	96,89,154,29	sans-thin	11	#000000	left top
+Event_l/Event_l_073u	0	95,137,152,33=near@#000000,#202020:70+0	A toy that can walk\nthe dog	96,142,154,29	sans-thin	11	#000000	left top
+Event_l/Event_l_074u	0	0,0,100,16=150,0;100,0,46,16=200,0	Crossword Puzzle	6,0,136,17	brush	14	#d0d0c8	left aa outline=#504030:1
+Event_l/Event_l_074u	0	96,21,20,21=#b0a8a0	1	97,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_074u	0	118,21,20,21=#b0a8a0	2	119,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_074u	0	140,21,20,21=#b0a8a0	3	141,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_074u	0	113,68,54,14=#e0e0d8	Down	113,68,54,14	marker	13	#101010	aa
+Event_l/Event_l_074u	0	113,123,54,14=#e0e0d8	Across	113,123,54,14	marker	13	#101010	aa
+Event_l/Event_l_074u	0	95,84,152,33=near@#000000,#202020:70+0	It runs from town to town\nand never moves	96,89,154,29	sans-thin	11	#000000	left top
+Event_l/Event_l_074u	0	95,137,152,33=near@#000000,#202020:70+0	A toy that can walk\nthe dog	96,142,154,29	sans-thin	11	#000000	left top
+Event_l/Event_l_075u	0	0,0,100,16=150,0;100,0,46,16=200,0	Crossword Puzzle	6,0,136,17	brush	14	#d0d0c8	left aa outline=#504030:1
+Event_l/Event_l_075u	0	96,21,20,21=#b0a8a0	1	97,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_075u	0	118,21,20,21=#b0a8a0	2	119,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_075u	0	140,21,20,21=#b0a8a0	3	141,22,18,19	hand	19	#504848	aa outline=#e8e8e0:1
+Event_l/Event_l_075u	0	113,68,54,14=#e0e0d8	Down	113,68,54,14	marker	13	#101010	aa
+Event_l/Event_l_075u	0	113,123,54,14=#b8b8b0	Across	113,123,54,14	marker	13	#101010	aa
+Event_l/Event_l_075u	0	97,45,18,16=#f8f8f8	H	97,44,18,19	hand	20	#101010	aa
+Event_l/Event_l_075u	0	119,45,18,16=#f8f8f8	A	119,44,18,19	hand	20	#101010	aa
+Event_l/Event_l_075u	0	141,45,18,16=#f8f8f8	T	141,44,18,19	hand	20	#101010	aa
+Event_l/Event_l_075u	0	95,84,152,33=near@#000000,#202020:70+0	A child's New Year gift	96,89,154,29	sans-thin	11	#000000	left top
+Event_l/Event_l_070d	0	62,136,9,9=48,136	1	62,135,9,11	sans	9	#201820	
+Event_l/Event_l_070d	0	163,34,9,9=149,34	2	163,33,9,11	sans	9	#201820	
+Event_l/Event_l_070d	0	96,169,9,9=82,169	3	96,168,9,11	sans	9	#201820	
+Event_l/Event_l_070d	0	192,5,62,21=near@#c81000,#900800,#580800:44+0	Check\nAnswers	192,3,61,26	marker	12	#c81000	aa
+Event_l/Event_l_070d	0	214,176,40,16=near@#c81000,#900800,#580800:44+0	Back	210,174,46,18	marker	15	#c81000	aa
+Event_l/Event_l_070d	0	191,143,58,18=close:9	Erase Letter	190,144,60,17	marker	12	#101010	aa
+Event_l/Event_l_070d	0	188,38,48,20=close:9	Write\nDown	188,36,48,23	marker	11	#101010	aa
+Event_l/Event_l_070d	0	204,60,49,7=#302828	Across	204,58,48,10	marker	9	#101010	aa
+Event_l/Event_l_071d	0	62,136,9,9=48,136	1	62,135,9,11	sans	9	#201820	
+Event_l/Event_l_071d	0	163,34,9,9=149,34	2	163,33,9,11	sans	9	#201820	
+Event_l/Event_l_071d	0	96,169,9,9=82,169	3	96,168,9,11	sans	9	#201820	
+Event_l/Event_l_071d	0	192,5,62,21=near@#c81000,#900800,#580800:44+0	Check\nAnswers	192,3,61,26	marker	12	#c81000	aa
+Event_l/Event_l_071d	0	214,176,40,16=near@#c81000,#900800,#580800:44+0	Back	210,174,46,18	marker	15	#c81000	aa
+Event_l/Event_l_071d	0	191,143,58,18=close:9	Erase Letter	190,144,60,17	marker	12	#101010	aa
+Event_l/Event_l_071d	0	188,38,48,20=close:9	Write\nDown	188,36,48,23	marker	11	#101010	aa
+Event_l/Event_l_071d	0	204,60,49,7=#302828	Across	204,58,48,10	marker	9	#101010	aa
+Event_l/Event_l_072d	0	7,14,28,28=#68c8e0	N	7,13,28,30	hand	27	#101010	aa
+Event_l/Event_l_072d	0	7,48,28,28=#68c8e0	I	7,47,28,30	hand	27	#101010	aa
+Event_l/Event_l_072d	0	7,82,28,28=#68c8e0	L	7,81,28,30	hand	27	#101010	aa
+Event_l/Event_l_072d	0	7,116,28,28=#68c8e0	O	7,115,28,30	hand	27	#101010	aa
+Event_l/Event_l_072d	0	7,150,28,28=#68c8e0	N	7,149,28,30	hand	27	#101010	aa
+Event_l/Event_l_072d	0	62,136,9,9=48,136	1	62,135,9,11	sans	9	#201820	
+Event_l/Event_l_072d	0	163,34,9,9=149,34	2	163,33,9,11	sans	9	#201820	
+Event_l/Event_l_072d	0	96,169,9,9=82,169	3	96,168,9,11	sans	9	#201820	
+Event_l/Event_l_072d	0	192,5,62,21=near@#c81000,#900800,#580800:44+0	Check\nAnswers	192,3,61,26	marker	12	#c81000	aa
+Event_l/Event_l_072d	0	214,176,40,16=near@#c81000,#900800,#580800:44+0	Back	210,174,46,18	marker	15	#c81000	aa
+Event_l/Event_l_072d	0	191,143,58,18=close:9	Erase Letter	190,144,60,17	marker	12	#101010	aa
+Event_l/Event_l_072d	0	188,38,48,20=close:9	Write\nDown	188,36,48,23	marker	11	#101010	aa
+Event_l/Event_l_072d	0	204,60,49,7=#302828	Across	204,58,48,10	marker	9	#101010	aa
+Event_l/Event_l_073d	0	7,14,28,28=#d8d0d0	N	7,13,28,30	hand	27	#101010	aa
+Event_l/Event_l_073d	0	7,48,28,28=#f8d028	Y	7,47,28,30	hand	27	#101010	aa
+Event_l/Event_l_073d	0	7,82,28,28=#d8d0d0	L	7,81,28,30	hand	27	#101010	aa
+Event_l/Event_l_073d	0	7,116,28,28=#d8d0d0	O	7,115,28,30	hand	27	#101010	aa
+Event_l/Event_l_073d	0	7,150,28,28=#d8d0d0	N	7,149,28,30	hand	27	#101010	aa
+Event_l/Event_l_073d	0	62,136,9,9=48,136	1	62,135,9,11	sans	9	#201820	
+Event_l/Event_l_073d	0	163,34,9,9=149,34	2	163,33,9,11	sans	9	#201820	
+Event_l/Event_l_073d	0	96,169,9,9=82,169	3	96,168,9,11	sans	9	#201820	
+Event_l/Event_l_073d	0	192,5,62,21=near@#c81000,#900800,#580800:44+0	Check\nAnswers	192,3,61,26	marker	12	#c81000	aa
+Event_l/Event_l_073d	0	214,176,40,16=near@#c81000,#900800,#580800:44+0	Back	210,174,46,18	marker	15	#c81000	aa
+Event_l/Event_l_073d	0	191,143,58,18=close:9	Erase Letter	190,144,60,17	marker	12	#101010	aa
+Event_l/Event_l_073d	0	188,44,15,15=#605850						
+Event_l/Event_l_073d	0	188,37,47,7=#605850	Write	188,35,46,10	marker	9	#101010	aa
+Event_l/Event_l_073d	0	204,46,48,20=close:9	Write\nAcross	204,44,48,23	marker	11	#101010	aa
+Event_l/Event_l_074d	0	7,14,28,28=#d8d0d0	N	7,13,28,30	hand	27	#101010	aa
+Event_l/Event_l_074d	0	7,48,28,28=#f8d028	Y	7,47,28,30	hand	27	#101010	aa
+Event_l/Event_l_074d	0	7,82,28,28=#d8d0d0	L	7,81,28,30	hand	27	#101010	aa
+Event_l/Event_l_074d	0	7,116,28,28=#d8d0d0	O	7,115,28,30	hand	27	#101010	aa
+Event_l/Event_l_074d	0	7,150,28,28=#d8d0d0	N	7,149,28,30	hand	27	#101010	aa
+Event_l/Event_l_074d	0	41,48,28,28=#f8d028	O	41,47,28,30	hand	27	#101010	aa
+Event_l/Event_l_074d	0	75,48,28,28=#f8d028	Y	75,47,28,30	hand	27	#101010	aa
+Event_l/Event_l_074d	0	109,48,28,28=#f8d028	O	109,47,28,30	hand	27	#101010	aa
+Event_l/Event_l_074d	0	62,136,9,9=48,136	1	62,135,9,11	sans	9	#201820	
+Event_l/Event_l_074d	0	163,34,9,9=149,34	2	163,33,9,11	sans	9	#201820	
+Event_l/Event_l_074d	0	96,169,9,9=82,169	3	96,168,9,11	sans	9	#201820	
+Event_l/Event_l_074d	0	192,5,62,21=near@#c81000,#900800,#580800:44+0	Check\nAnswers	192,3,61,26	marker	12	#c81000	aa
+Event_l/Event_l_074d	0	214,176,40,16=near@#c81000,#900800,#580800:44+0	Back	210,174,46,18	marker	15	#c81000	aa
+Event_l/Event_l_074d	0	191,143,58,18=close:9	Erase Letter	190,144,60,17	marker	12	#101010	aa
+Event_l/Event_l_074d	0	188,44,15,15=#605850						
+Event_l/Event_l_074d	0	188,37,47,7=#605850	Write	188,35,46,10	marker	9	#101010	aa
+Event_l/Event_l_074d	0	204,46,48,20=close:9	Write\nAcross	204,44,48,23	marker	11	#101010	aa
+Event_l/Event_l_075d	0	7,14,28,28=#d8d8d0	N	7,13,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	7,48,28,28=#d8d8d0	Y	7,47,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	7,82,28,28=#d8d8d0	L	7,81,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	7,116,28,28=#d8d8d0	O	7,115,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	7,150,28,28=#d8d8d0	N	7,149,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	41,48,28,28=#d8d8d0	O	41,47,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	42,117,26,26=#d8d8d0	H	41,115,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	41,150,28,28=#d8d8d0	E	41,149,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	75,14,28,28=#d8d8d0	E	75,13,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	75,48,28,28=#d8d8d0	Y	75,47,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	75,82,28,28=#d8d8d0	E	75,81,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	76,151,26,26=#d8d8d0	T	75,149,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	109,14,28,28=#d8d8d0	R	109,13,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	109,48,28,28=#d8d8d0	O	109,47,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	109,82,28,28=#d8d8d0	A	109,81,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	109,116,28,28=#d8d8d0	D	109,115,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	144,15,26,26=#d8d8d0	A	143,13,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	143,82,28,28=#68c8e0	T	143,81,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	143,116,28,28=#68c8e0	O	143,115,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0	143,150,28,28=#68c8e0	Y	143,149,28,30	hand	27	#101010	aa
+Event_l/Event_l_075d	0		1	62,135,9,11	sans	9	#201820	
+Event_l/Event_l_075d	0		2	163,33,9,11	sans	9	#201820	
+Event_l/Event_l_075d	0		3	96,168,9,11	sans	9	#201820	
+Event_l/Event_l_075d	0	192,5,62,21=near@#c81000,#900800,#580800:44+0	Check\nAnswers	192,3,61,26	marker	12	#c81000	aa
+Event_l/Event_l_075d	0	214,176,40,16=near@#c81000,#900800,#580800:44+0	Back	210,174,46,18	marker	15	#c81000	aa
+Event_l/Event_l_075d	0	191,143,58,18=close:9	Erase Letter	190,144,60,17	marker	12	#101010	aa
+Event_l/Event_l_075d	0	188,38,48,20=close:9	Write\nDown	188,36,48,23	marker	11	#101010	aa
+Event_l/Event_l_075d	0	204,60,49,7=#302828	Across	204,58,48,10	marker	9	#101010	aa
+Event_l/Event_l_100u	0	4,3,70,23=#585850	Worm-Eaten\nArithmetic	4,1,74,30	brush	13	#e8e8e0	aa outline=#282828:1
+Event_l/Event_l_100d	0	192,5,62,21=near@#c81000,#900800,#580800:44+0	Check\nAnswers	192,3,61,26	marker	12	#c81000	aa
+Event_l/Event_l_100d	0	214,176,40,16=near@#c81000,#900800,#580800:44+0	Back	210,174,46,18	marker	15	#c81000	aa
+Event_l/Event_l_100d	0	187,129,58,19=close:9	Erase Letter	186,129,60,18	marker	12	#101010	aa
+Event_l/Event_l_101u	0	4,3,70,23=#585850	Worm-Eaten\nArithmetic	4,1,74,30	brush	13	#e8e8e0	aa outline=#282828:1
+Event_l/Event_l_101d	0	192,5,62,21=near@#c81000,#900800,#580800:44+0	Check\nAnswers	192,3,61,26	marker	12	#c81000	aa
+Event_l/Event_l_101d	0	214,176,40,16=near@#c81000,#900800,#580800:44+0	Back	210,174,46,18	marker	15	#c81000	aa
+Event_l/Event_l_101d	0	187,129,58,19=close:9	Erase Letter	186,129,60,18	marker	12	#101010	aa
+Event_l/Event_l_090u	0	218,10,12,44=#e0d8d0	Relation Chart	217,11,14,43	sans-thin	9	#985848	aa rotate
+Event_l/Event_l_091d	0	218,10,12,44=#e0d8d0	Relation Chart	217,11,14,43	sans-thin	9	#985848	aa rotate
+Event_l/Event_l_090d	0	183,11,28,19=#d0c8c8	Distant\nKin	182,10,30,21	hand	10	#201818	aa
+Event_l/Event_l_090d	0	127,92,29,17=#d0c8c8	Hires	126,91,31,19	hand	13	#201818	aa
+Event_l/Event_l_090d	0	54,113,63,30=#282020	Kosuke\nKindaichi	53,113,64,31	serif	12	#f8f8f8	aa
+Event_l/Event_l_090d	0	166,113,63,30=#282020	Suwa	165,113,64,31	serif	12	#f8f8f8	aa
+Event_l/Event_l_091u	0	183,11,28,19=#d0c8c8	Distant\nKin	182,10,30,21	hand	10	#201818	aa
+Event_l/Event_l_091u	0	127,92,29,17=#d0c8c8	Hires	126,91,31,19	hand	13	#201818	aa
+Event_l/Event_l_091u	0	54,113,63,30=#282020	Kosuke\nKindaichi	53,113,64,31	serif	12	#f8f8f8	aa
+Event_l/Event_l_091u	0	166,113,63,30=#282020	Suwa	165,113,64,31	serif	12	#f8f8f8	aa
+Event_l/Event_l_091d	0	0,176,46,16=near@#c81000,#900800,#580800:44+0	Swap\nScreens	2,170,42,22	marker	10	#c81000	aa
+Event_l/Event_l_091d	0	214,176,40,16=near@#c81000,#900800,#580800:44+0	Back	210,174,46,18	marker	15	#c81000	aa
+Sfx/Sfx_203	1	8,5,15,17=none	A	6,3,20,21	serif	18	#c0d8d8	
+Sfx/Sfx_203	2	10,8,14,17=none	B	7,6,20,21	serif	17	#c0d8d8	
+Sfx/Sfx_203	4	25,1,54,13=close:7	Across	25,1,54,13	marker	13	#101010	aa
+Sfx/Sfx_203	6	25,1,54,13=close:7	Down	25,1,54,13	marker	13	#101010	aa
+Sfx/Sfx_203	4:0	8,20,64,32=none	A toy that can walk\nthe dog	10,22,132,28	sans-thin	11	#000000	left
+Sfx/Sfx_203	4:0	0,20,8,32=none;72,20,96,32=none						
+Sfx/Sfx_203	4:1	72,20,64,32=none	A toy that can walk\nthe dog	10,22,132,28	sans-thin	11	#000000	left
+Sfx/Sfx_203	4:1	0,20,72,32=none;136,20,32,32=none						
+Sfx/Sfx_203	4:2	136,20,8,32=none	A toy that can walk\nthe dog	10,22,132,28	sans-thin	11	#000000	left
+Sfx/Sfx_203	4:2	0,20,136,32=none;144,20,24,32=none						
+Sfx/Sfx_203	6:0	8,19,32,16=none	Ladies' stockings	9,20,86,14	sans-thin	11	#000000	left
+Sfx/Sfx_203	6:0	0,19,8,16=none;40,19,128,16=none						
+Sfx/Sfx_203	6:1	40,19,32,16=none	Ladies' stockings	9,20,86,14	sans-thin	11	#000000	left
+Sfx/Sfx_203	6:1	0,19,40,16=none;72,19,96,16=none						
+Sfx/Sfx_203	6:2	72,19,16,16=none	Ladies' stockings	9,20,86,14	sans-thin	11	#000000	left
+Sfx/Sfx_203	6:2	0,19,72,16=none;88,19,80,16=none						
+Sfx/Sfx_203	6:3	88,19,8,16=none	Ladies' stockings	9,20,86,14	sans-thin	11	#000000	left
+Sfx/Sfx_203	6:3	0,19,88,16=none;96,19,72,16=none						
+Sfx/Sfx_208	15	8,8,24,24=#a8a098	N	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_208	16	8,8,24,24=#000000	N	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_208	17	8,8,24,24=#a8a098	I	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_208	18	8,8,24,24=#000000	I	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_208	19	8,8,24,24=#a8a098	Y	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_208	20	8,8,24,24=#000000	Y	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_208	21	8,8,24,24=#d0c8c0	Y	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_208	22	8,8,24,24=#d0c8c0	O	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_208	23	8,8,24,24=#000000	O	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_208	9	4,4,24,24=#d8d8d0	P	4,3,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_208	24	8,8,24,24=#a8a098	P	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_208	25	8,8,24,24=#000000	P	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_208	26	8,8,24,24=#a8a098	Y	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_208	27	8,8,24,24=#000000	Y	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_232	13	8,8,24,24=#a8a098	N	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_232	14	8,8,24,24=#000000	N	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_232	15	8,8,24,24=#a8a098	I	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_232	16	8,8,24,24=#000000	I	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_232	17	8,8,24,24=#a8a098	Y	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_232	18	8,8,24,24=#000000	Y	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_232	19	8,8,24,24=#d0c8c0	Y	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_232	20	8,8,24,24=#d0c8c0	O	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_232	21	8,8,24,24=#000000	O	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_232	22	8,8,24,24=#a8a098	P	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_232	23	8,8,24,24=#000000	P	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_232	24	8,8,24,24=#a8a098	Y	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_232	25	8,8,24,24=#000000	Y	8,7,24,26	hand	24	#e03838	aa outline=#f89820:1
+Sfx/Sfx_226	0	0,0,64,64=none;19,16,5,36=#000000						
+Sfx/Sfx_226	1	0,0,64,64=none;19,16,5,36=#000000;22,16,5,5=#000000;24,19,5,5=#000000;26,22,5,5=#000000;28,25,5,5=#000000;30,28,5,5=#000000;32,31,5,5=#000000;34,34,5,5=#000000;36,37,5,5=#000000;38,40,5,5=#000000;40,43,5,5=#000000;42,46,5,5=#000000;44,49,5,5=#000000						
+Sfx/Sfx_226	2	0,0,64,64=none;19,16,5,36=#000000;22,16,5,5=#000000;24,19,5,5=#000000;26,22,5,5=#000000;28,25,5,5=#000000;30,28,5,5=#000000;32,31,5,5=#000000;34,34,5,5=#000000;36,37,5,5=#000000;38,40,5,5=#000000;40,43,5,5=#000000;42,46,5,5=#000000;44,49,5,5=#000000;45,16,5,36=#000000						
+Sfx/Sfx_231	0	8,5,48,23=near@#00c8c0,#009090,#005050,#002828:24+0	Back	8,7,48,20	marker	15	#00c8c0	aa
+Sfx/Sfx_231	5	5,4,62,23=near@#00c8c0,#009090,#005050,#002828:24+0	Check\nAnswers	6,3,60,26	marker	12	#00c8c0	aa
+Sfx/Sfx_231	10	3,7,58,18=close:9	Erase Letter	3,7,58,18	marker	12	#707070	aa
+Sfx/Sfx_231	18	9,6,46,20=close:9	Write\nDown	9,4,46,24	marker	11	#101010	aa
+Sfx/Sfx_231	23	9,6,46,20=close:9	Write\nAcross	9,4,46,24	marker	11	#101010	aa
+Sfx/Sfx_233	0	8,5,48,23=near@#00c8c0,#009090,#005050,#002828:24+0	Back	8,7,48,20	marker	15	#00c8c0	aa
+Sfx/Sfx_233	5	5,4,62,23=near@#00c8c0,#009090,#005050,#002828:24+0	Check\nAnswers	6,3,60,26	marker	12	#00c8c0	aa
+Sfx/Sfx_233	18	9,5,46,23=near@#108088,#38a0a8,#78a8a8,#209090,#50b0a8:30+1	Write\nDown	9,5,46,23	marker	11	#108088	aa
+Sfx/Sfx_233	23	9,5,46,23=near@#108088,#38a0a8,#78a8a8,#209090,#50b0a8:30+1	Write\nAcross	9,5,46,23	marker	11	#108088	aa
+Sfx/Sfx_233	10	3,6,58,19=near@#000000,#202020,#484848,#707070,#989898,#c0c0c0,#e8e8e8,#f8f8f8:40+0	Erase Letter	3,7,58,18	marker	12	#101010	aa outline=#e8e8e8:1
+Sfx/Sfx_233	26	36,26,184,30=#000000	Some squares are not correct.\nKeep working on the puzzle?	28,25,200,32	sans-thin	12	#d0d0d0	aa
+Sfx/Sfx_233	26	60,83,44,19=near@#00c8c0,#009090,#005050,#002828:24+0	Yes	58,81,48,22	marker	15	#00c8c0	aa
+Sfx/Sfx_233	26	146,83,46,19=near@#00c8c0,#009090,#005050,#002828:24+0	No	144,81,50,22	marker	15	#00c8c0	aa

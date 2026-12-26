@@ -193,14 +193,14 @@
   {
    "id": "s02_04_00:50",
    "jp": "辰弥さん、気にしちゃだめよ。\\n田舎の人は口先だけはうるさいけれど、",
-   "en": "You mustn't let it bother you, Tatsuya-san. Country people make a lot of noise with their mouths,",
+   "en": "You mustn't let it bother you, Tatsuya-san. Country people talk a great deal,",
    "speaker": "森美也子",
    "box": "dialog"
   },
   {
    "id": "s02_04_00:51",
    "jp": "その実、みんな意気地がないから\\n何もできはしないのよ。",
-   "en": "but the truth is they're all cowards, and they can't actually do anything.",
+   "en": "but when it comes to it, they haven't the courage to do a thing.",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -494,7 +494,7 @@
   {
    "id": "s02_04_00:93",
    "jp": "でも、辰弥さんが歓迎されてない事は\\n確かね。",
-   "en": "But one thing is certain. You aren't welcome here, Tatsuya-san.",
+   "en": "But I'm afraid the villagers haven't exactly made you welcome, Tatsuya-san.",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -711,14 +711,14 @@
   {
    "id": "s02_04_00:137",
    "jp": "美也子さん、ちょっと伺いたいのですが\\n汽車で事件の話をしていただいた際",
-   "en": "Miyako-san, there's something I'd like to ask you. When you told us about the tragedy on the train...",
+   "en": "Miyako-san, there's something I'd like to ask you. On the train, when you told us about the tragedy...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_04_00:139",
    "jp": "異様な風体の要蔵さんがと\\nおっしゃってましたね。",
-   "en": "you mentioned Yozo-san in a weird outfit, didn't you?",
+   "en": "you mentioned how strangely Yozo-san was dressed, didn't you?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -795,7 +795,7 @@
   {
    "id": "s02_04_00:153",
    "jp": "た、確かに異様な風体ですね。\\n格好に何か意味があったのでしょうか？",
-   "en": "Th-That certainly is a weird outfit. Was there some meaning to it, I wonder?",
+   "en": "Th-That must have been a dreadful sight. Was there some meaning to it, I wonder?",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

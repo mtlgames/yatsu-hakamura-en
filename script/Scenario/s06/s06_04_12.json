@@ -67,7 +67,7 @@
   {
    "id": "s06_04_12:12",
    "jp": "はい……",
-   "en": "Yes, it was...",
+   "en": "Yes, Inspector...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -375,7 +375,7 @@
   {
    "id": "s06_04_12:59",
    "jp": "警部、木霊の辻を探しましょう。",
-   "en": "Inspector, let's look for the Crossroads of Echoes.",
+   "en": "Inspector, let's search the Crossroads of Echoes.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },

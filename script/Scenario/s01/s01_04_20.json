@@ -1628,7 +1628,7 @@
   {
    "id": "s01_04_20:326",
    "jp": "は、はい……",
-   "en": "Y-Yes, sir...",
+   "en": "Y-Yes, of course...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1747,7 +1747,7 @@
   {
    "id": "s01_04_20:356",
    "jp": "それが何か？",
-   "en": "And what of it?",
+   "en": "Oh? What about it?",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -1929,7 +1929,7 @@
   {
    "id": "s01_04_20:443",
    "jp": "血のつながりはありませんが、\\n私にはよくしてくれました。",
-   "en": "We weren't related by blood, but he was good to me.",
+   "en": "We're no blood relation, but he was good to me.",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -1950,7 +1950,7 @@
   {
    "id": "s01_04_20:448",
    "jp": "あの……辰弥さんの養父は\\n寺田虎造さんというのです。",
-   "en": "Um... Tatsuya-san's stepfather is a man named Torazo Terada-san, you see.",
+   "en": "Um... Tatsuya-san's stepfather was a man named Torazo Terada-san, you see.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
@@ -1992,7 +1992,7 @@
   {
    "id": "s01_04_20:456",
    "jp": "それが、何か？",
-   "en": "And what of it?",
+   "en": "Oh? Why do you ask?",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -2195,7 +2195,7 @@
   {
    "id": "s01_04_20:524",
    "jp": "それより、何のお話でしたかしら？",
-   "en": "But never mind that. What were we talking about, I wonder?",
+   "en": "Now, where were we, I wonder?",
    "speaker": "森美也子",
    "box": "dialog"
   },
@@ -2265,7 +2265,7 @@
   {
    "id": "s01_04_20:559",
    "jp": "夜中などに突然、激しい発作を……\\nいきなり起き出すと、",
-   "en": "A sudden, violent attack in the dead of night... She would spring out of bed,",
+   "en": "A sudden, violent attack in the dead of night... She would sit bolt upright,",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -2482,7 +2482,7 @@
   {
    "id": "s01_04_20:665",
    "jp": "はい……",
-   "en": "Yes, it was...",
+   "en": "Yes...",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },

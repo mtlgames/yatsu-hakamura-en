@@ -60,7 +60,7 @@
   {
    "id": "s02_06_00:11",
    "jp": "お婆さまがたは……",
-   "en": "Are the old ladies...?",
+   "en": "And my great-aunts...?",
    "speaker": "寺田辰弥",
    "box": "dialog"
   },
@@ -459,7 +459,7 @@
   {
    "id": "s02_06_00:111",
    "jp": "特になにもありませんよ。\\n小さな狭い村ですもの。",
-   "en": "Nothing in particular, I'm afraid. It is such a small, narrow village.",
+   "en": "Nothing in particular, I'm afraid. It's such a little, out-of-the-way village.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -480,7 +480,7 @@
   {
    "id": "s02_06_00:114",
    "jp": "むつかしいことは言えませんけど。",
-   "en": "so I cannot speak of anything very difficult.",
+   "en": "so I am hardly one to judge.",
    "speaker": "田治見春代",
    "box": "dialog"
   },
@@ -914,14 +914,14 @@
   {
    "id": "s02_06_00:211",
    "jp": "ところで春代さん、ここへ来る間に\\n美也子さんから聞いたのですが",
-   "en": "By the way, Haruyo-san, on our way here Miyako-san was telling us",
+   "en": "By the way, Haruyo-san, there's something Miyako-san told us on our way here...",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
   {
    "id": "s02_06_00:213",
    "jp": "例の事件の際、異様な風体の\\n要蔵さんが暴れ回ったと。",
-   "en": "that at the time of that tragedy, Yozo-san went on a rampage in a weird outfit.",
+   "en": "that Yozo-san was dressed most strangely when he went on his rampage.",
    "speaker": "金田一耕助",
    "box": "dialog"
   },
