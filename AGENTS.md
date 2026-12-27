@@ -12,7 +12,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 - Warp:     `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/yatsu-hakamura_en.nds --warp tools/debug/warp.lua --out work/states --jobs 4`; one scene / any string: `docs/re/debug.md` (never ask the user to play to a scene)
 - QA tour:  `python -X utf8 tools/debug/lines.py`, `tour.py`, `pictures.py`, `puzzles.py`, `cycle.py` (same folder; name scripts or rows to run only those), then `tools/debug/shown.py` (what no run showed) and `python -X utf8 tools/skill.py qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`: `docs/re/debug.md`
 - Release:  `python -X utf8 tools/release.py --version X.Y`  -> release/*.zip (never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - New clone: `git config core.hooksPath tools/hooks`; `python -X utf8 tools/skill.py fetch_emu.py desmume --dest tools`; `pip install ndspy pytest pillow numpy keystone-engine unicorn`; mobipeg v5.0 (movies) unpacked into `tools/mobipeg/`, URL in `tools/movie.py`
 
 ## Paths
