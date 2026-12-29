@@ -11,6 +11,7 @@
   - `tools/debug/pictures.py`: every redrawn picture the story shows, and the place tag of the 322 backgrounds that have a file (the game hangs on the other 95 numbers)
   - `tools/debug/puzzles.py letters solve wrong clues`: crosswords, written with the pen; `tools/debug/cycle.py hmes01 .. soukan_01`: every hint and chart note
   - `tools/debug/shown.py`: which strings and pictures none of them showed (exit 1 while any is left, a label of `tools/debug/centred.tsv` is off its middle, or the game broke a line in mid-word)
+- Sound: `python -X utf8 tools/debug/listen.py run ROM --core CORE.dll --out DIR [--movie ending]` plays a film from power-on in melonDS or DeSmuME (libretro cores, URL in the script), `listen.py compare DIR_ORIGINAL DIR_BUILD` compares it with the original second by second. The QA tour only looks at pictures: run this after any change to `tools/movie.py`.
 - Newspaper pages without the emulator, English text and its boxes: `python -X utf8 tools/newspaper.py build/yatsu-hakamura_en.nds 01_01 ..` -> `work/tmp/paper_XX_YY.png` (only pages with their own full picture)
 - Marker build: `python -X utf8 tools/build.py --marker 2.2` (every string shows its id) and `--torture --out build/torture.nds` (every glyph).
 

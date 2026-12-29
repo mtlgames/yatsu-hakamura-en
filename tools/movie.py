@@ -1,6 +1,7 @@
 """English credits in the two movies: the staff roll of Movie/ending.mods and the author's credit in Movie/opening.mods.
 
-The pictures are re-encoded with mobipeg (tools/mobipeg, see MOBIPEG); the sound is the original's, byte for byte.
+The pictures are re-encoded with mobipeg (tools/mobipeg, see MOBIPEG); the sound is the original's, byte for byte,
+and has to stand exactly where the player looks for it (same_sound; issue #1).
 `python tools/movie.py` encodes both into work/movie/ (about a minute; build.py takes them from there while nothing
 they depend on changes) and writes a sheet of each. Format of a .mods file: docs/re/graphics.md, "Movies".
 """
@@ -61,6 +62,32 @@ def video_sizes(path):
     return [int(line.strip(", ")) for line in raw.decode().split()]
 
 
+def video_ends(path):
+    """How many bytes the decoder reads of each picture: for files without sound, where video_sizes counts the padding too."""
+    raw = run("ffprobe", "-select_streams", "v", "-show_entries", "frame_tags=mobiclip_consumed_bytes", "-of", "csv=p=0", path)
+    return [int(line.strip(", ")) for line in raw.decode().split()]
+
+
+def is_key(body):
+    """Is this chunk's picture a key frame? The first bit of its first little-endian halfword."""
+    return body[1] >> 7
+
+
+def same_sound(old, new):
+    """Raise unless the .mods file at `new` has the sound of the one at `old`, in every chunk where the player looks for
+    it: right where the video ends, and 4 bytes on in a key frame."""
+    a, b = (list(zip(chunks(p.read_bytes()), video_sizes(p), strict=True)) for p in (old, new))
+    if len(a) != len(b):
+        raise ValueError(f"{new.name}: {len(b)} chunks, the original has {len(a)}")
+    bad = []
+    for i, (((blocks, was), at), ((count, now), start)) in enumerate(zip(a, b)):
+        sound, rest = was[at + 4 * is_key(was):], now[start + 4 * is_key(now):]
+        if blocks != count or not rest.startswith(sound) or rest[len(sound):].strip(b"\0"):
+            bad.append(i)
+    if bad:
+        raise ValueError(f"{new.name}: wrong sound in {len(bad)} of {len(a)} chunks, the first is {bad[0]}")
+
+
 # The encoder turns every picture from YCbCr into YCgCo; this player wants YCbCr as it is in the file. Measured on flat
 # patches (y, cb - 128, cr - 128 in; y - 16.5, u - 128, v - 128 out; error below 1): undone before encoding.
 ENCODER = np.linalg.inv([[0.8563, 0.1488, 0.1557], [0, -0.5711, -0.5792], [0, -0.7224, 0.5032]])
@@ -85,7 +112,11 @@ def splice(data, path, planes, crf, first=0):
     run("ffmpeg", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{W}x{H}", "-r", f"{rate}/{1 << 24}", "-i", "-",
         "-c:v", "mobiclip", "-mobiclip", "2", "-moflex", "0", "-crf", crf, "-g", "100000", "-sc_threshold", "0",
         "-an", "-mo_audio", "none", tmp, input=raw)
-    video = [body for _, body in chunks(tmp.read_bytes())]
+    # the encoder pads its pictures with zeros, but the player looks for the sound right where the picture's bits end
+    video = [body[:end] for (_, body), end in zip(chunks(tmp.read_bytes()), video_ends(tmp), strict=True)]
+    for i, (body, (_, was)) in enumerate(zip(video, chunks(data)[first:])):
+        if is_key(body) and not is_key(was):  # the player skips a word before the sound of a key picture
+            video[i] = body + bytes(4)
     sizes = video_sizes(path)
     old = chunks(data)
     if len(video) != count or len(sizes) != len(old):
@@ -254,6 +285,7 @@ def edits(files=None):
             else:
                 part = splice(data, source, planes, QUALITY[name])
             done.write_bytes(part)
+            same_sound(source, done)
             back = decode(done)
             for f in range(0, len(back[0]), 50):  # levels and colours came through the encoder
                 off = max(np.abs(b[f].astype(int) - p[f]).mean() for b, p in zip(back, planes))

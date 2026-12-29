@@ -15,6 +15,7 @@ import crossword  # noqa: E402
 import engine  # noqa: E402
 import formats  # noqa: E402
 import latin  # noqa: E402
+import movie  # noqa: E402
 import ndsrom  # noqa: E402
 import pack  # noqa: E402
 import romdiff  # noqa: E402
@@ -114,6 +115,23 @@ def test_every_file_is_the_dumps_or_an_intended_edit(built):
         return bytes(rom.files[rom.filenames.idOf("GameData.narc")])
 
     assert list(unintended(narc(built["orig"]), narc(built["data"]), built["edits"])) == []
+
+
+@pytest.mark.parametrize("name", ["opening", "ending"])
+def test_films_keep_their_sound(built, tmp_path, name):
+    """Issue #1: v1.0 had zeros between picture and sound (static), and no word before the sound of a new key frame."""
+    old, new, bad = (tmp_path / f"{n}.mods" for n in ("old", "new", "bad"))
+    old.write_bytes(built["old"][f"Movie/{name}.mods"])
+    new.write_bytes(built["new"][f"Movie/{name}.mods"])
+    movie.same_sound(old, new)
+    data = bytearray(new.read_bytes())  # as v1.0: the first chunk's sound two bytes late, its size as before
+    blocks, body = movie.chunks(data)[0]
+    at = struct.unpack_from("<I", data, struct.unpack_from("<I", data, 0x28)[0] + 4)[0] + 4
+    end = movie.video_sizes(new)[0]
+    data[at:at + len(body)] = body[:end] + b"\0\0" + body[end:-2]
+    bad.write_bytes(data)
+    with pytest.raises(ValueError, match="wrong sound in 1 of .* the first is 0"):
+        movie.same_sound(old, bad)
 
 
 def crossword_files():

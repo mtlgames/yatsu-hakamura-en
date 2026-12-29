@@ -28,3 +28,5 @@ tools/*/
 *.sstate
 *.ppst
 evidence/private/
+# left by mobipeg (crash reporter)
+.sentry-native/
