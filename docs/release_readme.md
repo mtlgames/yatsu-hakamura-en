@@ -32,11 +32,16 @@ The patch is an xdelta3 (VCDIFF) file. Use any of:
 
 The patcher refuses a wrong or already-patched dump.
 
-Start from a cold boot (in-game save), not from an emulator savestate made on the Japanese ROM.
+Start from a cold boot (in-game save), not from an emulator savestate made on the Japanese ROM or on an
+earlier version of this patch. In-game saves from earlier versions keep working.
 
 ## Testing
 
-Tested in DeSmuME (headless QA build). Not tested on real hardware.
+- DeSmuME: the whole game's screens, on v1.0. v1.1 differs from it only in the two movies. On v1.1: the opening movie,
+  picture and sound, from power-on to the title screen.
+- melonDS (melonDS DS core), on v1.1: both movies in full, picture and sound; the sound matches the Japanese game's. The
+  rest of the game was not played there.
+- Not tested on a real console.
 
 ## Known issues
 

@@ -31,6 +31,9 @@ STEPS = {
     "debug_off": [],  # the debug tool is Lua run by the emulator: nothing is compiled into the ROM
     "finalize": [],
 }
+# Owner's ruling D31 (docs/decisions.md), v1.1 only: these two read the screen tour's logs and shots, and v1.0's results
+# are accepted. {step: SHA-1 of the one build it holds for}; any other build runs the step.
+WAIVED = dict.fromkeys(["textcover", "boxes"], "f24a34d044d71d94f434581ccbcff6e6f4b478fb")
 # ---- end of CONFIG ----
 
 
@@ -57,6 +60,9 @@ def run(name, scripts):
         return f"STEPS[{name!r}] is not filled in: set its command, or [] if this game has none"
     if not cmd:
         print(f"-- {name}: none for this game")
+        return None
+    if name in WAIVED and sums(BUILT)[2] == WAIVED[name]:
+        print(f"WAIVED {name}: not run on this build, v1.0's result accepted (docs/decisions.md, D31)")
         return None
     r = subprocess.run([str(c).replace("{scripts}", scripts) for c in cmd], cwd=ROOT)
     return r.returncode and f"exit {r.returncode}"

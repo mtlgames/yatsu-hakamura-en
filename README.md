@@ -20,7 +20,9 @@ helps most.
 | Movies, credits roll | English credits and title logo; original sound |
 
 Base ROM: `Yatsu Hakamura.nds` (game code CK8J), 33,554,432 bytes, CRC32 505561F6, MD5
-efd5cfdc2098e9380dc0a0e7bcc0704c, SHA-1 f055407afb8a190ccc7fd60486326eade8c752c1. Tested in DeSmuME.
+efd5cfdc2098e9380dc0a0e7bcc0704c, SHA-1 f055407afb8a190ccc7fd60486326eade8c752c1. Tested in DeSmuME
+(the whole game's screens on v1.0; the opening movie's picture and sound on v1.1) and in the melonDS DS core (v1.1: both
+movies' picture and sound). Not tested on a real console.
 
 ## What's here
 
